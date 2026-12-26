@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Admiral Dreadnoughts • Campaign study</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132e40;--blue:#244e68;--sea:#076f6e;--muted:#526977;--line:#cbd7da;--pale:#e2f1ed;--rust:#a74821;--paper:#fafaf6;--navy:#102e40;--gold:#efbd79}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+h1,h2,h3,p,figure,ul,ol{margin:0}button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--sea);text-underline-offset:3px}
+:focus-visible{outline:3px solid #bf651a;outline-offset:3px}
+.wrap{width:min(1280px,92%);margin:auto}
+header{background:var(--navy);color:white;overflow:hidden;position:relative;border-bottom:3px solid #d8ae6b}
+.mast{padding:27px 0 29px;position:relative;isolation:isolate}
+.eyebrow,.tag,.mono,code,summary,.key{font:600 12px/1.4 Consolas,"Courier New",monospace;letter-spacing:.08em}
+.eyebrow,.tag,.key{text-transform:uppercase;letter-spacing:.13em}
+.eyebrow{color:var(--sea)}.topline{color:#9cddce;display:flex;align-items:center;gap:11px}
+.topline span{width:20px;height:12px;background:linear-gradient(to bottom,var(--gold) 0 30%,transparent 30% 65%,var(--gold) 65% 100%);transform:skew(-22deg)}
+h1,h2,.big,.focus-title{font-family:Georgia,Cambria,serif;font-weight:400;letter-spacing:-.025em}
+h1{font-size:clamp(40px,4vw,59px);line-height:1.2;margin:5px 0}
+header p{color:#c7dbe1;font-size:14px}.ship{position:absolute;right:-2%;top:0;height:100%;width:49%;z-index:-1;color:#a1cec7;opacity:.82}
+nav{background:white;border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:clamp(20px,4vw,64px)}
+nav a{display:flex;align-items:center;gap:10px;text-decoration:none;padding:17px 0 14px;border-bottom:3px solid transparent;color:var(--muted);font-size:16px;font-weight:600}
+nav a[aria-current]{border-color:var(--sea);color:var(--sea)}nav a:hover{color:var(--ink)}nav .mono{color:#627886;font-weight:400}
+main{padding:27px 0 40px;min-height:450px}
+.heading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:21px}
+h2{font-size:clamp(29px,2.5vw,40px);line-height:1.22}
+h3{font-size:18px;line-height:1.3;letter-spacing:-.015em}
+.sub{font-size:15px;color:var(--muted);max-width:820px;margin-top:6px}
+.tag{border:1px solid #bbd3d1;padding:6px 10px;color:var(--sea);white-space:nowrap;background:#f2f8f5;margin-bottom:2px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:6px}
+.layout{display:grid;grid-template-columns:minmax(0,2.22fr) minmax(306px,1fr);gap:20px;align-items:stretch}
+.map{display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;background-color:#f0f5f4;background-image:linear-gradient(#bdcfd133 1px,transparent 1px),linear-gradient(90deg,#bdcfd133 1px,transparent 1px);background-size:22px 22px}
+.legend{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.legend span{display:flex;align-items:center;gap:8px}.map .legend{padding:17px 22px 0}
+.arrow{display:inline-block;color:var(--blue);font:bold 20px/1 monospace}
+.cells{margin:22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:66px clamp(28px,3.3vw,54px);position:relative}
+.node{position:relative;background:#fff;border:1px solid #a7bdc4;padding:13px 12px;text-align:left;border-radius:5px;min-height:89px;box-shadow:0 2px 0 #12394d0a;transition:background .12s}
+.node span{display:flex;align-items:center;gap:6px;color:var(--muted);font:600 11px Consolas,monospace;letter-spacing:.11em;text-transform:uppercase}
+.node b{display:block;font-size:clamp(16px,1.28vw,19px);line-height:1.22;margin:6px 0 3px}
+.node small{display:block;font-size:13px;color:#4c6570;line-height:1.28}
+.node.linked{border-color:#65a9a4;background:#ecf7f3}
+.node:hover{border-color:var(--sea);box-shadow:0 1px 6px #10796826}
+.node[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:white;box-shadow:0 2px 5px #12394d30}
+.node[aria-pressed=true] span,.node[aria-pressed=true] small{color:#d1efec}
+.node[aria-pressed=true] span:before{content:"";display:block;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+#lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.mapcap{padding:12px 22px;color:#4a6371;background:#f9fcfb;border-top:1px solid var(--line);font-size:13px}
+.focus{display:flex;flex-direction:column;padding:23px 24px 22px;background:var(--navy);color:#fff;border-radius:6px}
+.focus .eyebrow{color:#a6ded3}.focus-title{font-size:30px;margin:7px 0 10px;line-height:1.18}
+.focus p{font-size:15px;line-height:1.55;color:#e2eef2}
+.focus .evidence{border-top:1px solid #406072;padding-top:15px;margin-top:17px}
+.focus .evidence div{margin-top:6px;color:#f4cc8a;font:14px/1.5 Consolas,monospace;overflow-wrap:anywhere}
+.focus h3{font-size:16px;color:#f3c881;margin-bottom:6px}
+.focus a{margin-top:auto;padding-top:20px;color:#b2ece2;font-size:15px;font-weight:600;align-self:flex-start}
+.strip{display:flex;align-items:center;gap:22px;border-block:1px solid var(--line);padding:15px 0;margin-top:22px}
+.big{font-size:38px;line-height:1;color:var(--sea);white-space:nowrap}
+.strip p{font-size:15px}.strip a{margin-left:auto;font-weight:600;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pad{padding:21px 24px}
+.hint,.fine,td,th,.pad li,.pad p{font-size:14px;line-height:1.55}
+.hint,.fine{color:var(--muted)}.fine{font-size:13px}
+.pad h3+p,.pad p+p,.pad h3+ul,.pad h3+ol{margin-top:10px}
+.pad h3:not(:first-child){margin-top:20px}.pad .eyebrow+h3{margin-top:8px}
+#chart{position:relative;height:280px;margin:24px 0 33px 35px}
+.rule{left:0;right:0;border-top:1px solid #d6e0e2;position:absolute;pointer-events:none}
+.rule span{position:absolute;white-space:nowrap;top:-10px;right:calc(100% + 7px);color:#5b7080;font-size:12px}
+#bars{position:absolute;inset:0;display:flex;gap:0}
+.bar{display:flex;position:relative;flex-direction:column;flex:1;align-items:stretch;justify-content:flex-end;min-width:0;background:transparent;border:0;padding:0}
+.bar:hover,.bar[aria-pressed=true]{background:#dceae999}.bar i{z-index:1;display:block;margin:0 11%;min-height:0;background:var(--sea)}
+.bar .rest{background:#92aebe}.bar[aria-pressed=true] i:last-of-type{background:var(--rust)}
+.bar[aria-pressed=true]:after{content:"";position:absolute;top:calc(100% + 3px);left:25%;width:50%;height:3px;background:var(--rust)}
+.year{position:absolute;top:calc(100% + 9px);font-size:12px;white-space:nowrap;color:var(--muted)}
+.year.last{right:0}.note+.fine{margin-top:10px}.keyline{display:none}
+.dot{height:10px;width:10px;background:var(--sea);display:inline-block}.other{background:#92aebe}.picked{background:var(--rust)}
+.chartpanel{min-width:0;display:flex;flex-direction:column}
+.chartpanel .legend{justify-content:flex-start;margin-top:10px}.chartpanel .fine{margin-top:auto}
+.rack{margin-top:14px;border-top:1px solid #426174}
+.rack>div{display:flex;gap:8px;justify-content:space-between;align-items:baseline;padding:7px 0;border-bottom:1px solid #416174;font-size:14px}
+.rack b{font-weight:600}.rack .hot{color:#f6ce94}.focus .fine{font-size:13px;color:#bfd5de;margin-top:12px}
+.control{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:5px 0 0}
+.control button{background:none;color:white;border:1px solid #6b8e9b;padding:3px 12px;border-radius:4px}
+.control button:disabled{opacity:.45;cursor:default}.control button:hover:not(:disabled){background:#224c5f}
+.control h3{color:white;font-size:21px;margin:0}
+.block{margin-top:20px}
+ul,ol{padding-left:20px}li+li{margin-top:7px}li::marker{color:var(--sea);font-weight:600}strong{font-weight:650}
+table{border-collapse:collapse;width:100%;margin:12px 0}td,th{padding:7px 5px;text-align:right;border-bottom:1px solid #dde6e6}
+th{color:var(--muted);font-weight:600;font-size:13px;line-height:1.32}td:first-child,th:first-child{text-align:left}
+th:first-child,td:first-child{padding-left:0}th:last-child,td:last-child{padding-right:0}
+tr:last-child td{border-bottom:0}summary{cursor:pointer;font-size:14px;letter-spacing:0;color:var(--sea)}code{font-weight:400;letter-spacing:0;font-size:.94em;overflow-wrap:anywhere}
+.flow{display:flex;align-items:stretch;gap:10px;margin-bottom:20px}.flow>div{flex:1;display:flex;flex-direction:column;justify-content:center;border:1px solid #b7cdce;border-radius:4px;background:#edf5f2;padding:14px}
+.flow strong{font-size:16px}.flow small{font-size:13px;color:var(--muted)}.flow>i{font-style:normal;align-self:center;color:var(--sea);font-size:19px}
+.flow div:last-child{background:var(--navy);color:white}.flow div:last-child small{color:#cee2e8}
+.inputs{margin-top:20px}label{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+input{accent-color:var(--sea)}input[type=range]{width:100%;margin:12px 0 0}output{margin-left:auto;color:var(--sea);font:600 19px Consolas,monospace}
+input[type=checkbox]{height:18px;width:18px;margin:0;flex-shrink:0}
+.ticks{display:flex;justify-content:space-between;font:13px Consolas,monospace;color:var(--muted)}
+.checks{display:flex;flex-wrap:wrap;gap:12px 28px;margin:20px 0}
+.note{background:#edf4f3;border-left:3px solid #5f9994;padding:13px 16px;color:#264957;font-size:14px;line-height:1.55}
+.priority{border-left-color:#ba632f;background:#fdf3e7;color:#784523}
+.book{background:#f9fcfb}.book .rack{border-color:#b8cbcc;margin:10px 0}.book .rack>div{border-color:#ccdcdd;padding:9px 0}
+.balance{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;color:var(--sea)}
+.balance strong{font-size:18px}.balance .big{font-size:33px}.negative,.negative .big{color:var(--rust)}
+footer{border-top:1px solid var(--line);display:flex;gap:14px;justify-content:space-between;font-size:13px;padding:18px 0 24px;color:var(--muted)}
+footer a{white-space:nowrap}.source a{display:inline}.source li{overflow-wrap:anywhere}
+@media(min-width:1450px){.node{padding:14px 17px}.cells{margin:28px}}
+@media(max-width:1090px){.layout{grid-template-columns:minmax(0,1fr)}.focus{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}.focus .evidence{margin:0;border:none;padding-top:0}.focus a{padding-top:0}.readout{display:block}.focus .focus-title{font-size:26px}.node b{font-size:18px}.cells{gap:55px 46px}.ship{width:42%}.map .legend{padding-top:14px}.node{min-height:86px}#chart{height:236px}}
+@media(max-width:780px){.grid2{grid-template-columns:minmax(0,1fr)}.heading{align-items:start;flex-direction:column;gap:5px;margin-bottom:16px}.ship{opacity:.18;width:60%}nav a{font-size:14px;gap:5px}nav a .mono{display:none}nav .wrap{gap:0;justify-content:space-between}.tag{display:none}.strip{align-items:start;flex-wrap:wrap;gap:12px}.strip a{margin-left:0}.node b{font-size:16px}.cells{margin:16px;gap:46px 26px}.node small{font-size:12px}.node{padding:9px}.flow{flex-wrap:wrap}.flow>div{flex-basis:26%;padding:10px}.flow>div:nth-last-child(-n+3){flex-basis:35%}.flow>i:nth-child(6){display:none}.flow strong{font-size:14px}footer{flex-wrap:wrap}}
+@media(max-width:600px){main{padding:21px 0}h1{font-size:35px}.mast{padding:21px 0}.topline{font-size:11px}header p{font-size:13px}.ship{opacity:.14;width:95%;right:-30%}.sub{font-size:14px}.cells{grid-template-columns:1fr 1fr;gap:9px;margin:13px}.node{min-height:83px}.node span{font-size:10px}.node:last-child{grid-column:span 2}.map .legend{display:none}.mapcap{padding:10px 14px}.focus{display:block;padding:18px}.focus .evidence{margin-top:16px}.focus a{display:block;margin-top:15px}#lines{display:none}.pad{padding:15px}.year{font-size:10px}.year.last{display:none}.keyline{display:block}.mapcap .full{display:none}.chartpanel .legend{font-size:12px;gap:7px 15px}.bar i{margin:0 9%}.hint{font-size:13px}.flow{display:grid;grid-template-columns:1fr;gap:0}.flow>div{display:flex;flex-direction:row;gap:8px;justify-content:space-between;align-items:center}.flow i,.flow>i:nth-child(6){display:block;justify-self:center;transform:rotate(90deg);line-height:18px}.flow small{text-align:right}.flow>div{padding:7px 10px}.balance{flex-wrap:wrap}td,th{font-size:12px}.pad p,.pad li{font-size:14px}nav a{font-size:13px;padding:13px 0 10px}.grid2,.layout{gap:14px}.big{font-size:33px}.control h3{font-size:19px}.key{font-size:11px}.readout{padding:16px}.readout .control{margin:3px 0}.readout .focus-title{margin:10px 0}}
+@media(max-width:370px){h1{font-size:30px}nav a{font-size:12px}.cells{gap:8px;margin:9px}.node b{font-size:15px}.node{padding:7px}.pad{padding:12px}.control h3{font-size:17px}}
+@media print{nav,footer a,.control button,.strip a{display:none}section[hidden]{display:block!important}section{break-before:page}section:first-child{break-before:auto}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}.wrap{width:100%}.panel,.focus{break-inside:avoid}.cells{gap:44px 30px}.layout{grid-template-columns:1fr}.grid2{display:block}.grid2>.panel{margin-top:18px}main{padding:15px 0}#lines{display:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap mast">
+<div class="eyebrow topline"><span></span>Campaign study &nbsp;/&nbsp; 01</div>
+<h1>Admiral Dreadnoughts</h1>
+<p>Ultimate Admiral: Dreadnoughts &nbsp; · &nbsp; Windows &nbsp; · &nbsp; Steam build 20510515</p>
+<svg class="ship" viewBox="0 0 650 177" preserveAspectRatio="xMidYMid meet" fill="none" aria-hidden="true">
+<defs><pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><path d="M0 21V0H21" stroke="currentColor" opacity=".21"/></pattern>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".25" stop-color="white"/><stop offset=".85" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+<mask id="mask"><rect width="650" height="177" fill="url(#fade)"/></mask>
+<g id="gun" stroke="currentColor"><path d="M1 0v-6l9-5h26l6 4v7zm10-1v-4h23v4M40-7l44-4v2L40-5M38-9l42-5M9-6h24"/></g>
+<g id="stack" stroke="currentColor"><path d="M0 0v-33h24V0M-2-32v-5h28v5zm2 6h24M5-18v17m14-18v19M-4-11h30"/></g>
+</defs>
+<rect width="650" height="177" fill="url(#grid)" mask="url(#mask)"/>
+<g stroke="currentColor" stroke-width="1.1" stroke-linejoin="round">
+<path d="M50 119h132l2-5h263l8-5h69l80-6-7 10-8 23-20 5H103l-22-5-6-8z" fill="#779d9e" fill-opacity=".15"/>
+<path d="M69 124h194l10-5h187l10-4h63l63-6M91 133h497M144 119l4-5h28l2 5m14-5v-7h270v7M204 107v-9h226v9m-169-9v-9h135v9m-78-9V75h74v14m-135 0V72h-8v-5h31v5h-7v17m87-14V63h-7v-5h40v5h-10v12m-21-12h18m-14-5v-9h13v9"/>
+<path d="M236 99l29-39 24 38m-23-33V29m-19 18h39m-26-11h12m57 53 41-45 29 54m-28-48V19m-20 20h40m-28-10h16m-8-7 23 3-23 3" />
+<path opacity=".65" stroke-width=".8" d="M72 117 266 33l104-8 176 84M119 117l146-70 105-8 146 71M266 35l52 56 52-66m-104 9 93 56m11-68 82 84m-82-75-13 29m-91-24-16 31m4 6h25m75-12h35M85 114H55m5 0v-17m513 8V86m-5 0h10"/>
+<use href="#stack" x="287" y="89"/><use href="#stack" x="322" y="89"/>
+<use href="#gun" x="472" y="109"/><use href="#gun" x="423" y="98"/>
+<use href="#gun" transform="translate(221 107)scale(-1 1)"/><use href="#gun" transform="translate(159 118)scale(-1 1)"/>
+<path stroke-dasharray="2 6" stroke-width="2.4" d="M101 128h425M209 103h197M359 60h26"/>
+<path d="M18 141h610m-571 5h80m253 1h205m-330-2h89" opacity=".6"/>
+<path stroke="#efbd79" d="M58 153v8m539-8v8M58 157h539M164 154v6m108-6v6m109-6v6m108-6v6" opacity=".8"/>
+</g></svg>
+</div>
+</header>
+<nav aria-label="Study sections"><div class="wrap">
+<a href="#map"><span class="mono">01</span>System map</a>
+<a href="#timings"><span class="mono">02</span>Turn timings</a>
+<a href="#economy"><span class="mono">03</span>Economy</a>
+<a href="#evidence"><span class="mono">04</span>Evidence</a>
+</div></nav>
+<main class="wrap">
+<section id="map">
+<div class="heading"><div><h2>How the campaign fits together</h2><p class="sub">Choose a system to inspect its role, the routines behind it and the connections worth testing.</p></div><span class="tag" style="text-transform:none">Unity 2020.3.11f1 · IL2CPP</span></div>
+<div class="layout">
+<figure class="panel map">
+<div class="legend"><span><i class="arrow">⟶</i> Call or data flow</span><span>Highlighted links touch the selected system</span></div>
+<div id="cells" class="cells"><svg id="lines" aria-hidden="true"></svg></div>
+<figcaption class="mapcap"><span class="full">The map groups related routines. An arrow can span intermediate steps. The timing log gives the order of work.</span><span id="related" class="keyline"></span></figcaption>
+</figure>
+<aside class="focus" id="focus" aria-live="polite"></aside>
+</div>
+<div class="strip"><span class="big">74.0%</span><p>Fleet management accounted for <strong>158.75 of 214.60 seconds</strong> across 29 logged turns. The game recorded 50.62 seconds in that phase in April 1892 alone.</p><a href="#timings">Explore the timings →</a></div>
+</section>
+<section id="timings" hidden>
+<div class="heading"><div><h2>Where the turn time went</h2><p class="sub">One historical campaign, January 1890 to May 1892. Select a bar or use the arrows to inspect a month.</p></div><span class="tag">Player.log · 1.7.0.0 Live</span></div>
+<div class="layout">
+<div class="panel pad chartpanel">
+<h3>End-of-turn time in seconds</h3>
+<div class="legend"><span><i class="dot"></i>ManageFleet</span><span><i class="dot picked"></i>Selected fleet time</span><span><i class="dot other"></i>All other work</span></div>
+<div id="chart"><div id="bars" role="group" aria-label="Select a campaign month"></div></div>
+<p class="fine">Each bar shows the game's reported total. The first 12 turns spent 14.2% of their combined time managing fleets. The last five spent 88.3%.</p>
+</div>
+<div class="focus readout">
+<div class="control"><button id="back" aria-label="Previous month">←</button><h3 id="month"></h3><button id="next" aria-label="Next month">→</button></div>
+<div id="selected" aria-live="polite"></div>
+</div>
+</div>
+<div class="grid2 block">
+<div class="panel pad"><h3>Long waits were concentrated in a few turns</h3>
+<table><thead><tr><th>Period</th><th>Turns</th><th>Median</th><th>Fleet share</th></tr></thead>
+<tbody><tr><td>1890</td><td>12</td><td>1.67 s</td><td>14.2%</td></tr><tr><td>1891</td><td>12</td><td>3.82 s</td><td>66.5%</td></tr><tr><td>Jan–May 1892</td><td>5</td><td>24.79 s</td><td>88.3%</td></tr><tr><td><strong>Full sample</strong></td><td>29</td><td><strong>2.31 s</strong></td><td><strong>74.0%</strong></td></tr></tbody></table>
+<p>The 95th percentile was 26.175 s and the maximum was 54.760 s. The longest save took 0.315 s. This trace cannot establish what happens during a 10–15 minute wait.</p>
+</div>
+<div class="panel pad"><h3>What the failure messages tell us</h3>
+<p>The log contains 21 failed attempts to generate random ships. Five appeared between the March and April timing reports, including torpedo requirements, weight and parts failures.</p>
+<p>Some slow turns had no such messages. Both refits and fleet management can invoke the generator. The messages have no duration or parent timer, so they cannot establish which operation caused a spike.</p>
+<p><a href="#evidence">See the Fast versus Mixed test →</a></p></div>
+</div>
+<details class="panel pad block"><summary>All logged phases for the selected month</summary><table><thead><tr><th>Phase</th><th>Month · ms</th><th>All turns · ms</th><th>All turns · %</th></tr></thead><tbody id="allPhases"></tbody></table>
+<p class="fine">Both Battles entries are added together, as are both TaskForces entries. Residual is the reported total minus the listed phases. All 29 reports together leave 3 ms unassigned.</p></details>
+</section>
+<section id="economy" hidden>
+<div class="heading"><div><h2>From national income to naval funds</h2><p class="sub">The navy receives a share of an adjusted annual budget. Monthly spending and one-off events then change cash.</p></div><span class="tag">Illustrative ledger</span></div>
+<div class="flow" aria-label="Budget dependencies">
+<div><strong>Annual income</strong><small>Nation and provinces</small></div><i>→</i>
+<div><strong>State budget</strong><small>Trade and blockade</small></div><i>→</i>
+<div><strong>Naval allocation</strong><small>Growth, army and share</small></div><i>→</i>
+<div><strong>Monthly balance</strong><small>Allocation less expenses</small></div><i>→</i>
+<div><strong>Naval funds</strong><small>Cash carried forward</small></div></div>
+<div class="grid2">
+<div class="panel pad">
+<div class="eyebrow">Worked example</div><h3>Why can the navy run a deficit?</h3>
+<p>Hold annual income at $12 billion, the army at $1.2 billion and monthly costs at $42 million. Change just the transport and policy effects below.</p>
+<div class="inputs">
+<label for="capacity">Transport capacity <output id="capOut" for="capacity">100%</output></label>
+<input type="range" id="capacity" min="50" max="200" step="5" value="100" aria-describedby="modelNote">
+<div class="ticks"><span>50%</span><span>100%</span><span>150%</span><span>200%</span></div>
+<div class="checks"><label><input type="checkbox" id="war">Wartime naval share</label><label><input type="checkbox" id="blockade">Blockade</label></div>
+</div>
+<div id="modelNote" class="note"></div>
+<p class="fine">This isolates a few rules in the installed build. It holds underlying monthly growth at 0.20%, sets loss counters and budget adjustments to zero, and leaves government and other multipliers neutral. War changes only the naval share here. Actual transport investment, war costs and growth can also change.</p>
+</div>
+<div class="panel pad book" aria-live="polite">
+<div class="eyebrow">Illustrative amounts · USD millions</div><div id="ledger" class="rack"></div>
+<div class="balance" id="balance"></div>
+<p class="fine">Monthly balance excludes one-off events. A negative balance reduces existing funds. The example uses unrounded values internally.</p>
+</div>
+</div>
+<div class="grid2 block">
+<div class="panel pad"><h3>Transport losses can affect both sides</h3>
+<p>Below 100% capacity, <code>StateBudget</code> can reduce the income base. Separately, <code>Expenses</code> can add a transport-loss charge. The growth calculation also reads a distinct GDP-loss field. Accounting for one effect alone can leave an unexplained difference.</p>
+<p>The example has no loss counters. A fall below 100% there changes the growth term only. At 150%, the excess capacity adds 12.5% to the state-budget factor. A blockade separately multiplies it by 0.55.</p></div>
+<div class="panel pad"><h3>Why AI budgets can look different</h3>
+<p>The annual AI income multiplier is 1.00 on Easy or Normal, 1.15 on Hard and 1.30 on Legendary. These apply upstream of expenses. They do not guarantee the same increase in cash.</p>
+<p>A separate rule can give a newly replaced AI admiral a bonus worth four times the monthly surplus. Check the change turn before attributing a jump to ordinary growth. The available trace does not demonstrate that payout.</p></div>
+</div>
+<div class="note block"><strong>Inflation is a poor first tuning target.</strong> The parameter table contains inflation entries, but the compiled <code>Inflation()</code> and <code>DesiredInflation()</code> both return zero. The dedicated expense routine also multiplies by zero. All ten major nations in the newer snapshot stored zero inflation.</div>
+<details class="panel pad block"><summary>Calculation and scope of the example</summary><p>Capacity C is a ratio. A capacity of 150% gives C = 1.5. Values below refer to millions of dollars.</p>
+<ol><li>Adjusted state base = 12,000 × (1 + 0.25 × max(C − 1, 0)) × blockade factor. That factor is 0.55 under blockade and 1 otherwise.</li>
+<li>Monthly growth = 0.002 − 0.002 + 0.0037 × min(C, 1). The first 0.002 is the assumed underlying growth. The other terms represent the transport adjustment at zero recorded losses.</li>
+<li>Projected base = adjusted state base × (1 + monthly growth)¹².</li>
+<li>Monthly allocation = (projected base − 1,200) × naval share ÷ 12. The neutral peacetime share is 4%, multiplied by 1.5 at war.</li>
+<li>Monthly balance = allocation − 42. This example omits treasury events and recalculation of individual expenses.</li></ol></details>
+</section>
+<section id="evidence" hidden>
+<div class="heading"><div><h2>What to test next</h2><p class="sub">The existing evidence narrows the search. A fresh slow turn and a comparable control are still needed to measure a fix.</p></div><span class="tag">No changes to the game</span></div>
+<div class="grid2">
+<div class="panel pad">
+<div class="eyebrow">01 &nbsp; / &nbsp; Performance</div><h3>Compare Fast and Mixed in new campaigns</h3>
+<ol>
+<li>Choose unused slots in an isolated test profile. Hold the build, country, starting year, difficulty, shared designs and initial fleet choices constant. Keep mods off.</li>
+<li>Set <strong>AI Design Usage</strong> to <strong>Fast</strong> in one campaign and <strong>Mixed</strong> in the other. Both start with predefined designs. Mixed generates new designs during play. Fast uses a smaller predefined pool, reducing variety.</li>
+<li>Time from End Turn to interactive map, separately recording time spent waiting for player choices. Compare the same months beyond turn 15. Repeat across at least three independent starts per mode. World events can differ.</li>
+<li>Read <code>Player.log</code> before the next launch. Compare median, 95th percentile, maximum, fleet time and refit time. Track ships commissioned, fleet strength and AI solvency so any speedup preserves playability.</li>
+</ol>
+<p class="note">If Fast improves fleet time, measure candidate generation and validation next. If both remain slow, split fleet cleanup, budget queries and building decisions by nation. If wall time exceeds the reported total, investigate the gap separately.</p>
+</div>
+<div class="panel pad">
+<div class="eyebrow">02 &nbsp; / &nbsp; Economy</div><h3>Reconcile cash before changing any rates</h3>
+<ol>
+<li>For consecutive months, capture opening funds, monthly budget and itemized costs at the same point in the turn. Track war, blockade, army budget, naval share, transport capacity and losses.</li>
+<li>Compute expected closing cash from opening funds plus allocation minus spending, then include signed event, sale, scrap, treaty and other one-off amounts. Compare with the next opening funds.</li>
+<li>For any residual, check when the UI refreshes, whether a loss affected both revenue and spending, and whether the nation changed AI leader. Separate rounding from a repeatable unexplained delta.</li>
+<li>Only then vary one parameter at a time in a disposable test environment. Check the effect on balance, construction and the next turn's processing cost.</li>
+</ol>
+<p class="note priority"><strong>Save compatibility.</strong> Four older files have schema 46. The 1.7 log reports deserialization failures for their four slot indices. Reading the underlying records does not prove the game can load them. Keep originals intact.</p>
+</div></div>
+<div class="grid2 block"><div class="panel pad"><h3>Evidence behind the findings</h3>
+<p><strong>Installed build.</strong> Steam app 1069660, build 20510515, revision 17931. Unity 2020.3.11f1, Windows x64, IL2CPP metadata 27. Assembly-CSharp contains 2,148 types and 13,951 method definitions, including compiler-generated entries.</p>
+<p><strong>Static checks.</strong> The repository verifies 82 selected direct links and two zero-return routines. The map condenses those links into functional groups. A call in the compiled file establishes a possible dependency. Frequency and duration need a trace.</p>
+<p><strong>Historical measurement.</strong> A January 2025 log reports game version 1.7.0.0 Live. Its 29 totals describe an earlier session. No retest on the installed build or live 600–900 second trace was available.</p>
+<p><strong>Snapshot.</strong> Schema 53, turn index 29, Normal, Mixed. Its 1,113 ship records include 239 building and 76 marked erased. It also holds 136 moving groups, 332 provinces and 365 ports. The snapshot and timing sequence are consistent, but lack a shared run identifier.</p></div>
+<div class="panel pad source"><h3>How to reproduce the checks</h3>
+<p>In the local project, <code>tools/analyze_turns.py</code> reads the game timers. <code>tools/inspect_build.py</code> lists types and numeric parameters. <code>tools/verify_edges.py</code> checks the reference build. <code>tools/save_summary.py</code> reports aggregate save fields.</p>
+<p>The repository includes sanitized timing rows and a technical note with hashes, method names and commands. This standalone report performs its calculations locally and reads no game files.</p>
+<h3>External references</h3>
+<ul>
+<li><a href="https://steamcommunity.com/app/1069660/allnews/">Game Labs announcements</a> distinguish the December 2024 major PC update from the console work.</li>
+<li><a href="https://steamdb.info/patchnotes/20510515/">SteamDB build history</a> dates the later PC build to October 2025. There are no published gameplay notes for that build.</li>
+<li><a href="https://docs.unity3d.com/2020.3/Documentation/Manual/IL2CPP.html">Unity’s IL2CPP overview</a> describes the conversion of managed game code to native code.</li>
+<li><a href="https://github.com/MessagePack-CSharp/MessagePack-CSharp#compression">MessagePack for C#</a> documents the LZ4 block format used in these saves.</li>
+</ul></div></div>
+</section>
+<noscript>Enable JavaScript to explore the system map, timings and budget example. The project README also summarizes the findings.</noscript>
+</main>
+<footer class="wrap"><span>Admiral Dreadnoughts &nbsp; / &nbsp; Independent campaign research &nbsp; · &nbsp; Local study</span><a href="#evidence">Evidence &amp; test plan ↑</a></footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const systems=[
+["01 · Content","Game data","Parameters & tables","GameData reads structured data for countries, hulls, parts, technology and events. The installed resources include separate tables for national starting conditions and shared tuning values.","GameData.ProcessCsv|GameData.Param|PlayerData · Province","Data needs a code path","Some table entries have no active effect. The inflation routines provide a concrete example.","economy","See the budget rules"],
+["02 · Runtime","Game states","GameManager","The main state machine distinguishes the campaign world, constructor and battle. It also handles setup, loading and returning to the map. A campaign battle can enter a separate tactical state.","GameManager.ChangeState|GameManager.ToBattle|GameManager.BackToCampaign","Two clocks","An interactive battle and the end-of-turn timer cover different work. Measure from the button press through the return of player control as well.","timings","Inspect turn times"],
+["03 · Storage","Save & load","Campaign snapshot","The game builds a campaign snapshot for the selected slot. The files use MessagePack arrays in an LZ4 block. Live state and saved records have different layouts.","GameManager.SaveInternal|CampaignController.GetStore|Storage.WriteByte","Measured cost","Saving took 0.256 s in the 54.760 s peak. The four older snapshots also have separate compatibility problems.","evidence","Read the save findings"],
+["04 · Finance","National economy","Income, costs & cash","Each nation tracks money, transport capacity, growth and policy choices. The turn credits net income to cash. AI construction then consults available funds and building limits.","Player.StateBudget|Player.Budget · Player.Expenses|Player.CashAndIncome","Two pressure points","Under 100% transport capacity, a recorded loss can reduce the income base and add an expense. The growth calculation can change too.","economy","Try the budget example"],
+["05 · Simulation","Campaign turn","CampaignController","NextTurn advances the calendar and coordinates the work for all nations. The campaign holds players, relations, vessels, ports, task forces and battles in shared collections. Routines can yield and resume.","CampaignController.NextTurn|CampaignController.Data|GameDate.NextTurn","Execution order","The log places refits before fleet management, followed by movement, events, further player updates and saving. Some labels occur more than once.","timings","Explore the sequence"],
+["06 · AI decisions","Fleet management","AiManageFleet","The AI can scrap ships, assign roles and retire designs. It then generates a design or chooses a predefined one. Its building decisions use available funds, current fleet and shipyard capacity.","CampaignController.AiManageFleet|Player.CashAndIncome|BuildNewShips · BuildNewSubmarines","First performance test","Compare Fast with Mixed in new campaigns. This changes how the AI gets designs. Refits can still use the generator in either mode.","timings","Inspect the 54.76 s turn"],
+["07 · Navigation","Fleet movement","Task forces & routes","The campaign groups vessels, evaluates area tonnage and selects destinations. Moving groups use a path search and path simplification. The map tracks their updated positions.","MovePlayerVessels|CampaignShipsMovementManager.MoveGroup|Pathfinding.Find","Measured cost","The movement phase took 5.388 s across all 29 turns, about 2.5% of the measured total. Other phases may also consult map data.","timings","Compare phase totals"],
+["08 · Encounters","Naval battles","Missions & outcomes","MissionGenerator considers fleet encounters, stragglers and submarine attacks. Battles can be resolved automatically or enter tactical play. Results affect damage, crew and relations.","MissionGenerator.TryGenerateBattle|BattleManager.AutoResolveBattle|BattleManager.CompleteBattle","Two timer entries","The game prints Battles twice per turn. Together those entries took 16.174 s in this sample. Tactical play is outside that measurement.","timings","Compare phase totals"],
+["09 · Construction","Ship designer","Hulls, parts & checks","Generation works with a hull, displacement, armor and components, then validates weight and requirements. Part placement includes mount searches, model loading and collision updates. Refits share this machinery.","GenerateRandomDesigns|Ship.GenerateRandomShip|Ship.AddRandomPartsNew","An unmeasured inner loop","The generator records retries, but its own duration is missing. Time per design and per failed attempt would separate this work from the rest of fleet management.","evidence","Review the proposed test"]
+];
+const links=[[0,3],[1,4],[1,2],[4,2],[4,3],[4,5],[4,6],[4,7],[5,8],[5,3]];
+let active=5;
+function showNode(i){
+ active=i;
+ let d=systems[i];
+ const related=links.filter(edge=>edge.includes(i)).map(pair=>systems[pair[0]===i?pair[1]:pair[0]][1]);
+ $("related").textContent=d[1]+" connects to "+related.join(", ")+".";
+
+ document.querySelectorAll(".node").forEach((b,j)=>{
+   b.setAttribute("aria-pressed",String(i===j));
+   b.classList.toggle("linked",i!==j&&links.some(pair=>pair.includes(i)&&pair.includes(j)));
+ });
+ $("focus").innerHTML='<div><div class="eyebrow">'+d[0]+'</div><div class="focus-title">'+d[1]+'</div><p>'+d[3]+'</p></div>'+
+ '<div><div class="evidence"><h3>'+d[5]+'</h3><p>'+d[6]+'</p></div><div class="evidence"><span class="eyebrow">In the build</span><div>'+d[4].split("|").join("<br>")+'</div></div></div>'+
+ '<a href="#'+d[7]+'">'+d[8]+' →</a>';
+ draw();
+}
+systems.forEach((d,i)=>{
+ const b=document.createElement("button");
+ b.className="node";
+ b.innerHTML="<span>"+d[0]+"</span><b>"+d[1]+"</b><small>"+d[2]+"</small>";
+ b.addEventListener("click",()=>showNode(i));$("cells").append(b);
+});
+function draw(){
+ const svg=$("lines");
+ if(!svg.clientWidth) return;
+ const n=Array.from(document.querySelectorAll(".node")).map(el=>({x:el.offsetLeft,y:el.offsetTop,w:el.offsetWidth,h:el.offsetHeight,c:el.offsetLeft+el.offsetWidth/2,m:el.offsetTop+el.offsetHeight/2}));
+ let out='<defs>'+["#7d929c","#08716e"].map((c,i)=>'<marker id="arr'+i+'" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L7 3.5L0 7Z" fill="'+c+'"/></marker>').join("")+'</defs>';
+ links.forEach(([a,b])=>{
+  let s=n[a],e=n[b],path;
+  const on=a===active||b===active;
+  if(a===5&&b===3){
+    const y=s.y-(s.y-n[2].y-n[2].h)*.34;
+    const x=e.c+e.w*.28;
+    path="M"+s.c+" "+s.y+" V"+y+" H"+x+" V"+(e.y-3);
+  } else if(a===4&&b===2){
+    const y=s.y-(s.y-e.y-e.h)*.69;
+    path="M"+(s.c+s.w*.27)+" "+s.y+" V"+y+" H"+e.c+" V"+(e.y+e.h+3);
+  } else if(a===4&&b===6){
+    const y=(s.y+s.h+e.y)/2;
+    path="M"+(s.c-s.w*.25)+" "+(s.y+s.h)+" V"+y+" H"+e.c+" V"+(e.y-3);
+  } else if(s.x===e.x){path="M"+s.c+" "+(s.y+s.h)+" V"+(e.y-3)}
+  else if(s.x>e.x){path="M"+s.x+" "+s.m+" H"+(e.x+e.w+3)}
+  else {path="M"+(s.x+s.w)+" "+s.m+" H"+(e.x-3)}
+  if(a===5&&b===3)out+='<path d="'+path+'" stroke="#f0f5f4" fill="none" stroke-width="6"/>';
+  out+='<path d="'+path+'" stroke="'+(on?"#08716e":"#7d929c")+'" fill="none" stroke-width="'+(on?2.3:1.35)+'" stroke-linejoin="round" marker-end="url(#arr'+Number(on)+')"/>';
+ });
+ svg.innerHTML=out;
+}
+showNode(5);
+new ResizeObserver(draw).observe($("cells"));
+const raw = 'Version,Date,Total,PassableAreas,RecalcCost,PlayerRoutine,Battles,Relationships,TaskForces,Straggle,SubmarineBattles,TransportLoses,RefitShips,ManageFleet,MoveVessels,Events,PlayerRoutine 2,PlayerRoutine 3,Save,Residual,PriorFailureLines\n1.7.0.0,01/01/1890,3537,196,0,621,45,46,0,36,0,61,1688,381,295,1,6,23,138,0,0\n1.7.0.0,02/01/1890,1526,15,0,226,459,38,0,25,0,16,165,235,168,4,13,20,142,0,0\n1.7.0.0,03/01/1890,1641,13,0,218,409,30,0,28,0,17,149,441,163,0,7,22,144,0,0\n1.7.0.0,04/01/1890,1436,13,0,219,416,39,0,26,0,18,165,195,158,2,18,21,146,0,0\n1.7.0.0,05/01/1890,3831,7,0,233,358,39,0,27,0,17,2299,361,158,3,154,21,154,0,0\n1.7.0.0,06/01/1890,2305,13,0,249,418,48,0,36,0,17,932,241,162,3,8,21,157,0,0\n1.7.0.0,07/01/1890,1681,13,0,262,406,39,0,26,0,17,165,312,174,0,82,22,163,0,0\n1.7.0.0,08/01/1890,1938,17,0,261,438,41,0,24,0,16,166,243,231,0,249,51,201,0,0\n1.7.0.0,09/01/1890,1689,13,0,276,442,41,0,25,0,18,165,302,168,2,25,21,191,0,0\n1.7.0.0,10/01/1890,1656,19,0,276,457,38,0,25,0,16,165,243,161,0,24,30,202,0,0\n1.7.0.0,11/01/1890,1647,14,0,279,439,40,0,24,0,17,149,306,163,2,7,22,184,1,0\n1.7.0.0,12/01/1890,1612,16,0,298,468,42,0,23,0,17,148,219,169,2,6,21,182,1,0\n1.7.0.0,01/01/1891,1869,15,0,300,483,43,0,23,0,17,149,361,161,3,81,21,212,0,0\n1.7.0.0,02/01/1891,1747,19,0,319,478,46,0,37,0,22,160,214,157,6,74,22,193,0,0\n1.7.0.0,03/01/1891,1789,17,0,301,514,43,0,39,0,16,165,300,154,5,15,21,198,1,0\n1.7.0.0,04/01/1891,5482,17,0,308,510,41,0,21,0,17,148,4003,184,2,6,22,203,0,0\n1.7.0.0,05/01/1891,1838,14,0,314,520,46,0,20,0,17,165,300,171,1,31,21,218,0,0\n1.7.0.0,06/01/1891,5318,17,0,331,516,47,0,36,0,17,166,3638,269,0,44,23,214,0,0\n1.7.0.0,07/01/1891,9095,17,0,315,549,44,0,38,0,17,153,7531,169,2,17,22,221,0,0\n1.7.0.0,08/01/1891,2315,16,0,342,540,45,0,37,0,17,165,244,160,2,98,425,224,0,0\n1.7.0.0,09/01/1891,1980,16,0,341,540,47,0,36,0,18,165,312,243,3,7,27,225,0,0\n1.7.0.0,10/01/1891,10919,15,0,337,564,45,0,35,0,17,149,9304,183,1,7,26,236,0,0\n1.7.0.0,11/01/1891,9733,17,0,340,574,46,0,36,0,17,166,8087,168,4,10,26,242,0,4\n1.7.0.0,12/01/1891,5837,15,0,349,553,47,0,33,0,17,165,4201,187,6,8,25,231,0,0\n1.7.0.0,01/01/1892,24786,17,0,342,573,48,0,34,0,17,1965,21255,180,1,86,25,243,0,3\n1.7.0.0,02/01/1892,16643,17,0,380,587,43,0,36,0,16,1415,13595,176,5,24,34,315,0,3\n1.7.0.0,03/01/1892,9810,15,0,362,572,46,0,35,0,17,166,8051,253,11,8,26,248,0,2\n1.7.0.0,04/01/1892,54760,18,0,375,1643,47,0,33,3,44,1398,50616,169,6,127,25,256,0,5\n1.7.0.0,05/01/1892,26175,15,0,364,1703,47,0,36,2,45,153,23254,234,4,29,26,263,0,4';
+const [keys,...data]=raw.trim().split("\n").map(row=>row.split(","));
+const rows=data.map(row=>Object.fromEntries(row.map((x,i)=>[keys[i],i<2?x:Number(x)])));
+const months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const month=r=>months[Number(r.Date.slice(0,2))-1]+" "+r.Date.slice(6);
+const sum=k=>rows.reduce((x,r)=>x+r[k],0);
+const phaseNames=keys.slice(3,-1).sort((a,b)=>sum(b)-sum(a));
+const seconds=ms=>(ms/1000).toFixed(3)+" s";
+const percent=(n,total)=>(100*n/total).toFixed(1)+"%";
+const fmt=n=>n.toLocaleString("en-US");
+let selected=rows.findIndex(r=>r.Total===Math.max(...rows.map(t=>t.Total)));
+const peak=selected;
+for(let i=0;i<=60;i+=15){
+ const mark=document.createElement("div");mark.className="rule";mark.style.bottom=(100*i/60)+"%";
+ mark.innerHTML='<span>'+i+' s</span>';$("chart").prepend(mark);
+}
+rows.forEach((r,i)=>{
+ const b=document.createElement("button");
+ b.className="bar";b.setAttribute("aria-label",month(r)+", "+seconds(r.Total)+", fleet "+seconds(r.ManageFleet));
+ b.innerHTML='<i class="rest" style="height:'+((r.Total-r.ManageFleet)/600)+'%"></i><i style="height:'+(r.ManageFleet/600)+'%"></i>';
+ if([0,12,24,28].includes(i)){
+  const label=document.createElement("span");
+  label.className="year"+(i===28?" last":"");
+  if(i!==28)label.style.left=(i/rows.length*100)+"%";
+  label.textContent=i===28?"May":r.Date.slice(6);
+  $("chart").append(label);
+ }
+ b.addEventListener("click",()=>choose(i));b.addEventListener("keydown",ev=>{
+ if(ev.key==="ArrowLeft"||ev.key==="ArrowRight"){ev.preventDefault();choose(i+(ev.key==="ArrowLeft"?-1:1));$("bars").children[selected].focus()}
+ });
+ $("bars").append(b);
+});
+function row(label,value,style=""){return '<div class="'+style+'"><span>'+label+'</span><b>'+value+'</b></div>'}
+function choose(index){
+ selected=Math.max(0,Math.min(rows.length-1,index));const r=rows[selected];
+ Array.from($("bars").children).forEach((b,i)=>b.setAttribute("aria-pressed",String(i===selected)));
+ $("back").disabled=selected===0;$("next").disabled=selected===rows.length-1;
+ $("month").textContent=month(r);
+ const other=r.Total-r.ManageFleet-r.RefitShips-r.Battles-r.Save-r.MoveVessels;
+ $("selected").innerHTML='<div class="focus-title">'+seconds(r.Total)+'</div><p>'+percent(r.ManageFleet,r.Total)+' in fleet management</p><div class="rack">'+
+ row("ManageFleet",seconds(r.ManageFleet),"hot")+row("RefitShips",seconds(r.RefitShips))+row("Battles · both entries",seconds(r.Battles))+
+ row("MoveVessels",seconds(r.MoveVessels))+row("Save",seconds(r.Save))+row("All remaining time",seconds(other))+'</div><p class="fine">'+
+ (selected===peak?"Slowest recorded turn. ":"")+r.PriorFailureLines+' ship-generation failure messages before this report.</p>';
+ $("allPhases").innerHTML=phaseNames.map(k=>"<tr><td>"+k+"</td><td>"+fmt(r[k])+"</td><td>"+fmt(sum(k))+"</td><td>"+percent(sum(k),sum("Total"))+"</td></tr>").join("");
+}
+$("back").onclick=()=>choose(selected-1);$("next").onclick=()=>choose(selected+1);choose(selected);
+const money=v=>"$"+v.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2})+"m";
+function ledger(){
+ const c=Number($("capacity").value)/100;
+ const atWar=$("war").checked,blocked=$("blockade").checked;
+ const excess=0.25*Math.max(0,c-1),net=12000*(1+excess)*(blocked ? .55 : 1);
+ const g=.002-.002+.0037*Math.min(c,1),future=net*(1+g)**12;
+ const share=atWar ? .06 : .04,allocation=(future-1200)*share/12,delta=allocation-42;
+ $("capOut").textContent=Math.round(100*c)+"%";
+ $("modelNote").textContent=(c<1?"Below 100%, the growth adjustment falls. This example has no accumulated transport losses.":c===1?"At 100%, the transport growth bonus reaches its ceiling. Extra capacity can still raise the state budget.":"At "+Math.round(c*100)+"% capacity, surplus transports lift the state base by "+(100*excess).toFixed(2)+"%. The growth adjustment stays at its ceiling.")+(blocked?" Blockade reduces that adjusted base by 45%.":"");
+ $("ledger").innerHTML=row("Annual income",money(12000))+row("Adjusted state base",money(net))+row("Annualized growth",(((1+g)**12-1)*100).toFixed(2)+"%")+row("After growth and army",money(future-1200))+row("Naval share",Math.round(share*100)+"%")+row("Monthly allocation",money(allocation))+row("Monthly expenses","−"+money(42));
+ $("balance").classList.toggle("negative",delta<0);
+ $("balance").innerHTML="<strong>Monthly balance</strong><span class='big'>"+(delta<0?"−":"+")+money(Math.abs(delta))+"</span>";
+}
+["capacity","war","blockade"].forEach(id=>$(id).addEventListener("input",ledger));ledger();
+function page(){
+ let id=location.hash.slice(1);if(!["map","timings","economy","evidence"].includes(id))id="map";
+ document.querySelectorAll("main section").forEach(s=>s.hidden=s.id!==id);
+ document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+ if(id==="map")draw();
+}
+document.addEventListener("click",e=>{
+ const a=e.target.closest('a[href^="#"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ e.preventDefault();if(a.hash!==location.hash)history.pushState(null,"",a.hash);
+ if(a.closest("#focus")&&active===5&&a.hash==="#timings")choose(peak);
+ page();window.scrollTo(0,0);
+});
+window.addEventListener("popstate",page);window.addEventListener("hashchange",page);page();
+</script>
+</body>
+</html>
