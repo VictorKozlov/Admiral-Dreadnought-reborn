@@ -24,6 +24,11 @@
 *.bak
 *.lng
 .venv/
+/.kanban/
+*.sqlite3*
+*.db
+/reports/
+/Economy lab.html
 __pycache__/
 *.py[cod]
 .pytest_cache/

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "start": "1890-01",
+  "months": 120,
+  "seed": 189001,
+  "nations": [
+    {
+      "id": "north",
+      "slots": 2,
+      "inputs": {
+        "annual": 12000000000, "army": 1200000000, "cash": 200000000,
+        "orders": 0, "fleet": 9700000, "tech": 0.55, "transport": 0.6, "training": 0.75,
+        "capacity": 1.1, "raw_growth": 0.003, "gov": 1.07
+      }
+    },
+    {
+      "id": "south",
+      "slots": 1,
+      "inputs": {
+        "annual": 9000000000, "army": 1000000000, "cash": 160000000,
+        "orders": 0, "fleet": 8000000, "tech": 0.5, "transport": 0.65, "training": 0.6,
+        "capacity": 1.04, "raw_growth": 0.0025, "gov": 1.25
+      }
+    }
+  ],
+  "events": [
+    {"kind":"order","id":"north_cruiser","month":1,"nation":"north","cost":36000000,"duration":12,"upkeep":480000},
+    {"kind":"order","id":"south_cruiser","month":2,"nation":"south","cost":30000000,"duration":10,"upkeep":420000},
+    {"kind":"war","id":"north_war","month":13,"nation":"north","duration":18},
+    {"kind":"war","id":"south_war","month":13,"nation":"south","duration":18},
+    {"kind":"blockade","id":"ports","month":13,"nation":"north","duration":12},
+    {"kind":"damage","id":"first_hit","month":13,"nation":"north","capacity_hit":0.38,"income_hit":0.2,"growth_hit":0.12,"repairs":25000000,"chance":1},
+    {"kind":"damage","id":"second_hit","month":19,"nation":"north","capacity_hit":0.38,"income_hit":0.2,"growth_hit":0.12,"repairs":20000000,"chance":1},
+    {"kind":"damage","id":"south_hit","month":22,"nation":"south","capacity_hit":0.4,"income_hit":0.1,"growth_hit":0.04,"repairs":14000000,"chance":0.5},
+    {"kind":"order","id":"north_destroyer","month":24,"nation":"north","cost":15000000,"duration":6,"upkeep":175000},
+    {"kind":"transfer","id":"settlement","month":31,"nation":"north","to":"south","amount":25000000},
+    {"kind":"order","id":"south_refit","month":32,"nation":"south","cost":21000000,"duration":8,"upkeep":180000},
+    {"kind":"cancel","id":"south_cut","month":35,"nation":"south","order":"south_refit"}
+  ]
+}

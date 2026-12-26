@@ -1,5 +1,46 @@
-# Admiral-Dreadnought-reborn
-Trying to fix the game...
+# Admiral Dreadnoughts
+
+**Goal 01 is a fast, headless campaign simulator.** See the [requirements and work breakdown](research/campaign-simulator.md) for the experiment contract, delivery gates and validation criteria.
+
+**Run `Board.cmd`** to open the [simulator plan](http://127.0.0.1:8774/#simulator), [full board](http://127.0.0.1:8774/) or [economy lab](http://127.0.0.1:8774/economy). The board includes 65 starting tasks in 11 epics, SQLite, an HTTP API and a command line. The [board guide](docs/board/README.md) covers startup, Ridgeline exports, SQL and API examples.
+
+**Campaign statistics.** The [study guide](research/sweep.md) explains the 24,768-world experiment. `Campaign sweep.cmd` runs and audits the entire design. Its output stays in the ignored reports folder.
+
+Read the [economy reconstruction](research/economy.md) for the budget map, clean-campaign criteria, funding gaps and policy experiments. The lab simulates monthly national finances with fixed policies and scripted events. It is an independent model. Game-side balance and performance changes still require live measurements.
+
+**Evidence update.** The historical campaign used cheats. Exclude its player and AI outcomes from economic calibration. Historical timing data only suggests where to profile. The simulation grids are synthetic. Start fresh with cheats off to measure real ship completions, technology unlocks and sustained readiness.
+
+## Run the campaign simulator
+
+Start with `Fleet offline.cmd` to run and replay the five-year [fleet comparison](research/fleet.md) without a game installation. Use `Fleet costs.cmd` for the ten-power version using the installed tables. Each run compares two overload formulas and produces monthly national and per-vessel ledgers.
+
+Open `AI budgets.cmd` for a [20-year AI spending comparison](research/decision-rules.md) on the installed build. The newest runner also supports [detached opening copies](research/opening-copies.md) from clean campaigns. The portable examples require no saves.
+
+Open `Historical campaign.cmd` for the [ten-power campaign experiment](research/historical-openings.md). It reads a verified local installation and compares two shipping formulas under a scripted blockade. The [holdout procedure](research/holdout.md) records what remains to check with fresh campaigns.
+
+Open `Campaign.cmd` or run `python -B -m campaign scenarios/strait.json --variant scenarios/buffer.json --out reports/first`. The [runner guide](research/runner.md) describes scenario files, trusted policies, interchangeable shipping formulas, checkpoints and clean evidence. The current runner models finances and quoted naval orders across multiple nations with scheduled strategic events. AI budgeting is provisional. Fleet orders, battles and technology completion still require further work.
+
+## Run the finance experiments
+
+```powershell
+python -B scripts/kanban.py serve --open
+# Use another terminal for batch runs.
+python -B -m economy --scenario blockade --rule reserve --months 60
+python -B -m economy --scenario peace --tech 100 --csv
+python -B -m economy --sweep
+python -B -m economy --holdout
+python -B -m economy --failures
+python -B -m economy.export "Economy lab.html"
+python -B tools/turn_budget.py --speed 4 --fraction .5 --overhead-ms 100
+```
+
+Compare the [grid](research/stress.csv), [alternate sample](research/holdout.csv) and [failure audit](research/failures.csv). The grid and alternate sample are synthetic. The speed calculator estimates the effect of changing the fleet phase in the historical trace. The export command creates a new self-contained HTML report with five-year presets. Use the server for adjustable settings and longer runs.
+
+For a trusted schema 53 save use `python tools/audit_economy.py local/before.bin` after installing the optional requirements below. Add `--next local/after.bin` for the next month of the same campaign, or `--months 60 --annual 12` to exercise the major powers' stored policies with common illustrative income and costs. Do not commit the save, raw log, database or private exports.
+
+## Original study
+
+The local save audit checks SHA-256 file fingerprints in the ignored file `local/excluded-saves.txt`. A match on either input flags the entire audit as cheat-affected, even after a file is renamed. Unknown inputs remain unverified. New descendants of an edited campaign can have different fingerprints and must also be excluded. Neither the lab nor the batch simulations import save data automatically.
 
 An independent, read-only study of **Ultimate Admiral: Dreadnoughts** on Windows. The first question is why campaign turns sometimes take minutes and why national wealth, monthly naval income and spendable cash can diverge.
 

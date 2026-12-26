@@ -1,0 +1,53 @@
+{
+  "os": "Windows",
+  "machine": "AMD64",
+  "python": "3.14.6",
+  "cpu": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+  "workload": "Five synthetic nation pairs. Scripted events, no strategic AI.",
+  "measurements": [
+    {
+      "nations": 10,
+      "months": 120,
+      "repeats_per_mode": 3,
+      "cold_process_s": [
+        0.28442329983226955,
+        0.27325240010395646,
+        0.2753228999208659
+      ],
+      "warm_in_memory_s": [
+        0.10243179998360574,
+        0.10528929997235537,
+        0.10466159996576607
+      ],
+      "median_cold_s": 0.2753228999208659,
+      "median_warm_s": 0.10466159996576607,
+      "median_step_ms": 0.6298997905105352,
+      "p95_step_ms": 0.6913000252097845,
+      "state_and_ledger_reproduced": true,
+      "final_state_sha256": "41fec8919448860956a563b978ba2e8b549eb3eed3dfd9c8fa7ccab6cc5d64ae",
+      "ledger_sha256": "02b234fff87765068bbd331398927a448c9ebf96227c65ff1735f995667a90f1"
+    },
+    {
+      "nations": 10,
+      "months": 1200,
+      "repeats_per_mode": 3,
+      "cold_process_s": [
+        1.3294051999691874,
+        1.3239503998775035,
+        1.321892699925229
+      ],
+      "warm_in_memory_s": [
+        0.9651017999276519,
+        0.9606894999742508,
+        0.981387099949643
+      ],
+      "median_cold_s": 1.3239503998775035,
+      "median_warm_s": 0.9651017999276519,
+      "median_step_ms": 0.6179000483825803,
+      "p95_step_ms": 0.6856999825686216,
+      "state_and_ledger_reproduced": true,
+      "final_state_sha256": "ede5beac6b580e664da411e3e6b80fb4244a25e18b8fb35d36732a11ed8343b8",
+      "ledger_sha256": "95b23032700f8b5cdb5e01285656faf2ced19f649a5288a3b0970d5bdc949abf"
+    }
+  ]
+}

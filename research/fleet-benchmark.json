@@ -1,0 +1,68 @@
+{
+  "os": "Windows",
+  "machine": "AMD64",
+  "python": "3.14.6",
+  "cpu": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+  "workload": "Installed 1890 reference arm. Ten powers, nine AI budgets, four supplied British hulls. Fresh processes include build checks, CSV and checkpoint writes. Peak working set per process. No autonomous fleet or diplomacy AI.",
+  "verified_game_replay": false,
+  "measurements": [
+    {
+      "nations": 10,
+      "months": 120,
+      "repeats_per_mode": 3,
+      "cold_process_s": [
+        0.7599969001021236,
+        0.7388290998060256,
+        0.7829808001406491
+      ],
+      "peak_resident_bytes": [
+        31318016,
+        31731712,
+        31735808
+      ],
+      "vessel_months": 480,
+      "vessel_sha256": "c5288a05a4aac802a8639c0013191b8072cdfd310c53b750052e727aaef17f1e",
+      "warm_in_memory_s": [
+        0.3370750001631677,
+        0.3584913001395762,
+        0.3599241999909282
+      ],
+      "median_cold_s": 0.7599969001021236,
+      "median_warm_s": 0.3584913001395762,
+      "median_step_ms": 2.1775501081719995,
+      "p95_step_ms": 3.0150001402944326,
+      "state_and_ledger_reproduced": true,
+      "final_state_sha256": "bafcf456dc42415848f2a850bd130a99bceae5647393876ecf1297cb2cc2ca81",
+      "ledger_sha256": "9942af81614aa763407824b2017ac70676ef659b5486bff1be263badae6c80a5"
+    },
+    {
+      "nations": 10,
+      "months": 1200,
+      "repeats_per_mode": 3,
+      "cold_process_s": [
+        4.098409400088713,
+        4.0803380000870675,
+        4.149100699927658
+      ],
+      "peak_resident_bytes": [
+        110317568,
+        110202880,
+        110374912
+      ],
+      "vessel_months": 4800,
+      "vessel_sha256": "410004311769467235c95fa07889036217d5b9843549dbbd43139e03adabc8b9",
+      "warm_in_memory_s": [
+        3.302077499916777,
+        3.179986000061035,
+        3.1850276000332087
+      ],
+      "median_cold_s": 4.098409400088713,
+      "median_warm_s": 3.1850276000332087,
+      "median_step_ms": 2.1076499251648784,
+      "p95_step_ms": 2.911200048401952,
+      "state_and_ledger_reproduced": true,
+      "final_state_sha256": "638a1a366a327f76023478aeda362272121d2f54d4e23c807f10ed28e3b35fb7",
+      "ledger_sha256": "f373815d37a116fb6f85c46cb4265d0e8059c32bf00da1f4c2b68d09022087be"
+    }
+  ]
+}

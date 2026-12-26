@@ -1,5 +1,7 @@
 # Campaign architecture and first diagnosis
 
+**Evidence update.** The historical campaign used cheats. Existing saves are useful for parsing and structure only. The timing log has no verified link to a clean campaign. It can guide profiling, while a new unmodified campaign must supply the baseline for balance and performance.
+
 **Priority.** Capture a slow campaign month and separate fleet decisions from refits. Both can invoke the ship designer. Check the finance ledger at the same boundary because the AI consults income and cash when deciding what to build.
 
 [Interactive system map](../Admiral%20Dreadnoughts.html) · [Timing rows](turns.csv) · [Commands](../README.md)
@@ -132,7 +134,7 @@ In the installed build, `Player.Income()` subtracts `Expenses()` from `Budget()`
 - **AI turnover** has a conditional cash adjustment. With a nonzero `AiChangedTurn` and a turn difference no greater than one, the AI-only branch adds a nonnegative amount based on income × (`ai_opponent_replacement_money` − 1). The stock value is 5. A positive 2 million balance could therefore generate 8 million extra in a qualifying pass. No such transaction has been measured here.
 - **Inflation** is a misleading tuning candidate. The data has `inflation` = 0.00055 and `war_inflation_add` = 0.012. `Player.Inflation()` and `DesiredInflation()` return zero, and `ExpensesInflation()` multiplies cash by zero. The saved inflation field has a separate getter. No general claim about every price change follows from those routines.
 
-## 5. Snapshot checks
+## 5. Snapshot checks for file structure only
 
 Local files use MessagePack extension 99, a single LZ4 block with the uncompressed length. The top-level array includes one-based fields with an empty index zero. These are observed positions, not a general save editor specification.
 
@@ -148,7 +150,7 @@ The four older slots correspond to indices 0–3 with `CampaignController+Store`
 
 Schema 53 stores Normal difficulty and Mixed AI designs. It has 332 provinces and 365 ports. The 1,113 ship records include 698 at sea, 239 building, 76 erased, 53 normal, 36 with status None and 11 commissioning. This is why raw list size overstates operational strength. The turn index matches the length of the log sequence, but the files lack a shared session identifier.
 
-All ten major-nation records have zero stored inflation and zero for both loss counters. Capacity ranges from 152.35% to 196.99%. The previous effective growth field exceeds current stored growth by 0.170027–0.170136 percentage points. The fields refer to different update points. The similarity to the +0.17 point adjustment is a consistency check only.
+The player confirmed cheat use. Wealth, growth, cash, government spending, transport values and AI outcomes from this campaign are excluded from balance evidence. Use newly captured, unmodified turns for validation.
 
 ## 6. Decision plan
 

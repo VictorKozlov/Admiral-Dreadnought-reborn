@@ -1,0 +1,37 @@
+{
+  "version": 1, "start": "1890-01", "months": 60, "seed": 20510515,
+  "opening": {
+    "human": "britain", "difficulty": "normal", "draws": "midpoint",
+    "ai_budgets": true,
+    "nations": {"britain":{"assumptions":{"crew_required":2200,"crew_pool":1300}}}
+  },
+  "fleets": {
+    "britain": {
+      "home_capacity": 50000, "oil_per_capita": 3000000,
+      "units": {
+        "oak": {"kind":"ship","status":"Building","price":120000000,"weight":12800,"tons":13000,"crew":800},
+        "ash": {"kind":"ship","price":50000000,"weight":6000,"tons":6100,"crew":350,"role":"Defend"},
+        "pine": {"kind":"ship","price":35000000,"weight":4700,"tons":5000,"crew":280,"role":"SeaControl",
+                 "magazine":[{"count":250,"weight":0.35,"price":2800},{"count":8,"weight":1.2,"price":4500}]},
+        "elm": {"kind":"ship","status":"Planned","price":18000000,"weight":3000,"tons":3200,"crew":170}
+      },
+      "actions": [
+        {"month":2,"vessel":"ash","kind":"repair","progress":20},
+        {"month":2,"vessel":"elm","kind":"build"},
+        {"month":3,"vessel":"pine","kind":"sail"},
+        {"month":6,"vessel":"pine","kind":"return"},
+        {"month":12,"vessel":"pine","kind":"refit","months":3,"simple":true},
+        {"month":13,"vessel":"pine","kind":"pause"},
+        {"month":14,"vessel":"pine","kind":"resume"},
+        {"month":18,"vessel":"elm","kind":"build"},
+        {"month":19,"vessel":"elm","kind":"pause"},
+        {"month":20,"vessel":"elm","kind":"resume"},
+        {"month":32,"vessel":"pine","kind":"mothball"},
+        {"month":36,"vessel":"pine","kind":"scrap"},
+        {"month":42,"vessel":"ash","kind":"sink"}
+      ],
+      "supplies": [{"month":6,"vessel":"pine","fuel":0.5,"ammo":0.25}]
+    }
+  },
+  "events": []
+}

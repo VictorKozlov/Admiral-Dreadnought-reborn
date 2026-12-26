@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "start": "1890-01",
+  "months": 48,
+  "seed": 314,
+  "opening": {
+    "human": "britain",
+    "difficulty": "hard",
+    "draws": "seeded",
+    "nations": {
+      "britain": {
+        "inputs": {"tech": 0.55, "transport": 0.5, "fleet": 50000000, "training_max": 12000000},
+        "slots": 2
+      }
+    }
+  },
+  "events": [
+    {"id": "fleet_order", "month": 1, "nation": "britain", "kind": "order", "cost": 144000000, "duration": 12, "upkeep": 3000000},
+    {"id": "war", "month": 13, "nation": "britain", "kind": "war", "duration": 18},
+    {"id": "blockade", "month": 13, "nation": "britain", "kind": "blockade", "duration": 12},
+    {"id": "hit", "month": 13, "nation": "britain", "kind": "damage", "capacity_hit": 0.45, "income_hit": 0.2, "growth_hit": 0.1, "repairs": 18000000, "chance": 0.75},
+    {"id": "replacement", "month": 24, "nation": "britain", "kind": "order", "cost": 240000000, "duration": 12, "upkeep": 2500000}
+  ]
+}

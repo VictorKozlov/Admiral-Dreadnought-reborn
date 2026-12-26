@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "start": "1890-01",
+  "months": 240,
+  "seed": 314,
+  "opening": {
+    "human": "britain",
+    "difficulty": "normal",
+    "draws": "seeded",
+    "ai_budgets": true
+  },
+  "events": []
+}

@@ -1,0 +1,54 @@
+{
+  "os": "Windows",
+  "machine": "AMD64",
+  "python": "3.14.6",
+  "cpu": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+  "workload": "Installed 1890, ten powers, nine run AI budget decisions. Includes shipyard projects. Fresh processes include build verification and reports. No fleet or diplomacy AI.",
+  "verified_game_replay": false,
+  "measurements": [
+    {
+      "nations": 10,
+      "months": 120,
+      "repeats_per_mode": 3,
+      "cold_process_s": [
+        0.7123728001024574,
+        0.6914309998974204,
+        0.6879628000315279
+      ],
+      "warm_in_memory_s": [
+        0.30883180000819266,
+        0.317094000056386,
+        0.3116888999938965
+      ],
+      "median_cold_s": 0.6914309998974204,
+      "median_warm_s": 0.3116888999938965,
+      "median_step_ms": 2.1358500234782696,
+      "p95_step_ms": 2.3342000786215067,
+      "state_and_ledger_reproduced": true,
+      "final_state_sha256": "cb790f602442f27e7070f73034d30ec14615838c05171e862997d8eab1270b20",
+      "ledger_sha256": "fb6f126cd2b6d3c95f6a2d9bc13fe15b49bbac0dcbeffb25d86a77c204325968"
+    },
+    {
+      "nations": 10,
+      "months": 1200,
+      "repeats_per_mode": 3,
+      "cold_process_s": [
+        3.7297795000486076,
+        3.715470799943432,
+        3.742135399952531
+      ],
+      "warm_in_memory_s": [
+        2.932881399989128,
+        2.997484700055793,
+        2.9976507001556456
+      ],
+      "median_cold_s": 3.7297795000486076,
+      "median_warm_s": 2.997484700055793,
+      "median_step_ms": 2.0964000141248107,
+      "p95_step_ms": 2.3539999965578318,
+      "state_and_ledger_reproduced": true,
+      "final_state_sha256": "e0f1bbd3dc5279c19557b18b7dd00b7fcce333ff3d2666b9e3d7a91cd51687cd",
+      "ledger_sha256": "914f7df53184aa0b82be1532dc93592a50d1ae22d9225b3f3112b00b1807f0e4"
+    }
+  ]
+}

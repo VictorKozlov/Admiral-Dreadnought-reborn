@@ -159,10 +159,10 @@ footer a{white-space:nowrap}.source a{display:inline}.source li{overflow-wrap:an
 </figure>
 <aside class="focus" id="focus" aria-live="polite"></aside>
 </div>
-<div class="strip"><span class="big">74.0%</span><p>Fleet management accounted for <strong>158.75 of 214.60 seconds</strong> across 29 logged turns. The game recorded 50.62 seconds in that phase in April 1892 alone.</p><a href="#timings">Explore the timings →</a></div>
+<div class="strip"><span class="big">74.0%</span><p>In a historical session of unverified settings, fleet management accounted for <strong>158.75 of 214.60 seconds</strong> across 29 logged turns. The game recorded 50.62 seconds in that phase in April 1892 alone.</p><a href="#timings">Explore the timings →</a></div>
 </section>
 <section id="timings" hidden>
-<div class="heading"><div><h2>Where the turn time went</h2><p class="sub">One historical campaign, January 1890 to May 1892. Select a bar or use the arrows to inspect a month.</p></div><span class="tag">Player.log · 1.7.0.0 Live</span></div>
+<div class="heading"><div><h2>Where the turn time went</h2><p class="sub">Historical trace, January 1890 to May 1892. A clean baseline is still needed. Select a bar or use the arrows to inspect a month.</p></div><span class="tag">Player.log · 1.7.0.0 Live</span></div>
 <div class="layout">
 <div class="panel pad chartpanel">
 <h3>End-of-turn time in seconds</h3>
@@ -238,7 +238,7 @@ footer a{white-space:nowrap}.source a{display:inline}.source li{overflow-wrap:an
 <div class="panel pad">
 <div class="eyebrow">01 &nbsp; / &nbsp; Performance</div><h3>Compare Fast and Mixed in new campaigns</h3>
 <ol>
-<li>Choose unused slots in an isolated test profile. Hold the build, country, starting year, difficulty, shared designs and initial fleet choices constant. Keep mods off.</li>
+<li>Choose unused slots in an isolated test profile. Hold the build, country, starting year, difficulty, shared designs and initial fleet choices constant. Keep cheats, trainers and mods off. Start a fresh campaign.</li>
 <li>Set <strong>AI Design Usage</strong> to <strong>Fast</strong> in one campaign and <strong>Mixed</strong> in the other. Both start with predefined designs. Mixed generates new designs during play. Fast uses a smaller predefined pool, reducing variety.</li>
 <li>Time from End Turn to interactive map, separately recording time spent waiting for player choices. Compare the same months beyond turn 15. Repeat across at least three independent starts per mode. World events can differ.</li>
 <li>Read <code>Player.log</code> before the next launch. Compare median, 95th percentile, maximum, fleet time and refit time. Track ships commissioned, fleet strength and AI solvency so any speedup preserves playability.</li>
@@ -259,7 +259,7 @@ footer a{white-space:nowrap}.source a{display:inline}.source li{overflow-wrap:an
 <p><strong>Installed build.</strong> Steam app 1069660, build 20510515, revision 17931. Unity 2020.3.11f1, Windows x64, IL2CPP metadata 27. Assembly-CSharp contains 2,148 types and 13,951 method definitions, including compiler-generated entries.</p>
 <p><strong>Static checks.</strong> The repository verifies 82 selected direct links and two zero-return routines. The map condenses those links into functional groups. A call in the compiled file establishes a possible dependency. Frequency and duration need a trace.</p>
 <p><strong>Historical measurement.</strong> A January 2025 log reports game version 1.7.0.0 Live. Its 29 totals describe an earlier session. No retest on the installed build or live 600–900 second trace was available.</p>
-<p><strong>Snapshot.</strong> Schema 53, turn index 29, Normal, Mixed. Its 1,113 ship records include 239 building and 76 marked erased. It also holds 136 moving groups, 332 provinces and 365 ports. The snapshot and timing sequence are consistent, but lack a shared run identifier.</p></div>
+<p><strong>Cheat-affected campaign.</strong> Use the schema 53 snapshot only to inspect the data format. Its economy and fleet outcomes are excluded from balance evidence. The historical log has no shared run identifier. Capture fresh, unmodified turns to establish a baseline.</p></div>
 <div class="panel pad source"><h3>How to reproduce the checks</h3>
 <p>In the local project, <code>tools/analyze_turns.py</code> reads the game timers. <code>tools/inspect_build.py</code> lists types and numeric parameters. <code>tools/verify_edges.py</code> checks the reference build. <code>tools/save_summary.py</code> reports aggregate save fields.</p>
 <p>The repository includes sanitized timing rows and a technical note with hashes, method names and commands. This standalone report performs its calculations locally and reads no game files.</p>

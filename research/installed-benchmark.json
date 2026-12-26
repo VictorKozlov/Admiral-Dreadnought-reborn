@@ -1,0 +1,54 @@
+{
+  "os": "Windows",
+  "machine": "AMD64",
+  "python": "3.14.6",
+  "cpu": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+  "workload": "Installed 1890, ten major powers, neutral draws and no scheduled events. Fresh process includes installation checks. No strategic AI.",
+  "verified_game_replay": false,
+  "measurements": [
+    {
+      "nations": 10,
+      "months": 120,
+      "repeats_per_mode": 3,
+      "cold_process_s": [
+        0.5408483000937849,
+        0.5572140000294894,
+        0.5329212001524866
+      ],
+      "warm_in_memory_s": [
+        0.18036190001294017,
+        0.17179809999652207,
+        0.17130360007286072
+      ],
+      "median_cold_s": 0.5408483000937849,
+      "median_warm_s": 0.17179809999652207,
+      "median_step_ms": 1.0215501533821225,
+      "p95_step_ms": 1.1416999623179436,
+      "state_and_ledger_reproduced": true,
+      "final_state_sha256": "e5a90c0d70baa3a5542a13806431724d09d4b70c6854c66aca3a13b150770b13",
+      "ledger_sha256": "b40a1f84bdad0ff47a93cdfdf76940199056f8e66e348020c9fc9b5be0907874"
+    },
+    {
+      "nations": 10,
+      "months": 1200,
+      "repeats_per_mode": 3,
+      "cold_process_s": [
+        2.2845604000613093,
+        2.31695230002515,
+        2.304515200201422
+      ],
+      "warm_in_memory_s": [
+        1.5717517000157386,
+        1.5795054999180138,
+        1.6326304001268
+      ],
+      "median_cold_s": 2.304515200201422,
+      "median_warm_s": 1.5795054999180138,
+      "median_step_ms": 0.9977000299841166,
+      "p95_step_ms": 1.108500175178051,
+      "state_and_ledger_reproduced": true,
+      "final_state_sha256": "6fc4c2981fe659fffff0a4f4c0b8a02a1f9c73b0f5e05b63d0ee39c607779791",
+      "ledger_sha256": "b191ab06d70b75425b85db9f267c6be1d5441b0ac6b813202268162140829d02"
+    }
+  ]
+}

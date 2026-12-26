@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Admiral Dreadnoughts · Project board</title><link rel="icon" href="data:,">
+<meta name="color-scheme" content="light">
+<link href="board.css" rel="stylesheet">
+<script defer src="board.js"></script>
+</head><body>
+<section id="welcome" hidden></section>
+<div id="app" hidden>
+
+<header class="bar"><div class="brand"><svg aria-hidden="true" viewBox="0 0 40 40" stroke="currentColor" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="20" cy="20" r="18.6" stroke="#a77739" stroke-width="1.5"/><circle cx="20" cy="10" r="3"/>
+<path d="M20 13V32M13 16H27M8 22Q10 29 20 32Q30 29 32 22M8 27V22L13 24M32 27V22L27 24"/></svg>Admiral</div>
+<nav class="nav" aria-label="Views"><button data-view="board"><i data-i="board"></i>Board</button><button data-view="catalog"><i data-i="list"></i>Catalog</button><button data-view="epics"><i data-i="stack"></i>Epics</button><a class="lab" href="/economy">Economy lab <span aria-hidden="true">↗</span></a></nav>
+<div class="tools"><span class="saved" id="storage"></span><button class="btn" id="guide" aria-label="Project guide and release rules"><i data-i="book"></i><span class="wide">Guide</span></button>
+<div id="popup"><button id="export" class="btn" aria-expanded="false"><i data-i="down"></i>Data<i data-i="v"></i></button><div id="actions" hidden>
+<button data-action="undo" id="undo"><i data-i="back"></i>Undo last change</button><button data-file="csv"><i data-i="list"></i>Current view as CSV</button><button data-file="backup"><i data-i="down"></i>Export entire board</button><button data-file="import"><i data-i="up"></i>Import backup</button><a href="/reference/Guide" download><i data-i="book"></i>Board guide</a></div></div>
+<button class="btn primary" id="new" data-action="add"><i data-i="plus"></i>New task</button>
+<input id="upload" type="file" hidden accept=".json,application/json"></div></header>
+<main><section class="hero">
+<svg class="land" viewBox="0 0 650 177" preserveAspectRatio="xMidYMid meet" fill="none" aria-hidden="true">
+<defs><pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><path d="M0 21V0H21" stroke="currentColor" opacity=".21"/></pattern>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".25" stop-color="white"/><stop offset=".85" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+<mask id="mask"><rect width="650" height="177" fill="url(#fade)"/></mask>
+<g id="gun" stroke="currentColor"><path d="M1 0v-6l9-5h26l6 4v7zm10-1v-4h23v4M40-7l44-4v2L40-5M38-9l42-5M9-6h24"/></g>
+<g id="stack" stroke="currentColor"><path d="M0 0v-33h24V0M-2-32v-5h28v5zm2 6h24M5-18v17m14-18v19M-4-11h30"/></g>
+</defs>
+<rect width="650" height="177" fill="url(#grid)" mask="url(#mask)"/>
+<g stroke="currentColor" stroke-width="1.1" stroke-linejoin="round">
+<path d="M50 119h132l2-5h263l8-5h69l80-6-7 10-8 23-20 5H103l-22-5-6-8z" fill="#779d9e" fill-opacity=".15"/>
+<path d="M69 124h194l10-5h187l10-4h63l63-6M91 133h497M144 119l4-5h28l2 5m14-5v-7h270v7M204 107v-9h226v9m-169-9v-9h135v9m-78-9V75h74v14m-135 0V72h-8v-5h31v5h-7v17m87-14V63h-7v-5h40v5h-10v12m-21-12h18m-14-5v-9h13v9"/>
+<path d="M236 99l29-39 24 38m-23-33V29m-19 18h39m-26-11h12m57 53 41-45 29 54m-28-48V19m-20 20h40m-28-10h16m-8-7 23 3-23 3" />
+<path opacity=".65" stroke-width=".8" d="M72 117 266 33l104-8 176 84M119 117l146-70 105-8 146 71M266 35l52 56 52-66m-104 9 93 56m11-68 82 84m-82-75-13 29m-91-24-16 31m4 6h25m75-12h35M85 114H55m5 0v-17m513 8V86m-5 0h10"/>
+<use href="#stack" x="287" y="89"/><use href="#stack" x="322" y="89"/>
+<use href="#gun" x="472" y="109"/><use href="#gun" x="423" y="98"/>
+<use href="#gun" transform="translate(221 107)scale(-1 1)"/><use href="#gun" transform="translate(159 118)scale(-1 1)"/>
+<path stroke-dasharray="2 6" stroke-width="2.4" d="M101 128h425M209 103h197M359 60h26"/>
+<path d="M18 141h610m-571 5h80m253 1h205m-330-2h89" opacity=".6"/>
+<path stroke="#efbd79" d="M58 153v8m539-8v8M58 157h539M164 154v6m108-6v6m109-6v6m108-6v6" opacity=".8"/>
+</g></svg>
+<div class="text"><div class="stamp">Admiral Dreadnoughts &nbsp; / &nbsp; Goal 01</div>
+<h1 id="headline">Campaign simulator</h1><p id="intro"></p>
+<div class="goal-links" id="goalLinks"><a href="#SIM-06">Release criteria ↗</a><a href="/reference/Guide" target="_blank" rel="noopener">Requirements ↗</a></div></div>
+<button class="btn" data-action="newEpic"><i data-i="plus"></i> New epic</button></section>
+<div class="toolbar"><label class="search"><i data-i="search"></i><input type="search" id="q" placeholder="Find a task or ID" aria-label="Search all tasks"><span class="key">/</span></label>
+<select id="epic" aria-label="Epic"></select><select id="priority" aria-label="Priority"></select>
+<select id="role" aria-label="Lead role"></select><select id="build" aria-label="Area"></select>
+<button class="btn" id="simFilter" aria-pressed="false" title="Show the primary goal and all its prerequisites"><i data-i="stack"></i>Simulator</button>
+<button class="btn" id="economyFilter" aria-pressed="false" title="Economy and balance with their prerequisites">Economy</button>
+<button class="clear" id="clear" hidden>Clear filters</button><span id="totals" class="totals" aria-live="polite"></span></div>
+<div id="notice" role="alert" hidden></div><div id="view"></div></main>
+<dialog id="detail" aria-labelledby="dialogtitle"></dialog><div id="toast" hidden role="status"></div>
+</div>
+</body></html>

@@ -1,0 +1,44 @@
+{
+  "version": 1, "start": "1910-01", "months": 60, "seed": 17,
+  "nations": [
+    {"id":"coast","inputs":{"annual":12000000000,"cash":50000000,"army":1200000000,"orders":0,"fleet":0}},
+    {"id":"islands","inputs":{"annual":13000000000,"cash":65000000,"army":1250000000,"orders":0,"fleet":0}}
+  ],
+  "fleets": {
+    "coast": {
+      "crew_pool":650,"yard_tons":8500,"home_capacity":5000,
+      "units":{
+        "gull":{"kind":"ship","price":141000000,"weight":8250,"tons":8500,"crew":420,"status":"Building"},
+        "tern":{"kind":"ship","price":17000000,"weight":680,"tons":700,"crew":65,"role":"Defend"},
+        "kite":{"kind":"ship","price":42000000,"weight":3500,"tons":3700,"crew":160,"status":"Planned"}
+      },
+      "actions":[
+        {"month":2,"vessel":"tern","kind":"repair"},
+        {"month":20,"vessel":"kite","kind":"build"},
+        {"month":32,"vessel":"kite","kind":"build"},
+        {"month":35,"vessel":"gull","kind":"sail"},
+        {"month":40,"vessel":"gull","kind":"return"},
+        {"month":42,"vessel":"gull","kind":"refit","months":6}
+      ],
+      "supplies":[{"month":40,"vessel":"gull","fuel":0.8}]
+    },
+    "islands":{
+      "crew_pool":300,"yard_tons":7000,"home_capacity":10000,
+      "units":{
+        "ray":{"kind":"submarine","price":7200000,"weight":460,"tons":460,"crew":35,"range":1800},
+        "coral":{"kind":"ship","price":45000000,"weight":6100,"tons":6300,"crew":250,"status":"Planned"}
+      },
+      "actions":[
+        {"month":2,"vessel":"coral","kind":"build"},
+        {"month":35,"vessel":"ray","kind":"sail"},
+        {"month":40,"vessel":"ray","kind":"return"},
+        {"month":53,"vessel":"ray","kind":"mothball"}
+      ],
+      "supplies":[{"month":40,"vessel":"ray","fuel":0.6}]
+    }
+  },
+  "events":[
+    {"month":35,"nation":"coast","kind":"war","id":"war_coast","duration":5},
+    {"month":35,"nation":"islands","kind":"war","id":"war_islands","duration":5}
+  ]
+}

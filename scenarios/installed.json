@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "start": "1890-01",
+  "months": 240,
+  "seed": 20510515,
+  "opening": {
+    "human": "britain",
+    "difficulty": "normal",
+    "draws": "midpoint"
+  },
+  "events": []
+}

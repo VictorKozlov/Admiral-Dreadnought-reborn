@@ -5,8 +5,6 @@ import json
 import math
 from pathlib import Path
 
-from analyze_turns import PROFILE
-
 LIMIT = 128 * 1024**2
 MODES = {0: "Slow", 1: "Mixed", 2: "Fast"}
 DIFFICULTIES = {0: "Normal", 1: "Hard", 2: "Legendary", 3: "Easy"}
@@ -72,6 +70,10 @@ def summary(save):
 
 
 def main():
+    if __package__:
+        from .analyze_turns import PROFILE
+    else:
+        from analyze_turns import PROFILE
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("files", type=Path, nargs="*")
     args = cli.parse_args()

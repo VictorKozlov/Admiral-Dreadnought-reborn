@@ -1,5 +1,7 @@
 """Read-only inventory for UAD Win64, Steam build 20510515. Python 3.10+."""
 import argparse
+import csv
+import io
 from dataclasses import dataclass
 import re
 from pathlib import Path
@@ -109,6 +111,16 @@ def text_assets(path, selected):
             yield key, size, stream
 
 
+def numeric_params(raw, pattern):
+    """Accept grouped numbers only where comma grouping is well formed."""
+    for row in csv.reader(io.StringIO(raw.decode("utf-8-sig"))):
+        if len(row) < 2 or not re.search(pattern, row[0], re.I):
+            continue
+        number = row[1].strip()
+        if re.fullmatch(r"[+-]?(?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?", number):
+            yield row[0], float(number.replace(",", ""))
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("game", type=Path, help="Steam game folder, not the save folder")
@@ -138,14 +150,8 @@ def main():
         for key, size, stream in text_assets(data / "resources.assets", pattern):
             print(f"{key} ({size} bytes)")
             if args.keys and key.lower() == "params":
-                for line in stream.read(size).decode("utf-8-sig").splitlines():
-                    fields = line.split(",")
-                    if len(fields) >= 2 and re.search(args.keys, fields[0], re.I):
-                        try:
-                            value = float(fields[1])
-                        except ValueError:
-                            continue
-                        print(f"  {fields[0]} = {value:g}")
+                for name, value in numeric_params(stream.read(size), args.keys):
+                    print(f"  {name} = {value:.12g}")
 
 
 if __name__ == "__main__":
