@@ -1,0 +1,6034 @@
+{
+  "schema": 1,
+  "build": 20510515,
+  "model": "shipping-carryover-v1",
+  "split": "conditional-simulation",
+  "holdout_eligible": false,
+  "verified_game_replay": false,
+  "clean_acceptance_eligible": false,
+  "limits": [
+    "Conditional simulation only. No observation of battle timing, blockade membership or actual receipts.",
+    "Only the listed callbacks, local advances and single directional blockade checks occur.",
+    "The supplied war flag gates the area check only. Fiscal, population and army controls stay peacetime.",
+    "No ownership changes, oil, territorial conquest, automatic orders, political choices or cash transfers.",
+    "Opening commitments, population draw and partner assumptions follow the province simulator.",
+    "Growth-loss release and blockade expiry are named alternatives. No event probabilities or AI choices.",
+    "A reset replaces realized development and clears cached penalties. Earned stocks and front positions survive.",
+    "Optional pricing and storage hypotheses. No adoption or clean-play evidence.",
+    "Research and training measure spending only. Supplied choices do not model human behavior."
+  ],
+  "settings": 1065,
+  "rules": {
+    "reference": {
+      "counts": {
+        "local": {
+          "cases": 405,
+          "restored": 12,
+          "rewards": 12,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1306908672.0,
+          "peak_wins": 12
+        },
+        "demand": {
+          "cases": 93,
+          "restored": 2,
+          "rewards": 2,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1150005248.0,
+          "peak_wins": 2
+        },
+        "raid": {
+          "cases": 279,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -143632.0,
+          "peak_wins": 0
+        },
+        "edge": {
+          "cases": 270,
+          "restored": 88,
+          "rewards": 88,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1323766784.0,
+          "peak_wins": 88
+        },
+        "deep": {
+          "cases": 18,
+          "restored": 0,
+          "rewards": 5,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 629377024.0,
+          "peak_wins": 5
+        },
+        "ordinary": {
+          "cases": 786,
+          "restored": 14,
+          "rewards": 16,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1306908672.0,
+          "peak_wins": 16
+        },
+        "adjacent": {
+          "cases": 279,
+          "restored": 88,
+          "rewards": 91,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1323766784.0,
+          "peak_wins": 91
+        },
+        "all": {
+          "cases": 1065,
+          "restored": 102,
+          "rewards": 107,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1323766784.0,
+          "peak_wins": 107
+        }
+      },
+      "examples": {
+        "peak": {
+          "settings": {
+            "year": 1920,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.501772403717041,
+            "raid": "double",
+            "draw": 1.0,
+            "recovery": "hold",
+            "target": "r01",
+            "points": 0.01
+          },
+          "peak": {
+            "month": 6,
+            "cash": 1323766784.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.10000000149011612,
+            "loss": 0.0,
+            "research": 297073280.0,
+            "training": 14423720.0,
+            "shipping": 23052800.0,
+            "loss_bill": -512149156.0,
+            "budget": 1146167552.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 1323766784.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.10000000149011612,
+            "loss": 0.0,
+            "research": 297073280.0,
+            "training": 14423720.0,
+            "shipping": 23052800.0,
+            "loss_bill": -512149156.0,
+            "budget": 1146167552.0
+          }
+        },
+        "end": {
+          "settings": {
+            "year": 1920,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.501772403717041,
+            "raid": "double",
+            "draw": 1.0,
+            "recovery": "hold",
+            "target": "r01",
+            "points": 0.01
+          },
+          "peak": {
+            "month": 6,
+            "cash": 1323766784.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.10000000149011612,
+            "loss": 0.0,
+            "research": 297073280.0,
+            "training": 14423720.0,
+            "shipping": 23052800.0,
+            "loss_bill": -512149156.0,
+            "budget": 1146167552.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 1323766784.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.10000000149011612,
+            "loss": 0.0,
+            "research": 297073280.0,
+            "training": 14423720.0,
+            "shipping": 23052800.0,
+            "loss_bill": -512149156.0,
+            "budget": 1146167552.0
+          }
+        }
+      },
+      "stress": {
+        "deep_cost": true,
+        "less_cash_for_more_service": [],
+        "normal": {
+          "healthy": {
+            "cash": 20982095872.0,
+            "research": 9878170816.0,
+            "training": 1045001040.0,
+            "loss_bill": 0.0,
+            "loss_bill_months": 0,
+            "budget": 38302964736.0,
+            "shipping": 4184086592.0,
+            "capacity": 1.0,
+            "loss_income": 0.0
+          },
+          "below": {
+            "cash": 13359485952.0,
+            "research": 8152955008.0,
+            "training": 962882080.0,
+            "loss_bill": 2870317384.0,
+            "loss_bill_months": 10,
+            "budget": 31604108928.0,
+            "shipping": 4044857440.0,
+            "capacity": 0.9999999403953552,
+            "loss_income": 0.10000000149011612
+          },
+          "near": {
+            "cash": 16512578560.0,
+            "research": 8883031296.0,
+            "training": 996559192.0,
+            "loss_bill": 1714024032.0,
+            "loss_bill_months": 10,
+            "budget": 34435493376.0,
+            "shipping": 4115689312.0,
+            "capacity": 0.9900000095367432,
+            "loss_income": 0.10000000149011612
+          },
+          "half": {
+            "cash": 5623011840.0,
+            "research": 6528351520.0,
+            "training": 886619256.0,
+            "loss_bill": 5406161760.0,
+            "loss_bill_months": 10,
+            "budget": 25036423040.0,
+            "shipping": 4378667840.0,
+            "capacity": 0.5,
+            "loss_income": 0.34999990463256836
+          },
+          "empty": {
+            "cash": 3744825856.0,
+            "research": 6220472480.0,
+            "training": 873372816.0,
+            "loss_bill": 5750475136.0,
+            "loss_bill_months": 9,
+            "budget": 23613639040.0,
+            "shipping": 4810882336.0,
+            "capacity": 0.0,
+            "loss_income": 0.44999998807907104
+          }
+        }
+      },
+      "orders": {
+        "groups": 30,
+        "comparisons": 357,
+        "lower_capacity": 0,
+        "lower_gross": 0,
+        "stopping_short_wins": 0,
+        "of_which_lower_outlay": 0,
+        "quiet_short_vs_full": {
+          "cash": -1319669760.0,
+          "capacity": -0.0003826022148132324,
+          "loss_income": 0.10000000149011612,
+          "budget": -1146059776.0,
+          "shipping": -27053536.0,
+          "loss_bill": 512169552.0,
+          "research": -297070976.0,
+          "training": -14435472.0,
+          "gross": -1658229328.0,
+          "with_outlays": -1631176208.0
+        }
+      },
+      "cycles": {
+        "pairs": 216,
+        "cuts": 144,
+        "cut_wins": 39,
+        "persist": 39,
+        "peak_wins": 216,
+        "end_wins": 106,
+        "hold_parity_cuts": 23,
+        "full_and_clear": 11,
+        "by_start": {
+          "1890-normal-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 0,
+            "persist": 0,
+            "peak_wins": 36,
+            "end_wins": 9,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 3
+          },
+          "1890-normal-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 13,
+            "persist": 13,
+            "peak_wins": 36,
+            "end_wins": 31,
+            "hold_parity_cuts": 6,
+            "full_and_clear": 0
+          },
+          "1920-normal-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 0,
+            "persist": 0,
+            "peak_wins": 36,
+            "end_wins": 10,
+            "hold_parity_cuts": 4,
+            "full_and_clear": 4
+          },
+          "1920-normal-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 13,
+            "persist": 13,
+            "peak_wins": 36,
+            "end_wins": 23,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          },
+          "1920-hard-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 0,
+            "persist": 0,
+            "peak_wins": 36,
+            "end_wins": 10,
+            "hold_parity_cuts": 4,
+            "full_and_clear": 4
+          },
+          "1920-hard-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 13,
+            "persist": 13,
+            "peak_wins": 36,
+            "end_wins": 23,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          }
+        },
+        "short_wins": 39,
+        "peak_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.301
+          ],
+          "extra": 1,
+          "month10": {
+            "cash": 1324822528.0,
+            "capacity": 0.0006090402603149414,
+            "loss_income": -0.15000000596046448,
+            "budget": 1132828672.0,
+            "shipping": 13389760.0,
+            "loss_bill": -512509216.0,
+            "research": 292635520.0,
+            "training": 14491056.0,
+            "gross": 1645337888.0,
+            "with_outlays": 1631949104.0
+          },
+          "month11": {
+            "cash": 2002380800.0,
+            "capacity": 0.0006090402603149414,
+            "loss_income": 0.0,
+            "budget": 1713880832.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "gross": 2490258752.0,
+            "with_outlays": 2463201664.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 2002380800.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "budget": 1713880832.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 1324822528.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.34999990463256836,
+            "loss": 0.19999989867210388,
+            "research": 292635520.0,
+            "training": 14491056.0,
+            "shipping": 13389760.0,
+            "loss_bill": -512509216.0,
+            "budget": 1132828672.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 2002380800.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "budget": 1713880832.0
+          }
+        },
+        "end_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.301
+          ],
+          "extra": 1,
+          "month10": {
+            "cash": 1324822528.0,
+            "capacity": 0.0006090402603149414,
+            "loss_income": -0.15000000596046448,
+            "budget": 1132828672.0,
+            "shipping": 13389760.0,
+            "loss_bill": -512509216.0,
+            "research": 292635520.0,
+            "training": 14491056.0,
+            "gross": 1645337888.0,
+            "with_outlays": 1631949104.0
+          },
+          "month11": {
+            "cash": 2002380800.0,
+            "capacity": 0.0006090402603149414,
+            "loss_income": 0.0,
+            "budget": 1713880832.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "gross": 2490258752.0,
+            "with_outlays": 2463201664.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 2002380800.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "budget": 1713880832.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 1324822528.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.34999990463256836,
+            "loss": 0.19999989867210388,
+            "research": 292635520.0,
+            "training": 14491056.0,
+            "shipping": 13389760.0,
+            "loss_bill": -512509216.0,
+            "budget": 1132828672.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 2002380800.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "budget": 1713880832.0
+          }
+        },
+        "cut_lower_outlay": 12,
+        "erased": 6,
+        "new_hold_parity": 0,
+        "example": {
+          "year": 1920,
+          "mode": "hard",
+          "deep": true,
+          "pair": [
+            -0.105,
+            0.1
+          ],
+          "extra": 5,
+          "month10": {
+            "cash": 563712.0,
+            "capacity": -0.0010743439197540283,
+            "loss_income": 0.0,
+            "budget": -4406016.0,
+            "shipping": -3881440.0,
+            "loss_bill": -267936.0,
+            "research": -801728.0,
+            "training": -19280.0,
+            "gross": -4138080.0,
+            "with_outlays": -257296.0
+          },
+          "month11": {
+            "cash": 221696.0,
+            "capacity": -0.0010743439197540283,
+            "loss_income": 0.0,
+            "budget": -4776960.0,
+            "shipping": -3814464.0,
+            "loss_bill": -329824.0,
+            "research": -832576.0,
+            "training": -22744.0,
+            "gross": -4447136.0,
+            "with_outlays": -633624.0
+          },
+          "peak": {
+            "month": 7,
+            "cash": 46839808.0,
+            "control_capacity": 0.5,
+            "capacity": 0.49405890703201294,
+            "control_loss": 0.34999993443489075,
+            "loss": 0.34999993443489075,
+            "research": -562368.0,
+            "training": -9120.0,
+            "shipping": -48901280.0,
+            "loss_bill": -124448.0,
+            "budget": -2757120.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 563712.0,
+            "control_capacity": 0.5,
+            "capacity": 0.49892565608024597,
+            "control_loss": 0.34999990463256836,
+            "loss": 0.34999990463256836,
+            "research": -801728.0,
+            "training": -19280.0,
+            "shipping": -3881440.0,
+            "loss_bill": -267936.0,
+            "budget": -4406016.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 221696.0,
+            "control_capacity": 0.5,
+            "capacity": 0.49892565608024597,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": -832576.0,
+            "training": -22744.0,
+            "shipping": -3814464.0,
+            "loss_bill": -329824.0,
+            "budget": -4776960.0
+          }
+        },
+        "hold_parity_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.301
+          ],
+          "extra": 1,
+          "month10": {
+            "cash": 1324822528.0,
+            "capacity": 0.0006090402603149414,
+            "loss_income": -0.15000000596046448,
+            "budget": 1132828672.0,
+            "shipping": 13389760.0,
+            "loss_bill": -512509216.0,
+            "research": 292635520.0,
+            "training": 14491056.0,
+            "gross": 1645337888.0,
+            "with_outlays": 1631949104.0
+          },
+          "month11": {
+            "cash": 2002380800.0,
+            "capacity": 0.0006090402603149414,
+            "loss_income": 0.0,
+            "budget": 1713880832.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "gross": 2490258752.0,
+            "with_outlays": 2463201664.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 2002380800.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "budget": 1713880832.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 1324822528.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.34999990463256836,
+            "loss": 0.19999989867210388,
+            "research": 292635520.0,
+            "training": 14491056.0,
+            "shipping": 13389760.0,
+            "loss_bill": -512509216.0,
+            "budget": 1132828672.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 2002380800.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "budget": 1713880832.0
+          }
+        },
+        "new_example": null
+      },
+      "surface": {
+        "points": 45602,
+        "failures": {
+          "bounds": 0,
+          "overshoot": 12245,
+          "worse_after_recovery": 0,
+          "lower_from_more_loss": 504
+        },
+        "max_adjacent_change": 0.15000001341104507
+      },
+      "adverse": {
+        "neighbor_count": 36,
+        "neighbor_wins": 11,
+        "neighbor_peak_wins": 11,
+        "worst_neighbor": {
+          "order": 0.501772403717041,
+          "capacity": 0.9999999403953552,
+          "after_damage": 1.0,
+          "cash": 1323766784.0,
+          "peak": {
+            "month": 6,
+            "cash": 1323766784.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.10000000149011612,
+            "loss": 0.0,
+            "research": 297073280.0,
+            "training": 14423720.0,
+            "shipping": 23052800.0,
+            "loss_bill": -512149156.0,
+            "budget": 1146167552.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 1323766784.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.10000000149011612,
+            "loss": 0.0,
+            "research": 297073280.0,
+            "training": 14423720.0,
+            "shipping": 23052800.0,
+            "loss_bill": -512149156.0,
+            "budget": 1146167552.0
+          },
+          "year": 1920,
+          "mode": "normal",
+          "raid": "double",
+          "deep": false
+        },
+        "repeated_count": 72,
+        "repeated_wins": 0,
+        "temporary": 0,
+        "worst_repeated": {
+          "year": 1890,
+          "mode": "normal",
+          "when": "before_post",
+          "decay": "hold",
+          "deep": true,
+          "region": "r01",
+          "cash": -32280.0,
+          "peak": {
+            "month": 3,
+            "cash": -952.0,
+            "control_capacity": 0.49019140005111694,
+            "capacity": 0.49019163846969604,
+            "control_loss": 0.2661999762058258,
+            "loss": 0.2661999762058258,
+            "research": -6360.0,
+            "training": -36.0,
+            "shipping": -2887.0,
+            "loss_bill": -2753.0,
+            "budget": -12988.0
+          },
+          "end": {
+            "month": 11,
+            "cash": -32280.0,
+            "control_capacity": 0.4707450568675995,
+            "capacity": 0.470743864774704,
+            "control_loss": 0.348599910736084,
+            "loss": 0.348599910736084,
+            "research": -117878.0,
+            "training": -684.0,
+            "shipping": -43931.5,
+            "loss_bill": -46163.0,
+            "budget": -240940.0
+          }
+        }
+      },
+      "precision_witnesses": {
+        "adjacent": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.41462770104408264,
+            "raid": "middle",
+            "target": "r01",
+            "points": 0.0001
+          },
+          "steps": [
+            {
+              "month": 3,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": -8.0,
+              "credit": 8.0,
+              "cash": 8.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 4,
+              "annual": -1024.0,
+              "budget": -8.0,
+              "expenses": -4.0,
+              "credit": -4.0,
+              "cash": 8.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 5,
+              "annual": 0.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 16.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 6,
+              "annual": -1024.0,
+              "budget": -8.0,
+              "expenses": 0.0,
+              "credit": -8.0,
+              "cash": 16.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            }
+          ],
+          "peak": {
+            "month": 5,
+            "cash": 16.0,
+            "control_capacity": 1.0,
+            "capacity": 1.0,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -4.0,
+            "training": 0.0,
+            "shipping": -2.0,
+            "loss_bill": -0.0625,
+            "budget": -8.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 16.0,
+            "control_capacity": 1.0,
+            "capacity": 1.0,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -4.0,
+            "training": 0.0,
+            "shipping": -2.0,
+            "loss_bill": -0.0625,
+            "budget": -16.0
+          },
+          "signed_lines": -9.9375,
+          "cash_terms": {
+            "direct": 0.0625,
+            "research": 4.0,
+            "training": 0.0,
+            "yard": 0.0,
+            "upkeep": 0.0,
+            "construction": 0.0,
+            "repairs": 0.0,
+            "commissioning": 0.0,
+            "refit": 0.0,
+            "fee": 2.0,
+            "ammunition": 0.0,
+            "fuel": 0.0,
+            "budget": -16.0,
+            "net_rounding": 5.9375,
+            "cash_rounding": 20.0
+          },
+          "residual": 0.0
+        },
+        "ordinary": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.43,
+            "raid": "middle",
+            "target": "r01",
+            "points": 0.0002
+          },
+          "steps": [
+            {
+              "month": 3,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 0.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 4,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 0.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 5,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": -4.0,
+              "credit": 4.0,
+              "cash": 16.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 6,
+              "annual": -1024.0,
+              "budget": -16.0,
+              "expenses": -8.0,
+              "credit": -8.0,
+              "cash": 16.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            }
+          ],
+          "peak": {
+            "month": 5,
+            "cash": 16.0,
+            "control_capacity": 1.0009169578552246,
+            "capacity": 1.0009169578552246,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": 0.0,
+            "training": 0.0,
+            "shipping": -3.0,
+            "loss_bill": -0.0625,
+            "budget": 0.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 16.0,
+            "control_capacity": 1.0009169578552246,
+            "capacity": 1.0009169578552246,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -8.0,
+            "training": 0.0,
+            "shipping": -3.0,
+            "loss_bill": -0.0625,
+            "budget": -16.0
+          },
+          "signed_lines": -4.9375,
+          "cash_terms": {
+            "direct": 0.0625,
+            "research": 8.0,
+            "training": 0.0,
+            "yard": 0.0,
+            "upkeep": 0.0,
+            "construction": 0.0,
+            "repairs": 0.0,
+            "commissioning": 0.0,
+            "refit": 0.0,
+            "fee": 3.0,
+            "ammunition": 0.0,
+            "fuel": 0.0,
+            "budget": -16.0,
+            "net_rounding": 0.9375,
+            "cash_rounding": 20.0
+          },
+          "residual": 0.0
+        }
+      },
+      "decision": {
+        "status": "reject",
+        "reasons": [
+          "Non-monotone or overshooting carryover",
+          "Damage still pays",
+          "Damage still pays in independent precision tests",
+          "Deliberate cuts or stopping short can improve treasury"
+        ]
+      }
+    },
+    "joint2": {
+      "counts": {
+        "local": {
+          "cases": 405,
+          "restored": 12,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -15136.0,
+          "peak_wins": 0
+        },
+        "demand": {
+          "cases": 93,
+          "restored": 2,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -236912.0,
+          "peak_wins": 0
+        },
+        "raid": {
+          "cases": 279,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -174088.0,
+          "peak_wins": 0
+        },
+        "edge": {
+          "cases": 270,
+          "restored": 88,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -272.0,
+          "peak_wins": 0
+        },
+        "deep": {
+          "cases": 18,
+          "restored": 0,
+          "rewards": 5,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 629377024.0,
+          "peak_wins": 5
+        },
+        "ordinary": {
+          "cases": 786,
+          "restored": 14,
+          "rewards": 2,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 629376768.0,
+          "peak_wins": 2
+        },
+        "adjacent": {
+          "cases": 279,
+          "restored": 88,
+          "rewards": 3,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 629377024.0,
+          "peak_wins": 3
+        },
+        "all": {
+          "cases": 1065,
+          "restored": 102,
+          "rewards": 5,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 629377024.0,
+          "peak_wins": 5
+        }
+      },
+      "examples": {
+        "peak": {
+          "settings": {
+            "year": 1920,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.2501075863838196,
+            "deep": true,
+            "target": "r14",
+            "points": 1.0
+          },
+          "peak": {
+            "month": 5,
+            "cash": 635100672.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5000278949737549,
+            "control_loss": 0.2999999523162842,
+            "loss": 0.2999999523162842,
+            "research": 145482432.0,
+            "training": 6919688.0,
+            "shipping": 9889792.0,
+            "loss_bill": -256724064.0,
+            "budget": 540668672.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 629377024.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5000278949737549,
+            "control_loss": 0.24999994039535522,
+            "loss": 0.24999994039535522,
+            "research": 144657472.0,
+            "training": 6842528.0,
+            "shipping": 8964096.0,
+            "loss_bill": -257896832.0,
+            "budget": 531944192.0
+          }
+        },
+        "end": {
+          "settings": {
+            "year": 1920,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.2501075863838196,
+            "deep": true,
+            "target": "r14",
+            "points": 1.0
+          },
+          "peak": {
+            "month": 5,
+            "cash": 635100672.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5000278949737549,
+            "control_loss": 0.2999999523162842,
+            "loss": 0.2999999523162842,
+            "research": 145482432.0,
+            "training": 6919688.0,
+            "shipping": 9889792.0,
+            "loss_bill": -256724064.0,
+            "budget": 540668672.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 629377024.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5000278949737549,
+            "control_loss": 0.24999994039535522,
+            "loss": 0.24999994039535522,
+            "research": 144657472.0,
+            "training": 6842528.0,
+            "shipping": 8964096.0,
+            "loss_bill": -257896832.0,
+            "budget": 531944192.0
+          }
+        }
+      },
+      "stress": {
+        "deep_cost": true,
+        "less_cash_for_more_service": [],
+        "normal": {
+          "healthy": {
+            "cash": 20982095872.0,
+            "research": 9878170816.0,
+            "training": 1045001040.0,
+            "loss_bill": 0.0,
+            "loss_bill_months": 0,
+            "budget": 38302964736.0,
+            "shipping": 4184086592.0,
+            "capacity": 1.0,
+            "loss_income": 0.0
+          },
+          "below": {
+            "cash": 20982091776.0,
+            "research": 9878170112.0,
+            "training": 1045000984.0,
+            "loss_bill": 2043.8220672607422,
+            "loss_bill_months": 10,
+            "budget": 38302961664.0,
+            "shipping": 4184086560.0,
+            "capacity": 0.9999999403953552,
+            "loss_income": 0.10000000149011612
+          },
+          "near": {
+            "cash": 20064313344.0,
+            "research": 9675591104.0,
+            "training": 1035233968.0,
+            "loss_bill": 342822356.0,
+            "loss_bill_months": 10,
+            "budget": 37509698304.0,
+            "shipping": 4178126528.0,
+            "capacity": 0.9900000095367432,
+            "loss_income": 0.10000000149011612
+          },
+          "half": {
+            "cash": 5623011840.0,
+            "research": 6528351520.0,
+            "training": 886619256.0,
+            "loss_bill": 5406161760.0,
+            "loss_bill_months": 10,
+            "budget": 25036423040.0,
+            "shipping": 4378667840.0,
+            "capacity": 0.5,
+            "loss_income": 0.34999990463256836
+          },
+          "empty": {
+            "cash": 3744825856.0,
+            "research": 6220472480.0,
+            "training": 873372816.0,
+            "loss_bill": 5750475136.0,
+            "loss_bill_months": 9,
+            "budget": 23613639040.0,
+            "shipping": 4810882336.0,
+            "capacity": 0.0,
+            "loss_income": 0.44999998807907104
+          }
+        }
+      },
+      "orders": {
+        "groups": 30,
+        "comparisons": 357,
+        "lower_capacity": 0,
+        "lower_gross": 0,
+        "stopping_short_wins": 8,
+        "of_which_lower_outlay": 8,
+        "quiet_short_vs_full": {
+          "cash": 2721792.0,
+          "capacity": -0.0003826022148132324,
+          "loss_income": 0.10000000149011612,
+          "budget": -1503744.0,
+          "shipping": -4023680.0,
+          "loss_bill": 205744.59375,
+          "research": -389632.0,
+          "training": -18864.0,
+          "gross": -1709488.59375,
+          "with_outlays": 2313296.0
+        }
+      },
+      "cycles": {
+        "pairs": 216,
+        "cuts": 144,
+        "cut_wins": 64,
+        "persist": 60,
+        "peak_wins": 216,
+        "end_wins": 127,
+        "hold_parity_cuts": 23,
+        "full_and_clear": 11,
+        "by_start": {
+          "1890-normal-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 7,
+            "peak_wins": 36,
+            "end_wins": 16,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 3
+          },
+          "1890-normal-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 13,
+            "persist": 13,
+            "peak_wins": 36,
+            "end_wins": 31,
+            "hold_parity_cuts": 6,
+            "full_and_clear": 0
+          },
+          "1920-normal-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 8,
+            "persist": 7,
+            "peak_wins": 36,
+            "end_wins": 17,
+            "hold_parity_cuts": 4,
+            "full_and_clear": 4
+          },
+          "1920-normal-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 13,
+            "persist": 13,
+            "peak_wins": 36,
+            "end_wins": 23,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          },
+          "1920-hard-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 8,
+            "persist": 7,
+            "peak_wins": 36,
+            "end_wins": 17,
+            "hold_parity_cuts": 4,
+            "full_and_clear": 4
+          },
+          "1920-hard-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 13,
+            "persist": 13,
+            "peak_wins": 36,
+            "end_wins": 23,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          }
+        },
+        "short_wins": 64,
+        "peak_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.301
+          ],
+          "extra": 1,
+          "month10": {
+            "cash": 1324822528.0,
+            "capacity": 0.0006090402603149414,
+            "loss_income": -0.15000000596046448,
+            "budget": 1132828672.0,
+            "shipping": 13389760.0,
+            "loss_bill": -512509216.0,
+            "research": 292635520.0,
+            "training": 14491056.0,
+            "gross": 1645337888.0,
+            "with_outlays": 1631949104.0
+          },
+          "month11": {
+            "cash": 2002380800.0,
+            "capacity": 0.0006090402603149414,
+            "loss_income": 0.0,
+            "budget": 1713880832.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "gross": 2490258752.0,
+            "with_outlays": 2463201664.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 2002380800.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "budget": 1713880832.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 1324822528.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.34999990463256836,
+            "loss": 0.19999989867210388,
+            "research": 292635520.0,
+            "training": 14491056.0,
+            "shipping": 13389760.0,
+            "loss_bill": -512509216.0,
+            "budget": 1132828672.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 2002380800.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "budget": 1713880832.0
+          }
+        },
+        "end_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.301
+          ],
+          "extra": 1,
+          "month10": {
+            "cash": 1324822528.0,
+            "capacity": 0.0006090402603149414,
+            "loss_income": -0.15000000596046448,
+            "budget": 1132828672.0,
+            "shipping": 13389760.0,
+            "loss_bill": -512509216.0,
+            "research": 292635520.0,
+            "training": 14491056.0,
+            "gross": 1645337888.0,
+            "with_outlays": 1631949104.0
+          },
+          "month11": {
+            "cash": 2002380800.0,
+            "capacity": 0.0006090402603149414,
+            "loss_income": 0.0,
+            "budget": 1713880832.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "gross": 2490258752.0,
+            "with_outlays": 2463201664.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 2002380800.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "budget": 1713880832.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 1324822528.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.34999990463256836,
+            "loss": 0.19999989867210388,
+            "research": 292635520.0,
+            "training": 14491056.0,
+            "shipping": 13389760.0,
+            "loss_bill": -512509216.0,
+            "budget": 1132828672.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 2002380800.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "budget": 1713880832.0
+          }
+        },
+        "cut_lower_outlay": 16,
+        "erased": 7,
+        "new_hold_parity": 0,
+        "example": {
+          "year": 1920,
+          "mode": "hard",
+          "deep": true,
+          "pair": [
+            -0.105,
+            0.1
+          ],
+          "extra": 5,
+          "month10": {
+            "cash": 563712.0,
+            "capacity": -0.0010743439197540283,
+            "loss_income": 0.0,
+            "budget": -4406016.0,
+            "shipping": -3881440.0,
+            "loss_bill": -267936.0,
+            "research": -801728.0,
+            "training": -19280.0,
+            "gross": -4138080.0,
+            "with_outlays": -257296.0
+          },
+          "month11": {
+            "cash": 221696.0,
+            "capacity": -0.0010743439197540283,
+            "loss_income": 0.0,
+            "budget": -4776960.0,
+            "shipping": -3814464.0,
+            "loss_bill": -329824.0,
+            "research": -832576.0,
+            "training": -22744.0,
+            "gross": -4447136.0,
+            "with_outlays": -633624.0
+          },
+          "peak": {
+            "month": 7,
+            "cash": 46839808.0,
+            "control_capacity": 0.5,
+            "capacity": 0.49405890703201294,
+            "control_loss": 0.34999993443489075,
+            "loss": 0.34999993443489075,
+            "research": -562368.0,
+            "training": -9120.0,
+            "shipping": -48901280.0,
+            "loss_bill": -124448.0,
+            "budget": -2757120.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 563712.0,
+            "control_capacity": 0.5,
+            "capacity": 0.49892565608024597,
+            "control_loss": 0.34999990463256836,
+            "loss": 0.34999990463256836,
+            "research": -801728.0,
+            "training": -19280.0,
+            "shipping": -3881440.0,
+            "loss_bill": -267936.0,
+            "budget": -4406016.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 221696.0,
+            "control_capacity": 0.5,
+            "capacity": 0.49892565608024597,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": -832576.0,
+            "training": -22744.0,
+            "shipping": -3814464.0,
+            "loss_bill": -329824.0,
+            "budget": -4776960.0
+          }
+        },
+        "hold_parity_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.301
+          ],
+          "extra": 1,
+          "month10": {
+            "cash": 1324822528.0,
+            "capacity": 0.0006090402603149414,
+            "loss_income": -0.15000000596046448,
+            "budget": 1132828672.0,
+            "shipping": 13389760.0,
+            "loss_bill": -512509216.0,
+            "research": 292635520.0,
+            "training": 14491056.0,
+            "gross": 1645337888.0,
+            "with_outlays": 1631949104.0
+          },
+          "month11": {
+            "cash": 2002380800.0,
+            "capacity": 0.0006090402603149414,
+            "loss_income": 0.0,
+            "budget": 1713880832.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "gross": 2490258752.0,
+            "with_outlays": 2463201664.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 2002380800.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "budget": 1713880832.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 1324822528.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.34999990463256836,
+            "loss": 0.19999989867210388,
+            "research": 292635520.0,
+            "training": 14491056.0,
+            "shipping": 13389760.0,
+            "loss_bill": -512509216.0,
+            "budget": 1132828672.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 2002380800.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006090402603149,
+            "control_loss": 0.2999998927116394,
+            "loss": 0.2999998927116394,
+            "research": 438861696.0,
+            "training": 21959168.0,
+            "shipping": 27058496.0,
+            "loss_bill": -776377920.0,
+            "budget": 1713880832.0
+          }
+        },
+        "new_example": null
+      },
+      "surface": {
+        "points": 45602,
+        "failures": {
+          "bounds": 0,
+          "overshoot": 12245,
+          "worse_after_recovery": 0,
+          "lower_from_more_loss": 504
+        },
+        "max_adjacent_change": 0.15000001341104507
+      },
+      "adverse": {
+        "neighbor_count": 36,
+        "neighbor_wins": 3,
+        "neighbor_peak_wins": 3,
+        "worst_neighbor": {
+          "order": 0.2501075863838196,
+          "capacity": 0.5,
+          "after_damage": 0.5000278949737549,
+          "cash": 629377024.0,
+          "peak": {
+            "month": 5,
+            "cash": 635100672.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5000278949737549,
+            "control_loss": 0.2999999523162842,
+            "loss": 0.2999999523162842,
+            "research": 145482432.0,
+            "training": 6919688.0,
+            "shipping": 9889792.0,
+            "loss_bill": -256724064.0,
+            "budget": 540668672.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 629377024.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5000278949737549,
+            "control_loss": 0.24999994039535522,
+            "loss": 0.24999994039535522,
+            "research": 144657472.0,
+            "training": 6842528.0,
+            "shipping": 8964096.0,
+            "loss_bill": -257896832.0,
+            "budget": 531944192.0
+          },
+          "year": 1920,
+          "mode": "normal",
+          "raid": "quiet",
+          "deep": true
+        },
+        "repeated_count": 72,
+        "repeated_wins": 0,
+        "temporary": 0,
+        "worst_repeated": {
+          "year": 1890,
+          "mode": "normal",
+          "when": "before_post",
+          "decay": "hold",
+          "deep": true,
+          "region": "r01",
+          "cash": -32280.0,
+          "peak": {
+            "month": 3,
+            "cash": -952.0,
+            "control_capacity": 0.49019140005111694,
+            "capacity": 0.49019163846969604,
+            "control_loss": 0.2661999762058258,
+            "loss": 0.2661999762058258,
+            "research": -6360.0,
+            "training": -36.0,
+            "shipping": -2887.0,
+            "loss_bill": -2753.0,
+            "budget": -12988.0
+          },
+          "end": {
+            "month": 11,
+            "cash": -32280.0,
+            "control_capacity": 0.4707450568675995,
+            "capacity": 0.470743864774704,
+            "control_loss": 0.348599910736084,
+            "loss": 0.348599910736084,
+            "research": -117878.0,
+            "training": -684.0,
+            "shipping": -43931.5,
+            "loss_bill": -46163.0,
+            "budget": -240940.0
+          }
+        }
+      },
+      "precision_witnesses": {
+        "adjacent": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.41462770104408264,
+            "raid": "middle",
+            "target": "r01",
+            "points": 0.0001
+          },
+          "steps": [
+            {
+              "month": 3,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": -8.0,
+              "credit": 8.0,
+              "cash": 8.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 4,
+              "annual": -1024.0,
+              "budget": -8.0,
+              "expenses": -4.0,
+              "credit": -4.0,
+              "cash": 8.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 5,
+              "annual": 0.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 16.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 6,
+              "annual": -1024.0,
+              "budget": -8.0,
+              "expenses": 0.0,
+              "credit": -8.0,
+              "cash": 16.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            }
+          ],
+          "peak": {
+            "month": 5,
+            "cash": 16.0,
+            "control_capacity": 1.0,
+            "capacity": 1.0,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -4.0,
+            "training": 0.0,
+            "shipping": -2.0,
+            "loss_bill": -0.0625,
+            "budget": -8.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 16.0,
+            "control_capacity": 1.0,
+            "capacity": 1.0,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -4.0,
+            "training": 0.0,
+            "shipping": -2.0,
+            "loss_bill": -0.0625,
+            "budget": -16.0
+          },
+          "signed_lines": -9.9375,
+          "cash_terms": {
+            "direct": 0.0625,
+            "research": 4.0,
+            "training": 0.0,
+            "yard": 0.0,
+            "upkeep": 0.0,
+            "construction": 0.0,
+            "repairs": 0.0,
+            "commissioning": 0.0,
+            "refit": 0.0,
+            "fee": 2.0,
+            "ammunition": 0.0,
+            "fuel": 0.0,
+            "budget": -16.0,
+            "net_rounding": 5.9375,
+            "cash_rounding": 20.0
+          },
+          "residual": 0.0
+        },
+        "ordinary": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.43,
+            "raid": "middle",
+            "target": "r01",
+            "points": 0.0002
+          },
+          "steps": [
+            {
+              "month": 3,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 0.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 4,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 0.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 5,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": -4.0,
+              "credit": 4.0,
+              "cash": 16.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 6,
+              "annual": -1024.0,
+              "budget": -16.0,
+              "expenses": -8.0,
+              "credit": -8.0,
+              "cash": 16.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            }
+          ],
+          "peak": {
+            "month": 5,
+            "cash": 16.0,
+            "control_capacity": 1.0009169578552246,
+            "capacity": 1.0009169578552246,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": 0.0,
+            "training": 0.0,
+            "shipping": -3.0,
+            "loss_bill": -0.0625,
+            "budget": 0.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 16.0,
+            "control_capacity": 1.0009169578552246,
+            "capacity": 1.0009169578552246,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -8.0,
+            "training": 0.0,
+            "shipping": -3.0,
+            "loss_bill": -0.0625,
+            "budget": -16.0
+          },
+          "signed_lines": -4.9375,
+          "cash_terms": {
+            "direct": 0.0625,
+            "research": 8.0,
+            "training": 0.0,
+            "yard": 0.0,
+            "upkeep": 0.0,
+            "construction": 0.0,
+            "repairs": 0.0,
+            "commissioning": 0.0,
+            "refit": 0.0,
+            "fee": 3.0,
+            "ammunition": 0.0,
+            "fuel": 0.0,
+            "budget": -16.0,
+            "net_rounding": 0.9375,
+            "cash_rounding": 20.0
+          },
+          "residual": 0.0
+        }
+      },
+      "decision": {
+        "status": "reject",
+        "reasons": [
+          "Non-monotone or overshooting carryover",
+          "Damage still pays",
+          "Damage still pays in independent precision tests",
+          "Deliberate cuts or stopping short can improve treasury"
+        ]
+      }
+    },
+    "bounded": {
+      "counts": {
+        "local": {
+          "cases": 405,
+          "restored": 12,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 6,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -15136.0,
+          "peak_wins": 6
+        },
+        "demand": {
+          "cases": 93,
+          "restored": 2,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 2,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -245280.0,
+          "peak_wins": 2
+        },
+        "raid": {
+          "cases": 279,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -188192.0,
+          "peak_wins": 0
+        },
+        "edge": {
+          "cases": 270,
+          "restored": 88,
+          "rewards": 86,
+          "new_rewards": 0,
+          "temporary": 2,
+          "with_lower_outlay": 5,
+          "highest_cash_change": 43003904.0,
+          "peak_wins": 88
+        },
+        "deep": {
+          "cases": 18,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -88596.0,
+          "peak_wins": 0
+        },
+        "ordinary": {
+          "cases": 786,
+          "restored": 14,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 8,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -15136.0,
+          "peak_wins": 8
+        },
+        "adjacent": {
+          "cases": 279,
+          "restored": 88,
+          "rewards": 86,
+          "new_rewards": 0,
+          "temporary": 2,
+          "with_lower_outlay": 5,
+          "highest_cash_change": 43003904.0,
+          "peak_wins": 88
+        },
+        "all": {
+          "cases": 1065,
+          "restored": 102,
+          "rewards": 86,
+          "new_rewards": 0,
+          "temporary": 10,
+          "with_lower_outlay": 5,
+          "highest_cash_change": 43003904.0,
+          "peak_wins": 96
+        }
+      },
+      "examples": {
+        "peak": {
+          "settings": {
+            "year": 1920,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.501772403717041,
+            "raid": "double",
+            "draw": 1.0,
+            "recovery": "hold",
+            "target": "r01",
+            "points": 0.01
+          },
+          "peak": {
+            "month": 6,
+            "cash": 43003904.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": 9802496.0,
+            "training": 461760.0,
+            "shipping": 743968.0,
+            "loss_bill": -16353093.1587677,
+            "budget": 37658880.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 43003904.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": 9802496.0,
+            "training": 461760.0,
+            "shipping": 743968.0,
+            "loss_bill": -16353093.1587677,
+            "budget": 37658880.0
+          }
+        },
+        "end": {
+          "settings": {
+            "year": 1920,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.501772403717041,
+            "raid": "double",
+            "draw": 1.0,
+            "recovery": "hold",
+            "target": "r01",
+            "points": 0.01
+          },
+          "peak": {
+            "month": 6,
+            "cash": 43003904.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": 9802496.0,
+            "training": 461760.0,
+            "shipping": 743968.0,
+            "loss_bill": -16353093.1587677,
+            "budget": 37658880.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 43003904.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": 9802496.0,
+            "training": 461760.0,
+            "shipping": 743968.0,
+            "loss_bill": -16353093.1587677,
+            "budget": 37658880.0
+          }
+        }
+      },
+      "stress": {
+        "deep_cost": true,
+        "less_cash_for_more_service": [],
+        "normal": {
+          "healthy": {
+            "cash": 20982095872.0,
+            "research": 9878170816.0,
+            "training": 1045001040.0,
+            "loss_bill": 0.0,
+            "loss_bill_months": 0,
+            "budget": 38302964736.0,
+            "shipping": 4184086592.0,
+            "capacity": 1.0,
+            "loss_income": 0.0
+          },
+          "below": {
+            "cash": 16041930752.0,
+            "research": 8742134400.0,
+            "training": 992232176.0,
+            "loss_bill": 1829049278.280796,
+            "loss_bill_months": 10,
+            "budget": 33911073152.0,
+            "shipping": 4092115648.0,
+            "capacity": 0.9999999403953552,
+            "loss_income": 2.9802322387695312e-08
+          },
+          "near": {
+            "cash": 20307732480.0,
+            "research": 9726856256.0,
+            "training": 1037948264.0,
+            "loss_bill": 242701202.5,
+            "loss_bill_months": 10,
+            "budget": 37710713600.0,
+            "shipping": 4181865120.0,
+            "capacity": 0.9900000095367432,
+            "loss_income": 0.004999995231628418
+          },
+          "half": {
+            "cash": 7127774208.0,
+            "research": 6864792032.0,
+            "training": 903380456.0,
+            "loss_bill": 4810651584.0,
+            "loss_bill_months": 10,
+            "budget": 26328722048.0,
+            "shipping": 4408512800.0,
+            "capacity": 0.5,
+            "loss_income": 0.25
+          },
+          "empty": {
+            "cash": 3318742528.0,
+            "research": 6125437952.0,
+            "training": 868574504.0,
+            "loss_bill": 5920623040.0,
+            "loss_bill_months": 9,
+            "budget": 23248357504.0,
+            "shipping": 4801369216.0,
+            "capacity": 0.0,
+            "loss_income": 0.5
+          }
+        }
+      },
+      "orders": {
+        "groups": 30,
+        "comparisons": 357,
+        "lower_capacity": 0,
+        "lower_gross": 0,
+        "stopping_short_wins": 0,
+        "of_which_lower_outlay": 0,
+        "quiet_short_vs_full": {
+          "cash": -17723392.0,
+          "capacity": -0.0003826022148132324,
+          "loss_income": 1.004338264465332e-05,
+          "budget": -19210240.0,
+          "shipping": -4377600.0,
+          "loss_bill": 8150206.912109375,
+          "research": -5017792.0,
+          "training": -242272.0,
+          "gross": -27360446.912109375,
+          "with_outlays": -22983456.0
+        }
+      },
+      "cycles": {
+        "pairs": 216,
+        "cuts": 144,
+        "cut_wins": 52,
+        "persist": 52,
+        "peak_wins": 216,
+        "end_wins": 108,
+        "hold_parity_cuts": 20,
+        "full_and_clear": 11,
+        "by_start": {
+          "1890-normal-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 3
+          },
+          "1890-normal-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          },
+          "1920-normal-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 8,
+            "persist": 8,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 4,
+            "full_and_clear": 4
+          },
+          "1920-normal-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          },
+          "1920-hard-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 8,
+            "persist": 8,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 4,
+            "full_and_clear": 4
+          },
+          "1920-hard-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          }
+        },
+        "short_wins": 52,
+        "peak_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.3
+          ],
+          "extra": 0,
+          "month10": {
+            "cash": 155416064.0,
+            "capacity": 0.0008053183555603027,
+            "loss_income": -0.00040265917778015137,
+            "budget": 128905984.0,
+            "shipping": -7481440.0,
+            "loss_bill": -53146336.0,
+            "research": 32555712.0,
+            "training": 1561256.0,
+            "gross": 182052320.0,
+            "with_outlays": 189533032.0
+          },
+          "month11": {
+            "cash": 157819904.0,
+            "capacity": 0.0008053183555603027,
+            "loss_income": -0.00040265917778015137,
+            "budget": 131190016.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "gross": 184948672.0,
+            "with_outlays": 192383248.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 157819904.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "budget": 131190016.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 155416064.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32555712.0,
+            "training": 1561256.0,
+            "shipping": -7481440.0,
+            "loss_bill": -53146336.0,
+            "budget": 128905984.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 157819904.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "budget": 131190016.0
+          }
+        },
+        "end_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.3
+          ],
+          "extra": 0,
+          "month10": {
+            "cash": 155416064.0,
+            "capacity": 0.0008053183555603027,
+            "loss_income": -0.00040265917778015137,
+            "budget": 128905984.0,
+            "shipping": -7481440.0,
+            "loss_bill": -53146336.0,
+            "research": 32555712.0,
+            "training": 1561256.0,
+            "gross": 182052320.0,
+            "with_outlays": 189533032.0
+          },
+          "month11": {
+            "cash": 157819904.0,
+            "capacity": 0.0008053183555603027,
+            "loss_income": -0.00040265917778015137,
+            "budget": 131190016.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "gross": 184948672.0,
+            "with_outlays": 192383248.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 157819904.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "budget": 131190016.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 155416064.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32555712.0,
+            "training": 1561256.0,
+            "shipping": -7481440.0,
+            "loss_bill": -53146336.0,
+            "budget": 128905984.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 157819904.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "budget": 131190016.0
+          }
+        },
+        "cut_lower_outlay": 2,
+        "erased": 0,
+        "new_hold_parity": 0,
+        "example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.305
+          ],
+          "extra": 5,
+          "month10": {
+            "cash": 154449920.0,
+            "capacity": -0.00017699599266052246,
+            "loss_income": 8.851289749145508e-05,
+            "budget": 120642048.0,
+            "shipping": -15981856.0,
+            "loss_bill": -49766240.0,
+            "research": 30477056.0,
+            "training": 1462864.0,
+            "gross": 170408288.0,
+            "with_outlays": 186389840.0
+          },
+          "month11": {
+            "cash": 154407936.0,
+            "capacity": -0.00017699599266052246,
+            "loss_income": 8.851289749145508e-05,
+            "budget": 120849408.0,
+            "shipping": -15888736.0,
+            "loss_bill": -49523424.0,
+            "research": 30387008.0,
+            "training": 1465856.0,
+            "gross": 170372832.0,
+            "with_outlays": 186260800.0
+          },
+          "peak": {
+            "month": 9,
+            "cash": 154600960.0,
+            "control_capacity": 0.5,
+            "capacity": 0.4998230040073395,
+            "control_loss": 0.25,
+            "loss": 0.25008851289749146,
+            "research": 30602880.0,
+            "training": 1459872.0,
+            "shipping": -16074880.0,
+            "loss_bill": -50007872.0,
+            "budget": 120581376.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 154449920.0,
+            "control_capacity": 0.5,
+            "capacity": 0.4998230040073395,
+            "control_loss": 0.25,
+            "loss": 0.25008851289749146,
+            "research": 30477056.0,
+            "training": 1462864.0,
+            "shipping": -15981856.0,
+            "loss_bill": -49766240.0,
+            "budget": 120642048.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 154407936.0,
+            "control_capacity": 0.5,
+            "capacity": 0.4998230040073395,
+            "control_loss": 0.25,
+            "loss": 0.25008851289749146,
+            "research": 30387008.0,
+            "training": 1465856.0,
+            "shipping": -15888736.0,
+            "loss_bill": -49523424.0,
+            "budget": 120849408.0
+          }
+        },
+        "hold_parity_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.301
+          ],
+          "extra": 1,
+          "month10": {
+            "cash": 155218944.0,
+            "capacity": 0.0006089210510253906,
+            "loss_income": -0.0003044605255126953,
+            "budget": 127248640.0,
+            "shipping": -9181600.0,
+            "loss_bill": -52470560.0,
+            "research": 32139264.0,
+            "training": 1541584.0,
+            "gross": 179719200.0,
+            "with_outlays": 188899792.0
+          },
+          "month11": {
+            "cash": 157135872.0,
+            "capacity": 0.0006089210510253906,
+            "loss_income": -0.0003044605255126953,
+            "budget": 129119744.0,
+            "shipping": -9125984.0,
+            "loss_bill": -52911904.0,
+            "research": 32456320.0,
+            "training": 1564744.0,
+            "gross": 182031648.0,
+            "with_outlays": 191156936.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 157135872.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006089210510254,
+            "control_loss": 0.25,
+            "loss": 0.2496955394744873,
+            "research": 32456320.0,
+            "training": 1564744.0,
+            "shipping": -9125984.0,
+            "loss_bill": -52911904.0,
+            "budget": 129119744.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 155218944.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006089210510254,
+            "control_loss": 0.25,
+            "loss": 0.2496955394744873,
+            "research": 32139264.0,
+            "training": 1541584.0,
+            "shipping": -9181600.0,
+            "loss_bill": -52470560.0,
+            "budget": 127248640.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 157135872.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006089210510254,
+            "control_loss": 0.25,
+            "loss": 0.2496955394744873,
+            "research": 32456320.0,
+            "training": 1564744.0,
+            "shipping": -9125984.0,
+            "loss_bill": -52911904.0,
+            "budget": 129119744.0
+          }
+        },
+        "new_example": null
+      },
+      "surface": {
+        "points": 45602,
+        "failures": {
+          "bounds": 0,
+          "overshoot": 0,
+          "worse_after_recovery": 0,
+          "lower_from_more_loss": 0
+        },
+        "max_adjacent_change": 2.9802322387695312e-08
+      },
+      "adverse": {
+        "neighbor_count": 36,
+        "neighbor_wins": 8,
+        "neighbor_peak_wins": 8,
+        "worst_neighbor": {
+          "order": 0.501772403717041,
+          "capacity": 0.9999999403953552,
+          "after_damage": 1.0,
+          "cash": 43003904.0,
+          "peak": {
+            "month": 6,
+            "cash": 43003904.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": 9802496.0,
+            "training": 461760.0,
+            "shipping": 743968.0,
+            "loss_bill": -16353093.1587677,
+            "budget": 37658880.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 43003904.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": 9802496.0,
+            "training": 461760.0,
+            "shipping": 743968.0,
+            "loss_bill": -16353093.1587677,
+            "budget": 37658880.0
+          },
+          "year": 1920,
+          "mode": "normal",
+          "raid": "double",
+          "deep": false
+        },
+        "repeated_count": 72,
+        "repeated_wins": 0,
+        "temporary": 0,
+        "worst_repeated": {
+          "year": 1890,
+          "mode": "normal",
+          "when": "after_loss_step",
+          "decay": "hold",
+          "deep": true,
+          "region": "r01",
+          "cash": -39732.0,
+          "peak": {
+            "month": 3,
+            "cash": -1864.0,
+            "control_capacity": 0.490210622549057,
+            "capacity": 0.4902108609676361,
+            "control_loss": 0.26465708017349243,
+            "loss": 0.26465708017349243,
+            "research": -6824.0,
+            "training": -38.0,
+            "shipping": -2891.0,
+            "loss_bill": -2320.0,
+            "budget": -13940.0
+          },
+          "end": {
+            "month": 11,
+            "cash": -39732.0,
+            "control_capacity": 0.47080180048942566,
+            "capacity": 0.4708005487918854,
+            "control_loss": 0.264599084854126,
+            "loss": 0.2645997405052185,
+            "research": -121636.0,
+            "training": -702.0,
+            "shipping": -43939.5,
+            "loss_bill": -42604.0,
+            "budget": -248616.0
+          }
+        }
+      },
+      "precision_witnesses": {
+        "adjacent": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.41462770104408264,
+            "raid": "middle",
+            "target": "r01",
+            "points": 0.0001
+          },
+          "steps": [
+            {
+              "month": 3,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": -8.0,
+              "credit": 8.0,
+              "cash": 8.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 4,
+              "annual": -1024.0,
+              "budget": -8.0,
+              "expenses": -4.0,
+              "credit": -4.0,
+              "cash": 8.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 5,
+              "annual": 0.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 16.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 6,
+              "annual": -1024.0,
+              "budget": -8.0,
+              "expenses": 0.0,
+              "credit": -8.0,
+              "cash": 16.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            }
+          ],
+          "peak": {
+            "month": 5,
+            "cash": 16.0,
+            "control_capacity": 1.0,
+            "capacity": 1.0,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -4.0,
+            "training": 0.0,
+            "shipping": -2.0,
+            "loss_bill": -0.0625,
+            "budget": -8.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 16.0,
+            "control_capacity": 1.0,
+            "capacity": 1.0,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -4.0,
+            "training": 0.0,
+            "shipping": -2.0,
+            "loss_bill": -0.0625,
+            "budget": -16.0
+          },
+          "signed_lines": -9.9375,
+          "cash_terms": {
+            "direct": 0.0625,
+            "research": 4.0,
+            "training": 0.0,
+            "yard": 0.0,
+            "upkeep": 0.0,
+            "construction": 0.0,
+            "repairs": 0.0,
+            "commissioning": 0.0,
+            "refit": 0.0,
+            "fee": 2.0,
+            "ammunition": 0.0,
+            "fuel": 0.0,
+            "budget": -16.0,
+            "net_rounding": 5.9375,
+            "cash_rounding": 20.0
+          },
+          "residual": 0.0
+        },
+        "ordinary": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.43,
+            "raid": "middle",
+            "target": "r01",
+            "points": 0.0002
+          },
+          "steps": [
+            {
+              "month": 3,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 0.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 4,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 0.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 5,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": -4.0,
+              "credit": 4.0,
+              "cash": 16.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 6,
+              "annual": -1024.0,
+              "budget": -16.0,
+              "expenses": -8.0,
+              "credit": -8.0,
+              "cash": 16.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            }
+          ],
+          "peak": {
+            "month": 5,
+            "cash": 16.0,
+            "control_capacity": 1.0009169578552246,
+            "capacity": 1.0009169578552246,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": 0.0,
+            "training": 0.0,
+            "shipping": -3.0,
+            "loss_bill": -0.0625,
+            "budget": 0.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 16.0,
+            "control_capacity": 1.0009169578552246,
+            "capacity": 1.0009169578552246,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -8.0,
+            "training": 0.0,
+            "shipping": -3.0,
+            "loss_bill": -0.0625,
+            "budget": -16.0
+          },
+          "signed_lines": -4.9375,
+          "cash_terms": {
+            "direct": 0.0625,
+            "research": 8.0,
+            "training": 0.0,
+            "yard": 0.0,
+            "upkeep": 0.0,
+            "construction": 0.0,
+            "repairs": 0.0,
+            "commissioning": 0.0,
+            "refit": 0.0,
+            "fee": 3.0,
+            "ammunition": 0.0,
+            "fuel": 0.0,
+            "budget": -16.0,
+            "net_rounding": 0.9375,
+            "cash_rounding": 20.0
+          },
+          "residual": 0.0
+        }
+      },
+      "decision": {
+        "status": "reject",
+        "reasons": [
+          "Damage still pays",
+          "Damage still pays in independent precision tests",
+          "Deliberate cuts or stopping short can improve treasury"
+        ]
+      }
+    },
+    "joint_bound": {
+      "counts": {
+        "local": {
+          "cases": 405,
+          "restored": 12,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -15200.0,
+          "peak_wins": 0
+        },
+        "demand": {
+          "cases": 93,
+          "restored": 2,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -245600.0,
+          "peak_wins": 0
+        },
+        "raid": {
+          "cases": 279,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -188992.0,
+          "peak_wins": 0
+        },
+        "edge": {
+          "cases": 270,
+          "restored": 88,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -288.0,
+          "peak_wins": 0
+        },
+        "deep": {
+          "cases": 18,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -88596.0,
+          "peak_wins": 0
+        },
+        "ordinary": {
+          "cases": 786,
+          "restored": 14,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -15200.0,
+          "peak_wins": 0
+        },
+        "adjacent": {
+          "cases": 279,
+          "restored": 88,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -288.0,
+          "peak_wins": 0
+        },
+        "all": {
+          "cases": 1065,
+          "restored": 102,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -288.0,
+          "peak_wins": 0
+        }
+      },
+      "examples": {
+        "peak": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.41462767124176025,
+            "raid": "middle",
+            "draw": 1.0,
+            "recovery": "hold",
+            "target": "r01",
+            "points": 0.01
+          },
+          "peak": {
+            "month": 3,
+            "cash": -64.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.012365967035293579,
+            "loss": 0.012365967035293579,
+            "research": -96.0,
+            "training": 0.0,
+            "shipping": -29.0,
+            "loss_bill": -1.375,
+            "budget": -192.0
+          },
+          "end": {
+            "month": 6,
+            "cash": -288.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": -372.0,
+            "training": -2.0,
+            "shipping": -93.0,
+            "loss_bill": -8.536600708961487,
+            "budget": -768.0
+          }
+        },
+        "end": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.41462767124176025,
+            "raid": "middle",
+            "draw": 1.0,
+            "recovery": "hold",
+            "target": "r01",
+            "points": 0.01
+          },
+          "peak": {
+            "month": 3,
+            "cash": -64.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.012365967035293579,
+            "loss": 0.012365967035293579,
+            "research": -96.0,
+            "training": 0.0,
+            "shipping": -29.0,
+            "loss_bill": -1.375,
+            "budget": -192.0
+          },
+          "end": {
+            "month": 6,
+            "cash": -288.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": -372.0,
+            "training": -2.0,
+            "shipping": -93.0,
+            "loss_bill": -8.536600708961487,
+            "budget": -768.0
+          }
+        }
+      },
+      "stress": {
+        "deep_cost": true,
+        "less_cash_for_more_service": [],
+        "normal": {
+          "healthy": {
+            "cash": 20982095872.0,
+            "research": 9878170816.0,
+            "training": 1045001040.0,
+            "loss_bill": 0.0,
+            "loss_bill_months": 0,
+            "budget": 38302964736.0,
+            "shipping": 4184086592.0,
+            "capacity": 1.0,
+            "loss_income": 0.0
+          },
+          "below": {
+            "cash": 20982093824.0,
+            "research": 9878170304.0,
+            "training": 1045001032.0,
+            "loss_bill": 1109.315933227539,
+            "loss_bill_months": 10,
+            "budget": 38302962944.0,
+            "shipping": 4184086592.0,
+            "capacity": 0.9999999403953552,
+            "loss_income": 2.9802322387695312e-08
+          },
+          "near": {
+            "cash": 20663572480.0,
+            "research": 9808824832.0,
+            "training": 1041769312.0,
+            "loss_bill": 110495733.5,
+            "loss_bill_months": 10,
+            "budget": 38026848256.0,
+            "shipping": 4188575264.0,
+            "capacity": 0.9900000095367432,
+            "loss_income": 0.004999995231628418
+          },
+          "half": {
+            "cash": 7127774208.0,
+            "research": 6864792032.0,
+            "training": 903380456.0,
+            "loss_bill": 4810651584.0,
+            "loss_bill_months": 10,
+            "budget": 26328722048.0,
+            "shipping": 4408512800.0,
+            "capacity": 0.5,
+            "loss_income": 0.25
+          },
+          "empty": {
+            "cash": 3318742528.0,
+            "research": 6125437952.0,
+            "training": 868574504.0,
+            "loss_bill": 5920623040.0,
+            "loss_bill_months": 9,
+            "budget": 23248357504.0,
+            "shipping": 4801369216.0,
+            "capacity": 0.0,
+            "loss_income": 0.5
+          }
+        }
+      },
+      "orders": {
+        "groups": 30,
+        "comparisons": 357,
+        "lower_capacity": 0,
+        "lower_gross": 0,
+        "stopping_short_wins": 24,
+        "of_which_lower_outlay": 24,
+        "quiet_short_vs_full": {
+          "cash": 2984960.0,
+          "capacity": -0.0003826022148132324,
+          "loss_income": 1.004338264465332e-05,
+          "budget": -1277952.0,
+          "shipping": -4019040.0,
+          "loss_bill": 102458.14453125,
+          "research": -331392.0,
+          "training": -15952.0,
+          "gross": -1380410.14453125,
+          "with_outlays": 2637616.0
+        }
+      },
+      "cycles": {
+        "pairs": 216,
+        "cuts": 144,
+        "cut_wins": 52,
+        "persist": 52,
+        "peak_wins": 216,
+        "end_wins": 108,
+        "hold_parity_cuts": 20,
+        "full_and_clear": 11,
+        "by_start": {
+          "1890-normal-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 3
+          },
+          "1890-normal-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          },
+          "1920-normal-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 8,
+            "persist": 8,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 4,
+            "full_and_clear": 4
+          },
+          "1920-normal-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          },
+          "1920-hard-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 8,
+            "persist": 8,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 4,
+            "full_and_clear": 4
+          },
+          "1920-hard-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          }
+        },
+        "short_wins": 52,
+        "peak_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.3
+          ],
+          "extra": 0,
+          "month10": {
+            "cash": 155416064.0,
+            "capacity": 0.0008053183555603027,
+            "loss_income": -0.00040265917778015137,
+            "budget": 128905984.0,
+            "shipping": -7481440.0,
+            "loss_bill": -53146336.0,
+            "research": 32555712.0,
+            "training": 1561256.0,
+            "gross": 182052320.0,
+            "with_outlays": 189533032.0
+          },
+          "month11": {
+            "cash": 157819904.0,
+            "capacity": 0.0008053183555603027,
+            "loss_income": -0.00040265917778015137,
+            "budget": 131190016.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "gross": 184948672.0,
+            "with_outlays": 192383248.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 157819904.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "budget": 131190016.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 155416064.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32555712.0,
+            "training": 1561256.0,
+            "shipping": -7481440.0,
+            "loss_bill": -53146336.0,
+            "budget": 128905984.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 157819904.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "budget": 131190016.0
+          }
+        },
+        "end_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.3
+          ],
+          "extra": 0,
+          "month10": {
+            "cash": 155416064.0,
+            "capacity": 0.0008053183555603027,
+            "loss_income": -0.00040265917778015137,
+            "budget": 128905984.0,
+            "shipping": -7481440.0,
+            "loss_bill": -53146336.0,
+            "research": 32555712.0,
+            "training": 1561256.0,
+            "gross": 182052320.0,
+            "with_outlays": 189533032.0
+          },
+          "month11": {
+            "cash": 157819904.0,
+            "capacity": 0.0008053183555603027,
+            "loss_income": -0.00040265917778015137,
+            "budget": 131190016.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "gross": 184948672.0,
+            "with_outlays": 192383248.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 157819904.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "budget": 131190016.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 155416064.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32555712.0,
+            "training": 1561256.0,
+            "shipping": -7481440.0,
+            "loss_bill": -53146336.0,
+            "budget": 128905984.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 157819904.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "budget": 131190016.0
+          }
+        },
+        "cut_lower_outlay": 2,
+        "erased": 0,
+        "new_hold_parity": 0,
+        "example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.305
+          ],
+          "extra": 5,
+          "month10": {
+            "cash": 154449920.0,
+            "capacity": -0.00017699599266052246,
+            "loss_income": 8.851289749145508e-05,
+            "budget": 120642048.0,
+            "shipping": -15981856.0,
+            "loss_bill": -49766240.0,
+            "research": 30477056.0,
+            "training": 1462864.0,
+            "gross": 170408288.0,
+            "with_outlays": 186389840.0
+          },
+          "month11": {
+            "cash": 154407936.0,
+            "capacity": -0.00017699599266052246,
+            "loss_income": 8.851289749145508e-05,
+            "budget": 120849408.0,
+            "shipping": -15888736.0,
+            "loss_bill": -49523424.0,
+            "research": 30387008.0,
+            "training": 1465856.0,
+            "gross": 170372832.0,
+            "with_outlays": 186260800.0
+          },
+          "peak": {
+            "month": 9,
+            "cash": 154600960.0,
+            "control_capacity": 0.5,
+            "capacity": 0.4998230040073395,
+            "control_loss": 0.25,
+            "loss": 0.25008851289749146,
+            "research": 30602880.0,
+            "training": 1459872.0,
+            "shipping": -16074880.0,
+            "loss_bill": -50007872.0,
+            "budget": 120581376.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 154449920.0,
+            "control_capacity": 0.5,
+            "capacity": 0.4998230040073395,
+            "control_loss": 0.25,
+            "loss": 0.25008851289749146,
+            "research": 30477056.0,
+            "training": 1462864.0,
+            "shipping": -15981856.0,
+            "loss_bill": -49766240.0,
+            "budget": 120642048.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 154407936.0,
+            "control_capacity": 0.5,
+            "capacity": 0.4998230040073395,
+            "control_loss": 0.25,
+            "loss": 0.25008851289749146,
+            "research": 30387008.0,
+            "training": 1465856.0,
+            "shipping": -15888736.0,
+            "loss_bill": -49523424.0,
+            "budget": 120849408.0
+          }
+        },
+        "hold_parity_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.301
+          ],
+          "extra": 1,
+          "month10": {
+            "cash": 155218944.0,
+            "capacity": 0.0006089210510253906,
+            "loss_income": -0.0003044605255126953,
+            "budget": 127248640.0,
+            "shipping": -9181600.0,
+            "loss_bill": -52470560.0,
+            "research": 32139264.0,
+            "training": 1541584.0,
+            "gross": 179719200.0,
+            "with_outlays": 188899792.0
+          },
+          "month11": {
+            "cash": 157135872.0,
+            "capacity": 0.0006089210510253906,
+            "loss_income": -0.0003044605255126953,
+            "budget": 129119744.0,
+            "shipping": -9125984.0,
+            "loss_bill": -52911904.0,
+            "research": 32456320.0,
+            "training": 1564744.0,
+            "gross": 182031648.0,
+            "with_outlays": 191156936.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 157135872.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006089210510254,
+            "control_loss": 0.25,
+            "loss": 0.2496955394744873,
+            "research": 32456320.0,
+            "training": 1564744.0,
+            "shipping": -9125984.0,
+            "loss_bill": -52911904.0,
+            "budget": 129119744.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 155218944.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006089210510254,
+            "control_loss": 0.25,
+            "loss": 0.2496955394744873,
+            "research": 32139264.0,
+            "training": 1541584.0,
+            "shipping": -9181600.0,
+            "loss_bill": -52470560.0,
+            "budget": 127248640.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 157135872.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006089210510254,
+            "control_loss": 0.25,
+            "loss": 0.2496955394744873,
+            "research": 32456320.0,
+            "training": 1564744.0,
+            "shipping": -9125984.0,
+            "loss_bill": -52911904.0,
+            "budget": 129119744.0
+          }
+        },
+        "new_example": null
+      },
+      "surface": {
+        "points": 45602,
+        "failures": {
+          "bounds": 0,
+          "overshoot": 0,
+          "worse_after_recovery": 0,
+          "lower_from_more_loss": 0
+        },
+        "max_adjacent_change": 2.9802322387695312e-08
+      },
+      "adverse": {
+        "neighbor_count": 36,
+        "neighbor_wins": 0,
+        "neighbor_peak_wins": 0,
+        "worst_neighbor": {
+          "order": 0.41462767124176025,
+          "capacity": 0.9999999403953552,
+          "after_damage": 1.0,
+          "cash": -288.0,
+          "peak": {
+            "month": 3,
+            "cash": -64.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.012365967035293579,
+            "loss": 0.012365967035293579,
+            "research": -96.0,
+            "training": 0.0,
+            "shipping": -29.0,
+            "loss_bill": -1.375,
+            "budget": -192.0
+          },
+          "end": {
+            "month": 6,
+            "cash": -288.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": -372.0,
+            "training": -2.0,
+            "shipping": -93.0,
+            "loss_bill": -8.536600708961487,
+            "budget": -768.0
+          },
+          "year": 1890,
+          "mode": "normal",
+          "raid": "middle",
+          "deep": false
+        },
+        "repeated_count": 72,
+        "repeated_wins": 0,
+        "temporary": 0,
+        "worst_repeated": {
+          "year": 1890,
+          "mode": "normal",
+          "when": "after_loss_step",
+          "decay": "hold",
+          "deep": true,
+          "region": "r01",
+          "cash": -39732.0,
+          "peak": {
+            "month": 3,
+            "cash": -1864.0,
+            "control_capacity": 0.490210622549057,
+            "capacity": 0.4902108609676361,
+            "control_loss": 0.26465708017349243,
+            "loss": 0.26465708017349243,
+            "research": -6824.0,
+            "training": -38.0,
+            "shipping": -2891.0,
+            "loss_bill": -2320.0,
+            "budget": -13940.0
+          },
+          "end": {
+            "month": 11,
+            "cash": -39732.0,
+            "control_capacity": 0.47080180048942566,
+            "capacity": 0.4708005487918854,
+            "control_loss": 0.264599084854126,
+            "loss": 0.2645997405052185,
+            "research": -121636.0,
+            "training": -702.0,
+            "shipping": -43939.5,
+            "loss_bill": -42604.0,
+            "budget": -248616.0
+          }
+        }
+      },
+      "precision_witnesses": {
+        "adjacent": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.41462770104408264,
+            "raid": "middle",
+            "target": "r01",
+            "points": 0.0001
+          },
+          "steps": [
+            {
+              "month": 3,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": -8.0,
+              "credit": 8.0,
+              "cash": 8.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 4,
+              "annual": -1024.0,
+              "budget": -8.0,
+              "expenses": -4.0,
+              "credit": -4.0,
+              "cash": 8.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 5,
+              "annual": 0.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 16.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 6,
+              "annual": -1024.0,
+              "budget": -8.0,
+              "expenses": 0.0,
+              "credit": -8.0,
+              "cash": 16.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            }
+          ],
+          "peak": {
+            "month": 5,
+            "cash": 16.0,
+            "control_capacity": 1.0,
+            "capacity": 1.0,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -4.0,
+            "training": 0.0,
+            "shipping": -2.0,
+            "loss_bill": -0.0625,
+            "budget": -8.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 16.0,
+            "control_capacity": 1.0,
+            "capacity": 1.0,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -4.0,
+            "training": 0.0,
+            "shipping": -2.0,
+            "loss_bill": -0.0625,
+            "budget": -16.0
+          },
+          "signed_lines": -9.9375,
+          "cash_terms": {
+            "direct": 0.0625,
+            "research": 4.0,
+            "training": 0.0,
+            "yard": 0.0,
+            "upkeep": 0.0,
+            "construction": 0.0,
+            "repairs": 0.0,
+            "commissioning": 0.0,
+            "refit": 0.0,
+            "fee": 2.0,
+            "ammunition": 0.0,
+            "fuel": 0.0,
+            "budget": -16.0,
+            "net_rounding": 5.9375,
+            "cash_rounding": 20.0
+          },
+          "residual": 0.0
+        },
+        "ordinary": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.43,
+            "raid": "middle",
+            "target": "r01",
+            "points": 0.0002
+          },
+          "steps": [
+            {
+              "month": 3,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 0.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 4,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 0.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 5,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": -4.0,
+              "credit": 4.0,
+              "cash": 16.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 6,
+              "annual": -1024.0,
+              "budget": -16.0,
+              "expenses": -8.0,
+              "credit": -8.0,
+              "cash": 16.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            }
+          ],
+          "peak": {
+            "month": 5,
+            "cash": 16.0,
+            "control_capacity": 1.0009169578552246,
+            "capacity": 1.0009169578552246,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": 0.0,
+            "training": 0.0,
+            "shipping": -3.0,
+            "loss_bill": -0.0625,
+            "budget": 0.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 16.0,
+            "control_capacity": 1.0009169578552246,
+            "capacity": 1.0009169578552246,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -8.0,
+            "training": 0.0,
+            "shipping": -3.0,
+            "loss_bill": -0.0625,
+            "budget": -16.0
+          },
+          "signed_lines": -4.9375,
+          "cash_terms": {
+            "direct": 0.0625,
+            "research": 8.0,
+            "training": 0.0,
+            "yard": 0.0,
+            "upkeep": 0.0,
+            "construction": 0.0,
+            "repairs": 0.0,
+            "commissioning": 0.0,
+            "refit": 0.0,
+            "fee": 3.0,
+            "ammunition": 0.0,
+            "fuel": 0.0,
+            "budget": -16.0,
+            "net_rounding": 0.9375,
+            "cash_rounding": 20.0
+          },
+          "residual": 0.0
+        }
+      },
+      "decision": {
+        "status": "reject",
+        "reasons": [
+          "Damage still pays in independent precision tests",
+          "Deliberate cuts or stopping short can improve treasury"
+        ]
+      }
+    },
+    "scaled": {
+      "counts": {
+        "local": {
+          "cases": 405,
+          "restored": 12,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -15200.0,
+          "peak_wins": 0
+        },
+        "demand": {
+          "cases": 93,
+          "restored": 2,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -245664.0,
+          "peak_wins": 0
+        },
+        "raid": {
+          "cases": 279,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -189376.0,
+          "peak_wins": 0
+        },
+        "edge": {
+          "cases": 270,
+          "restored": 64,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -288.0,
+          "peak_wins": 0
+        },
+        "deep": {
+          "cases": 18,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -88596.0,
+          "peak_wins": 0
+        },
+        "ordinary": {
+          "cases": 786,
+          "restored": 14,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -15200.0,
+          "peak_wins": 0
+        },
+        "adjacent": {
+          "cases": 279,
+          "restored": 64,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -288.0,
+          "peak_wins": 0
+        },
+        "all": {
+          "cases": 1065,
+          "restored": 78,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -288.0,
+          "peak_wins": 0
+        }
+      },
+      "examples": {
+        "peak": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.41462767124176025,
+            "raid": "middle",
+            "draw": 1.0,
+            "recovery": "hold",
+            "target": "r01",
+            "points": 0.01
+          },
+          "peak": {
+            "month": 3,
+            "cash": -64.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.012365967035293579,
+            "loss": 0.012365967035293579,
+            "research": -96.0,
+            "training": 0.0,
+            "shipping": -29.0,
+            "loss_bill": -1.375,
+            "budget": -192.0
+          },
+          "end": {
+            "month": 6,
+            "cash": -288.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": -372.0,
+            "training": -2.0,
+            "shipping": -93.0,
+            "loss_bill": -6.159110426902771,
+            "budget": -768.0
+          }
+        },
+        "end": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.41462767124176025,
+            "raid": "middle",
+            "draw": 1.0,
+            "recovery": "hold",
+            "target": "r01",
+            "points": 0.01
+          },
+          "peak": {
+            "month": 3,
+            "cash": -64.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.012365967035293579,
+            "loss": 0.012365967035293579,
+            "research": -96.0,
+            "training": 0.0,
+            "shipping": -29.0,
+            "loss_bill": -1.375,
+            "budget": -192.0
+          },
+          "end": {
+            "month": 6,
+            "cash": -288.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": -372.0,
+            "training": -2.0,
+            "shipping": -93.0,
+            "loss_bill": -6.159110426902771,
+            "budget": -768.0
+          }
+        }
+      },
+      "stress": {
+        "deep_cost": true,
+        "less_cash_for_more_service": [],
+        "normal": {
+          "healthy": {
+            "cash": 20982095872.0,
+            "research": 9878170816.0,
+            "training": 1045001040.0,
+            "loss_bill": 0.0,
+            "loss_bill_months": 0,
+            "budget": 38302964736.0,
+            "shipping": 4184086592.0,
+            "capacity": 1.0,
+            "loss_income": 0.0
+          },
+          "below": {
+            "cash": 20982093824.0,
+            "research": 9878170304.0,
+            "training": 1045001032.0,
+            "loss_bill": 710.4089889526367,
+            "loss_bill_months": 10,
+            "budget": 38302962944.0,
+            "shipping": 4184086592.0,
+            "capacity": 0.9999999403953552,
+            "loss_income": 2.9802322387695312e-08
+          },
+          "near": {
+            "cash": 20704913408.0,
+            "research": 9818345216.0,
+            "training": 1042231288.0,
+            "loss_bill": 93966718.5,
+            "loss_bill_months": 10,
+            "budget": 38062353152.0,
+            "shipping": 4189284128.0,
+            "capacity": 0.9900000095367432,
+            "loss_income": 0.004999995231628418
+          },
+          "half": {
+            "cash": 7127774208.0,
+            "research": 6864792032.0,
+            "training": 903380456.0,
+            "loss_bill": 4810651584.0,
+            "loss_bill_months": 10,
+            "budget": 26328722048.0,
+            "shipping": 4408512800.0,
+            "capacity": 0.5,
+            "loss_income": 0.25
+          },
+          "empty": {
+            "cash": 3318742528.0,
+            "research": 6125437952.0,
+            "training": 868574504.0,
+            "loss_bill": 5920623040.0,
+            "loss_bill_months": 9,
+            "budget": 23248357504.0,
+            "shipping": 4801369216.0,
+            "capacity": 0.0,
+            "loss_income": 0.5
+          }
+        }
+      },
+      "orders": {
+        "groups": 30,
+        "comparisons": 357,
+        "lower_capacity": 0,
+        "lower_gross": 0,
+        "stopping_short_wins": 29,
+        "of_which_lower_outlay": 29,
+        "quiet_short_vs_full": {
+          "cash": 3073024.0,
+          "capacity": -0.0003826022148132324,
+          "loss_income": 1.004338264465332e-05,
+          "budget": -1202176.0,
+          "shipping": -4017536.0,
+          "loss_bill": 68443.48046875,
+          "research": -311488.0,
+          "training": -14992.0,
+          "gross": -1270619.48046875,
+          "with_outlays": 2746544.0
+        }
+      },
+      "cycles": {
+        "pairs": 216,
+        "cuts": 144,
+        "cut_wins": 52,
+        "persist": 52,
+        "peak_wins": 216,
+        "end_wins": 108,
+        "hold_parity_cuts": 20,
+        "full_and_clear": 11,
+        "by_start": {
+          "1890-normal-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 3
+          },
+          "1890-normal-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          },
+          "1920-normal-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 8,
+            "persist": 8,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 4,
+            "full_and_clear": 4
+          },
+          "1920-normal-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          },
+          "1920-hard-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 8,
+            "persist": 8,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 4,
+            "full_and_clear": 4
+          },
+          "1920-hard-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          }
+        },
+        "short_wins": 52,
+        "peak_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.3
+          ],
+          "extra": 0,
+          "month10": {
+            "cash": 155416064.0,
+            "capacity": 0.0008053183555603027,
+            "loss_income": -0.00040265917778015137,
+            "budget": 128905984.0,
+            "shipping": -7481440.0,
+            "loss_bill": -53146336.0,
+            "research": 32555712.0,
+            "training": 1561256.0,
+            "gross": 182052320.0,
+            "with_outlays": 189533032.0
+          },
+          "month11": {
+            "cash": 157819904.0,
+            "capacity": 0.0008053183555603027,
+            "loss_income": -0.00040265917778015137,
+            "budget": 131190016.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "gross": 184948672.0,
+            "with_outlays": 192383248.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 157819904.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "budget": 131190016.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 155416064.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32555712.0,
+            "training": 1561256.0,
+            "shipping": -7481440.0,
+            "loss_bill": -53146336.0,
+            "budget": 128905984.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 157819904.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "budget": 131190016.0
+          }
+        },
+        "end_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.3
+          ],
+          "extra": 0,
+          "month10": {
+            "cash": 155416064.0,
+            "capacity": 0.0008053183555603027,
+            "loss_income": -0.00040265917778015137,
+            "budget": 128905984.0,
+            "shipping": -7481440.0,
+            "loss_bill": -53146336.0,
+            "research": 32555712.0,
+            "training": 1561256.0,
+            "gross": 182052320.0,
+            "with_outlays": 189533032.0
+          },
+          "month11": {
+            "cash": 157819904.0,
+            "capacity": 0.0008053183555603027,
+            "loss_income": -0.00040265917778015137,
+            "budget": 131190016.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "gross": 184948672.0,
+            "with_outlays": 192383248.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 157819904.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "budget": 131190016.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 155416064.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32555712.0,
+            "training": 1561256.0,
+            "shipping": -7481440.0,
+            "loss_bill": -53146336.0,
+            "budget": 128905984.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 157819904.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053183555603,
+            "control_loss": 0.25,
+            "loss": 0.24959734082221985,
+            "research": 32973888.0,
+            "training": 1589456.0,
+            "shipping": -7435264.0,
+            "loss_bill": -53758656.0,
+            "budget": 131190016.0
+          }
+        },
+        "cut_lower_outlay": 2,
+        "erased": 0,
+        "new_hold_parity": 0,
+        "example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.305
+          ],
+          "extra": 5,
+          "month10": {
+            "cash": 154449920.0,
+            "capacity": -0.00017699599266052246,
+            "loss_income": 8.851289749145508e-05,
+            "budget": 120642048.0,
+            "shipping": -15981856.0,
+            "loss_bill": -49766240.0,
+            "research": 30477056.0,
+            "training": 1462864.0,
+            "gross": 170408288.0,
+            "with_outlays": 186389840.0
+          },
+          "month11": {
+            "cash": 154407936.0,
+            "capacity": -0.00017699599266052246,
+            "loss_income": 8.851289749145508e-05,
+            "budget": 120849408.0,
+            "shipping": -15888736.0,
+            "loss_bill": -49523424.0,
+            "research": 30387008.0,
+            "training": 1465856.0,
+            "gross": 170372832.0,
+            "with_outlays": 186260800.0
+          },
+          "peak": {
+            "month": 9,
+            "cash": 154600960.0,
+            "control_capacity": 0.5,
+            "capacity": 0.4998230040073395,
+            "control_loss": 0.25,
+            "loss": 0.25008851289749146,
+            "research": 30602880.0,
+            "training": 1459872.0,
+            "shipping": -16074880.0,
+            "loss_bill": -50007872.0,
+            "budget": 120581376.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 154449920.0,
+            "control_capacity": 0.5,
+            "capacity": 0.4998230040073395,
+            "control_loss": 0.25,
+            "loss": 0.25008851289749146,
+            "research": 30477056.0,
+            "training": 1462864.0,
+            "shipping": -15981856.0,
+            "loss_bill": -49766240.0,
+            "budget": 120642048.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 154407936.0,
+            "control_capacity": 0.5,
+            "capacity": 0.4998230040073395,
+            "control_loss": 0.25,
+            "loss": 0.25008851289749146,
+            "research": 30387008.0,
+            "training": 1465856.0,
+            "shipping": -15888736.0,
+            "loss_bill": -49523424.0,
+            "budget": 120849408.0
+          }
+        },
+        "hold_parity_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.301
+          ],
+          "extra": 1,
+          "month10": {
+            "cash": 155218944.0,
+            "capacity": 0.0006089210510253906,
+            "loss_income": -0.0003044605255126953,
+            "budget": 127248640.0,
+            "shipping": -9181600.0,
+            "loss_bill": -52470560.0,
+            "research": 32139264.0,
+            "training": 1541584.0,
+            "gross": 179719200.0,
+            "with_outlays": 188899792.0
+          },
+          "month11": {
+            "cash": 157135872.0,
+            "capacity": 0.0006089210510253906,
+            "loss_income": -0.0003044605255126953,
+            "budget": 129119744.0,
+            "shipping": -9125984.0,
+            "loss_bill": -52911904.0,
+            "research": 32456320.0,
+            "training": 1564744.0,
+            "gross": 182031648.0,
+            "with_outlays": 191156936.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 157135872.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006089210510254,
+            "control_loss": 0.25,
+            "loss": 0.2496955394744873,
+            "research": 32456320.0,
+            "training": 1564744.0,
+            "shipping": -9125984.0,
+            "loss_bill": -52911904.0,
+            "budget": 129119744.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 155218944.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006089210510254,
+            "control_loss": 0.25,
+            "loss": 0.2496955394744873,
+            "research": 32139264.0,
+            "training": 1541584.0,
+            "shipping": -9181600.0,
+            "loss_bill": -52470560.0,
+            "budget": 127248640.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 157135872.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006089210510254,
+            "control_loss": 0.25,
+            "loss": 0.2496955394744873,
+            "research": 32456320.0,
+            "training": 1564744.0,
+            "shipping": -9125984.0,
+            "loss_bill": -52911904.0,
+            "budget": 129119744.0
+          }
+        },
+        "new_example": null
+      },
+      "surface": {
+        "points": 45602,
+        "failures": {
+          "bounds": 0,
+          "overshoot": 0,
+          "worse_after_recovery": 0,
+          "lower_from_more_loss": 0
+        },
+        "max_adjacent_change": 2.9802322387695312e-08
+      },
+      "adverse": {
+        "neighbor_count": 36,
+        "neighbor_wins": 0,
+        "neighbor_peak_wins": 0,
+        "worst_neighbor": {
+          "order": 0.41462767124176025,
+          "capacity": 0.9999999403953552,
+          "after_damage": 1.0,
+          "cash": -288.0,
+          "peak": {
+            "month": 3,
+            "cash": -64.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.012365967035293579,
+            "loss": 0.012365967035293579,
+            "research": -96.0,
+            "training": 0.0,
+            "shipping": -29.0,
+            "loss_bill": -1.375,
+            "budget": -192.0
+          },
+          "end": {
+            "month": 6,
+            "cash": -288.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": -372.0,
+            "training": -2.0,
+            "shipping": -93.0,
+            "loss_bill": -6.159110426902771,
+            "budget": -768.0
+          },
+          "year": 1890,
+          "mode": "normal",
+          "raid": "middle",
+          "deep": false
+        },
+        "repeated_count": 72,
+        "repeated_wins": 0,
+        "temporary": 0,
+        "worst_repeated": {
+          "year": 1890,
+          "mode": "normal",
+          "when": "after_loss_step",
+          "decay": "hold",
+          "deep": true,
+          "region": "r01",
+          "cash": -39732.0,
+          "peak": {
+            "month": 3,
+            "cash": -1864.0,
+            "control_capacity": 0.490210622549057,
+            "capacity": 0.4902108609676361,
+            "control_loss": 0.26465708017349243,
+            "loss": 0.26465708017349243,
+            "research": -6824.0,
+            "training": -38.0,
+            "shipping": -2891.0,
+            "loss_bill": -2320.0,
+            "budget": -13940.0
+          },
+          "end": {
+            "month": 11,
+            "cash": -39732.0,
+            "control_capacity": 0.47080180048942566,
+            "capacity": 0.4708005487918854,
+            "control_loss": 0.264599084854126,
+            "loss": 0.2645997405052185,
+            "research": -121636.0,
+            "training": -702.0,
+            "shipping": -43939.5,
+            "loss_bill": -42604.0,
+            "budget": -248616.0
+          }
+        }
+      },
+      "precision_witnesses": {
+        "adjacent": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.41462770104408264,
+            "raid": "middle",
+            "target": "r01",
+            "points": 0.0001
+          },
+          "steps": [
+            {
+              "month": 3,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": -8.0,
+              "credit": 8.0,
+              "cash": 8.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 4,
+              "annual": -1024.0,
+              "budget": -8.0,
+              "expenses": -4.0,
+              "credit": -4.0,
+              "cash": 8.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 5,
+              "annual": 0.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 16.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 6,
+              "annual": -1024.0,
+              "budget": -8.0,
+              "expenses": 0.0,
+              "credit": -8.0,
+              "cash": 16.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            }
+          ],
+          "peak": {
+            "month": 5,
+            "cash": 16.0,
+            "control_capacity": 1.0,
+            "capacity": 1.0,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -4.0,
+            "training": 0.0,
+            "shipping": -2.0,
+            "loss_bill": -0.0625,
+            "budget": -8.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 16.0,
+            "control_capacity": 1.0,
+            "capacity": 1.0,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -4.0,
+            "training": 0.0,
+            "shipping": -2.0,
+            "loss_bill": -0.0625,
+            "budget": -16.0
+          },
+          "signed_lines": -9.9375,
+          "cash_terms": {
+            "direct": 0.0625,
+            "research": 4.0,
+            "training": 0.0,
+            "yard": 0.0,
+            "upkeep": 0.0,
+            "construction": 0.0,
+            "repairs": 0.0,
+            "commissioning": 0.0,
+            "refit": 0.0,
+            "fee": 2.0,
+            "ammunition": 0.0,
+            "fuel": 0.0,
+            "budget": -16.0,
+            "net_rounding": 5.9375,
+            "cash_rounding": 20.0
+          },
+          "residual": 0.0
+        },
+        "ordinary": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.43,
+            "raid": "middle",
+            "target": "r01",
+            "points": 0.0002
+          },
+          "steps": [
+            {
+              "month": 3,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 0.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 4,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 0.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 5,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": -4.0,
+              "credit": 4.0,
+              "cash": 16.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 6,
+              "annual": -1024.0,
+              "budget": -16.0,
+              "expenses": -8.0,
+              "credit": -8.0,
+              "cash": 16.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            }
+          ],
+          "peak": {
+            "month": 5,
+            "cash": 16.0,
+            "control_capacity": 1.0009169578552246,
+            "capacity": 1.0009169578552246,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": 0.0,
+            "training": 0.0,
+            "shipping": -3.0,
+            "loss_bill": -0.0625,
+            "budget": 0.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 16.0,
+            "control_capacity": 1.0009169578552246,
+            "capacity": 1.0009169578552246,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -8.0,
+            "training": 0.0,
+            "shipping": -3.0,
+            "loss_bill": -0.0625,
+            "budget": -16.0
+          },
+          "signed_lines": -4.9375,
+          "cash_terms": {
+            "direct": 0.0625,
+            "research": 8.0,
+            "training": 0.0,
+            "yard": 0.0,
+            "upkeep": 0.0,
+            "construction": 0.0,
+            "repairs": 0.0,
+            "commissioning": 0.0,
+            "refit": 0.0,
+            "fee": 3.0,
+            "ammunition": 0.0,
+            "fuel": 0.0,
+            "budget": -16.0,
+            "net_rounding": 0.9375,
+            "cash_rounding": 20.0
+          },
+          "residual": 0.0
+        }
+      },
+      "decision": {
+        "status": "reject",
+        "reasons": [
+          "Damage still pays in independent precision tests",
+          "Deliberate cuts or stopping short can improve treasury"
+        ]
+      }
+    },
+    "gradual": {
+      "counts": {
+        "local": {
+          "cases": 405,
+          "restored": 12,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -15200.0,
+          "peak_wins": 0
+        },
+        "demand": {
+          "cases": 93,
+          "restored": 2,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -245664.0,
+          "peak_wins": 0
+        },
+        "raid": {
+          "cases": 279,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -189376.0,
+          "peak_wins": 0
+        },
+        "edge": {
+          "cases": 270,
+          "restored": 64,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -288.0,
+          "peak_wins": 0
+        },
+        "deep": {
+          "cases": 18,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -89344.0,
+          "peak_wins": 0
+        },
+        "ordinary": {
+          "cases": 786,
+          "restored": 14,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -15200.0,
+          "peak_wins": 0
+        },
+        "adjacent": {
+          "cases": 279,
+          "restored": 64,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -288.0,
+          "peak_wins": 0
+        },
+        "all": {
+          "cases": 1065,
+          "restored": 78,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -288.0,
+          "peak_wins": 0
+        }
+      },
+      "examples": {
+        "peak": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.41462767124176025,
+            "raid": "middle",
+            "draw": 1.0,
+            "recovery": "hold",
+            "target": "r01",
+            "points": 0.01
+          },
+          "peak": {
+            "month": 3,
+            "cash": -64.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.012365967035293579,
+            "loss": 0.012365967035293579,
+            "research": -96.0,
+            "training": 0.0,
+            "shipping": -29.0,
+            "loss_bill": -1.375,
+            "budget": -192.0
+          },
+          "end": {
+            "month": 6,
+            "cash": -288.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": -372.0,
+            "training": -2.0,
+            "shipping": -93.0,
+            "loss_bill": -6.159110426902771,
+            "budget": -768.0
+          }
+        },
+        "end": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.41462767124176025,
+            "raid": "middle",
+            "draw": 1.0,
+            "recovery": "hold",
+            "target": "r01",
+            "points": 0.01
+          },
+          "peak": {
+            "month": 3,
+            "cash": -64.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.012365967035293579,
+            "loss": 0.012365967035293579,
+            "research": -96.0,
+            "training": 0.0,
+            "shipping": -29.0,
+            "loss_bill": -1.375,
+            "budget": -192.0
+          },
+          "end": {
+            "month": 6,
+            "cash": -288.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": -372.0,
+            "training": -2.0,
+            "shipping": -93.0,
+            "loss_bill": -6.159110426902771,
+            "budget": -768.0
+          }
+        }
+      },
+      "stress": {
+        "deep_cost": true,
+        "less_cash_for_more_service": [],
+        "normal": {
+          "healthy": {
+            "cash": 20982095872.0,
+            "research": 9878170816.0,
+            "training": 1045001040.0,
+            "loss_bill": 0.0,
+            "loss_bill_months": 0,
+            "budget": 38302964736.0,
+            "shipping": 4184086592.0,
+            "capacity": 1.0,
+            "loss_income": 0.0
+          },
+          "below": {
+            "cash": 20982093824.0,
+            "research": 9878170304.0,
+            "training": 1045001032.0,
+            "loss_bill": 710.4089889526367,
+            "loss_bill_months": 10,
+            "budget": 38302962944.0,
+            "shipping": 4184086592.0,
+            "capacity": 0.9999999403953552,
+            "loss_income": 2.9802322387695312e-08
+          },
+          "near": {
+            "cash": 20704913408.0,
+            "research": 9818345216.0,
+            "training": 1042231288.0,
+            "loss_bill": 93966718.5,
+            "loss_bill_months": 10,
+            "budget": 38062353152.0,
+            "shipping": 4189284128.0,
+            "capacity": 0.9900000095367432,
+            "loss_income": 0.004999995231628418
+          },
+          "half": {
+            "cash": 7127774208.0,
+            "research": 6864792032.0,
+            "training": 903380456.0,
+            "loss_bill": 4810651584.0,
+            "loss_bill_months": 10,
+            "budget": 26328722048.0,
+            "shipping": 4408512800.0,
+            "capacity": 0.5,
+            "loss_income": 0.25
+          },
+          "empty": {
+            "cash": 3728741632.0,
+            "research": 6217428832.0,
+            "training": 873192440.0,
+            "loss_bill": 5756630400.0,
+            "loss_bill_months": 9,
+            "budget": 23600072960.0,
+            "shipping": 4810469472.0,
+            "capacity": 0.0,
+            "loss_income": 0.4984374940395355
+          }
+        }
+      },
+      "orders": {
+        "groups": 30,
+        "comparisons": 357,
+        "lower_capacity": 0,
+        "lower_gross": 0,
+        "stopping_short_wins": 29,
+        "of_which_lower_outlay": 29,
+        "quiet_short_vs_full": {
+          "cash": 3073024.0,
+          "capacity": -0.0003826022148132324,
+          "loss_income": 1.004338264465332e-05,
+          "budget": -1202176.0,
+          "shipping": -4017536.0,
+          "loss_bill": 68443.48046875,
+          "research": -311488.0,
+          "training": -14992.0,
+          "gross": -1270619.48046875,
+          "with_outlays": 2746544.0
+        }
+      },
+      "cycles": {
+        "pairs": 216,
+        "cuts": 144,
+        "cut_wins": 52,
+        "persist": 52,
+        "peak_wins": 216,
+        "end_wins": 108,
+        "hold_parity_cuts": 20,
+        "full_and_clear": 11,
+        "by_start": {
+          "1890-normal-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 3
+          },
+          "1890-normal-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          },
+          "1920-normal-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 8,
+            "persist": 8,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 4,
+            "full_and_clear": 4
+          },
+          "1920-normal-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          },
+          "1920-hard-full": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 8,
+            "persist": 8,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 4,
+            "full_and_clear": 4
+          },
+          "1920-hard-half": {
+            "pairs": 36,
+            "cuts": 24,
+            "cut_wins": 9,
+            "persist": 9,
+            "peak_wins": 36,
+            "end_wins": 18,
+            "hold_parity_cuts": 3,
+            "full_and_clear": 0
+          }
+        },
+        "short_wins": 52,
+        "peak_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.3
+          ],
+          "extra": 0,
+          "month10": {
+            "cash": 220037120.0,
+            "capacity": 0.0008053779602050781,
+            "loss_income": -0.0022091567516326904,
+            "budget": 184241408.0,
+            "shipping": -6495840.0,
+            "loss_bill": -78422688.0,
+            "research": 46848512.0,
+            "training": 2273160.0,
+            "gross": 262664096.0,
+            "with_outlays": 269158792.0
+          },
+          "month11": {
+            "cash": 230524928.0,
+            "capacity": 0.0008053779602050781,
+            "loss_income": -0.0013059228658676147,
+            "budget": 193421056.0,
+            "shipping": -6288224.0,
+            "loss_bill": -82216928.0,
+            "research": 49008768.0,
+            "training": 2390952.0,
+            "gross": 275637984.0,
+            "with_outlays": 281924648.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 230524928.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053779602051,
+            "control_loss": 0.25,
+            "loss": 0.24869407713413239,
+            "research": 49008768.0,
+            "training": 2390952.0,
+            "shipping": -6288224.0,
+            "loss_bill": -82216928.0,
+            "budget": 193421056.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 220037120.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053779602051,
+            "control_loss": 0.25,
+            "loss": 0.2477908432483673,
+            "research": 46848512.0,
+            "training": 2273160.0,
+            "shipping": -6495840.0,
+            "loss_bill": -78422688.0,
+            "budget": 184241408.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 230524928.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053779602051,
+            "control_loss": 0.25,
+            "loss": 0.24869407713413239,
+            "research": 49008768.0,
+            "training": 2390952.0,
+            "shipping": -6288224.0,
+            "loss_bill": -82216928.0,
+            "budget": 193421056.0
+          }
+        },
+        "end_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.3
+          ],
+          "extra": 0,
+          "month10": {
+            "cash": 220037120.0,
+            "capacity": 0.0008053779602050781,
+            "loss_income": -0.0022091567516326904,
+            "budget": 184241408.0,
+            "shipping": -6495840.0,
+            "loss_bill": -78422688.0,
+            "research": 46848512.0,
+            "training": 2273160.0,
+            "gross": 262664096.0,
+            "with_outlays": 269158792.0
+          },
+          "month11": {
+            "cash": 230524928.0,
+            "capacity": 0.0008053779602050781,
+            "loss_income": -0.0013059228658676147,
+            "budget": 193421056.0,
+            "shipping": -6288224.0,
+            "loss_bill": -82216928.0,
+            "research": 49008768.0,
+            "training": 2390952.0,
+            "gross": 275637984.0,
+            "with_outlays": 281924648.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 230524928.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053779602051,
+            "control_loss": 0.25,
+            "loss": 0.24869407713413239,
+            "research": 49008768.0,
+            "training": 2390952.0,
+            "shipping": -6288224.0,
+            "loss_bill": -82216928.0,
+            "budget": 193421056.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 220037120.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053779602051,
+            "control_loss": 0.25,
+            "loss": 0.2477908432483673,
+            "research": 46848512.0,
+            "training": 2273160.0,
+            "shipping": -6495840.0,
+            "loss_bill": -78422688.0,
+            "budget": 184241408.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 230524928.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5008053779602051,
+            "control_loss": 0.25,
+            "loss": 0.24869407713413239,
+            "research": 49008768.0,
+            "training": 2390952.0,
+            "shipping": -6288224.0,
+            "loss_bill": -82216928.0,
+            "budget": 193421056.0
+          }
+        },
+        "cut_lower_outlay": 0,
+        "erased": 0,
+        "new_hold_parity": 0,
+        "example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.305
+          ],
+          "extra": 5,
+          "month10": {
+            "cash": 220161024.0,
+            "capacity": -0.00017699599266052246,
+            "loss_income": -0.0017487257719039917,
+            "budget": 176907008.0,
+            "shipping": -14984128.0,
+            "loss_bill": -75468096.0,
+            "research": 45009984.0,
+            "training": 2186744.0,
+            "gross": 252375104.0,
+            "with_outlays": 267357752.0
+          },
+          "month11": {
+            "cash": 228341760.0,
+            "capacity": -0.00017699599266052246,
+            "loss_income": -0.0008301138877868652,
+            "budget": 184128256.0,
+            "shipping": -14726752.0,
+            "loss_bill": -78461248.0,
+            "research": 46691968.0,
+            "training": 2280848.0,
+            "gross": 262589504.0,
+            "with_outlays": 277314576.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 228341760.0,
+            "control_capacity": 0.5,
+            "capacity": 0.4998230040073395,
+            "control_loss": 0.25,
+            "loss": 0.24916988611221313,
+            "research": 46691968.0,
+            "training": 2280848.0,
+            "shipping": -14726752.0,
+            "loss_bill": -78461248.0,
+            "budget": 184128256.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 220161024.0,
+            "control_capacity": 0.5,
+            "capacity": 0.4998230040073395,
+            "control_loss": 0.25,
+            "loss": 0.248251274228096,
+            "research": 45009984.0,
+            "training": 2186744.0,
+            "shipping": -14984128.0,
+            "loss_bill": -75468096.0,
+            "budget": 176907008.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 228341760.0,
+            "control_capacity": 0.5,
+            "capacity": 0.4998230040073395,
+            "control_loss": 0.25,
+            "loss": 0.24916988611221313,
+            "research": 46691968.0,
+            "training": 2280848.0,
+            "shipping": -14726752.0,
+            "loss_bill": -78461248.0,
+            "budget": 184128256.0
+          }
+        },
+        "hold_parity_example": {
+          "year": 1920,
+          "mode": "normal",
+          "deep": true,
+          "pair": [
+            0.3,
+            -0.301
+          ],
+          "extra": 1,
+          "month10": {
+            "cash": 220059648.0,
+            "capacity": 0.0006089210510253906,
+            "loss_income": -0.002117067575454712,
+            "budget": 182772224.0,
+            "shipping": -8193344.0,
+            "loss_bill": -77831744.0,
+            "research": 46480064.0,
+            "training": 2255872.0,
+            "gross": 260603968.0,
+            "with_outlays": 268795584.0
+          },
+          "month11": {
+            "cash": 230084608.0,
+            "capacity": 0.0006089210510253906,
+            "loss_income": -0.0012107640504837036,
+            "budget": 191557888.0,
+            "shipping": -7975840.0,
+            "loss_bill": -81465792.0,
+            "research": 48544128.0,
+            "training": 2368912.0,
+            "gross": 273023680.0,
+            "with_outlays": 280997648.0
+          },
+          "peak": {
+            "month": 11,
+            "cash": 230084608.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006089210510254,
+            "control_loss": 0.25,
+            "loss": 0.2487892359495163,
+            "research": 48544128.0,
+            "training": 2368912.0,
+            "shipping": -7975840.0,
+            "loss_bill": -81465792.0,
+            "budget": 191557888.0
+          },
+          "tenth": {
+            "month": 10,
+            "cash": 220059648.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006089210510254,
+            "control_loss": 0.25,
+            "loss": 0.2478829324245453,
+            "research": 46480064.0,
+            "training": 2255872.0,
+            "shipping": -8193344.0,
+            "loss_bill": -77831744.0,
+            "budget": 182772224.0
+          },
+          "end": {
+            "month": 11,
+            "cash": 230084608.0,
+            "control_capacity": 0.5,
+            "capacity": 0.5006089210510254,
+            "control_loss": 0.25,
+            "loss": 0.2487892359495163,
+            "research": 48544128.0,
+            "training": 2368912.0,
+            "shipping": -7975840.0,
+            "loss_bill": -81465792.0,
+            "budget": 191557888.0
+          }
+        },
+        "new_example": null
+      },
+      "surface": {
+        "points": 45602,
+        "failures": {
+          "bounds": 0,
+          "overshoot": 0,
+          "worse_after_recovery": 0,
+          "lower_from_more_loss": 0
+        },
+        "max_adjacent_change": 2.9802322387695312e-08
+      },
+      "adverse": {
+        "neighbor_count": 36,
+        "neighbor_wins": 0,
+        "neighbor_peak_wins": 0,
+        "worst_neighbor": {
+          "order": 0.41462767124176025,
+          "capacity": 0.9999999403953552,
+          "after_damage": 1.0,
+          "cash": -288.0,
+          "peak": {
+            "month": 3,
+            "cash": -64.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 0.012365967035293579,
+            "loss": 0.012365967035293579,
+            "research": -96.0,
+            "training": 0.0,
+            "shipping": -29.0,
+            "loss_bill": -1.375,
+            "budget": -192.0
+          },
+          "end": {
+            "month": 6,
+            "cash": -288.0,
+            "control_capacity": 0.9999999403953552,
+            "capacity": 1.0,
+            "control_loss": 2.9802322387695312e-08,
+            "loss": 0.0,
+            "research": -372.0,
+            "training": -2.0,
+            "shipping": -93.0,
+            "loss_bill": -6.159110426902771,
+            "budget": -768.0
+          },
+          "year": 1890,
+          "mode": "normal",
+          "raid": "middle",
+          "deep": false
+        },
+        "repeated_count": 72,
+        "repeated_wins": 0,
+        "temporary": 0,
+        "worst_repeated": {
+          "year": 1890,
+          "mode": "normal",
+          "when": "after_loss_step",
+          "decay": "hold",
+          "deep": true,
+          "region": "r01",
+          "cash": -39732.0,
+          "peak": {
+            "month": 3,
+            "cash": -1864.0,
+            "control_capacity": 0.490210622549057,
+            "capacity": 0.4902108609676361,
+            "control_loss": 0.26465708017349243,
+            "loss": 0.26465708017349243,
+            "research": -6824.0,
+            "training": -38.0,
+            "shipping": -2891.0,
+            "loss_bill": -2320.0,
+            "budget": -13940.0
+          },
+          "end": {
+            "month": 11,
+            "cash": -39732.0,
+            "control_capacity": 0.47080180048942566,
+            "capacity": 0.4708005487918854,
+            "control_loss": 0.264599084854126,
+            "loss": 0.2645997405052185,
+            "research": -121636.0,
+            "training": -702.0,
+            "shipping": -43939.5,
+            "loss_bill": -42604.0,
+            "budget": -248616.0
+          }
+        }
+      },
+      "precision_witnesses": {
+        "adjacent": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.41462770104408264,
+            "raid": "middle",
+            "target": "r01",
+            "points": 0.0001
+          },
+          "steps": [
+            {
+              "month": 3,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": -8.0,
+              "credit": 8.0,
+              "cash": 8.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 4,
+              "annual": -1024.0,
+              "budget": -8.0,
+              "expenses": -4.0,
+              "credit": -4.0,
+              "cash": 8.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 5,
+              "annual": 0.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 16.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            },
+            {
+              "month": 6,
+              "annual": -1024.0,
+              "budget": -8.0,
+              "expenses": 0.0,
+              "credit": -8.0,
+              "cash": 16.0,
+              "control_capacity": 1.0,
+              "capacity": 1.0
+            }
+          ],
+          "peak": {
+            "month": 5,
+            "cash": 16.0,
+            "control_capacity": 1.0,
+            "capacity": 1.0,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -4.0,
+            "training": 0.0,
+            "shipping": -2.0,
+            "loss_bill": -0.0625,
+            "budget": -8.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 16.0,
+            "control_capacity": 1.0,
+            "capacity": 1.0,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -4.0,
+            "training": 0.0,
+            "shipping": -2.0,
+            "loss_bill": -0.0625,
+            "budget": -16.0
+          },
+          "signed_lines": -9.9375,
+          "cash_terms": {
+            "direct": 0.0625,
+            "research": 4.0,
+            "training": 0.0,
+            "yard": 0.0,
+            "upkeep": 0.0,
+            "construction": 0.0,
+            "repairs": 0.0,
+            "commissioning": 0.0,
+            "refit": 0.0,
+            "fee": 2.0,
+            "ammunition": 0.0,
+            "fuel": 0.0,
+            "budget": -16.0,
+            "net_rounding": 5.9375,
+            "cash_rounding": 20.0
+          },
+          "residual": 0.0
+        },
+        "ordinary": {
+          "settings": {
+            "year": 1890,
+            "mode": "normal",
+            "t": 3,
+            "q": 0.43,
+            "raid": "middle",
+            "target": "r01",
+            "points": 0.0002
+          },
+          "steps": [
+            {
+              "month": 3,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 0.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 4,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": 0.0,
+              "credit": 0.0,
+              "cash": 0.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 5,
+              "annual": -1024.0,
+              "budget": 0.0,
+              "expenses": -4.0,
+              "credit": 4.0,
+              "cash": 16.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            },
+            {
+              "month": 6,
+              "annual": -1024.0,
+              "budget": -16.0,
+              "expenses": -8.0,
+              "credit": -8.0,
+              "cash": 16.0,
+              "control_capacity": 1.0009169578552246,
+              "capacity": 1.0009169578552246
+            }
+          ],
+          "peak": {
+            "month": 5,
+            "cash": 16.0,
+            "control_capacity": 1.0009169578552246,
+            "capacity": 1.0009169578552246,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": 0.0,
+            "training": 0.0,
+            "shipping": -3.0,
+            "loss_bill": -0.0625,
+            "budget": 0.0
+          },
+          "end": {
+            "month": 6,
+            "cash": 16.0,
+            "control_capacity": 1.0009169578552246,
+            "capacity": 1.0009169578552246,
+            "control_loss": 0.0,
+            "loss": 0.0,
+            "research": -8.0,
+            "training": 0.0,
+            "shipping": -3.0,
+            "loss_bill": -0.0625,
+            "budget": -16.0
+          },
+          "signed_lines": -4.9375,
+          "cash_terms": {
+            "direct": 0.0625,
+            "research": 8.0,
+            "training": 0.0,
+            "yard": 0.0,
+            "upkeep": 0.0,
+            "construction": 0.0,
+            "repairs": 0.0,
+            "commissioning": 0.0,
+            "refit": 0.0,
+            "fee": 3.0,
+            "ammunition": 0.0,
+            "fuel": 0.0,
+            "budget": -16.0,
+            "net_rounding": 0.9375,
+            "cash_rounding": 20.0
+          },
+          "residual": 0.0
+        }
+      },
+      "decision": {
+        "status": "reject",
+        "reasons": [
+          "Damage still pays in independent precision tests",
+          "Deliberate cuts or stopping short can improve treasury"
+        ]
+      }
+    }
+  },
+  "deep": [
+    {
+      "settings": {
+        "year": 1890,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.24,
+        "deep": true,
+        "target": "r09",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.49939170479774475,
+          "changed": 0.49939385056495667,
+          "cash": -57548.0,
+          "research": -232560.0,
+          "training": -1341.0,
+          "loss_bill": -95053.0
+        },
+        "joint2": {
+          "control": 0.49939170479774475,
+          "changed": 0.49939385056495667,
+          "cash": -57548.0,
+          "research": -232560.0,
+          "training": -1341.0,
+          "loss_bill": -95053.0
+        },
+        "bounded": {
+          "control": 0.49939170479774475,
+          "changed": 0.49939385056495667,
+          "cash": -88776.0,
+          "research": -248250.0,
+          "training": -1430.0,
+          "loss_bill": -80078.0
+        },
+        "joint_bound": {
+          "control": 0.49939170479774475,
+          "changed": 0.49939385056495667,
+          "cash": -88776.0,
+          "research": -248250.0,
+          "training": -1430.0,
+          "loss_bill": -80078.0
+        },
+        "scaled": {
+          "control": 0.49939170479774475,
+          "changed": 0.49939385056495667,
+          "cash": -88776.0,
+          "research": -248250.0,
+          "training": -1430.0,
+          "loss_bill": -80078.0
+        },
+        "gradual": {
+          "control": 0.49939170479774475,
+          "changed": 0.49939385056495667,
+          "cash": -89572.0,
+          "research": -248644.0,
+          "training": -1433.0,
+          "loss_bill": -79697.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1890,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.25,
+        "deep": true,
+        "target": "r09",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.500169038772583,
+          "changed": 0.5001712441444397,
+          "cash": -82092.0,
+          "research": -244942.0,
+          "training": -1413.0,
+          "loss_bill": -83130.5
+        },
+        "joint2": {
+          "control": 0.500169038772583,
+          "changed": 0.5001712441444397,
+          "cash": -82092.0,
+          "research": -244942.0,
+          "training": -1413.0,
+          "loss_bill": -83130.5
+        },
+        "bounded": {
+          "control": 0.500169038772583,
+          "changed": 0.5001712441444397,
+          "cash": -88672.0,
+          "research": -248274.0,
+          "training": -1430.0,
+          "loss_bill": -80019.0
+        },
+        "joint_bound": {
+          "control": 0.500169038772583,
+          "changed": 0.5001712441444397,
+          "cash": -88672.0,
+          "research": -248274.0,
+          "training": -1430.0,
+          "loss_bill": -80019.0
+        },
+        "scaled": {
+          "control": 0.500169038772583,
+          "changed": 0.5001712441444397,
+          "cash": -88672.0,
+          "research": -248274.0,
+          "training": -1430.0,
+          "loss_bill": -80019.0
+        },
+        "gradual": {
+          "control": 0.500169038772583,
+          "changed": 0.5001712441444397,
+          "cash": -89460.0,
+          "research": -248666.0,
+          "training": -1432.0,
+          "loss_bill": -79640.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1890,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.26,
+        "deep": true,
+        "target": "r09",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.5009463429450989,
+          "changed": 0.5009486675262451,
+          "cash": -81888.0,
+          "research": -244952.0,
+          "training": -1413.0,
+          "loss_bill": -83134.0
+        },
+        "joint2": {
+          "control": 0.5009463429450989,
+          "changed": 0.5009486675262451,
+          "cash": -81888.0,
+          "research": -244952.0,
+          "training": -1413.0,
+          "loss_bill": -83134.0
+        },
+        "bounded": {
+          "control": 0.5009463429450989,
+          "changed": 0.5009486675262451,
+          "cash": -88596.0,
+          "research": -248334.0,
+          "training": -1431.0,
+          "loss_bill": -79963.0
+        },
+        "joint_bound": {
+          "control": 0.5009463429450989,
+          "changed": 0.5009486675262451,
+          "cash": -88596.0,
+          "research": -248334.0,
+          "training": -1431.0,
+          "loss_bill": -79963.0
+        },
+        "scaled": {
+          "control": 0.5009463429450989,
+          "changed": 0.5009486675262451,
+          "cash": -88596.0,
+          "research": -248334.0,
+          "training": -1431.0,
+          "loss_bill": -79963.0
+        },
+        "gradual": {
+          "control": 0.5009463429450989,
+          "changed": 0.5009486675262451,
+          "cash": -89344.0,
+          "research": -248682.0,
+          "training": -1433.0,
+          "loss_bill": -79582.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.24,
+        "deep": true,
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.49949052929878235,
+          "changed": 0.4995172917842865,
+          "cash": -13807360.0,
+          "research": -551744.0,
+          "training": -293768.0,
+          "loss_bill": -4471552.0
+        },
+        "joint2": {
+          "control": 0.49949052929878235,
+          "changed": 0.4995172917842865,
+          "cash": -13807360.0,
+          "research": -551744.0,
+          "training": -293768.0,
+          "loss_bill": -4471552.0
+        },
+        "bounded": {
+          "control": 0.49949055910110474,
+          "changed": 0.4995172917842865,
+          "cash": -15855616.0,
+          "research": -559104.0,
+          "training": -312768.0,
+          "loss_bill": -3795680.0
+        },
+        "joint_bound": {
+          "control": 0.49949055910110474,
+          "changed": 0.4995172917842865,
+          "cash": -15855616.0,
+          "research": -559104.0,
+          "training": -312768.0,
+          "loss_bill": -3795680.0
+        },
+        "scaled": {
+          "control": 0.49949055910110474,
+          "changed": 0.4995172917842865,
+          "cash": -15855616.0,
+          "research": -559104.0,
+          "training": -312768.0,
+          "loss_bill": -3795680.0
+        },
+        "gradual": {
+          "control": 0.49949055910110474,
+          "changed": 0.4995172917842865,
+          "cash": -15892480.0,
+          "research": -560128.0,
+          "training": -313096.0,
+          "loss_bill": -3784000.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.25,
+        "deep": true,
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.4999946057796478,
+          "changed": 0.5000224709510803,
+          "cash": 629376768.0,
+          "research": 144657792.0,
+          "training": 6842528.0,
+          "loss_bill": -257896896.0
+        },
+        "joint2": {
+          "control": 0.4999946057796478,
+          "changed": 0.5000224709510803,
+          "cash": 629376768.0,
+          "research": 144657792.0,
+          "training": 6842528.0,
+          "loss_bill": -257896896.0
+        },
+        "bounded": {
+          "control": 0.4999946355819702,
+          "changed": 0.5000224709510803,
+          "cash": -15848448.0,
+          "research": -558336.0,
+          "training": -312784.0,
+          "loss_bill": -3795744.0
+        },
+        "joint_bound": {
+          "control": 0.4999946355819702,
+          "changed": 0.5000224709510803,
+          "cash": -15848448.0,
+          "research": -558336.0,
+          "training": -312784.0,
+          "loss_bill": -3795744.0
+        },
+        "scaled": {
+          "control": 0.4999946355819702,
+          "changed": 0.5000224709510803,
+          "cash": -15848448.0,
+          "research": -558336.0,
+          "training": -312784.0,
+          "loss_bill": -3795744.0
+        },
+        "gradual": {
+          "control": 0.4999946355819702,
+          "changed": 0.5000224709510803,
+          "cash": -15883776.0,
+          "research": -559040.0,
+          "training": -313112.0,
+          "loss_bill": -3784064.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.26,
+        "deep": true,
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.5004986524581909,
+          "changed": 0.5005276799201965,
+          "cash": -15474688.0,
+          "research": -576128.0,
+          "training": -309536.0,
+          "loss_bill": -3910816.0
+        },
+        "joint2": {
+          "control": 0.5004986524581909,
+          "changed": 0.5005276799201965,
+          "cash": -15474688.0,
+          "research": -576128.0,
+          "training": -309536.0,
+          "loss_bill": -3910816.0
+        },
+        "bounded": {
+          "control": 0.5004987120628357,
+          "changed": 0.5005276799201965,
+          "cash": -15840256.0,
+          "research": -557056.0,
+          "training": -312776.0,
+          "loss_bill": -3795648.0
+        },
+        "joint_bound": {
+          "control": 0.5004987120628357,
+          "changed": 0.5005276799201965,
+          "cash": -15840256.0,
+          "research": -557056.0,
+          "training": -312776.0,
+          "loss_bill": -3795648.0
+        },
+        "scaled": {
+          "control": 0.5004987120628357,
+          "changed": 0.5005276799201965,
+          "cash": -15840256.0,
+          "research": -557056.0,
+          "training": -312776.0,
+          "loss_bill": -3795648.0
+        },
+        "gradual": {
+          "control": 0.5004987120628357,
+          "changed": 0.5005276799201965,
+          "cash": -15876096.0,
+          "research": -558144.0,
+          "training": -313112.0,
+          "loss_bill": -3783968.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "hard",
+        "t": 3,
+        "q": 0.24,
+        "deep": true,
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.4994904696941376,
+          "changed": 0.4995172321796417,
+          "cash": -13774848.0,
+          "research": -551296.0,
+          "training": -313128.0,
+          "loss_bill": -4471520.0
+        },
+        "joint2": {
+          "control": 0.4994904696941376,
+          "changed": 0.4995172321796417,
+          "cash": -13774848.0,
+          "research": -551296.0,
+          "training": -313128.0,
+          "loss_bill": -4471520.0
+        },
+        "bounded": {
+          "control": 0.49949049949645996,
+          "changed": 0.4995172321796417,
+          "cash": -15822848.0,
+          "research": -558976.0,
+          "training": -333424.0,
+          "loss_bill": -3795584.0
+        },
+        "joint_bound": {
+          "control": 0.49949049949645996,
+          "changed": 0.4995172321796417,
+          "cash": -15822848.0,
+          "research": -558976.0,
+          "training": -333424.0,
+          "loss_bill": -3795584.0
+        },
+        "scaled": {
+          "control": 0.49949049949645996,
+          "changed": 0.4995172321796417,
+          "cash": -15822848.0,
+          "research": -558976.0,
+          "training": -333424.0,
+          "loss_bill": -3795584.0
+        },
+        "gradual": {
+          "control": 0.49949049949645996,
+          "changed": 0.4995172321796417,
+          "cash": -15857664.0,
+          "research": -559424.0,
+          "training": -333776.0,
+          "loss_bill": -3783936.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "hard",
+        "t": 3,
+        "q": 0.25,
+        "deep": true,
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.49999454617500305,
+          "changed": 0.5000224113464355,
+          "cash": 628709632.0,
+          "research": 144569600.0,
+          "training": 7294056.0,
+          "loss_bill": -257900864.0
+        },
+        "joint2": {
+          "control": 0.49999454617500305,
+          "changed": 0.5000224113464355,
+          "cash": 628709632.0,
+          "research": 144569600.0,
+          "training": 7294056.0,
+          "loss_bill": -257900864.0
+        },
+        "bounded": {
+          "control": 0.49999454617500305,
+          "changed": 0.5000224113464355,
+          "cash": -15814144.0,
+          "research": -557632.0,
+          "training": -333416.0,
+          "loss_bill": -3795872.0
+        },
+        "joint_bound": {
+          "control": 0.49999454617500305,
+          "changed": 0.5000224113464355,
+          "cash": -15814144.0,
+          "research": -557632.0,
+          "training": -333416.0,
+          "loss_bill": -3795872.0
+        },
+        "scaled": {
+          "control": 0.49999454617500305,
+          "changed": 0.5000224113464355,
+          "cash": -15814144.0,
+          "research": -557632.0,
+          "training": -333416.0,
+          "loss_bill": -3795872.0
+        },
+        "gradual": {
+          "control": 0.49999454617500305,
+          "changed": 0.5000224113464355,
+          "cash": -15849472.0,
+          "research": -558464.0,
+          "training": -333760.0,
+          "loss_bill": -3784032.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "hard",
+        "t": 3,
+        "q": 0.26,
+        "deep": true,
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.5004985928535461,
+          "changed": 0.5005276203155518,
+          "cash": -15439872.0,
+          "research": -575872.0,
+          "training": -329984.0,
+          "loss_bill": -3910720.0
+        },
+        "joint2": {
+          "control": 0.5004985928535461,
+          "changed": 0.5005276203155518,
+          "cash": -15439872.0,
+          "research": -575872.0,
+          "training": -329984.0,
+          "loss_bill": -3910720.0
+        },
+        "bounded": {
+          "control": 0.5004986524581909,
+          "changed": 0.5005276203155518,
+          "cash": -15812608.0,
+          "research": -558848.0,
+          "training": -333432.0,
+          "loss_bill": -3795776.0
+        },
+        "joint_bound": {
+          "control": 0.5004986524581909,
+          "changed": 0.5005276203155518,
+          "cash": -15812608.0,
+          "research": -558848.0,
+          "training": -333432.0,
+          "loss_bill": -3795776.0
+        },
+        "scaled": {
+          "control": 0.5004986524581909,
+          "changed": 0.5005276203155518,
+          "cash": -15812608.0,
+          "research": -558848.0,
+          "training": -333432.0,
+          "loss_bill": -3795776.0
+        },
+        "gradual": {
+          "control": 0.5004986524581909,
+          "changed": 0.5005276203155518,
+          "cash": -15846912.0,
+          "research": -560000.0,
+          "training": -333768.0,
+          "loss_bill": -3783936.0
+        }
+      }
+    }
+  ],
+  "records_digest": "612e62cbd64cad8da44f081389b5f9492e345e8235aeb92034c8a4fa2593303e",
+  "max_residual": 0.0
+}

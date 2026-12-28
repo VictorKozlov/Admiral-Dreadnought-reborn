@@ -1,0 +1,613 @@
+{
+  "schema": 1,
+  "split": "modified-randomness",
+  "performance_credit": false,
+  "sites": {
+    "recorded_limit": 125,
+    "per_resume_limit": 125,
+    "outer_wait_limit": 125,
+    "checked_calls": 15,
+    "checked_branches": 14
+  },
+  "model": [
+    {
+      "group": 0,
+      "n": 124,
+      "visits": 124,
+      "state": 0,
+      "next": 2
+    },
+    {
+      "group": 1,
+      "n": 124,
+      "visits": 125,
+      "state": 2,
+      "next": 2
+    },
+    {
+      "group": null,
+      "n": null,
+      "visits": 1,
+      "state": 2,
+      "next": -1
+    }
+  ],
+  "runs": [
+    {
+      "key": "C006",
+      "frequency": 10000000,
+      "game_ms": 43880,
+      "dispatch_ticks": 439821326,
+      "matches_first": true,
+      "phase_rejected": false,
+      "parts": {
+        "calls": 182,
+        "ticks": 262486211,
+        "thread_100ns": 248906250
+      },
+      "repeat": {
+        "calls": 146,
+        "ticks": 224070186,
+        "thread_100ns": 213750000
+      },
+      "yields_to_two": 157,
+      "place_sequences": [
+        {
+          "nation": "france",
+          "all": {
+            "calls": 30,
+            "ticks": 37031903,
+            "thread_100ns": 36093750
+          },
+          "repeat": {
+            "calls": 23,
+            "ticks": 31752614,
+            "thread_100ns": 31562500
+          },
+          "longest": 22
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 33,
+            "ticks": 38014678,
+            "thread_100ns": 36250000
+          },
+          "repeat": {
+            "calls": 26,
+            "ticks": 31004143,
+            "thread_100ns": 29687500
+          },
+          "longest": 25
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 52,
+            "ticks": 97484964,
+            "thread_100ns": 91718750
+          },
+          "repeat": {
+            "calls": 44,
+            "ticks": 87250236,
+            "thread_100ns": 81875000
+          },
+          "longest": 42
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 33,
+            "ticks": 39457459,
+            "thread_100ns": 37500000
+          },
+          "repeat": {
+            "calls": 26,
+            "ticks": 33046697,
+            "thread_100ns": 31718750
+          },
+          "longest": 25
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 34,
+            "ticks": 50497207,
+            "thread_100ns": 47343750
+          },
+          "repeat": {
+            "calls": 27,
+            "ticks": 41016496,
+            "thread_100ns": 38906250
+          },
+          "longest": 26
+        }
+      ],
+      "generator_two": {
+        "calls": 5,
+        "ticks": 51547600,
+        "thread_100ns": 51562500
+      }
+    },
+    {
+      "key": "C010",
+      "frequency": 10000000,
+      "game_ms": 42638,
+      "dispatch_ticks": 427274456,
+      "matches_first": true,
+      "phase_rejected": false,
+      "parts": {
+        "calls": 182,
+        "ticks": 262504658,
+        "thread_100ns": null
+      },
+      "repeat": {
+        "calls": 146,
+        "ticks": 223405483,
+        "thread_100ns": null
+      },
+      "yields_to_two": 157,
+      "place_sequences": [
+        {
+          "nation": "france",
+          "all": {
+            "calls": 30,
+            "ticks": 39384193,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 23,
+            "ticks": 33631533,
+            "thread_100ns": null
+          },
+          "longest": 22
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 33,
+            "ticks": 38542759,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 26,
+            "ticks": 30873362,
+            "thread_100ns": null
+          },
+          "longest": 25
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 52,
+            "ticks": 96073704,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 44,
+            "ticks": 85997045,
+            "thread_100ns": null
+          },
+          "longest": 42
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 33,
+            "ticks": 39011656,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 26,
+            "ticks": 32274166,
+            "thread_100ns": null
+          },
+          "longest": 25
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 34,
+            "ticks": 49492346,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 27,
+            "ticks": 40629377,
+            "thread_100ns": null
+          },
+          "longest": 26
+        }
+      ],
+      "generator_two": {
+        "calls": 5,
+        "ticks": 49692957,
+        "thread_100ns": null
+      }
+    },
+    {
+      "key": "C011",
+      "frequency": 10000000,
+      "game_ms": 45311,
+      "dispatch_ticks": 454131817,
+      "matches_first": false,
+      "phase_rejected": false,
+      "parts": {
+        "calls": 182,
+        "ticks": 275358274,
+        "thread_100ns": null
+      },
+      "repeat": {
+        "calls": 146,
+        "ticks": 236955823,
+        "thread_100ns": null
+      },
+      "yields_to_two": 157,
+      "place_sequences": [
+        {
+          "nation": "france",
+          "all": {
+            "calls": 30,
+            "ticks": 44704331,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 23,
+            "ticks": 38753410,
+            "thread_100ns": null
+          },
+          "longest": 22
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 33,
+            "ticks": 40112911,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 26,
+            "ticks": 32843497,
+            "thread_100ns": null
+          },
+          "longest": 25
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 52,
+            "ticks": 98580621,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 44,
+            "ticks": 88368209,
+            "thread_100ns": null
+          },
+          "longest": 42
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 33,
+            "ticks": 42013368,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 26,
+            "ticks": 35472641,
+            "thread_100ns": null
+          },
+          "longest": 25
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 34,
+            "ticks": 49947043,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 27,
+            "ticks": 41518066,
+            "thread_100ns": null
+          },
+          "longest": 26
+        }
+      ],
+      "generator_two": {
+        "calls": 5,
+        "ticks": 51127952,
+        "thread_100ns": null
+      }
+    },
+    {
+      "key": "C007",
+      "frequency": 10000000,
+      "game_ms": 43877,
+      "dispatch_ticks": 440010486,
+      "matches_first": false,
+      "phase_rejected": false,
+      "parts": {
+        "calls": 182,
+        "ticks": 264133593,
+        "thread_100ns": 251250000
+      },
+      "repeat": {
+        "calls": 146,
+        "ticks": 225768645,
+        "thread_100ns": 215000000
+      },
+      "yields_to_two": 157,
+      "place_sequences": [
+        {
+          "nation": "france",
+          "all": {
+            "calls": 30,
+            "ticks": 39973118,
+            "thread_100ns": 39375000
+          },
+          "repeat": {
+            "calls": 23,
+            "ticks": 34457589,
+            "thread_100ns": 33906250
+          },
+          "longest": 22
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 33,
+            "ticks": 39108139,
+            "thread_100ns": 36875000
+          },
+          "repeat": {
+            "calls": 26,
+            "ticks": 31594618,
+            "thread_100ns": 30156250
+          },
+          "longest": 25
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 52,
+            "ticks": 96805296,
+            "thread_100ns": 90000000
+          },
+          "repeat": {
+            "calls": 44,
+            "ticks": 86763805,
+            "thread_100ns": 80781250
+          },
+          "longest": 42
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 33,
+            "ticks": 38673325,
+            "thread_100ns": 36718750
+          },
+          "repeat": {
+            "calls": 26,
+            "ticks": 32192690,
+            "thread_100ns": 30468750
+          },
+          "longest": 25
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 34,
+            "ticks": 49573715,
+            "thread_100ns": 48281250
+          },
+          "repeat": {
+            "calls": 27,
+            "ticks": 40759943,
+            "thread_100ns": 39687500
+          },
+          "longest": 26
+        }
+      ],
+      "generator_two": {
+        "calls": 5,
+        "ticks": 50225370,
+        "thread_100ns": 50312500
+      }
+    },
+    {
+      "key": "C008",
+      "frequency": 10000000,
+      "game_ms": 43582,
+      "dispatch_ticks": 437034911,
+      "matches_first": false,
+      "phase_rejected": true,
+      "parts": {
+        "calls": 182,
+        "ticks": 263931063,
+        "thread_100ns": 252187500
+      },
+      "repeat": {
+        "calls": 146,
+        "ticks": 226277049,
+        "thread_100ns": 216093750
+      },
+      "yields_to_two": 157,
+      "place_sequences": [
+        {
+          "nation": "france",
+          "all": {
+            "calls": 30,
+            "ticks": 36568681,
+            "thread_100ns": 36718750
+          },
+          "repeat": {
+            "calls": 23,
+            "ticks": 31176539,
+            "thread_100ns": 31406250
+          },
+          "longest": 22
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 33,
+            "ticks": 38646063,
+            "thread_100ns": 36875000
+          },
+          "repeat": {
+            "calls": 26,
+            "ticks": 31570206,
+            "thread_100ns": 30000000
+          },
+          "longest": 25
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 52,
+            "ticks": 96114704,
+            "thread_100ns": 89218750
+          },
+          "repeat": {
+            "calls": 44,
+            "ticks": 86298133,
+            "thread_100ns": 80156250
+          },
+          "longest": 42
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 33,
+            "ticks": 38435094,
+            "thread_100ns": 37656250
+          },
+          "repeat": {
+            "calls": 26,
+            "ticks": 31837951,
+            "thread_100ns": 31406250
+          },
+          "longest": 25
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 34,
+            "ticks": 54166521,
+            "thread_100ns": 51718750
+          },
+          "repeat": {
+            "calls": 27,
+            "ticks": 45394220,
+            "thread_100ns": 43125000
+          },
+          "longest": 26
+        }
+      ],
+      "generator_two": {
+        "calls": 5,
+        "ticks": 49449601,
+        "thread_100ns": 49218750
+      }
+    },
+    {
+      "key": "C009",
+      "frequency": 10000000,
+      "game_ms": 43286,
+      "dispatch_ticks": 433860560,
+      "matches_first": false,
+      "phase_rejected": false,
+      "parts": {
+        "calls": 182,
+        "ticks": 259789901,
+        "thread_100ns": null
+      },
+      "repeat": {
+        "calls": 146,
+        "ticks": 222141789,
+        "thread_100ns": null
+      },
+      "yields_to_two": 157,
+      "place_sequences": [
+        {
+          "nation": "france",
+          "all": {
+            "calls": 30,
+            "ticks": 35906340,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 23,
+            "ticks": 30993233,
+            "thread_100ns": null
+          },
+          "longest": 22
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 33,
+            "ticks": 38139628,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 26,
+            "ticks": 31255733,
+            "thread_100ns": null
+          },
+          "longest": 25
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 52,
+            "ticks": 96078836,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 44,
+            "ticks": 86438896,
+            "thread_100ns": null
+          },
+          "longest": 42
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 33,
+            "ticks": 39098172,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 26,
+            "ticks": 32235804,
+            "thread_100ns": null
+          },
+          "longest": 25
+        },
+        {
+          "nation": "usa",
+          "all": {
+            "calls": 34,
+            "ticks": 50566925,
+            "thread_100ns": null
+          },
+          "repeat": {
+            "calls": 27,
+            "ticks": 41218123,
+            "thread_100ns": null
+          },
+          "longest": 26
+        }
+      ],
+      "generator_two": {
+        "calls": 5,
+        "ticks": 49908177,
+        "thread_100ns": null
+      }
+    }
+  ]
+}

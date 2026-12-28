@@ -79,6 +79,29 @@ def scenario():
 
 
 class WorldTests(unittest.TestCase):
+    def test_reciprocal_links_must_agree_with_installed_geography(self):
+        tables=data()
+        save=fake(tables)
+        a,b=save[9][:2]
+        p,q=save[12][:2]
+        a[12],b[12]=b[12],a[12]
+        p[4],q[4]=q[4],p[4]
+        with self.assertRaisesRegex(ValueError,"Port geography"):
+            imported(save,tables)
+
+    def test_absent_vessel_port_uses_stock_byte_sentinel(self):
+        tables=data()
+        for slot in (13,14):
+            save=fake(tables)
+            save[slot][0][74]=b""
+            ships=imported(save,tables).captured["vessels"].values()
+            self.assertEqual(sum(v["port"] is None for v in ships),1)
+            for invalid in (0,False,[],None,{}, "",bytearray()):
+                with self.subTest(slot=slot,value=invalid):
+                    save[slot][0][74]=invalid
+                    with self.assertRaisesRegex(ValueError,"Invalid vessel port"):
+                        imported(save,tables)
+
     def test_opening_bills_and_accumulated_stock(self):
         tables=data()
         save=fake(tables)
@@ -200,9 +223,11 @@ class WorldTests(unittest.TestCase):
             self.assertEqual({f["field"] for f in fields if f.get("scored")==False},
                              {"opening_cash","growth","capacity"})
             self.assertFalse(out["verified_game_replay"])
+            self.assertGreater(out["missing_nation_months"],0)
+            self.assertEqual(score.evaluate(root,manifest,game,registry)["evidence_id"],out["evidence_id"])
             month["shipping"]+=5e6
-            r=score.evaluate(root,manifest,game,registry)
-            self.assertEqual(r["first_discrepancy"]["fields"],["shipping"])
+            with self.assertRaisesRegex(ValueError,"Already compared"):
+                score.evaluate(root,manifest,game,registry)
             path.write_bytes(raw+b"changed")
             with self.assertRaisesRegex(ValueError,"changed"):snapshot.attach(t,folder,registry)
 

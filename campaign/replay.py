@@ -3,7 +3,7 @@ from argparse import ArgumentParser
 import csv
 from pathlib import Path
 from . import engine, evidence, installed
-from .__main__ import experiment
+from .__main__ import experiment, run_mode, AUDITS
 from .config import check, read
 
 TIMING=("simulation_seconds","monthly_median_ms","monthly_p95_ms")
@@ -32,9 +32,14 @@ def verify(path,game=None,capture=None):
     check(isinstance(raw,dict) and (overlay is None or isinstance(overlay,dict))
           and (checkpoint is None or isinstance(checkpoint,dict) and overlay is None),"Malformed inputs")
     params,source,tables=installed.sources(raw,game,capture)
+    check(report.get("mode")==run_mode(tables),"Run mode differs from the opening")
     check(source==report["parameter_source"],"Use the original build verification mode")
     arms=report["arms"]
-    end=arms["reference"]["last_month"]
+    # A paired control can finish before the variant. Recreate through the
+    # later boundary, applying each arm's own stop rule.
+    check(type(arms) is dict and "reference" in arms and all(
+        type(a) is dict and type(a.get("last_month")) is int for a in arms.values()), "Invalid arm boundary")
+    end=max(a["last_month"] for a in arms.values())
     runs,meta,first=experiment(raw,params,overlay,checkpoint,end,tables)
     check(set(arms)==set(meta),"Arm list mismatch")
     same(report["first_difference"],first,"First difference")
@@ -50,6 +55,12 @@ def verify(path,game=None,capture=None):
         result=runs[name]
         same(read(folder/(name+"-checkpoint.json")),result["state"],name+" checkpoint")
         same(read(folder/(name+"-digests.json")),result["trace"],name+" monthly digests")
+        for key in AUDITS:
+            audit=folder/(name+"-"+key+".json")
+            if key in result:
+                same(read(audit),result[key],name+" "+key+" audit")
+            else:
+                check(not audit.exists(),"Unexpected "+key+" audit")
         csv_match(folder/(name+".csv"),result["rows"])
         if result["vessels"]:
             csv_match(folder/(name+"-vessels.csv"),result["vessels"])

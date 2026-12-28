@@ -1,0 +1,1295 @@
+{
+  "attempts_total": null,
+  "boundaries": [
+    {
+      "active": 876,
+      "active_by_owner_type": {
+        "austria": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 13,
+          "CL": 10,
+          "DD": 16,
+          "SS": 16
+        },
+        "britain": {
+          "BB": 4,
+          "BC": 2,
+          "CA": 15,
+          "CL": 27,
+          "DD": 47,
+          "SS": 16
+        },
+        "china": {
+          "BB": 3,
+          "BC": 2,
+          "CA": 16,
+          "CL": 24,
+          "DD": 34,
+          "SS": 16
+        },
+        "france": {
+          "BB": 1,
+          "BC": 1,
+          "CA": 17,
+          "CL": 40,
+          "DD": 15,
+          "SS": 16
+        },
+        "germany": {
+          "BB": 2,
+          "BC": 2,
+          "CA": 19,
+          "CL": 28,
+          "DD": 23,
+          "SS": 16
+        },
+        "italy": {
+          "BB": 5,
+          "BC": 3,
+          "CA": 18,
+          "CL": 23,
+          "DD": 30,
+          "SS": 16
+        },
+        "japan": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 8,
+          "CL": 23,
+          "DD": 42,
+          "SS": 16
+        },
+        "russia": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 7,
+          "CL": 10,
+          "DD": 20,
+          "SS": 16
+        },
+        "spain": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 16,
+          "CL": 35,
+          "DD": 34,
+          "SS": 16
+        },
+        "usa": {
+          "BB": 3,
+          "BC": 1,
+          "CA": 13,
+          "CL": 19,
+          "DD": 33,
+          "SS": 16
+        }
+      },
+      "core_fit_mismatches": 0,
+      "designs": {
+        "None": 100
+      },
+      "full_crew_non_temporary": 876,
+      "indexed_surface_links": 1035,
+      "missing_links": 0,
+      "submarines": {
+        "Normal": 160
+      },
+      "surface": {
+        "Building": 319,
+        "Normal": 716
+      }
+    },
+    {
+      "active": 876,
+      "active_by_owner_type": {
+        "austria": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 13,
+          "CL": 10,
+          "DD": 16,
+          "SS": 16
+        },
+        "britain": {
+          "BB": 4,
+          "BC": 2,
+          "CA": 15,
+          "CL": 27,
+          "DD": 47,
+          "SS": 16
+        },
+        "china": {
+          "BB": 3,
+          "BC": 2,
+          "CA": 16,
+          "CL": 24,
+          "DD": 34,
+          "SS": 16
+        },
+        "france": {
+          "BB": 1,
+          "BC": 1,
+          "CA": 17,
+          "CL": 40,
+          "DD": 15,
+          "SS": 16
+        },
+        "germany": {
+          "BB": 2,
+          "BC": 2,
+          "CA": 19,
+          "CL": 28,
+          "DD": 23,
+          "SS": 16
+        },
+        "italy": {
+          "BB": 5,
+          "BC": 3,
+          "CA": 18,
+          "CL": 23,
+          "DD": 30,
+          "SS": 16
+        },
+        "japan": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 8,
+          "CL": 23,
+          "DD": 42,
+          "SS": 16
+        },
+        "russia": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 7,
+          "CL": 10,
+          "DD": 20,
+          "SS": 16
+        },
+        "spain": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 16,
+          "CL": 35,
+          "DD": 34,
+          "SS": 16
+        },
+        "usa": {
+          "BB": 3,
+          "BC": 1,
+          "CA": 13,
+          "CL": 19,
+          "DD": 33,
+          "SS": 16
+        }
+      },
+      "core_fit_mismatches": 0,
+      "designs": {
+        "None": 100
+      },
+      "full_crew_non_temporary": 876,
+      "indexed_surface_links": 1060,
+      "missing_links": 0,
+      "submarines": {
+        "InSea": 70,
+        "Normal": 90
+      },
+      "surface": {
+        "Building": 335,
+        "Commissioning": 9,
+        "InSea": 637,
+        "Normal": 79
+      }
+    },
+    {
+      "active": 887,
+      "active_by_owner_type": {
+        "austria": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 13,
+          "CL": 10,
+          "DD": 16,
+          "SS": 16
+        },
+        "britain": {
+          "BB": 4,
+          "BC": 2,
+          "CA": 15,
+          "CL": 27,
+          "DD": 47,
+          "SS": 16
+        },
+        "china": {
+          "BB": 3,
+          "BC": 2,
+          "CA": 16,
+          "CL": 24,
+          "DD": 34,
+          "SS": 16
+        },
+        "france": {
+          "BB": 1,
+          "BC": 1,
+          "CA": 17,
+          "CL": 40,
+          "DD": 15,
+          "SS": 16
+        },
+        "germany": {
+          "BB": 2,
+          "BC": 2,
+          "CA": 19,
+          "CL": 28,
+          "DD": 24,
+          "SS": 16
+        },
+        "italy": {
+          "BB": 5,
+          "BC": 3,
+          "CA": 18,
+          "CL": 23,
+          "DD": 30,
+          "SS": 16
+        },
+        "japan": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 8,
+          "CL": 23,
+          "DD": 42,
+          "SS": 16
+        },
+        "portugal": {
+          "CA": 3,
+          "CL": 1,
+          "DD": 5
+        },
+        "russia": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 7,
+          "CL": 10,
+          "DD": 20,
+          "SS": 16
+        },
+        "spain": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 16,
+          "CL": 35,
+          "DD": 35,
+          "SS": 16
+        },
+        "usa": {
+          "BB": 3,
+          "BC": 1,
+          "CA": 13,
+          "CL": 19,
+          "DD": 33,
+          "SS": 16
+        }
+      },
+      "core_fit_mismatches": 0,
+      "designs": {
+        "None": 100
+      },
+      "full_crew_non_temporary": 878,
+      "indexed_surface_links": 1094,
+      "missing_links": 0,
+      "submarines": {
+        "InSea": 90,
+        "Normal": 70
+      },
+      "surface": {
+        "Building": 356,
+        "Commissioning": 11,
+        "InSea": 645,
+        "Normal": 82
+      }
+    },
+    {
+      "active": 897,
+      "active_by_owner_type": {
+        "austria": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 13,
+          "CL": 10,
+          "DD": 16,
+          "SS": 16
+        },
+        "britain": {
+          "BB": 4,
+          "BC": 2,
+          "CA": 15,
+          "CL": 27,
+          "DD": 47,
+          "SS": 16
+        },
+        "china": {
+          "BB": 3,
+          "BC": 2,
+          "CA": 16,
+          "CL": 24,
+          "DD": 34,
+          "SS": 16
+        },
+        "france": {
+          "BB": 1,
+          "BC": 1,
+          "CA": 18,
+          "CL": 41,
+          "DD": 15,
+          "SS": 16
+        },
+        "germany": {
+          "BB": 2,
+          "BC": 2,
+          "CA": 20,
+          "CL": 28,
+          "DD": 24,
+          "SS": 16
+        },
+        "italy": {
+          "BB": 5,
+          "BC": 3,
+          "CA": 18,
+          "CL": 23,
+          "DD": 30,
+          "SS": 16
+        },
+        "japan": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 8,
+          "CL": 23,
+          "DD": 42,
+          "SS": 16
+        },
+        "portugal": {
+          "CA": 3,
+          "CL": 1,
+          "DD": 5
+        },
+        "russia": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 7,
+          "CL": 10,
+          "DD": 20,
+          "SS": 16
+        },
+        "spain": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 17,
+          "CL": 35,
+          "DD": 36,
+          "SS": 16
+        },
+        "usa": {
+          "BB": 3,
+          "BC": 1,
+          "CA": 15,
+          "CL": 19,
+          "DD": 36,
+          "SS": 16
+        }
+      },
+      "core_fit_mismatches": 0,
+      "designs": {
+        "None": 100
+      },
+      "full_crew_non_temporary": 888,
+      "indexed_surface_links": 1124,
+      "missing_links": 0,
+      "submarines": {
+        "InSea": 124,
+        "Normal": 36
+      },
+      "surface": {
+        "Building": 380,
+        "Commissioning": 7,
+        "InSea": 656,
+        "Normal": 81
+      }
+    },
+    {
+      "active": 900,
+      "active_by_owner_type": {
+        "austria": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 13,
+          "CL": 10,
+          "DD": 16,
+          "SS": 16
+        },
+        "britain": {
+          "BB": 4,
+          "BC": 2,
+          "CA": 15,
+          "CL": 27,
+          "DD": 47,
+          "SS": 16
+        },
+        "china": {
+          "BB": 3,
+          "BC": 2,
+          "CA": 16,
+          "CL": 24,
+          "DD": 34,
+          "SS": 16
+        },
+        "france": {
+          "BB": 1,
+          "BC": 1,
+          "CA": 18,
+          "CL": 41,
+          "DD": 15,
+          "SS": 16
+        },
+        "germany": {
+          "BB": 2,
+          "BC": 2,
+          "CA": 20,
+          "CL": 28,
+          "DD": 24,
+          "SS": 16
+        },
+        "italy": {
+          "BB": 6,
+          "BC": 3,
+          "CA": 18,
+          "CL": 23,
+          "DD": 31,
+          "SS": 16
+        },
+        "japan": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 8,
+          "CL": 23,
+          "DD": 42,
+          "SS": 16
+        },
+        "portugal": {
+          "CA": 3,
+          "CL": 1,
+          "DD": 5
+        },
+        "russia": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 7,
+          "CL": 10,
+          "DD": 20,
+          "SS": 16
+        },
+        "spain": {
+          "BB": 2,
+          "BC": 1,
+          "CA": 17,
+          "CL": 35,
+          "DD": 36,
+          "SS": 16
+        },
+        "usa": {
+          "BB": 3,
+          "BC": 1,
+          "CA": 15,
+          "CL": 19,
+          "DD": 37,
+          "SS": 16
+        }
+      },
+      "core_fit_mismatches": 0,
+      "designs": {
+        "Erased": 2,
+        "None": 99
+      },
+      "full_crew_non_temporary": 891,
+      "indexed_surface_links": 1145,
+      "missing_links": 0,
+      "submarines": {
+        "InSea": 125,
+        "Normal": 35
+      },
+      "surface": {
+        "Building": 388,
+        "Commissioning": 17,
+        "InSea": 657,
+        "Normal": 83
+      }
+    }
+  ],
+  "build": 20510515,
+  "contrast": {
+    "earlier_manage_median_ms": 789,
+    "excess_over_earlier_manage_median_ms": 38625,
+    "final_manage_share": 0.9412073741522591,
+    "final_other_ms": 2462
+  },
+  "difficulty": "hard",
+  "eligible_for_economy_calibration": false,
+  "eligible_for_timing_comparison": false,
+  "generator_time_ms": null,
+  "human": "italy",
+  "intervals": [
+    {
+      "design_events": [
+        {
+          "age_months": 49,
+          "changed_slots": [
+            20,
+            34
+          ],
+          "event": "edited",
+          "kind": "CA",
+          "new_references": 0,
+          "owner": "italy",
+          "references": {},
+          "shared_flag": false,
+          "slot69_zero": false
+        }
+      ],
+      "for_sale_to_bulgaria": {},
+      "fresh_design_orders": {},
+      "new_orders": {
+        "britain": {
+          "BC": 1,
+          "CA": 2,
+          "CL": 2
+        },
+        "china": {
+          "BB": 1,
+          "BC": 1,
+          "CL": 1,
+          "DD": 2
+        },
+        "japan": {
+          "CA": 1,
+          "CL": 2,
+          "DD": 2
+        },
+        "spain": {
+          "CA": 1,
+          "CL": 2,
+          "DD": 2
+        },
+        "usa": {
+          "CL": 2,
+          "DD": 3
+        }
+      },
+      "new_temporary_by_template_owner": {},
+      "orders": 25,
+      "reassigned_design_links": 0,
+      "refit_arrivals": 0,
+      "removed_hulls": 0,
+      "retained_links_to_newly_erased": 0,
+      "retained_other_differences": {
+        "rows": 0,
+        "slots": []
+      },
+      "transitions": {
+        "Added_to_Building": {
+          "britain": {
+            "BC": 1,
+            "CA": 2,
+            "CL": 2
+          },
+          "china": {
+            "BB": 1,
+            "BC": 1,
+            "CL": 1,
+            "DD": 2
+          },
+          "japan": {
+            "CA": 1,
+            "CL": 2,
+            "DD": 2
+          },
+          "spain": {
+            "CA": 1,
+            "CL": 2,
+            "DD": 2
+          },
+          "usa": {
+            "CL": 2,
+            "DD": 3
+          }
+        },
+        "Building_to_Commissioning": {
+          "france": {
+            "CA": 1,
+            "CL": 1
+          },
+          "germany": {
+            "CA": 1,
+            "DD": 1
+          },
+          "italy": {
+            "BB": 1
+          },
+          "spain": {
+            "CA": 1,
+            "DD": 1
+          },
+          "usa": {
+            "CA": 2
+          }
+        },
+        "Normal_to_InSea": {
+          "austria": {
+            "BB": 2,
+            "BC": 1,
+            "CA": 13,
+            "CL": 10,
+            "DD": 16,
+            "SS": 10
+          },
+          "britain": {
+            "BB": 4,
+            "BC": 2,
+            "CA": 15,
+            "CL": 27,
+            "DD": 47
+          },
+          "china": {
+            "BB": 3,
+            "BC": 2,
+            "CA": 16,
+            "CL": 24,
+            "DD": 34,
+            "SS": 16
+          },
+          "france": {
+            "BB": 1,
+            "BC": 1,
+            "CA": 17,
+            "CL": 40,
+            "DD": 15,
+            "SS": 16
+          },
+          "germany": {
+            "BB": 2,
+            "BC": 2,
+            "CA": 19,
+            "CL": 28,
+            "DD": 23,
+            "SS": 16
+          },
+          "japan": {
+            "BB": 2,
+            "BC": 1,
+            "CA": 8,
+            "CL": 23,
+            "DD": 42
+          },
+          "russia": {
+            "BB": 2,
+            "BC": 1,
+            "CA": 7,
+            "CL": 10,
+            "DD": 20,
+            "SS": 12
+          },
+          "spain": {
+            "BB": 2,
+            "BC": 1,
+            "CA": 16,
+            "CL": 35,
+            "DD": 34
+          },
+          "usa": {
+            "BB": 3,
+            "BC": 1,
+            "CA": 13,
+            "CL": 19,
+            "DD": 33
+          }
+        }
+      },
+      "using_new_design": 0
+    },
+    {
+      "design_events": [],
+      "for_sale_to_bulgaria": {},
+      "fresh_design_orders": {},
+      "new_orders": {
+        "france": {
+          "CA": 2,
+          "CL": 2,
+          "DD": 1
+        },
+        "germany": {
+          "CA": 1,
+          "CL": 2,
+          "DD": 2
+        },
+        "japan": {
+          "CA": 1,
+          "CL": 1,
+          "DD": 3
+        },
+        "spain": {
+          "CL": 2,
+          "DD": 3
+        },
+        "usa": {
+          "CA": 3,
+          "CL": 1,
+          "DD": 1
+        }
+      },
+      "new_temporary_by_template_owner": {
+        "austria": {
+          "CA": 3,
+          "CL": 1,
+          "DD": 5
+        }
+      },
+      "orders": 25,
+      "reassigned_design_links": 0,
+      "refit_arrivals": 0,
+      "removed_hulls": 0,
+      "retained_links_to_newly_erased": 0,
+      "retained_other_differences": {
+        "rows": 0,
+        "slots": []
+      },
+      "transitions": {
+        "Added_to_Building": {
+          "france": {
+            "CA": 2,
+            "CL": 2,
+            "DD": 1
+          },
+          "germany": {
+            "CA": 1,
+            "CL": 2,
+            "DD": 2
+          },
+          "japan": {
+            "CA": 1,
+            "CL": 1,
+            "DD": 3
+          },
+          "spain": {
+            "CL": 2,
+            "DD": 3
+          },
+          "usa": {
+            "CA": 3,
+            "CL": 1,
+            "DD": 1
+          }
+        },
+        "Added_to_InSea": {
+          "portugal": {
+            "CA": 3,
+            "CL": 1,
+            "DD": 3
+          }
+        },
+        "Added_to_Normal": {
+          "portugal": {
+            "DD": 2
+          }
+        },
+        "Building_to_Commissioning": {
+          "spain": {
+            "DD": 1
+          },
+          "usa": {
+            "DD": 3
+          }
+        },
+        "Commissioning_to_InSea": {
+          "germany": {
+            "DD": 1
+          }
+        },
+        "Commissioning_to_Normal": {
+          "spain": {
+            "DD": 1
+          }
+        },
+        "Normal_to_InSea": {
+          "austria": {
+            "SS": 4
+          },
+          "russia": {
+            "SS": 1
+          },
+          "usa": {
+            "SS": 15
+          }
+        }
+      },
+      "using_new_design": 0
+    },
+    {
+      "design_events": [],
+      "for_sale_to_bulgaria": {},
+      "fresh_design_orders": {},
+      "new_orders": {
+        "austria": {
+          "BB": 1,
+          "CA": 2,
+          "CL": 1,
+          "DD": 1
+        },
+        "britain": {
+          "CA": 1,
+          "CL": 1,
+          "DD": 3
+        },
+        "china": {
+          "CA": 3,
+          "CL": 1,
+          "DD": 1
+        },
+        "france": {
+          "CA": 2,
+          "CL": 3
+        },
+        "japan": {
+          "BB": 1,
+          "CL": 2,
+          "DD": 2
+        },
+        "usa": {
+          "CA": 1,
+          "CL": 1,
+          "DD": 3
+        }
+      },
+      "new_temporary_by_template_owner": {},
+      "orders": 30,
+      "reassigned_design_links": 0,
+      "refit_arrivals": 0,
+      "removed_hulls": 0,
+      "retained_links_to_newly_erased": 0,
+      "retained_other_differences": {
+        "rows": 0,
+        "slots": []
+      },
+      "transitions": {
+        "Added_to_Building": {
+          "austria": {
+            "BB": 1,
+            "CA": 2,
+            "CL": 1,
+            "DD": 1
+          },
+          "britain": {
+            "CA": 1,
+            "CL": 1,
+            "DD": 3
+          },
+          "china": {
+            "CA": 3,
+            "CL": 1,
+            "DD": 1
+          },
+          "france": {
+            "CA": 2,
+            "CL": 3
+          },
+          "japan": {
+            "BB": 1,
+            "CL": 2,
+            "DD": 2
+          },
+          "usa": {
+            "CA": 1,
+            "CL": 1,
+            "DD": 3
+          }
+        },
+        "Building_to_Commissioning": {
+          "germany": {
+            "CA": 2
+          },
+          "italy": {
+            "CA": 1,
+            "DD": 1
+          },
+          "usa": {
+            "BB": 1,
+            "DD": 1
+          }
+        },
+        "Commissioning_to_InSea": {
+          "france": {
+            "CA": 1,
+            "CL": 1
+          },
+          "germany": {
+            "CA": 1
+          },
+          "spain": {
+            "CA": 1,
+            "DD": 1
+          },
+          "usa": {
+            "CA": 2,
+            "DD": 3
+          }
+        },
+        "Normal_to_InSea": {
+          "austria": {
+            "SS": 2
+          },
+          "britain": {
+            "SS": 16
+          },
+          "japan": {
+            "SS": 16
+          },
+          "spain": {
+            "DD": 1
+          }
+        }
+      },
+      "using_new_design": 0
+    },
+    {
+      "design_events": [
+        {
+          "age_months": 0,
+          "changed_slots": [],
+          "event": "appeared",
+          "kind": "BB",
+          "new_references": 1,
+          "owner": "usa",
+          "references": {
+            "Building": 1
+          },
+          "shared_flag": false,
+          "slot69_zero": true
+        },
+        {
+          "age_months": 48,
+          "changed_slots": [
+            66
+          ],
+          "event": "erased",
+          "if_selected_deletable_and_buildable": "retain_on_age",
+          "kind": "BB",
+          "new_references": 0,
+          "owner": "usa",
+          "references": {
+            "Building": 3,
+            "Commissioning": 1,
+            "InSea": 2
+          },
+          "shared_flag": false,
+          "slot69_zero": false
+        },
+        {
+          "age_months": 50,
+          "changed_slots": [
+            66
+          ],
+          "event": "erased",
+          "if_selected_deletable_and_buildable": "retain_on_age",
+          "kind": "BB",
+          "new_references": 0,
+          "owner": "usa",
+          "references": {
+            "InSea": 1
+          },
+          "shared_flag": false,
+          "slot69_zero": false
+        }
+      ],
+      "for_sale_to_bulgaria": {
+        "usa": {
+          "BC": 1
+        }
+      },
+      "fresh_design_orders": {
+        "usa": {
+          "BB": 1
+        }
+      },
+      "new_orders": {
+        "germany": {
+          "CA": 2,
+          "CL": 2,
+          "DD": 1
+        },
+        "russia": {
+          "CA": 1,
+          "CL": 1,
+          "DD": 3
+        },
+        "spain": {
+          "CA": 2,
+          "CL": 2,
+          "DD": 1
+        },
+        "usa": {
+          "BB": 1,
+          "BC": 1,
+          "CL": 2,
+          "DD": 2
+        }
+      },
+      "new_temporary_by_template_owner": {},
+      "orders": 21,
+      "reassigned_design_links": 0,
+      "refit_arrivals": 0,
+      "removed_hulls": 0,
+      "retained_links_to_newly_erased": 7,
+      "retained_other_differences": {
+        "rows": 3,
+        "slots": [
+          23,
+          24,
+          26,
+          27
+        ]
+      },
+      "transitions": {
+        "Added_to_Building": {
+          "germany": {
+            "CA": 2,
+            "CL": 2,
+            "DD": 1
+          },
+          "russia": {
+            "CA": 1,
+            "CL": 1,
+            "DD": 3
+          },
+          "spain": {
+            "CA": 2,
+            "CL": 2,
+            "DD": 1
+          },
+          "usa": {
+            "BB": 1,
+            "BC": 1,
+            "CL": 2,
+            "DD": 2
+          }
+        },
+        "Building_to_Commissioning": {
+          "china": {
+            "CA": 2,
+            "CL": 2,
+            "DD": 1
+          },
+          "france": {
+            "CL": 2,
+            "DD": 1
+          },
+          "italy": {
+            "CL": 1
+          },
+          "russia": {
+            "CL": 1
+          },
+          "spain": {
+            "CA": 1
+          },
+          "usa": {
+            "CL": 2
+          }
+        },
+        "Commissioning_to_InSea": {
+          "usa": {
+            "DD": 1
+          }
+        },
+        "Commissioning_to_Normal": {
+          "italy": {
+            "BB": 1,
+            "DD": 1
+          }
+        },
+        "Normal_to_InSea": {
+          "usa": {
+            "SS": 1
+          }
+        }
+      },
+      "using_new_design": 1
+    }
+  ],
+  "mode": "Mixed",
+  "phase_order": [
+    "PassableAreas",
+    "RecalcCost",
+    "PlayerRoutine",
+    "Battles",
+    "Relationships",
+    "TaskForces",
+    "Straggle",
+    "TaskForces",
+    "Battles",
+    "SubmarineBattles",
+    "TransportLoses",
+    "RefitShips",
+    "ManageFleet",
+    "MoveVessels",
+    "Events",
+    "PlayerRoutine 2",
+    "PlayerRoutine 3",
+    "Save"
+  ],
+  "schema": 1,
+  "setup_decode_errors": {
+    "campaign_store": 1,
+    "mission_store": 1
+  },
+  "split": "retrospective-stock-diagnostic",
+  "timers": [
+    {
+      "arrival": "1920-02",
+      "manage_ms": 789,
+      "phase_ms": [
+        729,
+        0,
+        1870,
+        129,
+        160,
+        0,
+        72,
+        0,
+        0,
+        0,
+        57,
+        174,
+        789,
+        693,
+        15,
+        18,
+        873,
+        396
+      ],
+      "pre_summary_messages": [],
+      "refit_ms": 174,
+      "start": "1920-01",
+      "total_ms": 5975
+    },
+    {
+      "arrival": "1920-03",
+      "manage_ms": 620,
+      "phase_ms": [
+        20,
+        0,
+        467,
+        560,
+        111,
+        0,
+        24,
+        0,
+        0,
+        0,
+        16,
+        166,
+        620,
+        167,
+        4,
+        197,
+        71,
+        408
+      ],
+      "pre_summary_messages": [],
+      "refit_ms": 166,
+      "start": "1920-02",
+      "total_ms": 2831
+    },
+    {
+      "arrival": "1920-04",
+      "manage_ms": 847,
+      "phase_ms": [
+        22,
+        0,
+        434,
+        580,
+        56,
+        0,
+        22,
+        0,
+        0,
+        0,
+        16,
+        166,
+        847,
+        243,
+        0,
+        15,
+        72,
+        416
+      ],
+      "pre_summary_messages": [],
+      "refit_ms": 166,
+      "start": "1920-03",
+      "total_ms": 2889
+    },
+    {
+      "arrival": "1920-05",
+      "manage_ms": 39414,
+      "phase_ms": [
+        23,
+        0,
+        489,
+        583,
+        86,
+        0,
+        33,
+        0,
+        0,
+        0,
+        17,
+        165,
+        39414,
+        257,
+        4,
+        78,
+        124,
+        603
+      ],
+      "pre_summary_messages": [
+        {
+          "event": "delete",
+          "kind": "BB",
+          "owner": "usa"
+        },
+        {
+          "event": "delete",
+          "kind": "BB",
+          "owner": "usa"
+        },
+        {
+          "event": "tonnage_clamp",
+          "new_template_name_match": [
+            "usa",
+            "BB"
+          ]
+        },
+        {
+          "attempt": 1,
+          "event": "weight_offset",
+          "new_template_form_match": [
+            "usa",
+            "BB"
+          ]
+        }
+      ],
+      "refit_ms": 165,
+      "start": "1920-04",
+      "total_ms": 41876
+    }
+  ],
+  "version": "1.7.0.0",
+  "wall_time_ms": null
+}

@@ -1,5 +1,33 @@
 # Run a campaign experiment
 
+## Test transport or a voyage
+
+```powershell
+python -B -m campaign examples/transport-timing.json --variant examples/transport-delay.json --out reports/delay
+python -B -m campaign.replay reports/delay/manifest.json
+python -B -m campaign examples/movement.json --out reports/voyage
+python -B -m campaign.replay reports/voyage/manifest.json
+```
+
+The [transport schedule](transport-rule.md) records one expense breakdown per active power and month. The [voyage](movement.md) records accepted or refused orders, access, distance, fuel and charges by task force. They can run together. Active powers share the same route state when receiving orders. Ending rules apply after the current posting and before accepting any sailing instruction for the next month. A checkpoint can resume a pending voyage. The source checks, monthly state hashes and independent replay include each selected module.
+
+## Try an ending or a trade interruption
+
+The two optional sections `lifecycle` and `routes` are for synthetic nations. The [first example](lifecycle.md) settles three powers in January, three in February and two in March. The [second](world-routes.md) follows provincial production, trade, a blockade and opposite payments. Both use the regular monthly finance engine.
+
+```powershell
+python -B -m campaign examples/lifecycle.json --out reports/ending
+python -B -m campaign.replay reports/ending/manifest.json
+python -B -m campaign examples/world-routes.json --out reports/routes
+python -B -m campaign.replay reports/routes/manifest.json
+```
+
+When both sections are present, filter inactive powers and both legs of their transfers first. Resolve the remaining route changes at a shared opening. Settle each active power once, reconcile the payments, then close the month and apply ending rules. Later months retain an inactive treasury unchanged. Payments to or from inactive powers stop. Trade needs two active endpoints. A scripted capture involving an inactive power is unsupported.
+
+Each audit file records the realized portion of that run. The checkpoint retains the state at the last actual close. Resuming from a strategic checkpoint replays the prefix once to detect inconsistent history. A completed campaign cannot resume. Matched runs can finish in different months. The comparison records the first differing boundary and compares only shared country-months. Skipped settlements never become zero-income months. The observation scorer, installed openings and strict mode reject these supplied strategic rules.
+
+## Start a finance experiment
+
 **The first runnable version models strategic finance and construction.** It advances multiple national treasuries through time. You can vary numeric parameters, replace a policy, or replace a cost calculation and see the first decision affected. It supports a synthetic control and a [ten-power opening from the installed tables](historical-openings.md). Both use scheduled events. The current build cannot forecast an entire game or certify a balance change.
 
 ## Quick start
@@ -84,7 +112,7 @@ The separate configuration example lowers the transport coefficient from 0.0015 
 
 The runner calculates the budget and mandatory charges, obtains a research decision, settles expenses and applies signed transfers. It then advances growth and transport, delivers completed orders, starts their upkeep the next month and commits all nations together. Payments stop on cancellation without a refund. A transfer has exactly one debit and one credit. No nation reads another nation's partially updated state.
 
-The historical game's repeated task-force and battle passes are not collapsed into invented AI. Their consequences currently enter as scheduled events. Full timing, generation of those events, autonomous diplomacy, territorial production, fleet routes, combat outcomes and technology completions remain open.
+The historical game repeatedly visits task forces and battles. Consequences currently enter as scheduled events. The optional routes and voyages have explicit inputs. Full timing, autonomous diplomacy and movement, territorial production, combat outcomes and technology completions remain open.
 
 | Observed ordered phases | v1 treatment |
 | --- | --- |

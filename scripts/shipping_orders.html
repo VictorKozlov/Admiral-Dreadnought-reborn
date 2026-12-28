@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Shipping orders · Admiral Dreadnoughts</title>
+<style>
+:root{--navy:#102e40;--ink:#132f3c;--faint:#526872;--paper:#f2f2eb;--card:#fffefa;--line:#cbd5d3;--sea:#006858;--mint:#a4edd7;--clay:#9b3822;--lightclay:#ffce98;--brass:#f5c16b;--f:'Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.44 var(--f);font-variant-numeric:tabular-nums}
+a{color:var(--sea)}a:hover{text-decoration-thickness:2px}
+p,h1,h2,h3,figure,dl,dd{margin:0}
+h1,h2,.serif{font-family:Georgia,'Times New Roman',serif;font-weight:normal;letter-spacing:-.035em}
+h1{font-size:clamp(33px,4.5vw,56px);line-height:1.1}
+h2{font-size:clamp(24px,2.8vw,31px);line-height:1.16}
+h3{font-size:17px;line-height:1.3;font-weight:650}
+header{background:var(--navy);color:white;box-shadow:inset 0 -3px #1c5663}
+.wrap{width:min(1190px,94%);margin:auto}
+.mast{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand,.mark,.actions,.stepper,.toolbar,.legend,.inline,.title,.gap,.between{display:flex;align-items:center;gap:12px}
+.brand{font:21px Georgia,serif}
+.brand svg{height:39px;width:39px}
+.mark{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.16em;gap:8px;color:var(--mint)}
+.mark:before{content:"";width:7px;height:7px;border:1px solid currentColor;transform:rotate(45deg)}
+.title{justify-content:space-between;margin:27px 0 21px;gap:18px;align-items:flex-end}
+.title p{font-size:16px;color:var(--faint);margin-top:7px}
+button,input,select{font:inherit;color:inherit;border:1px solid #a0b1b4;background:var(--card);border-radius:6px;min-width:0}
+button{cursor:pointer;min-height:41px;font-weight:600;padding:8px 14px;line-height:1.2}
+button:hover:enabled{background:#e9f6ef;border-color:var(--sea)}
+button:active:enabled{transform:translateY(1px)}
+button:disabled{cursor:default;color:#657781;background:#e5eae7;border-color:#d1d9d6}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #cf6414;outline-offset:3px}
+button.primary{background:var(--sea);border-color:var(--sea);color:white}
+button.primary:hover:enabled{background:#004d42}
+button.primary:disabled{background:#e4eae7;color:#50625f;border-color:#c3d0cb}
+button.quiet{background:none;font-size:14px;white-space:nowrap}
+button.plain{border:none;font-size:14px;text-decoration:underline;text-underline-offset:3px;background:transparent}
+input:not([type=range]),select{padding:8px 11px;width:100%;height:44px}
+select{padding-right:3px}
+input[aria-invalid=true]{border-color:var(--clay);background:#fff2ed}
+input[type=range]{appearance:none;width:100%;height:9px;border:0;border-radius:8px;background:linear-gradient(to right,var(--sea) 0 var(--fill),#d5dfdc var(--fill) 100%);margin:16px 0 12px;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:23px;height:23px;background:white;border-radius:50%;border:6px solid var(--sea);box-shadow:0 1px 3px #082a3940}
+input[type=range]::-moz-range-thumb{width:13px;height:13px;background:white;border-radius:50%;border:5px solid var(--sea)}
+label,.caption,.eyebrow{font-size:12px;font-weight:700;letter-spacing:.075em;text-transform:uppercase}
+.eyebrow{color:var(--sea)}
+.toolbar{align-items:flex-start;display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-bottom:22px}
+.toolbar label{display:block;color:var(--faint);margin-bottom:6px}
+.grid{display:grid;grid-template-columns:minmax(350px, .89fr) minmax(0,1.55fr);gap:18px;align-items:stretch}
+.card{padding:24px;border-radius:11px;background:var(--card);border:1px solid var(--line);min-width:0}
+.chart,.decision{display:flex;flex-direction:column;gap:16px}
+.muted,.small,figcaption{color:var(--faint);font-size:14px;line-height:1.44}
+.strong{font-weight:650}
+.between{justify-content:space-between;align-items:center}
+.stepper{gap:8px;align-items:center}
+.stepper button{min-width:41px;padding:3px;font-size:25px;line-height:1}
+#setting{font-feature-settings:"tnum";min-width:96px;font-size:38px;color:var(--sea);font-weight:650;letter-spacing:-.05em;line-height:1.24;text-align:center}
+.scale{display:flex;justify-content:space-between;font-size:12px;color:var(--faint)}
+.choiceList{display:grid;gap:6px}
+.choiceList button{display:flex;justify-content:space-between;align-items:center;gap:13px;font-size:14px;text-align:left;min-height:44px}
+.choiceList button span:last-child{font-weight:700;font-size:17px;min-width:41px;text-align:right}
+.choiceList button[aria-pressed=true]{background:#e6f4ec;border-color:#287c6b;box-shadow:inset 3px 0 var(--sea)}
+#funding{font-size:14px}
+.actions{margin-top:auto;gap:9px;flex-wrap:wrap}
+.actions .primary{flex:1}
+.lead{display:flex;flex-direction:column;gap:12px;min-width:0}
+.result{background:var(--navy);color:white;position:relative;overflow:hidden;border-color:#0e3348;padding:21px 24px}
+.result .caption{color:#c0d6df}
+.coverage{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin:6px 0 8px}
+#capacity{font-weight:650;font-size:clamp(32px,3.45vw,47px);letter-spacing:-.045em;line-height:1.06}
+.pill{font-size:13px;font-weight:700;color:#53310b;background:var(--lightclay);border-radius:4px;padding:3px 9px;white-space:nowrap}
+.pill.ok{background:#b0efd8;color:#0e4f40}
+#consequence{max-width:72%;font-size:15px;color:#edf8f9;line-height:1.4;min-height:42px}
+.illustration{position:absolute;right:1.5%;bottom:16px;width:27%;height:auto;color:#99c8ce}
+.result>div,.result>p{position:relative}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.nums>div{min-width:0;padding:14px 13px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.nums dt,.delta dt{font-size:13px;color:var(--faint);font-weight:600}
+.nums dd{font-size:clamp(17px,2.15vw,25px);line-height:1.2;font-weight:620;letter-spacing:-.035em;margin:4px 0 2px}
+.nums small{font-size:12px;color:var(--faint);display:block}
+.chart{flex:1;padding:17px 22px;gap:7px}
+.legend{font-size:13px;gap:12px;flex-wrap:wrap}
+.key{display:flex;align-items:center;gap:6px}
+.key:before{content:"";width:20px;border-top:3px solid var(--sea)}
+.key.pinned:before{border-top:2px dashed #956332}
+#plot{display:block;width:100%;height:178px;overflow:visible}
+#trend{font-weight:600}
+.section{margin-top:18px}
+.section>p{margin-top:9px}
+.note{margin-top:10px;padding:13px 16px;border-left:4px solid var(--sea);background:#edf5ef;font-size:15px}
+.note.warn{border-color:#b77232;background:#fdf2e4}
+.path-picks{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(244px,100%),1fr));margin:16px 0}
+.scenario{padding:14px 16px;border-radius:9px;border:1px solid #bac8c5;background:#fafbf7}
+.scenario.current{border-color:var(--sea);box-shadow:inset 0 3px var(--sea);background:#f1f9f5}
+.scenario h3{margin:3px 0 9px}
+.scenario button{margin-top:12px;width:100%;background:transparent;font-size:14px;min-height:38px}
+.scenario button[aria-pressed=true]{background:var(--sea);color:white;border-color:var(--sea)}
+.scenario button[aria-pressed=true]:hover{background:#004d42}
+.inline{flex-wrap:wrap;justify-content:space-between}
+.inline label{color:var(--faint)}
+.ledger{margin-top:14px}
+.ledger .row{display:grid;grid-template-columns:minmax(128px,1.45fr) repeat(4,minmax(0,1fr));gap:6px;align-items:center;border-top:1px solid #d6deda;padding:9px 6px;font-size:14px}
+.row span{text-align:right;white-space:nowrap}
+.row span:first-child,.row strong:first-child{text-align:left}
+.row:first-child{color:var(--faint);font-weight:650}
+.row:last-child{background:#edf4ef;font-weight:650}
+.loss{color:var(--clay)}.positive{color:var(--sea)}
+.opening{display:flex;justify-content:space-between;gap:12px;font-size:14px;border-bottom:1px solid var(--line);padding-bottom:13px}
+.opening b{display:block;font-size:18px;letter-spacing:-.02em}
+.small-row{display:flex;justify-content:space-between;gap:11px;font-size:14px;margin:6px 0}
+.small-row dt{color:var(--faint)}
+.small-row dd{font-weight:600;text-align:right}
+.delta{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.delta>div{border-left:1px solid var(--line);padding-left:14px}
+.delta dd{font-size:17px;font-weight:620;margin-top:5px}
+details{border-top:1px solid var(--line);padding-top:12px;margin-top:16px}
+summary{cursor:pointer;font-weight:600;color:var(--sea)}
+details p{font-size:15px;margin:8px 0 4px}
+footer{font-size:13px;color:var(--faint);margin:18px 0 26px}
+#feedback{font-size:14px;margin-top:7px}
+#feedback:empty,[hidden]{display:none!important}
+#stepChart{margin-top:auto;padding-top:14px}
+#near{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:9px}
+#near button{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px;text-align:left;line-height:1.35;padding:8px 12px}
+#near strong{font-size:19px}
+#near button[aria-pressed=true]{border-color:var(--sea);background:#edf6ef}
+#near small{font-size:13px;font-weight:600}
+#near span{font-size:13px;color:var(--faint);font-weight:400;grid-column:1/-1}
+@media(max-width:1130px){#near button{grid-template-columns:1fr;padding:8px;gap:2px}}
+@media(max-width:540px){#near{grid-template-columns:1fr;gap:5px}#near button{grid-template-columns:44px 1fr auto}#near span{grid-column:3}#near strong{font-size:16px}#near small,#near span{font-size:12px}}
+@media(max-width:360px){#near button{grid-template-columns:42px 1fr}#near span{grid-column:2}}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+@media(min-width:1100px){.wrap{width:min(1190px,91%)}}
+@media(max-width:1010px){.card{padding:18px}.nums>div{padding:12px}.grid{gap:13px}.nums{gap:6px}.nums dd{font-size:19px}.legend{gap:8px}.delta{grid-template-columns:repeat(2,1fr)}.illustration{opacity:.35}#consequence{max-width:100%}.ledger .row{font-size:13px}.coverage{gap:8px}.chart .between{flex-wrap:wrap;gap:6px}}
+@media(max-width:845px){.grid{grid-template-columns:minmax(0,1fr)}.toolbar{grid-template-columns:1fr 1fr;gap:11px}.toolbar>div:last-child{grid-column:1/-1}.title{margin:21px 0 17px}.choiceList{grid-template-columns:1fr 1fr}.stepper{justify-content:center}.nums dd{font-size:23px}.illustration{opacity:1}#consequence{max-width:74%}.mast{height:57px}.decision{gap:13px}.ledger .row{grid-template-columns:142px repeat(4,minmax(0,1fr))}}
+@media(max-width:745px){.ledger .row{display:none}.ledger .mobile{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.month{border:1px solid var(--line);border-radius:6px;padding:12px}.month h3{margin-bottom:12px}.month dl{font-size:14px}.month .small-row:last-child{border-top:1px solid var(--line);padding-top:8px}.title{align-items:flex-start}.title button{padding:7px 9px;font-size:13px}.small-row{font-size:13px}}
+@media(min-width:746px){.ledger .mobile{display:none}}
+@media(max-width:560px){.wrap{width:92%}.mast{gap:5px}.mark{letter-spacing:.07em;font-size:10px}.mark .label{display:none}.brand{font-size:17px;gap:7px}.brand svg{height:29px;width:29px}.title{display:block;position:relative}.title p{font-size:14px}.title button{margin-top:10px}.toolbar{grid-template-columns:1fr;gap:10px;margin-bottom:15px}.toolbar label{margin-bottom:4px}#consequence{max-width:100%}.illustration{display:none}.choiceList{grid-template-columns:1fr}.nums{grid-template-columns:1fr;gap:0;background:var(--card);border:1px solid var(--line);border-radius:8px}.nums>div{border:none;border-radius:8px;display:grid;grid-template-columns:1fr auto;align-items:center;padding:8px 15px}.nums>div+div{border-top:1px solid var(--line)}.nums dd{font-size:20px;grid-column:2;grid-row:1/3}.nums small{font-size:12px}.chart{padding:15px}.delta{grid-template-columns:1fr}.delta>div{border:0;display:flex;align-items:baseline;justify-content:space-between;padding:0;gap:12px}.delta dd{font-size:15px;margin:0}.section{margin-top:14px}.decision .between{flex-wrap:wrap;gap:8px}.card{padding:15px}.ledger .mobile{grid-template-columns:1fr}.stepper{gap:4px}#setting{font-size:33px;min-width:80px}.opening b{font-size:16px}.gap{gap:6px}#plot{height:166px}.actions .primary{min-width:146px}.coverage{margin:9px 0}.result .caption{font-size:11px}.toolbar select{padding-left:8px}.opening{flex-wrap:wrap}.title h1{font-size:34px}.title{margin-top:18px}.actions button{min-height:44px}.path-picks{gap:8px}}
+@media print{body{background:white}.wrap{width:100%}header{background:white;box-shadow:none}.brand,.mark,.result .caption,#consequence,.result{color:#102e40}.result{background:white}button,.actions,.illustration,input[type=range],.scale{display:none!important}.grid{grid-template-columns:1fr}.card,.scenario,.chart{break-inside:avoid}#plot{height:166px}.section{margin-top:12px}.choiceList{display:none}.ledger .mobile{display:none}.ledger .row{display:grid;font-size:11px}}
+</style>
+</head>
+<body>
+<header><div class="wrap mast">
+<div class="brand"><svg viewBox="0 0 48 48" role="presentation" aria-hidden="true"><g fill="none" stroke="#afd8d6" stroke-width="1.9"><circle cx="24" cy="24" r="20"/><path d="M24 0v8m0 32v8M0 24h8m32 0h8"/><circle cx="24" cy="13" r="3.2"/><path d="M24 16v23M15 20h18M11 27q2 9 13 12 11-3 13-12M10 32l1-5 4 2m18 0 4-2 1 5"/></g></svg>Admiral Dreadnoughts</div>
+<div class="mark">Offline <span class="label">simulation</span></div>
+</div></header>
+<main class="wrap">
+<div class="title"><div><h1>Shipping orders</h1><p>Find the smallest order that restores full service without spending your reserve.</p></div><button id="reset" class="quiet">Reset scenario</button></div>
+<noscript>Enable JavaScript in this offline file to compare the simulated orders.</noscript>
+<div class="toolbar">
+<div><label for="scenario">Italian campaign</label><select id="scenario">
+<optgroup label="Campaigns"><option value="1920-normal">1920 · Normal</option><option value="1920-hard">1920 · Hard</option><option value="1890-normal">1890 · Normal</option></optgroup>
+<optgroup label="1920 test cases"><option value="full">Exactly full</option><option value="one_below">One float below full</option><option value="surplus">Service at 101%</option><option value="underfunded">Construction over budget</option><option value="infeasible">Severe shortage</option></optgroup>
+</select></div>
+<div><label for="stress">Development assumptions</label><select id="stress">
+<option value="wide">Wide range · 90% and 110%</option><option value="near">Narrow range · 98% and 102%</option><option value="mixed">Mixed · alternating regions</option><option value="none">Current estimate only</option>
+</select></div>
+<div><label for="reserve">Minimum closing cash ($)</label><input id="reserve" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" value="0" aria-describedby="feedback reserve-explain"><p class="loss" role="alert" id="feedback"></p></div>
+</div>
+<div class="grid">
+<section class="card decision" aria-labelledby="orderTitle">
+<div><p class="eyebrow" id="portDate"></p><h2 id="orderTitle">Set an order</h2></div>
+<div class="opening"><div><span class="small">Opening cash</span><b id="starting"></b></div><div><span class="small">Service now</span><b id="now"></b></div></div>
+<div>
+<div class="between"><label for="slider">Transport</label>
+<div class="stepper"><button id="minus" aria-label="Decrease by one">−</button><output id="setting" for="slider">+25</output><button id="plus" aria-label="Increase by one">+</button></div></div>
+<input type="range" id="slider" min="-100" max="100" value="25" step="1" aria-describedby="meaning">
+<div class="scale"><span>−100</span><span>0 · neutral</span><span>+100</span></div>
+</div>
+<p id="meaning" class="small"></p>
+<div class="choiceList" id="choices">
+<button data-choice="requested"><span>Original order</span><span>—</span></button>
+<button data-choice="estimate"><span>Full at estimate</span><span>—</span></button>
+<button data-choice="covered"><span>Full in every case</span><span>—</span></button>
+<button data-choice="funded"><span>Full and funded in every case</span><span>—</span></button>
+</div>
+<p id="funding"></p>
+<div class="actions"><button id="pin" class="primary">Keep in preview</button><button id="undo">Undo</button></div>
+<p id="saved" class="small"></p>
+</section>
+<div class="lead">
+<section class="card result" aria-label="Next opening">
+<svg viewBox="0 0 218 113" class="illustration" aria-hidden="true">
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<path opacity=".3" d="M136 0v87M80 38h121M97 10l78 56m-78 0 78-56"/><circle opacity=".25" cx="136" cy="38" r="33"/>
+<path d="M20 65h32V35h2v30m-2-26 38 26m-39-25L34 65m44 0V50h13v-8h8V27h2v15h8v8h13v15m21 0V32h2v33m0-27 29 27m-32-28-17 28m-10-15V34h8v31M13 65h153l26-5-15 22H31z" fill="#163d50"/>
+<path d="M90 47h20m-28 8h34m-89 20h153M8 89q9 4 18 0t18 0 18 0 18 0 18 0 18 0 18 0 18 0 18 0 18 0 18 0M42 98q9 4 18 0t18 0 18 0 18 0 18 0 18 0 18 0"/>
+<path d="M101 28h17l-4 3 4 3h-17Z" fill="#f5c16b" stroke="#f5c16b"/>
+</g></svg>
+<p class="caption" id="serviceDate"></p>
+<div class="coverage"><span id="capacity"></span><span id="badge" class="pill"></span></div>
+<p id="consequence"></p>
+</section>
+<dl class="nums">
+<div><dt id="feeDate">Shipping fee</dt><dd id="fee"></dd><small id="quote"></small></div>
+<div><dt id="billDate">Shortage bills</dt><dd id="bills"></dd><small id="first"></small></div>
+<div><dt id="cashDate">Closing cash</dt><dd id="cash"></dd><small id="change"></small></div>
+</dl>
+<figure class="card chart">
+<div class="between"><h3>Cash after each order</h3><div class="legend"><span class="key" id="trialLegend"></span><span class="key pinned" id="keptLegend"></span></div></div>
+<svg id="plot" role="img" aria-labelledby="plotTitle plotDescription"></svg>
+<figcaption><span id="trend"></span> <span id="timing"></span></figcaption>
+<div id="stepChart"><h3 id="nearLabel">Nearby orders</h3><div id="near"></div></div>
+</figure>
+</div></div>
+<section class="card section" aria-labelledby="compTitle">
+<div class="inline"><h2 id="compTitle">Would the order hold up?</h2><span id="coverCount" class="strong"></span></div>
+<p class="small">Choose a development case to inspect its cash and bills above. These are separate assumptions with no assigned odds.</p>
+<div class="path-picks" id="cases"></div>
+<p id="worst" class="small"></p>
+<div id="trade" class="note"></div>
+</section>
+<section class="card section" aria-labelledby="statement">
+<h2 id="statement">Follow the money</h2>
+<p class="small" id="basis"></p>
+<div class="delta" id="difference"></div>
+<div class="ledger" id="ledger"></div>
+<p class="small" id="precision"></p>
+<details id="how"><summary>What stays fixed and how to read the figures</summary>
+<p id="fixed"></p>
+<p id="reserve-explain">A funded order leaves at least your reserve after every one of the four payments. Opening cash is shown separately. Full service requires an unrounded capacity of at least 1 at the next opening. Each minimum is the lowest signed order on a 201-point grid.</p>
+<p>The shipping fee is charged on the departure date. A change in service first appears at the next opening. Its effect on the shortage bill and naval allocation can begin that month. The allocation already reflects lost income. The direct shortage bill is a separate expense.</p>
+<p>The alternative cases change provincial development before the decision. Wide and narrow multiply every region’s development by the indicated percentage of its table value. Mixed alternates 110% and 90% by region, then swaps them. Earlier balances stay fixed. A case with the least service can differ from the one with the least cash.</p>
+<p>This is a conditional peacetime simulation for build 20510515. It cannot predict battle damage, forced cuts, grants, unlocks, actual player decisions or the exact controls available in a live campaign. The near-full price jump remains in this baseline. All calculations are embedded. No files, saved games or network connections are opened.</p>
+</details></section>
+<div class="sr" id="notice" role="status" aria-live="polite"></div>
+<footer>Admiral Dreadnoughts · Campaign research &nbsp; / &nbsp; 8 scenarios · 56 development paths · 45,024 simulated months</footer>
+</main>
+<script id="orders-data" type="application/json">@@SHIPPING@@</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), txt=(id,text)=>{el(id).textContent=text};
+const model=JSON.parse(el("orders-data").textContent);
+const names=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fullNames=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const month=(s,short=false)=>(short?names:fullNames)[Number(s.slice(-2))-1];
+const money=n=>(n<0?'−':'')+'$'+Math.abs(n).toLocaleString('en-US',{maximumFractionDigits:2});
+const signed=n=>(n>0?'+':'')+money(n);
+const setting=n=>n==null?'None':(n>0?'+':n<0?'−':'')+Math.abs(n);
+const pct=n=>(n*100).toFixed(6)+'%';
+function compact(n,d=2){
+  let a=Math.abs(n),u=a>=1e9?['b',1e9]:a>=1e6?['m',1e6]:a>=1e3?['k',1e3]:['',1];
+  return (n<0?'−':'')+'$'+(a/u[1]).toFixed(u[0]?d:0)+u[0];
+}
+function cell(columns,key,n){
+  const col=model.columns[columns[key]];
+  return col.length===1?col[0]:col[n+100];
+}
+const chooseBox=el('choices'),slider=el('slider'),res=el('reserve');
+let s,active='current',draft,kept,reserve=0,historyStack=[];
+let lastPathList='';
+const value=(id,key,n=draft)=>cell(s.paths[id].values,key,n);
+const keyName=id=>s.paths[id].label;
+const paths=()=>model.stresses[el('stress').value];
+function minima(){
+ const ids=paths(), first=predicate=>model.settings.find(predicate)??null;
+ return {requested:s.opening.requested, estimate:first(n=>value('current','full',n)),
+  covered:first(n=>ids.every(id=>value(id,'full',n))),
+  funded:first(n=>ids.every(id=>value(id,'full',n)&&value(id,'min_cash',n)>=reserve))};
+}
+function worst(key){
+ return paths().reduce((a,b)=> (key==='bills'?value(b,key)>value(a,key):value(b,key)<value(a,key))?b:a);
+}
+function pick(n,message){
+ if(!Number.isInteger(n)||n<-100||n>100)return;
+ draft=n;
+ paint(message||'Preview changed.');
+}
+function start(){
+ s=model.scenarios[el('scenario').value];
+ active='current'; historyStack=[]; kept=draft=s.opening.requested;
+ lastPathList='';paint('Original order restored.');
+}
+function checkReserve(){
+ const raw=res.value.trim();
+ const ok=/^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(raw);
+ const n=Number(raw.replace(/,/g,''));
+ if(!ok||!Number.isSafeInteger(n)||n<0||n>1e12){
+    res.setAttribute('aria-invalid','true');
+    txt('feedback','Enter $0 to $1 trillion in whole dollars. Showing the last valid reserve of '+money(reserve)+'.');
+    return;
+ }
+ res.removeAttribute('aria-invalid');txt('feedback','');reserve=n;
+ paint('Reserve updated.');
+}
+function schedule(id,n){
+ return [s.opening.cash,...s.paths[id].months.map(cols=>cell(cols,'cash',n))];
+}
+function plot(){
+ const area=el('plot'), w=Math.max(224,area.clientWidth), h=area.clientHeight||178;
+ const a=schedule(active,draft),b=schedule(active,kept);
+ const dates=[...s.dates,s.closing_date],lo=Math.min(...a,...b),hi=Math.max(...a,...b);
+ const slack=Math.max((hi-lo)*.085,1),min=lo-slack,max=hi+slack;
+ const left=w<400?55:66,right=18,top=12,bottom=h-25;
+ const X=i=>left+i*(w-left-right)/4, Y=v=>top+(max-v)*(bottom-top)/(max-min);
+ const coords=r=>r.map((v,i)=>X(i)+','+Y(v)).join(' ');
+ const name=month(s.closing_date), tone='#006858';
+ area.setAttribute('viewBox','0 0 '+w+' '+h);
+ let html='<title id="plotTitle">Treasury at five openings</title><desc id="plotDescription">'+
+ dates.map((date,i)=>month(date)+' trial '+money(a[i])+', kept '+money(b[i])).join('. ')+'</desc>';
+ for(let i=0;i<3;i++){
+   const v=lo+(hi-lo)*i/2,y=Y(v);
+   html+='<line x1="'+left+'" y1="'+y+'" x2="'+(w-right+4)+'" y2="'+y+'" stroke="#d5dfdc"/>';
+   html+='<text x="'+(left-8)+'" y="'+(y+4)+'" text-anchor="end" fill="#506572" font-size="11">'+compact(v,1)+'</text>';
+ }
+ if(reserve>=lo&&reserve<=hi){
+  const y=Y(reserve);
+  html+='<path d="M'+left+' '+y+'H'+(w-right)+'" stroke="#aa4935" stroke-width="1.6" stroke-dasharray="3 4"><title>Reserve '+money(reserve)+'</title></path>';
+ }
+ html+='<polyline points="'+coords(b)+'" fill="none" stroke="#956332" stroke-width="2.6" stroke-dasharray="5 4" stroke-linejoin="round"/>';
+ html+='<polyline points="'+coords(a)+'" fill="none" stroke="'+tone+'" stroke-width="3" stroke-linejoin="round"/>';
+ for(let i=0;i<5;i++){
+   const x=X(i), y=Y(a[i]);
+   html+='<text x="'+x+'" y="'+(h-5)+'" text-anchor="middle" fill="#425866" font-size="12">'+month(dates[i],true)+'</text>';
+   html+='<rect x="'+(x-4)+'" y="'+(Y(b[i])-4)+'" width="8" height="8" fill="#fffefa" stroke="#956332" stroke-width="1.6"><title>Kept '+money(b[i])+'</title></rect>';
+   html+='<circle cx="'+x+'" cy="'+y+'" r="4.6" fill="'+tone+'" stroke="white" stroke-width="1.4"><title>'+month(dates[i])+' preview '+money(a[i])+'</title></circle>';
+ }
+ area.innerHTML=html;
+ txt('trialLegend','Preview '+setting(draft));
+ txt('keptLegend','Kept '+setting(kept));
+ const delta=a[4]-b[4];
+ txt('trend',draft===kept?'Both orders match.':delta===0?'Both end with the same cash.':money(Math.abs(delta))+(delta>0?' more':' less')+' at the '+name+' opening.');
+ const first=a.findIndex((v,i)=>v!==b[i]);
+ txt('timing',(first>0?'First cash difference in '+month(dates[first])+'. ':'')+
+  (reserve>=lo&&reserve<=hi?'The red dashed line marks your reserve.':'The line starts before the first payment.'));
+}
+function pair(label,m,css=''){
+ return '<div class="small-row"><dt>'+label+'</dt><dd class="'+css+'">'+m+'</dd></div>';
+}
+function outcomes(bounds){
+ const ids=paths(), count=ids.filter(id=>value(id,'full')).length;
+ const root=el('cases'),code=el('scenario').value+'-'+el('stress').value;
+ if(lastPathList!==code){
+   root.innerHTML=ids.map(id=>'<article class="scenario" id="box-'+id+'"><h3>'+keyName(id)+'</h3><dl id="stats-'+id+'"></dl><button data-view="'+id+'"></button></article>').join('');
+   lastPathList=code;
+ }
+ for(const id of ids){
+   let holder=el('box-'+id), button=holder.querySelector('button');
+   holder.classList.toggle('current',id===active);
+   button.setAttribute('aria-pressed',String(id===active));
+   button.textContent=id===active?'Viewing this case':'Inspect this case';
+   button.setAttribute('aria-label','View '+keyName(id));
+   const met=value(id,'min_cash')>=reserve;
+   const first=s.paths[id].months.findIndex(cols=>cell(cols,'cash',draft)<reserve);
+   const failed=first<0?'':month([...s.dates,s.closing_date][first+1]);
+   el('stats-'+id).innerHTML=pair(month(s.next_date)+' service',pct(value(id,'capacity')),value(id,'full')?'positive':'loss')+
+     pair('Later bills',money(value(id,'bills')))+pair('Lowest close',money(value(id,'min_cash')))+
+     pair('Reserve',met?'Held':'First short in '+failed,met?'positive':'loss')+
+     pair(month(s.closing_date)+' cash',money(value(id,'last_cash')));
+ }
+ txt('coverCount',count+' of '+ids.length+' at full service');
+ const w=worst('capacity'),l=worst('last_cash'),b=worst('bills'),m=worst('min_cash');
+ txt('worst',ids.length===1?'Checking the current path alone.': 'Lowest service occurs under '+keyName(w).toLowerCase()+
+  '. The lowest closing balance occurs under '+keyName(m).toLowerCase()+' and the least final cash under '+keyName(l).toLowerCase()+
+  '. '+(value(b,'bills')?'The largest later bills occur under '+keyName(b).toLowerCase()+'.':'No listed case has a later shortage bill.'));
+ const note=el('trade'),x=bounds.estimate,y=bounds.covered;
+ note.classList.toggle('warn',y===null||bounds.funded===null);
+ let t;
+ if(y===null)t='Even +100 cannot cover every listed case. Compare the remaining shortage with the cash needed for the fleet.';
+ else if(x===y)t=setting(y)+' is the first order to restore full service '+(ids.length>1?'in every listed case.':'at this estimate.');
+ else {
+   const fee=value('current','fee',y)-value('current','fee',x);
+   const changes=ids.map(id=>({id,delta:value(id,'last_cash',y)-value(id,'last_cash',x)}));
+   const best=changes.reduce((a,b)=>a.delta>=b.delta?a:b);
+   t='Moving from '+setting(x)+' to '+setting(y)+' costs '+money(fee)+' more at the current estimate. '+
+     month(s.closing_date)+' cash changes by '+signed(changes[0].delta)+' at that estimate';
+   if(best.id!=='current')t+=' and by '+signed(best.delta)+' under '+keyName(best.id).toLowerCase();
+   t+='.';
+ }
+ if(y!==null&&bounds.funded===null)t+=' No order that covers every case also protects your reserve.';
+ txt('trade',t);
+}
+function nearby(){
+ const first=Math.min(98,Math.max(-100,draft-1));
+ const m=month(s.next_date);
+ txt('nearLabel','Nearby orders · '+m+' service and bill');
+ for(let i=0;i<3;i++){
+  const n=first+i, bill=value(active,'next_bill',n), covered=value(active,'full',n);
+  let button=el('adj'+i);
+  if(!button){
+    button=document.createElement('button');button.id='adj'+i;
+    el('near').appendChild(button);
+  }
+  button.dataset.value=n;
+  button.setAttribute('aria-pressed',String(draft===n));
+  button.setAttribute('aria-label','Preview order '+setting(n)+'. '+pct(value(active,'capacity',n))+' service. '+money(bill)+' bill.');
+  button.innerHTML='<strong>'+setting(n)+'</strong><small class="'+(covered?'positive':'loss')+'">'+pct(value(active,'capacity',n))+'</small><span>'+(bill?compact(bill)+' bill':'No bill')+'</span>';
+ }
+}
+function statement(){
+ const id=active, path=s.paths[id], closeDates=[...s.dates.slice(1),s.closing_date];
+ txt('basis',keyName(id)+' · '+setting(draft)+' preview compared with '+setting(kept)+' kept. Cash is measured at each next opening.');
+ const delta=(k,title)=>{
+   let d=value(id,k)-value(id,k,kept);
+   return '<div><dt>'+title+'</dt><dd>'+signed(d)+'</dd></div>';
+ };
+ el('difference').innerHTML=delta('total_budget','Naval allocation')+delta('total_fee','Shipping fees')+
+  delta('total_research','Research spending')+delta('total_training','Training spending');
+ const series=path.months.map((cols,i)=>{
+  const v=k=>cell(cols,k,draft);
+  return [['Signed order',setting(i===0?draft:0)],['Naval allocation',money(v('budget'))],['Research',money(v('research'))],
+   ['Training',money(v('training'))],['Shipping fee',money(v('fee'))],['Shortage bill',money(v('bill')),v('bill')?'loss':''],
+   ['Total expenses',money(v('expenses'))],['Monthly net',signed(v('net')),v('net')<0?'loss':''],
+   ['Next service',pct(v('capacity')),v('capacity')>=1?'positive':'loss'],['Cash at next opening',money(v('cash')),v('cash')<reserve?'loss':'']];
+ });
+ const wide='<div role="table" aria-label="Monthly posting details"><div class="row" role="row"><span role="columnheader">Payment in</span>'+
+  s.dates.map(d=>'<span role="columnheader">'+month(d)+'</span>').join('')+'</div>'+
+  series[0].map(([label],i)=>'<div class="row" role="row"><span role="rowheader">'+label+'</span>'+
+    series.map(r=>'<span role="cell" class="'+(r[i][2]||'')+'">'+r[i][1]+'</span>').join('')+'</div>').join('')+'</div>';
+ const mobile='<div class="mobile">'+series.map((rows,i)=>'<article class="month"><h3>'+month(s.dates[i])+
+ ' → '+month(closeDates[i])+'</h3><dl>'+rows.map(r=>pair(...r)).join('')+'</dl></article>').join('')+'</div>';
+ el('ledger').innerHTML=wide+mobile;
+ txt('precision',month(s.dates[0])+' opens with a shipping quote of '+money(value(id,'quote_fee'))+
+ '. The payment uses the updated economy and charges '+money(value(id,'fee'))+' once. Total expenses include fleet commitments and other costs. Small differences reflect game rounding.');
+ txt('fixed','Research stays at 50% and training at 25%. The initial fleet commitment is '+money(s.opening.commitments.posted_fleet)+
+ ', including '+money(s.opening.commitments.construction)+' in construction. The next three transport settings are neutral. Renewal still costs money at zero. Spending does not measure readiness.');
+}
+function paint(message=''){
+ const x=s.opening,b=minima(),dates=s.dates,alt=active,first=value(alt,'first_bill'),full=value(alt,'full');
+ slider.value=draft; slider.style.setProperty('--fill',String((draft+100)/2)+'%');
+ el('minus').disabled=draft<=-100;el('plus').disabled=draft>=100;
+ txt('setting',setting(draft));
+ slider.setAttribute('aria-valuetext',setting(draft)+' transport setting');
+ txt('portDate',month(dates[0])+' '+s.year+' · Italy');
+ txt('starting',money(x.cash)); txt('now',pct(x.capacity));
+ txt('meaning',setting(draft)+' sets the control to '+(draft>0?'+':'')+(draft/100).toFixed(2)+'. It changes transport spending. Capacity depends on the economy.');
+ for(const node of chooseBox.querySelectorAll('button')){
+   const n=b[node.dataset.choice];
+   node.disabled=n===null;
+   node.setAttribute('aria-pressed',String(n===draft));
+   node.lastElementChild.textContent=setting(n);
+ }
+ const floor=Math.min(...paths().map(id=>value(id,'min_cash')));
+ const covered=paths().every(id=>value(id,'full'));
+ let text=covered?'Full service in all listed cases. ':'Service falls short in at least one case. ';
+ text+=(floor>=reserve?'Lowest close of '+money(floor)+' holds your reserve.':'Lowest close of '+money(floor)+' misses your reserve by '+money(reserve-floor)+'.');
+ if(x.cash<reserve)text+=' Opening cash starts below your reserve.';
+ txt('funding',text);
+ el('pin').disabled=draft===kept;
+ el('undo').disabled=draft===kept&&!historyStack.length;
+ txt('pin',draft===kept?'Kept '+setting(kept):'Keep '+setting(draft)+' in preview');
+ txt('saved','Kept order '+setting(kept)+'. Changes stay in this tab and never reach your game.');
+ txt('serviceDate',month(s.next_date)+' service · '+keyName(alt));
+ txt('capacity',pct(value(alt,'capacity')));
+ txt('badge',full?'Full service':'Below full');el('badge').classList.toggle('ok',full);
+ const minimum=model.settings.find(n=>value(alt,'full',n));
+ const next=month(s.next_date), feeMonth=month(dates[0]),amount=value(alt,'next_bill');
+ let explanation='';
+ if(!full){
+   explanation=minimum===undefined?'Even +100 falls short here.':setting(minimum)+' is the first order to cover this case.';
+   if(amount>0)explanation+=' At '+setting(draft)+', '+next+' adds a '+money(amount)+' shortage bill.';
+   else explanation+=' The next payment has no shortage bill.';
+ } else {
+   explanation='Full service from '+setting(minimum)+'. ';
+   explanation+=value(alt,'bills')?'The following three payments include '+money(value(alt,'bills'))+' of shortage bills.':
+    'No shortage bills in '+next+' through '+month(dates[3])+'.';
+ }
+ txt('consequence',explanation);
+ txt('feeDate',feeMonth+' fee');txt('billDate',month(dates[1],true)+'–'+month(dates[3],true)+' shortage bills');
+ txt('cashDate',month(s.closing_date)+' cash');
+ for(const [id,key] of [['fee','fee'],['bills','bills'],['cash','last_cash']]){
+   const v=value(alt,key);
+   txt(id,compact(v));el(id).title=money(v);
+ }
+ txt('quote','Quote '+compact(value(alt,'quote_fee')));
+ txt('first',first?'First in '+month(first):'No bill due');
+ const delta=value(alt,'last_cash')-value(alt,'last_cash',kept);
+ txt('change',delta===0?'Same as kept':(delta>0?'+':'')+compact(delta)+' vs kept');
+ outcomes(b);statement();nearby();plot();
+ if(message)txt('notice',message+' '+setting(draft)+'. '+next+' service '+pct(value(alt,'capacity'))+'. '+el('badge').textContent+'. '+text);
+}
+el('scenario').onchange=start;
+el('reset').onclick=()=>{el('stress').value='wide';res.value='0';reserve=0;res.removeAttribute('aria-invalid');txt('feedback','');start()};
+el('stress').onchange=()=>{if(!paths().includes(active))active='current';paint('New development cases.')};
+el('minus').onclick=()=>pick(draft-1);el('plus').onclick=()=>pick(draft+1);
+slider.oninput=()=>pick(Number(slider.value));
+res.oninput=checkReserve;
+res.onblur=()=>{if(!res.hasAttribute('aria-invalid'))res.value=reserve.toLocaleString('en-US')};
+el('pin').onclick=()=>{if(draft!==kept){historyStack.push(kept);kept=draft;paint('Kept locally.');el('undo').focus({preventScroll:true})}};
+el('undo').onclick=()=>{
+ if(draft!==kept)draft=kept;
+ else if(historyStack.length)draft=kept=historyStack.pop();
+ paint('Restored previous order.');
+ if(el('undo').disabled)slider.focus({preventScroll:true});
+};
+chooseBox.onclick=e=>{const button=e.target.closest('button[data-choice]');if(button&&!button.disabled)pick(minima()[button.dataset.choice]);};
+el('near').onclick=e=>{const button=e.target.closest('button[data-value]');if(button){pick(Number(button.dataset.value));el('near').querySelector('[aria-pressed=true]').focus({preventScroll:true})}};
+el('cases').onclick=e=>{const button=e.target.closest('button[data-view]');if(button){active=button.dataset.view;paint('Viewing '+keyName(active)+'.')}};
+window.addEventListener('resize',()=>requestAnimationFrame(plot));
+start();
+</script>
+</body>
+</html>

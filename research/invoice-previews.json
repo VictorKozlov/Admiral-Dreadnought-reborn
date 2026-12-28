@@ -1,0 +1,409 @@
+{
+  "arms": {
+    "hard": [
+      {
+        "additional": {
+          "duplicate_full": 0,
+          "inherited": 0,
+          "missing_fee_and_total": 0,
+          "previews": 0
+        },
+        "envelope": {
+          "all_fixed": 66,
+          "fixed_also_allows_drift": null,
+          "fixed_also_allows_group_change": null,
+          "fixed_fleet_tuples": 30,
+          "fixed_subtotals": 3,
+          "last_only": 66,
+          "last_only_fleet_tuples": 30,
+          "one_group_step": 66,
+          "one_step": 66,
+          "plus_inherited": 66,
+          "settlement": {
+            "balances": 5,
+            "credits": 8,
+            "credits_matching_balance": 3,
+            "excluded_credits": [],
+            "fleet_tuples_matching_balance": 30,
+            "last_only_credits": 8,
+            "last_only_credits_matching_balance": 3
+          }
+        },
+        "half_step": {
+          "all_fixed": 9,
+          "fixed_also_allows_drift": null,
+          "fixed_also_allows_group_change": null,
+          "fixed_fleet_tuples": 9,
+          "fixed_subtotals": 1,
+          "last_only": 9,
+          "last_only_fleet_tuples": 9,
+          "one_group_step": 9,
+          "one_step": 9,
+          "plus_inherited": 9,
+          "settlement": {
+            "balances": 2,
+            "credits": 2,
+            "credits_matching_balance": 1,
+            "excluded_credits": [],
+            "fleet_tuples_matching_balance": 9,
+            "last_only_credits": 2,
+            "last_only_credits_matching_balance": 1
+          }
+        },
+        "month": 1
+      },
+      {
+        "additional": {
+          "duplicate_full": 0,
+          "inherited": 1,
+          "missing_fee_and_total": 2,
+          "previews": 2
+        },
+        "envelope": {
+          "all_fixed": 432,
+          "fixed_also_allows_drift": 432,
+          "fixed_also_allows_group_change": 432,
+          "fixed_fleet_tuples": 225,
+          "fixed_subtotals": 3,
+          "last_only": 432,
+          "last_only_fleet_tuples": 225,
+          "one_group_step": 432,
+          "one_step": 432,
+          "plus_inherited": 432,
+          "settlement": {
+            "balances": 3,
+            "credits": 7,
+            "credits_matching_balance": 4,
+            "excluded_credits": [],
+            "fleet_tuples_matching_balance": 225,
+            "last_only_credits": 7,
+            "last_only_credits_matching_balance": 4
+          }
+        },
+        "half_step": {
+          "all_fixed": 20,
+          "fixed_also_allows_drift": 20,
+          "fixed_also_allows_group_change": 20,
+          "fixed_fleet_tuples": 20,
+          "fixed_subtotals": 1,
+          "last_only": 45,
+          "last_only_fleet_tuples": 45,
+          "one_group_step": 40,
+          "one_step": 45,
+          "plus_inherited": 45,
+          "settlement": {
+            "balances": 1,
+            "credits": 2,
+            "credits_matching_balance": 2,
+            "excluded_credits": [],
+            "fleet_tuples_matching_balance": 20,
+            "last_only_credits": 2,
+            "last_only_credits_matching_balance": 2
+          }
+        },
+        "month": 2
+      },
+      {
+        "additional": {
+          "duplicate_full": 1,
+          "inherited": 1,
+          "missing_fee_and_total": 0,
+          "previews": 0
+        },
+        "envelope": {
+          "all_fixed": 288,
+          "fixed_also_allows_drift": 288,
+          "fixed_also_allows_group_change": 288,
+          "fixed_fleet_tuples": 207,
+          "fixed_subtotals": 2,
+          "last_only": 288,
+          "last_only_fleet_tuples": 207,
+          "one_group_step": 288,
+          "one_step": 288,
+          "plus_inherited": 288,
+          "settlement": {
+            "balances": 2,
+            "credits": 6,
+            "credits_matching_balance": 2,
+            "excluded_credits": [],
+            "fleet_tuples_matching_balance": 198,
+            "last_only_credits": 6,
+            "last_only_credits_matching_balance": 2
+          }
+        },
+        "half_step": {
+          "all_fixed": 45,
+          "fixed_also_allows_drift": 45,
+          "fixed_also_allows_group_change": 45,
+          "fixed_fleet_tuples": 45,
+          "fixed_subtotals": 2,
+          "last_only": 45,
+          "last_only_fleet_tuples": 45,
+          "one_group_step": 45,
+          "one_step": 45,
+          "plus_inherited": 45,
+          "settlement": {
+            "balances": 2,
+            "credits": 3,
+            "credits_matching_balance": 1,
+            "excluded_credits": [],
+            "fleet_tuples_matching_balance": 45,
+            "last_only_credits": 3,
+            "last_only_credits_matching_balance": 1
+          }
+        },
+        "month": 3
+      },
+      {
+        "additional": {
+          "duplicate_full": 1,
+          "inherited": 1,
+          "missing_fee_and_total": 0,
+          "previews": 1
+        },
+        "envelope": {
+          "all_fixed": 340,
+          "fixed_also_allows_drift": 340,
+          "fixed_also_allows_group_change": 340,
+          "fixed_fleet_tuples": 150,
+          "fixed_subtotals": 3,
+          "last_only": 450,
+          "last_only_fleet_tuples": 150,
+          "one_group_step": 370,
+          "one_step": 405,
+          "plus_inherited": 340,
+          "settlement": {
+            "balances": 2,
+            "credits": 7,
+            "credits_matching_balance": 4,
+            "excluded_credits": [
+              {
+                "amount": 1326242560.0,
+                "minimum_subtotal_steps": 2
+              }
+            ],
+            "fleet_tuples_matching_balance": 150,
+            "last_only_credits": 8,
+            "last_only_credits_matching_balance": 5
+          }
+        },
+        "half_step": {
+          "all_fixed": 36,
+          "fixed_also_allows_drift": 36,
+          "fixed_also_allows_group_change": 36,
+          "fixed_fleet_tuples": 36,
+          "fixed_subtotals": 2,
+          "last_only": 36,
+          "last_only_fleet_tuples": 36,
+          "one_group_step": 36,
+          "one_step": 36,
+          "plus_inherited": 36,
+          "settlement": {
+            "balances": 2,
+            "credits": 4,
+            "credits_matching_balance": 2,
+            "excluded_credits": [],
+            "fleet_tuples_matching_balance": 36,
+            "last_only_credits": 4,
+            "last_only_credits_matching_balance": 2
+          }
+        },
+        "month": 4
+      },
+      {
+        "additional": {
+          "duplicate_full": 0,
+          "inherited": 0,
+          "missing_fee_and_total": 0,
+          "previews": 0
+        },
+        "envelope": {
+          "all_fixed": 108,
+          "fixed_also_allows_drift": null,
+          "fixed_also_allows_group_change": null,
+          "fixed_fleet_tuples": 108,
+          "fixed_subtotals": 2,
+          "last_only": 108,
+          "last_only_fleet_tuples": 108,
+          "one_group_step": 108,
+          "one_step": 108,
+          "plus_inherited": 108,
+          "settlement": null
+        },
+        "half_step": {
+          "all_fixed": 2,
+          "fixed_also_allows_drift": null,
+          "fixed_also_allows_group_change": null,
+          "fixed_fleet_tuples": 2,
+          "fixed_subtotals": 1,
+          "last_only": 2,
+          "last_only_fleet_tuples": 2,
+          "one_group_step": 2,
+          "one_step": 2,
+          "plus_inherited": 2,
+          "settlement": null
+        },
+        "month": 5
+      }
+    ],
+    "normal": [
+      {
+        "additional": {
+          "duplicate_full": 0,
+          "inherited": 0,
+          "missing_fee_and_total": 0,
+          "previews": 0
+        },
+        "envelope": {
+          "all_fixed": 126,
+          "fixed_also_allows_drift": null,
+          "fixed_also_allows_group_change": null,
+          "fixed_fleet_tuples": 42,
+          "fixed_subtotals": 3,
+          "last_only": 126,
+          "last_only_fleet_tuples": 42,
+          "one_group_step": 126,
+          "one_step": 126,
+          "plus_inherited": 126,
+          "settlement": {
+            "balances": 4,
+            "credits": 7,
+            "credits_matching_balance": 2,
+            "excluded_credits": [],
+            "fleet_tuples_matching_balance": 42,
+            "last_only_credits": 7,
+            "last_only_credits_matching_balance": 2
+          }
+        },
+        "half_step": {
+          "all_fixed": 6,
+          "fixed_also_allows_drift": null,
+          "fixed_also_allows_group_change": null,
+          "fixed_fleet_tuples": 6,
+          "fixed_subtotals": 1,
+          "last_only": 6,
+          "last_only_fleet_tuples": 6,
+          "one_group_step": 6,
+          "one_step": 6,
+          "plus_inherited": 6,
+          "settlement": {
+            "balances": 2,
+            "credits": 2,
+            "credits_matching_balance": 1,
+            "excluded_credits": [],
+            "fleet_tuples_matching_balance": 6,
+            "last_only_credits": 2,
+            "last_only_credits_matching_balance": 1
+          }
+        },
+        "month": 1
+      },
+      {
+        "additional": {
+          "duplicate_full": 0,
+          "inherited": 0,
+          "missing_fee_and_total": 0,
+          "previews": 0
+        },
+        "envelope": {
+          "all_fixed": 600,
+          "fixed_also_allows_drift": null,
+          "fixed_also_allows_group_change": null,
+          "fixed_fleet_tuples": 150,
+          "fixed_subtotals": 3,
+          "last_only": 600,
+          "last_only_fleet_tuples": 150,
+          "one_group_step": 600,
+          "one_step": 600,
+          "plus_inherited": 600,
+          "settlement": null
+        },
+        "half_step": {
+          "all_fixed": 18,
+          "fixed_also_allows_drift": null,
+          "fixed_also_allows_group_change": null,
+          "fixed_fleet_tuples": 18,
+          "fixed_subtotals": 2,
+          "last_only": 18,
+          "last_only_fleet_tuples": 18,
+          "one_group_step": 18,
+          "one_step": 18,
+          "plus_inherited": 18,
+          "settlement": null
+        },
+        "month": 2
+      }
+    ]
+  },
+  "build": 20510515,
+  "campaigns": 2,
+  "gross_payments_verified": false,
+  "holdout_eligible": false,
+  "identified_transfers": null,
+  "inputs": "italy-1920",
+  "schema": 1,
+  "split": "retrospective-calibration",
+  "witness": {
+    "actual_hull_prices": null,
+    "assumed_other_writes": 0,
+    "episode": "hard-april",
+    "matched_quote_months": 5,
+    "observed_other_writes": null,
+    "settlement_months_compared": 1,
+    "source": "constructed-price-counterexample",
+    "variants": [
+      {
+        "allocation": 3420797696.0,
+        "base_installment": 5790545.5,
+        "closing": 9113580544.0,
+        "commissioning": 42596200.0,
+        "expenses": 2094555648.0,
+        "income": 1326242048.0,
+        "individual_commission": 4053381.75,
+        "quotes": [
+          {
+            "fee": 0.0,
+            "monthly": 1813302272.0,
+            "total": 1581193216.0
+          },
+          {
+            "fee": 405915744.0,
+            "monthly": 1407386496.0,
+            "total": 1987108992.0
+          },
+          {
+            "fee": 507396512.0,
+            "monthly": 1305905792.0,
+            "total": 2088589696.0
+          }
+        ]
+      },
+      {
+        "allocation": 3420797696.0,
+        "base_installment": 5790546.0,
+        "closing": 9113580544.0,
+        "commissioning": 42596204.0,
+        "expenses": 2094555648.0,
+        "income": 1326242048.0,
+        "individual_commission": 4053382.25,
+        "quotes": [
+          {
+            "fee": 0.0,
+            "monthly": 1813302272.0,
+            "total": 1581193216.0
+          },
+          {
+            "fee": 405915744.0,
+            "monthly": 1407386496.0,
+            "total": 1987108992.0
+          },
+          {
+            "fee": 507396512.0,
+            "monthly": 1305905792.0,
+            "total": 2088589696.0
+          }
+        ]
+      }
+    ]
+  }
+}

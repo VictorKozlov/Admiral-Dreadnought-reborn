@@ -1,0 +1,904 @@
+{
+  "build": 20510515,
+  "split": "instrumented-timing-only",
+  "mode": "trace",
+  "schema": 1,
+  "requested": 1,
+  "historical": true,
+  "observer": "0.1.0",
+  "months": [
+    {
+      "mode": "trace",
+      "phases_ms": {
+        "PassableAreas": 5,
+        "RecalcCost": 0,
+        "PlayerRoutine_1": 2168,
+        "Battles_1": 223,
+        "Relationships": 193,
+        "TaskForces_1": 0,
+        "Straggle": 96,
+        "TaskForces_2": 0,
+        "Battles_2": 197,
+        "SubmarineBattles": 6,
+        "TransportLoses": 49,
+        "RefitShips": 230,
+        "ManageFleet": 1079,
+        "MoveVessels": 617,
+        "Events": 10,
+        "PlayerRoutine_2": 21,
+        "PlayerRoutine_3": 121,
+        "Save": 475
+      },
+      "timer": {
+        "total_ms": 5490,
+        "refit_ms": 230,
+        "residual_ms": 0,
+        "before_refit_ms": 2937
+      },
+      "longest_pass": "PlayerRoutine_1",
+      "trace": {
+        "steps": 48,
+        "span_ms": 5500.2343,
+        "recorded": {
+          "calls": 180,
+          "yields": 69,
+          "terminals": 40,
+          "exclusive_ms": 4602.7174,
+          "longest_exclusive_ms": 1887.4026,
+          "exclusive_thread_cpu_ms": 4140.625,
+          "exclusive_dotnet_bytes": 54768
+        },
+        "by_kind": {
+          "Advance": {
+            "calls": 10,
+            "yields": 0,
+            "terminals": 0,
+            "exclusive_ms": 123.3044,
+            "longest_exclusive_ms": 22.1103,
+            "exclusive_thread_cpu_ms": 109.375,
+            "exclusive_dotnet_bytes": 0
+          },
+          "Build": {
+            "calls": 9,
+            "yields": 0,
+            "terminals": 0,
+            "exclusive_ms": 389.1941,
+            "longest_exclusive_ms": 85.4994,
+            "exclusive_thread_cpu_ms": 312.5,
+            "exclusive_dotnet_bytes": 19368
+          },
+          "Cache": {
+            "calls": 10,
+            "yields": 0,
+            "terminals": 0,
+            "exclusive_ms": 8.2645,
+            "longest_exclusive_ms": 2.0677,
+            "exclusive_thread_cpu_ms": 46.875,
+            "exclusive_dotnet_bytes": 0
+          },
+          "CheckTech": {
+            "calls": 10,
+            "yields": 0,
+            "terminals": 0,
+            "exclusive_ms": 122.4193,
+            "longest_exclusive_ms": 15.9944,
+            "exclusive_thread_cpu_ms": 125.0,
+            "exclusive_dotnet_bytes": 0
+          },
+          "Clone": {
+            "calls": 30,
+            "yields": 0,
+            "terminals": 0,
+            "exclusive_ms": 236.5862,
+            "longest_exclusive_ms": 11.9071,
+            "exclusive_thread_cpu_ms": 296.875,
+            "exclusive_dotnet_bytes": 3360
+          },
+          "GenerateDesigns": {
+            "calls": 9,
+            "yields": 0,
+            "terminals": 9,
+            "exclusive_ms": 47.1639,
+            "longest_exclusive_ms": 18.1777,
+            "exclusive_thread_cpu_ms": 46.875,
+            "exclusive_dotnet_bytes": 1304
+          },
+          "Manage": {
+            "calls": 18,
+            "yields": 9,
+            "terminals": 9,
+            "exclusive_ms": 288.2461,
+            "longest_exclusive_ms": 60.6685,
+            "exclusive_thread_cpu_ms": 250.0,
+            "exclusive_dotnet_bytes": 5584
+          },
+          "Move": {
+            "calls": 18,
+            "yields": 9,
+            "terminals": 9,
+            "exclusive_ms": 497.5503,
+            "longest_exclusive_ms": 97.7153,
+            "exclusive_thread_cpu_ms": 515.625,
+            "exclusive_dotnet_bytes": 1256
+          },
+          "Navmesh": {
+            "calls": 4,
+            "yields": 2,
+            "terminals": 2,
+            "exclusive_ms": 0.0311,
+            "longest_exclusive_ms": 0.0224,
+            "exclusive_thread_cpu_ms": 0.0,
+            "exclusive_dotnet_bytes": 0
+          },
+          "Refit": {
+            "calls": 9,
+            "yields": 0,
+            "terminals": 9,
+            "exclusive_ms": 104.9699,
+            "longest_exclusive_ms": 44.2538,
+            "exclusive_thread_cpu_ms": 93.75,
+            "exclusive_dotnet_bytes": 1256
+          },
+          "Save": {
+            "calls": 1,
+            "yields": 0,
+            "terminals": 0,
+            "exclusive_ms": 474.6087,
+            "longest_exclusive_ms": 474.6087,
+            "exclusive_thread_cpu_ms": 484.375,
+            "exclusive_dotnet_bytes": 0
+          },
+          "Tasks": {
+            "calls": 3,
+            "yields": 2,
+            "terminals": 1,
+            "exclusive_ms": 0.1434,
+            "longest_exclusive_ms": 0.1403,
+            "exclusive_thread_cpu_ms": 0.0,
+            "exclusive_dotnet_bytes": 1280
+          },
+          "Turn": {
+            "calls": 48,
+            "yields": 47,
+            "terminals": 1,
+            "exclusive_ms": 2310.1178,
+            "longest_exclusive_ms": 1887.4026,
+            "exclusive_thread_cpu_ms": 1859.375,
+            "exclusive_dotnet_bytes": 21360
+          },
+          "UpdateCost": {
+            "calls": 1,
+            "yields": 0,
+            "terminals": 0,
+            "exclusive_ms": 0.1177,
+            "longest_exclusive_ms": 0.1177,
+            "exclusive_thread_cpu_ms": 0.0,
+            "exclusive_dotnet_bytes": 0
+          }
+        },
+        "generation": {
+          "starts": 0,
+          "ends": 0,
+          "steps": 0,
+          "yields": 0,
+          "waiting_enabled": 0,
+          "simple_refits": 0,
+          "small_try_budget": 0,
+          "starts_without_flags": 0,
+          "unmatched_steps": 0,
+          "unknown_try_steps": 0,
+          "unclosed": 0,
+          "observed_attempt_entries": 0,
+          "entries_by_limit": {},
+          "by_entry_state": {},
+          "observed_retry_lower_bound": null,
+          "generation_failures": null
+        },
+        "largest_step": {
+          "state": 3,
+          "next_state": 4,
+          "inclusive_ms": 2141.3908,
+          "by_kind": {
+            "Advance": {
+              "calls": 10,
+              "yields": 0,
+              "terminals": 0,
+              "exclusive_ms": 123.3044,
+              "longest_exclusive_ms": 22.1103,
+              "exclusive_thread_cpu_ms": 109.375,
+              "exclusive_dotnet_bytes": 0
+            },
+            "Cache": {
+              "calls": 10,
+              "yields": 0,
+              "terminals": 0,
+              "exclusive_ms": 8.2645,
+              "longest_exclusive_ms": 2.0677,
+              "exclusive_thread_cpu_ms": 46.875,
+              "exclusive_dotnet_bytes": 0
+            },
+            "CheckTech": {
+              "calls": 10,
+              "yields": 0,
+              "terminals": 0,
+              "exclusive_ms": 122.4193,
+              "longest_exclusive_ms": 15.9944,
+              "exclusive_thread_cpu_ms": 125.0,
+              "exclusive_dotnet_bytes": 0
+            },
+            "Turn": {
+              "calls": 1,
+              "yields": 1,
+              "terminals": 0,
+              "exclusive_ms": 1887.4026,
+              "longest_exclusive_ms": 1887.4026,
+              "exclusive_thread_cpu_ms": 1453.125,
+              "exclusive_dotnet_bytes": 11496
+            }
+          }
+        },
+        "span_thread_cpu_ms": 4609.375,
+        "span_dotnet_bytes": 170768,
+        "span_minus_timer_ms": 10.234300000000076,
+        "arm_to_turn_ms": 6572.0511,
+        "return_to_finish_ms": 71.4103,
+        "gaps": {
+          "count": 108,
+          "ms": 897.5169,
+          "median_ms": 0.1509,
+          "longest_ms": 197.2272,
+          "thread_cpu_ms": 468.75,
+          "dotnet_bytes": 116000
+        },
+        "largest_gap": {
+          "kind": "Turn",
+          "state": 11,
+          "result": 1,
+          "next": 12,
+          "following_kind": "Turn",
+          "following_state": 12,
+          "frames_elapsed": null,
+          "ms": 197.2272,
+          "dotnet_bytes": 72,
+          "thread_cpu_ms": 187.5
+        },
+        "frame_gaps": {
+          "unobserved": {
+            "count": 108,
+            "ms": 897.5169,
+            "median_ms": 0.1509,
+            "longest_ms": 197.2272,
+            "thread_cpu_ms": 468.75,
+            "dotnet_bytes": 116000
+          }
+        },
+        "by_return": {
+          "yield_then_resume": {
+            "count": 30,
+            "ms": 672.5454,
+            "median_ms": 5.1139,
+            "longest_ms": 197.2272,
+            "thread_cpu_ms": 343.75,
+            "dotnet_bytes": 13992
+          },
+          "yield_then_other": {
+            "count": 39,
+            "ms": 6.7879,
+            "median_ms": 0.0162,
+            "longest_ms": 1.3874,
+            "thread_cpu_ms": 0.0,
+            "dotnet_bytes": 96552
+          },
+          "terminal_return": {
+            "count": 39,
+            "ms": 218.1836,
+            "median_ms": 0.0108,
+            "longest_ms": 20.2904,
+            "thread_cpu_ms": 125.0,
+            "dotnet_bytes": 5456
+          }
+        }
+      },
+      "intervals": {
+        "RefitShips": {
+          "available": true,
+          "target": {
+            "timer_ms": 230,
+            "operation_ms": 104.9699,
+            "unassigned_ms": 125.0301,
+            "fraction": 0.45639086956521735,
+            "gap_to_90_ms": 102.0301,
+            "nominal_90": false,
+            "covers_next_ms": false
+          },
+          "lower_ms": 230.8701,
+          "upper_ms": 268.9568,
+          "timer_minus_inner_ms": -0.8701000000000079,
+          "measured": {
+            "calls": 19,
+            "yields": 10,
+            "terminals": 9,
+            "exclusive_ms": 105.1297,
+            "longest_exclusive_ms": 44.2538,
+            "exclusive_thread_cpu_ms": 93.75,
+            "exclusive_dotnet_bytes": 1256
+          },
+          "unattributed_recorded_ms": 0.15980000000000416,
+          "unsupported_segments": 0,
+          "gap": {
+            "count": 20,
+            "ms": 125.7404,
+            "median_ms": 2.3064,
+            "longest_ms": 20.2904,
+            "thread_cpu_ms": 62.5,
+            "dotnet_bytes": 26984
+          },
+          "by_frame": {
+            "unobserved": {
+              "count": 20,
+              "ms": 125.7404,
+              "median_ms": 2.3064,
+              "longest_ms": 20.2904,
+              "thread_cpu_ms": 62.5,
+              "dotnet_bytes": 26984
+            }
+          },
+          "by_kind": {
+            "Refit": {
+              "calls": 9,
+              "yields": 0,
+              "terminals": 9,
+              "exclusive_ms": 104.9699,
+              "longest_exclusive_ms": 44.2538,
+              "exclusive_thread_cpu_ms": 93.75,
+              "exclusive_dotnet_bytes": 1256
+            }
+          },
+          "by_nation": {
+            "austria": {
+              "Refit": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 0.004,
+                "longest_exclusive_ms": 0.004,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              }
+            },
+            "britain": {
+              "Refit": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 37.0767,
+                "longest_exclusive_ms": 37.0767,
+                "exclusive_thread_cpu_ms": 31.25,
+                "exclusive_dotnet_bytes": 1256
+              }
+            },
+            "china": {
+              "Refit": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 0.0042,
+                "longest_exclusive_ms": 0.0042,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              }
+            },
+            "france": {
+              "Refit": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 0.0028,
+                "longest_exclusive_ms": 0.0028,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              }
+            },
+            "italy": {
+              "Refit": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 23.6135,
+                "longest_exclusive_ms": 23.6135,
+                "exclusive_thread_cpu_ms": 31.25,
+                "exclusive_dotnet_bytes": 0
+              }
+            },
+            "japan": {
+              "Refit": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 0.0052,
+                "longest_exclusive_ms": 0.0052,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              }
+            },
+            "russia": {
+              "Refit": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 0.0048,
+                "longest_exclusive_ms": 0.0048,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              }
+            },
+            "spain": {
+              "Refit": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 0.0049,
+                "longest_exclusive_ms": 0.0049,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              }
+            },
+            "usa": {
+              "Refit": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 44.2538,
+                "longest_exclusive_ms": 44.2538,
+                "exclusive_thread_cpu_ms": 31.25,
+                "exclusive_dotnet_bytes": 0
+              }
+            }
+          },
+          "generation": {
+            "starts": 0,
+            "ends": 0,
+            "steps": 0,
+            "yields": 0,
+            "waiting_enabled": 0,
+            "simple_refits": 0,
+            "small_try_budget": 0,
+            "starts_without_flags": 0,
+            "unmatched_steps": 0,
+            "unknown_try_steps": 0,
+            "unclosed": 0,
+            "observed_attempt_entries": 0,
+            "entries_by_limit": {},
+            "by_entry_state": {},
+            "observed_retry_lower_bound": null,
+            "generation_failures": null
+          }
+        },
+        "ManageFleet": {
+          "available": true,
+          "target": {
+            "timer_ms": 1079,
+            "operation_ms": 961.1903,
+            "unassigned_ms": 117.80970000000002,
+            "fraction": 0.8908158480074142,
+            "gap_to_90_ms": 9.909700000000043,
+            "nominal_90": false,
+            "covers_next_ms": false
+          },
+          "lower_ms": 1079.3575,
+          "upper_ms": 1079.4529,
+          "timer_minus_inner_ms": -0.35750000000007276,
+          "measured": {
+            "calls": 76,
+            "yields": 19,
+            "terminals": 18,
+            "exclusive_ms": 961.3618,
+            "longest_exclusive_ms": 85.4994,
+            "exclusive_thread_cpu_ms": 906.25,
+            "exclusive_dotnet_bytes": 29616
+          },
+          "unattributed_recorded_ms": 0.1715000000000373,
+          "unsupported_segments": 0,
+          "gap": {
+            "count": 38,
+            "ms": 117.9957,
+            "median_ms": 0.0179,
+            "longest_ms": 17.2772,
+            "thread_cpu_ms": 78.125,
+            "dotnet_bytes": 49832
+          },
+          "by_frame": {
+            "unobserved": {
+              "count": 38,
+              "ms": 117.9957,
+              "median_ms": 0.0179,
+              "longest_ms": 17.2772,
+              "thread_cpu_ms": 78.125,
+              "dotnet_bytes": 49832
+            }
+          },
+          "by_kind": {
+            "Build": {
+              "calls": 9,
+              "yields": 0,
+              "terminals": 0,
+              "exclusive_ms": 389.1941,
+              "longest_exclusive_ms": 85.4994,
+              "exclusive_thread_cpu_ms": 312.5,
+              "exclusive_dotnet_bytes": 19368
+            },
+            "Clone": {
+              "calls": 30,
+              "yields": 0,
+              "terminals": 0,
+              "exclusive_ms": 236.5862,
+              "longest_exclusive_ms": 11.9071,
+              "exclusive_thread_cpu_ms": 296.875,
+              "exclusive_dotnet_bytes": 3360
+            },
+            "GenerateDesigns": {
+              "calls": 9,
+              "yields": 0,
+              "terminals": 9,
+              "exclusive_ms": 47.1639,
+              "longest_exclusive_ms": 18.1777,
+              "exclusive_thread_cpu_ms": 46.875,
+              "exclusive_dotnet_bytes": 1304
+            },
+            "Manage": {
+              "calls": 18,
+              "yields": 9,
+              "terminals": 9,
+              "exclusive_ms": 288.2461,
+              "longest_exclusive_ms": 60.6685,
+              "exclusive_thread_cpu_ms": 250.0,
+              "exclusive_dotnet_bytes": 5584
+            }
+          },
+          "by_nation": {
+            "austria": {
+              "Build": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 0.0939,
+                "longest_exclusive_ms": 0.0939,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              },
+              "GenerateDesigns": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 14.1424,
+                "longest_exclusive_ms": 14.1424,
+                "exclusive_thread_cpu_ms": 15.625,
+                "exclusive_dotnet_bytes": 0
+              },
+              "Manage": {
+                "calls": 2,
+                "yields": 1,
+                "terminals": 1,
+                "exclusive_ms": 19.453,
+                "longest_exclusive_ms": 16.0132,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 40
+              }
+            },
+            "britain": {
+              "Build": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 62.6872,
+                "longest_exclusive_ms": 62.6872,
+                "exclusive_thread_cpu_ms": 62.5,
+                "exclusive_dotnet_bytes": 17688
+              },
+              "Clone": {
+                "calls": 5,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 40.3235,
+                "longest_exclusive_ms": 10.3581,
+                "exclusive_thread_cpu_ms": 46.875,
+                "exclusive_dotnet_bytes": 560
+              },
+              "GenerateDesigns": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 0.182,
+                "longest_exclusive_ms": 0.182,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 1304
+              },
+              "Manage": {
+                "calls": 2,
+                "yields": 1,
+                "terminals": 1,
+                "exclusive_ms": 37.3885,
+                "longest_exclusive_ms": 32.4157,
+                "exclusive_thread_cpu_ms": 31.25,
+                "exclusive_dotnet_bytes": 5304
+              }
+            },
+            "china": {
+              "Build": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 59.0395,
+                "longest_exclusive_ms": 59.0395,
+                "exclusive_thread_cpu_ms": 46.875,
+                "exclusive_dotnet_bytes": 336
+              },
+              "Clone": {
+                "calls": 5,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 37.8452,
+                "longest_exclusive_ms": 9.2826,
+                "exclusive_thread_cpu_ms": 46.875,
+                "exclusive_dotnet_bytes": 560
+              },
+              "GenerateDesigns": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 0.001,
+                "longest_exclusive_ms": 0.001,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              },
+              "Manage": {
+                "calls": 2,
+                "yields": 1,
+                "terminals": 1,
+                "exclusive_ms": 25.2609,
+                "longest_exclusive_ms": 22.1855,
+                "exclusive_thread_cpu_ms": 31.25,
+                "exclusive_dotnet_bytes": 32
+              }
+            },
+            "france": {
+              "Build": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 85.4994,
+                "longest_exclusive_ms": 85.4994,
+                "exclusive_thread_cpu_ms": 62.5,
+                "exclusive_dotnet_bytes": 336
+              },
+              "Clone": {
+                "calls": 5,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 44.0623,
+                "longest_exclusive_ms": 11.5014,
+                "exclusive_thread_cpu_ms": 62.5,
+                "exclusive_dotnet_bytes": 560
+              },
+              "GenerateDesigns": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 14.656,
+                "longest_exclusive_ms": 14.656,
+                "exclusive_thread_cpu_ms": 15.625,
+                "exclusive_dotnet_bytes": 0
+              },
+              "Manage": {
+                "calls": 2,
+                "yields": 1,
+                "terminals": 1,
+                "exclusive_ms": 40.5825,
+                "longest_exclusive_ms": 37.3184,
+                "exclusive_thread_cpu_ms": 31.25,
+                "exclusive_dotnet_bytes": 40
+              }
+            },
+            "italy": {
+              "Build": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 56.071,
+                "longest_exclusive_ms": 56.071,
+                "exclusive_thread_cpu_ms": 46.875,
+                "exclusive_dotnet_bytes": 336
+              },
+              "Clone": {
+                "calls": 5,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 39.1027,
+                "longest_exclusive_ms": 11.9071,
+                "exclusive_thread_cpu_ms": 46.875,
+                "exclusive_dotnet_bytes": 560
+              },
+              "GenerateDesigns": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 18.1777,
+                "longest_exclusive_ms": 18.1777,
+                "exclusive_thread_cpu_ms": 15.625,
+                "exclusive_dotnet_bytes": 0
+              },
+              "Manage": {
+                "calls": 2,
+                "yields": 1,
+                "terminals": 1,
+                "exclusive_ms": 24.2616,
+                "longest_exclusive_ms": 23.8737,
+                "exclusive_thread_cpu_ms": 15.625,
+                "exclusive_dotnet_bytes": 32
+              }
+            },
+            "japan": {
+              "Build": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 0.1416,
+                "longest_exclusive_ms": 0.1416,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              },
+              "GenerateDesigns": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 0.0015,
+                "longest_exclusive_ms": 0.0015,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              },
+              "Manage": {
+                "calls": 2,
+                "yields": 1,
+                "terminals": 1,
+                "exclusive_ms": 65.2693,
+                "longest_exclusive_ms": 60.6685,
+                "exclusive_thread_cpu_ms": 62.5,
+                "exclusive_dotnet_bytes": 32
+              }
+            },
+            "russia": {
+              "Build": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 0.0613,
+                "longest_exclusive_ms": 0.0613,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              },
+              "GenerateDesigns": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 0.0012,
+                "longest_exclusive_ms": 0.0012,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              },
+              "Manage": {
+                "calls": 2,
+                "yields": 1,
+                "terminals": 1,
+                "exclusive_ms": 21.1157,
+                "longest_exclusive_ms": 17.6834,
+                "exclusive_thread_cpu_ms": 31.25,
+                "exclusive_dotnet_bytes": 40
+              }
+            },
+            "spain": {
+              "Build": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 58.9438,
+                "longest_exclusive_ms": 58.9438,
+                "exclusive_thread_cpu_ms": 46.875,
+                "exclusive_dotnet_bytes": 336
+              },
+              "Clone": {
+                "calls": 5,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 36.2204,
+                "longest_exclusive_ms": 8.8437,
+                "exclusive_thread_cpu_ms": 46.875,
+                "exclusive_dotnet_bytes": 560
+              },
+              "GenerateDesigns": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 0.0011,
+                "longest_exclusive_ms": 0.0011,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              },
+              "Manage": {
+                "calls": 2,
+                "yields": 1,
+                "terminals": 1,
+                "exclusive_ms": 16.4859,
+                "longest_exclusive_ms": 16.3296,
+                "exclusive_thread_cpu_ms": 15.625,
+                "exclusive_dotnet_bytes": 32
+              }
+            },
+            "usa": {
+              "Build": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 66.6564,
+                "longest_exclusive_ms": 66.6564,
+                "exclusive_thread_cpu_ms": 46.875,
+                "exclusive_dotnet_bytes": 336
+              },
+              "Clone": {
+                "calls": 5,
+                "yields": 0,
+                "terminals": 0,
+                "exclusive_ms": 39.0321,
+                "longest_exclusive_ms": 8.5709,
+                "exclusive_thread_cpu_ms": 46.875,
+                "exclusive_dotnet_bytes": 560
+              },
+              "GenerateDesigns": {
+                "calls": 1,
+                "yields": 0,
+                "terminals": 1,
+                "exclusive_ms": 0.001,
+                "longest_exclusive_ms": 0.001,
+                "exclusive_thread_cpu_ms": 0.0,
+                "exclusive_dotnet_bytes": 0
+              },
+              "Manage": {
+                "calls": 2,
+                "yields": 1,
+                "terminals": 1,
+                "exclusive_ms": 38.4287,
+                "longest_exclusive_ms": 35.4331,
+                "exclusive_thread_cpu_ms": 31.25,
+                "exclusive_dotnet_bytes": 32
+              }
+            }
+          },
+          "generation": {
+            "starts": 0,
+            "ends": 0,
+            "steps": 0,
+            "yields": 0,
+            "waiting_enabled": 0,
+            "simple_refits": 0,
+            "small_try_budget": 0,
+            "starts_without_flags": 0,
+            "unmatched_steps": 0,
+            "unknown_try_steps": 0,
+            "unclosed": 0,
+            "observed_attempt_entries": 0,
+            "entries_by_limit": {},
+            "by_entry_state": {},
+            "observed_retry_lower_bound": null,
+            "generation_failures": null
+          }
+        }
+      },
+      "process_io_bytes": {
+        "read_bytes": 1386048,
+        "write_bytes": 2585158
+      },
+      "external_wait_ms": null,
+      "io_elapsed_ms": null,
+      "tracing_overhead_ms": null
+    }
+  ]
+}

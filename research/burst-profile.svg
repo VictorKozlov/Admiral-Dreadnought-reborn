@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="512" viewBox="0 0 1120 512" role="img" aria-labelledby="title desc">
+<title id="title">Fleet management in two German campaign replays</title>
+<desc id="desc">Two bars on the same time scale compare exclusive step costs. The first run spent more time in parts placement. The second spent more in generation. The work differed, so this is not a speed comparison.</desc>
+<rect width="1120" height="512" rx="14" fill="#f7f6f1"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="44.00" y="44" fill="#14695e" font-weight="700" font-size="15" text-anchor="start">GERMANY   /   APRIL 1892     •     MIXED DESIGNS</text>
+<text x="44.00" y="89" fill="#183a47" font-weight="700" font-size="34" text-anchor="start">Where the fleet managers spent their time</text>
+<text x="44.00" y="122" fill="#183a47" font-weight="400" font-size="19" text-anchor="start">Both runs started from the same save. The AI produced different designs and orders.</text>
+<rect x="44.00" y="152" width="16.00" height="16" fill="#126c61"/>
+<text x="69.00" y="166" fill="#183a47" font-weight="400" font-size="17" text-anchor="start">Part placement</text>
+<rect x="270.00" y="152" width="16.00" height="16" fill="#26476b"/>
+<text x="295.00" y="166" fill="#183a47" font-weight="400" font-size="17" text-anchor="start">Ship generation</text>
+<rect x="512.00" y="152" width="16.00" height="16" fill="#d89a39"/>
+<text x="537.00" y="166" fill="#183a47" font-weight="400" font-size="17" text-anchor="start">Weight reduction</text>
+<rect x="742.00" y="152" width="16.00" height="16" fill="#d5dce0"/>
+<text x="767.00" y="166" fill="#183a47" font-weight="400" font-size="17" text-anchor="start">Other work and gaps</text>
+<rect x="194.00" y="220" width="1.00" height="178" fill="#c1cfd0"/>
+<text x="194.00" y="209" fill="#41606a" font-weight="400" font-size="15" text-anchor="middle">0 s</text>
+<rect x="324.00" y="220" width="1.00" height="178" fill="#c1cfd0"/>
+<text x="324.00" y="209" fill="#41606a" font-weight="400" font-size="15" text-anchor="middle">10 s</text>
+<rect x="454.00" y="220" width="1.00" height="178" fill="#c1cfd0"/>
+<text x="454.00" y="209" fill="#41606a" font-weight="400" font-size="15" text-anchor="middle">20 s</text>
+<rect x="584.00" y="220" width="1.00" height="178" fill="#c1cfd0"/>
+<text x="584.00" y="209" fill="#41606a" font-weight="400" font-size="15" text-anchor="middle">30 s</text>
+<rect x="714.00" y="220" width="1.00" height="178" fill="#c1cfd0"/>
+<text x="714.00" y="209" fill="#41606a" font-weight="400" font-size="15" text-anchor="middle">40 s</text>
+<rect x="844.00" y="220" width="1.00" height="178" fill="#c1cfd0"/>
+<text x="844.00" y="209" fill="#41606a" font-weight="400" font-size="15" text-anchor="middle">50 s</text>
+<rect x="974.00" y="220" width="1.00" height="178" fill="#c1cfd0"/>
+<text x="974.00" y="209" fill="#41606a" font-weight="400" font-size="15" text-anchor="middle">60 s</text>
+<text x="44.00" y="258" fill="#183a47" font-weight="700" font-size="19" text-anchor="start">Run C002</text>
+<text x="44.00" y="281" fill="#41606a" font-weight="400" font-size="15" text-anchor="start">6 searches</text>
+<rect x="194.00" y="236" width="420.94" height="56" fill="#126c61"/>
+<text x="404.47" y="271" fill="white" font-weight="700" font-size="18" text-anchor="middle">32.4</text>
+<rect x="614.94" y="236" width="196.69" height="56" fill="#26476b"/>
+<text x="713.28" y="271" fill="white" font-weight="700" font-size="18" text-anchor="middle">15.1</text>
+<rect x="811.63" y="236" width="61.31" height="56" fill="#d89a39"/>
+<text x="842.28" y="271" fill="#173240" font-weight="700" font-size="18" text-anchor="middle">4.7</text>
+<rect x="872.94" y="236" width="62.17" height="56" fill="#d5dce0"/>
+<text x="904.03" y="271" fill="#173240" font-weight="700" font-size="18" text-anchor="middle">4.8</text>
+<text x="1074.00" y="271" fill="#183a47" font-weight="700" font-size="21" text-anchor="end">57.0 s</text>
+<text x="44.00" y="346" fill="#183a47" font-weight="700" font-size="19" text-anchor="start">Run C005</text>
+<text x="44.00" y="369" fill="#41606a" font-weight="400" font-size="15" text-anchor="start">5 searches</text>
+<rect x="194.00" y="324" width="164.29" height="56" fill="#126c61"/>
+<text x="276.15" y="359" fill="white" font-weight="700" font-size="18" text-anchor="middle">12.6</text>
+<rect x="358.29" y="324" width="271.41" height="56" fill="#26476b"/>
+<text x="494.00" y="359" fill="white" font-weight="700" font-size="18" text-anchor="middle">20.9</text>
+<rect x="629.70" y="324" width="65.29" height="56" fill="#d89a39"/>
+<text x="662.35" y="359" fill="#173240" font-weight="700" font-size="18" text-anchor="middle">5.0</text>
+<rect x="694.99" y="324" width="65.09" height="56" fill="#d5dce0"/>
+<text x="727.53" y="359" fill="#173240" font-weight="700" font-size="18" text-anchor="middle">5.0</text>
+<text x="1074.00" y="359" fill="#183a47" font-weight="700" font-size="21" text-anchor="end">43.5 s</text>
+<rect x="44.00" y="415" width="1030.00" height="1" fill="#cfdbd8"/>
+<text x="44.00" y="449" fill="#183a47" font-weight="700" font-size="20" text-anchor="start">One French parts step took 20.05 seconds in the first replay.</text>
+<text x="44.00" y="479" fill="#41606a" font-weight="400" font-size="16" text-anchor="start">Values are exclusive elapsed seconds. Separate timing controls had different workloads.</text>
+</g></svg>

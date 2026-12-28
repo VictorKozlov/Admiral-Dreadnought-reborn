@@ -1,0 +1,1168 @@
+{
+  "schema": 1,
+  "split": "per-call-clock-comparison",
+  "reference": "C009",
+  "stock_credit": false,
+  "performance_credit": false,
+  "pairs": [
+    {
+      "experiment": "paired",
+      "runs": [
+        {
+          "key": "C012",
+          "detailed": false,
+          "world": {
+            "prepared": 1,
+            "changed": 1302,
+            "bad": 0,
+            "unitDraws": 541,
+            "provinces": 332
+          },
+          "roots": 453,
+          "phase_rejected": null,
+          "scopes": 544,
+          "opening_answers": 0,
+          "historical": false,
+          "outcome": {
+            "additions": [
+              {
+                "nation": "france",
+                "kind": "bb",
+                "count": 1
+              },
+              {
+                "nation": "usa",
+                "kind": "bb",
+                "count": 1
+              }
+            ],
+            "removed": 2,
+            "orders": [
+              {
+                "nation": "britain",
+                "kind": "ca",
+                "count": 2
+              },
+              {
+                "nation": "britain",
+                "kind": "tb",
+                "count": 3
+              },
+              {
+                "nation": "france",
+                "kind": "ca",
+                "count": 2
+              },
+              {
+                "nation": "france",
+                "kind": "tb",
+                "count": 3
+              },
+              {
+                "nation": "usa",
+                "kind": "cl",
+                "count": 3
+              },
+              {
+                "nation": "usa",
+                "kind": "tb",
+                "count": 3
+              }
+            ],
+            "builds": 16,
+            "linked_new_hulls": 0,
+            "treasury": 1018016384.0
+          },
+          "failures": 3,
+          "starts": 2,
+          "retries": 3,
+          "limits": 0,
+          "stop": "complete",
+          "map": {
+            "elapsed_ms": 44203,
+            "answers": 4,
+            "prompt_ms": 53
+          },
+          "frequency": 10000000,
+          "game_ms": 43689,
+          "management_ms": 41925,
+          "dispatch_ticks": 437925958,
+          "calls": {
+            "Turn": {
+              "calls": 46,
+              "ticks": null
+            },
+            "UpdateCost": {
+              "calls": 1,
+              "ticks": null
+            },
+            "Cache": {
+              "calls": 10,
+              "ticks": null
+            },
+            "Advance": {
+              "calls": 10,
+              "ticks": null
+            },
+            "CheckTech": {
+              "calls": 10,
+              "ticks": null
+            },
+            "Tasks": {
+              "calls": 27,
+              "ticks": null
+            },
+            "Navmesh": {
+              "calls": 52,
+              "ticks": null
+            },
+            "Refit": {
+              "calls": 10,
+              "ticks": null
+            },
+            "Manage": {
+              "calls": 18,
+              "ticks": null
+            },
+            "DeleteDesigns": {
+              "calls": 9,
+              "ticks": null
+            },
+            "GenerateDesigns": {
+              "calls": 13,
+              "ticks": null
+            },
+            "Build": {
+              "calls": 9,
+              "ticks": null
+            },
+            "Clone": {
+              "calls": 16,
+              "ticks": null
+            },
+            "BuildSubs": {
+              "calls": 9,
+              "ticks": null
+            },
+            "Shared": {
+              "calls": 2,
+              "ticks": null
+            },
+            "Model": {
+              "calls": 4,
+              "ticks": null
+            },
+            "GenerateShip": {
+              "calls": 87,
+              "ticks": null
+            },
+            "Parts": {
+              "calls": 182,
+              "ticks": null
+            },
+            "Reduce": {
+              "calls": 5,
+              "ticks": null
+            },
+            "Tonnage": {
+              "calls": 5,
+              "ticks": null
+            },
+            "Move": {
+              "calls": 18,
+              "ticks": null
+            },
+            "Save": {
+              "calls": 1,
+              "ticks": null
+            }
+          }
+        },
+        {
+          "key": "C013",
+          "detailed": true,
+          "world": {
+            "prepared": 1,
+            "changed": 1302,
+            "bad": 0,
+            "unitDraws": 541,
+            "provinces": 332
+          },
+          "roots": 453,
+          "phase_rejected": null,
+          "scopes": 544,
+          "opening_answers": 0,
+          "historical": false,
+          "outcome": {
+            "additions": [
+              {
+                "nation": "france",
+                "kind": "bb",
+                "count": 1
+              },
+              {
+                "nation": "usa",
+                "kind": "bb",
+                "count": 1
+              }
+            ],
+            "removed": 2,
+            "orders": [
+              {
+                "nation": "britain",
+                "kind": "ca",
+                "count": 2
+              },
+              {
+                "nation": "britain",
+                "kind": "tb",
+                "count": 3
+              },
+              {
+                "nation": "france",
+                "kind": "ca",
+                "count": 2
+              },
+              {
+                "nation": "france",
+                "kind": "tb",
+                "count": 3
+              },
+              {
+                "nation": "usa",
+                "kind": "cl",
+                "count": 3
+              },
+              {
+                "nation": "usa",
+                "kind": "tb",
+                "count": 3
+              }
+            ],
+            "builds": 16,
+            "linked_new_hulls": 0,
+            "treasury": 1018016384.0
+          },
+          "failures": 3,
+          "starts": 2,
+          "retries": 3,
+          "limits": 0,
+          "stop": "complete",
+          "map": {
+            "elapsed_ms": 44449,
+            "answers": 4,
+            "prompt_ms": 52
+          },
+          "frequency": 10000000,
+          "game_ms": 43902,
+          "management_ms": 42111,
+          "dispatch_ticks": 440265218,
+          "calls": {
+            "Turn": {
+              "calls": 46,
+              "ticks": 3733857
+            },
+            "UpdateCost": {
+              "calls": 1,
+              "ticks": 1056
+            },
+            "Cache": {
+              "calls": 10,
+              "ticks": 83698
+            },
+            "Advance": {
+              "calls": 10,
+              "ticks": 264592
+            },
+            "CheckTech": {
+              "calls": 10,
+              "ticks": 1640925
+            },
+            "Tasks": {
+              "calls": 27,
+              "ticks": 1447347
+            },
+            "Navmesh": {
+              "calls": 52,
+              "ticks": 3963
+            },
+            "Refit": {
+              "calls": 10,
+              "ticks": 439004
+            },
+            "Manage": {
+              "calls": 18,
+              "ticks": 542993
+            },
+            "DeleteDesigns": {
+              "calls": 9,
+              "ticks": 27188
+            },
+            "GenerateDesigns": {
+              "calls": 13,
+              "ticks": 457179
+            },
+            "Build": {
+              "calls": 9,
+              "ticks": 577957
+            },
+            "Clone": {
+              "calls": 16,
+              "ticks": 538957
+            },
+            "BuildSubs": {
+              "calls": 9,
+              "ticks": 30768
+            },
+            "Shared": {
+              "calls": 2,
+              "ticks": 984
+            },
+            "Model": {
+              "calls": 4,
+              "ticks": 9041782
+            },
+            "GenerateShip": {
+              "calls": 87,
+              "ticks": 117946647
+            },
+            "Parts": {
+              "calls": 182,
+              "ticks": 261506224
+            },
+            "Reduce": {
+              "calls": 5,
+              "ticks": 8780555
+            },
+            "Tonnage": {
+              "calls": 5,
+              "ticks": 1834553
+            },
+            "Move": {
+              "calls": 18,
+              "ticks": 1558689
+            },
+            "Save": {
+              "calls": 1,
+              "ticks": 2592809
+            }
+          }
+        }
+      ],
+      "sequence": {
+        "matched_prefix": 544,
+        "lengths": [
+          544,
+          544
+        ],
+        "same": true,
+        "first_left": null,
+        "first_right": null
+      },
+      "opening": {
+        "different_development": 0,
+        "wealth_equal": true
+      },
+      "outcomes": {
+        "compared_fields": 33,
+        "changed_fields": [
+          "Ships",
+          "MovingGroups"
+        ],
+        "changed_count": 2,
+        "equivalent_except_timestamp": false,
+        "players": {
+          "all_players": {
+            "rows": 224,
+            "changed_rows": 0,
+            "changed": {
+              "cash": 0,
+              "wealth_growth": 0,
+              "research": 0,
+              "training": 0,
+              "transport": 0,
+              "capacity": 0
+            }
+          },
+          "major_powers": {
+            "rows": 10,
+            "changed_rows": 0,
+            "changed": {
+              "cash": 0,
+              "wealth_growth": 0,
+              "research": 0,
+              "training": 0,
+              "transport": 0,
+              "capacity": 0
+            }
+          },
+          "human": {
+            "rows": 1,
+            "changed_rows": 0,
+            "changed": {
+              "cash": 0,
+              "wealth_growth": 0,
+              "research": 0,
+              "training": 0,
+              "transport": 0,
+              "capacity": 0
+            }
+          }
+        },
+        "provinces": {
+          "rows": 332,
+          "changed_rows": 0,
+          "changed": {
+            "controller": 0,
+            "income_growth": 0,
+            "population_growth": 0,
+            "population": 0,
+            "oil": 0
+          }
+        },
+        "ports": {
+          "rows": 365,
+          "changed_rows": 0,
+          "changed": {
+            "capacity_growth": 0
+          }
+        },
+        "surface": {
+          "common": {
+            "rows": 993,
+            "changed_rows": 130,
+            "changed": {
+              "design_key": 0,
+              "ship_type": 0,
+              "refit_progress": 0,
+              "status": 0
+            }
+          },
+          "rows": [
+            1011,
+            1011
+          ],
+          "opening_rows": 997,
+          "new_keys": [
+            18,
+            18
+          ],
+          "shared_new_keys": 0,
+          "opening_keys_missing_at_exit": [
+            4,
+            4
+          ]
+        },
+        "submarines": {
+          "common": {
+            "rows": 0,
+            "changed_rows": 0,
+            "changed": {
+              "status": 0
+            }
+          },
+          "rows": [
+            0,
+            0
+          ],
+          "opening_rows": 0,
+          "new_keys": [
+            0,
+            0
+          ],
+          "shared_new_keys": 0,
+          "opening_keys_missing_at_exit": [
+            0,
+            0
+          ]
+        },
+        "events": {
+          "counts": [
+            1,
+            1
+          ],
+          "ordered_equal": true,
+          "ordered_equal_excluding_seeds": true,
+          "different_seed_positions": 0
+        }
+      },
+      "disagreements": [
+        "saved_state"
+      ],
+      "ship_roles": {
+        "compared": 993,
+        "changed": 0,
+        "building": 0
+      },
+      "identity_check": {
+        "bijection": true,
+        "counts": {
+          "ships": 18,
+          "parts": 44,
+          "groups": 14
+        },
+        "references": 130,
+        "changed_sections": [],
+        "residual_ship_slots": {},
+        "equal_after_mapping": true
+      },
+      "observed_match": false,
+      "hidden_search_verified": false,
+      "whole_turn_overhead_ms": null,
+      "references": [
+        {
+          "reasons": [],
+          "path": {
+            "matched_prefix": 544,
+            "lengths": [
+              544,
+              544
+            ],
+            "same": true,
+            "first_left": null,
+            "first_right": null
+          },
+          "identity_check": {
+            "bijection": true,
+            "counts": {
+              "ships": 18,
+              "parts": 44,
+              "groups": 14
+            },
+            "references": 130,
+            "changed_sections": [],
+            "residual_ship_slots": {},
+            "equal_after_mapping": true
+          }
+        },
+        {
+          "reasons": [],
+          "path": {
+            "matched_prefix": 544,
+            "lengths": [
+              544,
+              544
+            ],
+            "same": true,
+            "first_left": null,
+            "first_right": null
+          },
+          "identity_check": {
+            "bijection": true,
+            "counts": {
+              "ships": 18,
+              "parts": 44,
+              "groups": 14
+            },
+            "references": 130,
+            "changed_sections": [],
+            "residual_ship_slots": {},
+            "equal_after_mapping": true
+          }
+        }
+      ],
+      "comparison": {
+        "reasons": [],
+        "visible_difference_ms": {
+          "game_ms": 213,
+          "dispatch_ms": 233.926,
+          "map_ms": 246
+        },
+        "shared_hook_cost_ms": null,
+        "equivalent_hidden_search": null
+      }
+    },
+    {
+      "experiment": "paired",
+      "runs": [
+        {
+          "key": "C014",
+          "detailed": true,
+          "world": {
+            "prepared": 1,
+            "changed": 1302,
+            "bad": 0,
+            "unitDraws": 541,
+            "provinces": 332
+          },
+          "roots": 453,
+          "phase_rejected": null,
+          "scopes": 544,
+          "opening_answers": 0,
+          "historical": false,
+          "outcome": {
+            "additions": [
+              {
+                "nation": "france",
+                "kind": "bb",
+                "count": 1
+              },
+              {
+                "nation": "usa",
+                "kind": "bb",
+                "count": 1
+              }
+            ],
+            "removed": 2,
+            "orders": [
+              {
+                "nation": "britain",
+                "kind": "ca",
+                "count": 2
+              },
+              {
+                "nation": "britain",
+                "kind": "tb",
+                "count": 3
+              },
+              {
+                "nation": "france",
+                "kind": "ca",
+                "count": 2
+              },
+              {
+                "nation": "france",
+                "kind": "tb",
+                "count": 3
+              },
+              {
+                "nation": "usa",
+                "kind": "cl",
+                "count": 3
+              },
+              {
+                "nation": "usa",
+                "kind": "tb",
+                "count": 3
+              }
+            ],
+            "builds": 16,
+            "linked_new_hulls": 0,
+            "treasury": 1018016384.0
+          },
+          "failures": 3,
+          "starts": 2,
+          "retries": 3,
+          "limits": 0,
+          "stop": "complete",
+          "map": {
+            "elapsed_ms": 44427,
+            "answers": 4,
+            "prompt_ms": 53
+          },
+          "frequency": 10000000,
+          "game_ms": 43896,
+          "management_ms": 42130,
+          "dispatch_ticks": 440007586,
+          "calls": {
+            "Turn": {
+              "calls": 46,
+              "ticks": 3842032
+            },
+            "UpdateCost": {
+              "calls": 1,
+              "ticks": 1020
+            },
+            "Cache": {
+              "calls": 10,
+              "ticks": 77898
+            },
+            "Advance": {
+              "calls": 10,
+              "ticks": 247156
+            },
+            "CheckTech": {
+              "calls": 10,
+              "ticks": 1620667
+            },
+            "Tasks": {
+              "calls": 27,
+              "ticks": 1474610
+            },
+            "Navmesh": {
+              "calls": 52,
+              "ticks": 3750
+            },
+            "Refit": {
+              "calls": 10,
+              "ticks": 285817
+            },
+            "Manage": {
+              "calls": 18,
+              "ticks": 536959
+            },
+            "DeleteDesigns": {
+              "calls": 9,
+              "ticks": 27444
+            },
+            "GenerateDesigns": {
+              "calls": 13,
+              "ticks": 507317
+            },
+            "Build": {
+              "calls": 9,
+              "ticks": 624370
+            },
+            "Clone": {
+              "calls": 16,
+              "ticks": 638282
+            },
+            "BuildSubs": {
+              "calls": 9,
+              "ticks": 29114
+            },
+            "Shared": {
+              "calls": 2,
+              "ticks": 1004
+            },
+            "Model": {
+              "calls": 4,
+              "ticks": 9451261
+            },
+            "GenerateShip": {
+              "calls": 87,
+              "ticks": 116604131
+            },
+            "Parts": {
+              "calls": 182,
+              "ticks": 263193929
+            },
+            "Reduce": {
+              "calls": 5,
+              "ticks": 9083536
+            },
+            "Tonnage": {
+              "calls": 5,
+              "ticks": 1689898
+            },
+            "Move": {
+              "calls": 18,
+              "ticks": 1220654
+            },
+            "Save": {
+              "calls": 1,
+              "ticks": 2530840
+            }
+          }
+        },
+        {
+          "key": "C015",
+          "detailed": false,
+          "world": {
+            "prepared": 1,
+            "changed": 1302,
+            "bad": 0,
+            "unitDraws": 541,
+            "provinces": 332
+          },
+          "roots": 453,
+          "phase_rejected": null,
+          "scopes": 544,
+          "opening_answers": 0,
+          "historical": false,
+          "outcome": {
+            "additions": [
+              {
+                "nation": "france",
+                "kind": "bb",
+                "count": 1
+              },
+              {
+                "nation": "usa",
+                "kind": "bb",
+                "count": 1
+              }
+            ],
+            "removed": 2,
+            "orders": [
+              {
+                "nation": "britain",
+                "kind": "ca",
+                "count": 2
+              },
+              {
+                "nation": "britain",
+                "kind": "tb",
+                "count": 3
+              },
+              {
+                "nation": "france",
+                "kind": "ca",
+                "count": 2
+              },
+              {
+                "nation": "france",
+                "kind": "tb",
+                "count": 3
+              },
+              {
+                "nation": "usa",
+                "kind": "cl",
+                "count": 3
+              },
+              {
+                "nation": "usa",
+                "kind": "tb",
+                "count": 3
+              }
+            ],
+            "builds": 16,
+            "linked_new_hulls": 0,
+            "treasury": 1018016384.0
+          },
+          "failures": 3,
+          "starts": 2,
+          "retries": 3,
+          "limits": 0,
+          "stop": "complete",
+          "map": {
+            "elapsed_ms": 43533,
+            "answers": 4,
+            "prompt_ms": 11
+          },
+          "frequency": 10000000,
+          "game_ms": 43152,
+          "management_ms": 41832,
+          "dispatch_ticks": 432374709,
+          "calls": {
+            "Turn": {
+              "calls": 46,
+              "ticks": null
+            },
+            "UpdateCost": {
+              "calls": 1,
+              "ticks": null
+            },
+            "Cache": {
+              "calls": 10,
+              "ticks": null
+            },
+            "Advance": {
+              "calls": 10,
+              "ticks": null
+            },
+            "CheckTech": {
+              "calls": 10,
+              "ticks": null
+            },
+            "Tasks": {
+              "calls": 27,
+              "ticks": null
+            },
+            "Navmesh": {
+              "calls": 52,
+              "ticks": null
+            },
+            "Refit": {
+              "calls": 10,
+              "ticks": null
+            },
+            "Manage": {
+              "calls": 18,
+              "ticks": null
+            },
+            "DeleteDesigns": {
+              "calls": 9,
+              "ticks": null
+            },
+            "GenerateDesigns": {
+              "calls": 13,
+              "ticks": null
+            },
+            "Build": {
+              "calls": 9,
+              "ticks": null
+            },
+            "Clone": {
+              "calls": 16,
+              "ticks": null
+            },
+            "BuildSubs": {
+              "calls": 9,
+              "ticks": null
+            },
+            "Shared": {
+              "calls": 2,
+              "ticks": null
+            },
+            "Model": {
+              "calls": 4,
+              "ticks": null
+            },
+            "GenerateShip": {
+              "calls": 87,
+              "ticks": null
+            },
+            "Parts": {
+              "calls": 182,
+              "ticks": null
+            },
+            "Reduce": {
+              "calls": 5,
+              "ticks": null
+            },
+            "Tonnage": {
+              "calls": 5,
+              "ticks": null
+            },
+            "Move": {
+              "calls": 18,
+              "ticks": null
+            },
+            "Save": {
+              "calls": 1,
+              "ticks": null
+            }
+          }
+        }
+      ],
+      "sequence": {
+        "matched_prefix": 544,
+        "lengths": [
+          544,
+          544
+        ],
+        "same": true,
+        "first_left": null,
+        "first_right": null
+      },
+      "opening": {
+        "different_development": 0,
+        "wealth_equal": true
+      },
+      "outcomes": {
+        "compared_fields": 33,
+        "changed_fields": [
+          "Ships",
+          "MovingGroups"
+        ],
+        "changed_count": 2,
+        "equivalent_except_timestamp": false,
+        "players": {
+          "all_players": {
+            "rows": 224,
+            "changed_rows": 0,
+            "changed": {
+              "cash": 0,
+              "wealth_growth": 0,
+              "research": 0,
+              "training": 0,
+              "transport": 0,
+              "capacity": 0
+            }
+          },
+          "major_powers": {
+            "rows": 10,
+            "changed_rows": 0,
+            "changed": {
+              "cash": 0,
+              "wealth_growth": 0,
+              "research": 0,
+              "training": 0,
+              "transport": 0,
+              "capacity": 0
+            }
+          },
+          "human": {
+            "rows": 1,
+            "changed_rows": 0,
+            "changed": {
+              "cash": 0,
+              "wealth_growth": 0,
+              "research": 0,
+              "training": 0,
+              "transport": 0,
+              "capacity": 0
+            }
+          }
+        },
+        "provinces": {
+          "rows": 332,
+          "changed_rows": 0,
+          "changed": {
+            "controller": 0,
+            "income_growth": 0,
+            "population_growth": 0,
+            "population": 0,
+            "oil": 0
+          }
+        },
+        "ports": {
+          "rows": 365,
+          "changed_rows": 0,
+          "changed": {
+            "capacity_growth": 0
+          }
+        },
+        "surface": {
+          "common": {
+            "rows": 993,
+            "changed_rows": 130,
+            "changed": {
+              "design_key": 0,
+              "ship_type": 0,
+              "refit_progress": 0,
+              "status": 0
+            }
+          },
+          "rows": [
+            1011,
+            1011
+          ],
+          "opening_rows": 997,
+          "new_keys": [
+            18,
+            18
+          ],
+          "shared_new_keys": 0,
+          "opening_keys_missing_at_exit": [
+            4,
+            4
+          ]
+        },
+        "submarines": {
+          "common": {
+            "rows": 0,
+            "changed_rows": 0,
+            "changed": {
+              "status": 0
+            }
+          },
+          "rows": [
+            0,
+            0
+          ],
+          "opening_rows": 0,
+          "new_keys": [
+            0,
+            0
+          ],
+          "shared_new_keys": 0,
+          "opening_keys_missing_at_exit": [
+            0,
+            0
+          ]
+        },
+        "events": {
+          "counts": [
+            1,
+            1
+          ],
+          "ordered_equal": true,
+          "ordered_equal_excluding_seeds": true,
+          "different_seed_positions": 0
+        }
+      },
+      "disagreements": [
+        "saved_state"
+      ],
+      "ship_roles": {
+        "compared": 993,
+        "changed": 0,
+        "building": 0
+      },
+      "identity_check": {
+        "bijection": true,
+        "counts": {
+          "ships": 18,
+          "parts": 44,
+          "groups": 14
+        },
+        "references": 130,
+        "changed_sections": [],
+        "residual_ship_slots": {},
+        "equal_after_mapping": true
+      },
+      "observed_match": false,
+      "hidden_search_verified": false,
+      "whole_turn_overhead_ms": null,
+      "references": [
+        {
+          "reasons": [],
+          "path": {
+            "matched_prefix": 544,
+            "lengths": [
+              544,
+              544
+            ],
+            "same": true,
+            "first_left": null,
+            "first_right": null
+          },
+          "identity_check": {
+            "bijection": true,
+            "counts": {
+              "ships": 18,
+              "parts": 44,
+              "groups": 14
+            },
+            "references": 130,
+            "changed_sections": [],
+            "residual_ship_slots": {},
+            "equal_after_mapping": true
+          }
+        },
+        {
+          "reasons": [],
+          "path": {
+            "matched_prefix": 544,
+            "lengths": [
+              544,
+              544
+            ],
+            "same": true,
+            "first_left": null,
+            "first_right": null
+          },
+          "identity_check": {
+            "bijection": true,
+            "counts": {
+              "ships": 18,
+              "parts": 44,
+              "groups": 14
+            },
+            "references": 130,
+            "changed_sections": [],
+            "residual_ship_slots": {},
+            "equal_after_mapping": true
+          }
+        }
+      ],
+      "comparison": {
+        "reasons": [],
+        "visible_difference_ms": {
+          "game_ms": 744,
+          "dispatch_ms": 763.2877,
+          "map_ms": 894
+        },
+        "shared_hook_cost_ms": null,
+        "equivalent_hidden_search": null
+      }
+    }
+  ],
+  "result": {
+    "comparable": 2,
+    "summary": {
+      "game_ms": {
+        "mean": 478.5,
+        "minimum": 213,
+        "maximum": 744,
+        "span": 531
+      },
+      "dispatch_ms": {
+        "mean": 498.6069,
+        "minimum": 233.926,
+        "maximum": 763.2877,
+        "span": 529.3617
+      },
+      "map_ms": {
+        "mean": 570.0,
+        "minimum": 246,
+        "maximum": 894,
+        "span": 648
+      }
+    },
+    "population_interval": null,
+    "speedup": null
+  }
+}

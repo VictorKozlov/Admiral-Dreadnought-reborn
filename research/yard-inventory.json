@@ -1,0 +1,38 @@
+{
+  "build": 20510515,
+  "split": "calibration",
+  "year": 1920,
+  "difficulty": "normal",
+  "mode": "Mixed",
+  "country": "italy",
+  "panels": [
+    {"work": 245240, "limit": 501419, "maxYard": 53429, "active": 100, "building": 21, "crew": 9580, "construction": 427108700, "commissioning": 0, "total": 1934585000, "saved_funds": 2577915648.0, "ready_submarines": 16},
+    {"work": 212633, "limit": 503200, "maxYard": 53429, "active": 100, "building": 18, "crew": 7371, "construction": 352791200, "commissioning": 52022230, "total": 1937227000, "saved_funds": 4143425536.0, "ready_submarines": 16}
+  ],
+  "designs": [
+    {"kind": "bc", "ready": 4, "tons": 31559.951369, "jobs": [[45.45454788208008, 50.000003814697266, 1], [59.09091567993164, 63.63637161254883, 1]]},
+    {"kind": "ca", "ready": 18, "tons": 12021.629031, "jobs": [[35.71428680419922, 42.85714340209961, 3], [71.42857360839844, 78.5714340209961, 1], [78.5714340209961, 85.71429443359375, 1], [85.71429443359375, 92.8571548461914, 1], [92.8571548461914, null, 1]]},
+    {"kind": "ca", "ready": 1, "tons": 8982.396733, "jobs": []},
+    {"kind": "cl", "ready": 23, "tons": 10292.676446, "jobs": [[30.769229888916016, 38.4615364074707, 3], [38.4615364074707, 46.15384292602539, 1], [76.9230728149414, 84.6153793334961, 1], [84.6153793334961, 92.30768585205078, 2], [92.30768585205078, null, 2]]},
+    {"kind": "cl", "ready": 2, "tons": 9457.894188, "jobs": []},
+    {"kind": "dd", "ready": 1, "tons": 1844.206494, "jobs": []},
+    {"kind": "dd", "ready": 35, "tons": 1778.318526, "jobs": [[57.14285659790039, 71.42857360839844, 2], [71.42857360839844, 85.71428680419922, 1]]}
+  ],
+  "summary": {
+    "adjusted_work": [245240.35, 212633.368],
+    "gap": 290567,
+    "implied_port_tons": [447990, 449771],
+    "finishes": [[1, 4], [2, 4], [3, 1], [7, 1], [8, 7], [11, 1]],
+    "stable_four_posts": false,
+    "first_completing_tons": 34385.3,
+    "max_one_design": 236731.558,
+    "max_one_type": 255647.347,
+    "outside_all_build_designs": 29742.392,
+    "minimum_hulls_now_and_after_control": {"bc1": [26, 29], "ca1": [20, 24], "cl1": [18, 21]},
+    "planner": {"watch": "cl1", "decision": "blocked", "choice": null, "nearest": {"99": {"batch": {"bc1": 3, "ca1": 14, "cl2": 2, "dd1": 1, "dd2": 1}, "side": "below", "work": [498142.973937, 498164.973937]}, "100": {"batch": {"bc1": 1, "ca1": 17, "ca2": 1, "cl2": 2, "dd1": 1, "dd2": 14}, "side": "ambiguous", "work": [503180.995863, 503217.995863]}, "101": {"batch": {"bc1": 4, "ca1": 13, "cl2": 1, "dd1": 1, "dd2": 1}, "side": "above", "work": [508223.902087, 508244.902087]}}, "continuing_watch": true, "cases_evaluated": 33590},
+    "quotes": {"construction_drop": 74317500, "commissioning_prediction": 52022250.0, "quote_minus_prediction": -20.0, "quote_compatible": true, "cl_monthly_outer": [18622709.257142853, 37158738.571428575], "four_flat_quotes_less_funds": 3605482464.0, "paid": null, "individual_rates": null},
+    "observed_refit_eligibility": null,
+    "accepted_orders": null,
+    "affordability": null
+  }
+}

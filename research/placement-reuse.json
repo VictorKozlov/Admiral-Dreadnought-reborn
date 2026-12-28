@@ -1,0 +1,826 @@
+{
+  "schema": 1,
+  "split": "private-placement-inputs",
+  "stock_credit": false,
+  "performance_credit": false,
+  "dependencies": {
+    "build": 20510515,
+    "part_fields": 10,
+    "verified_unity_sites": 20,
+    "collision_list": [
+      "Clear",
+      "Contains",
+      "Add"
+    ],
+    "angle_loop": true,
+    "direct_resolved_random_calls": 0,
+    "indirect_random_excluded": false,
+    "side_effect_free": false
+  },
+  "pair": {
+    "experiment": "geometry",
+    "runs": [
+      {
+        "key": "C018",
+        "detailed": true,
+        "world": {
+          "prepared": 1,
+          "changed": 1302,
+          "bad": 0,
+          "unitDraws": 541,
+          "provinces": 332
+        },
+        "roots": 453,
+        "phase_rejected": null,
+        "scopes": 544,
+        "opening_answers": 0,
+        "historical": false,
+        "outcome": {
+          "additions": [
+            {
+              "nation": "france",
+              "kind": "bb",
+              "count": 1
+            },
+            {
+              "nation": "usa",
+              "kind": "bb",
+              "count": 1
+            }
+          ],
+          "removed": 2,
+          "orders": [
+            {
+              "nation": "britain",
+              "kind": "ca",
+              "count": 2
+            },
+            {
+              "nation": "britain",
+              "kind": "tb",
+              "count": 3
+            },
+            {
+              "nation": "france",
+              "kind": "ca",
+              "count": 2
+            },
+            {
+              "nation": "france",
+              "kind": "tb",
+              "count": 3
+            },
+            {
+              "nation": "usa",
+              "kind": "cl",
+              "count": 3
+            },
+            {
+              "nation": "usa",
+              "kind": "tb",
+              "count": 3
+            }
+          ],
+          "builds": 16,
+          "linked_new_hulls": 0,
+          "treasury": 1018016384.0
+        },
+        "failures": 3,
+        "starts": 2,
+        "retries": 3,
+        "limits": 0,
+        "stop": "complete",
+        "map": {
+          "elapsed_ms": 44857,
+          "answers": 4,
+          "prompt_ms": 86
+        },
+        "frequency": 10000000,
+        "game_ms": 44156,
+        "management_ms": 42415,
+        "dispatch_ticks": 442530670,
+        "calls": {
+          "Turn": {
+            "calls": 46,
+            "ticks": 3654580
+          },
+          "UpdateCost": {
+            "calls": 1,
+            "ticks": 932
+          },
+          "Cache": {
+            "calls": 10,
+            "ticks": 73714
+          },
+          "Advance": {
+            "calls": 10,
+            "ticks": 237191
+          },
+          "CheckTech": {
+            "calls": 10,
+            "ticks": 1591886
+          },
+          "Tasks": {
+            "calls": 27,
+            "ticks": 1360686
+          },
+          "Navmesh": {
+            "calls": 52,
+            "ticks": 3461
+          },
+          "Refit": {
+            "calls": 10,
+            "ticks": 459289
+          },
+          "Manage": {
+            "calls": 18,
+            "ticks": 524024
+          },
+          "DeleteDesigns": {
+            "calls": 9,
+            "ticks": 25608
+          },
+          "GenerateDesigns": {
+            "calls": 13,
+            "ticks": 452435
+          },
+          "Build": {
+            "calls": 9,
+            "ticks": 569060
+          },
+          "Clone": {
+            "calls": 16,
+            "ticks": 582700
+          },
+          "BuildSubs": {
+            "calls": 9,
+            "ticks": 27343
+          },
+          "Shared": {
+            "calls": 2,
+            "ticks": 967
+          },
+          "Model": {
+            "calls": 4,
+            "ticks": 8929683
+          },
+          "GenerateShip": {
+            "calls": 87,
+            "ticks": 113934631
+          },
+          "Parts": {
+            "calls": 182,
+            "ticks": 264285297
+          },
+          "Reduce": {
+            "calls": 5,
+            "ticks": 8692383
+          },
+          "Tonnage": {
+            "calls": 5,
+            "ticks": 1916115
+          },
+          "Move": {
+            "calls": 18,
+            "ticks": 1230597
+          },
+          "Save": {
+            "calls": 1,
+            "ticks": 2483794
+          }
+        }
+      },
+      {
+        "key": "C019",
+        "detailed": true,
+        "world": {
+          "prepared": 1,
+          "changed": 1302,
+          "bad": 0,
+          "unitDraws": 541,
+          "provinces": 332
+        },
+        "roots": 453,
+        "phase_rejected": null,
+        "scopes": 544,
+        "opening_answers": 0,
+        "historical": false,
+        "outcome": {
+          "additions": [
+            {
+              "nation": "france",
+              "kind": "bb",
+              "count": 1
+            },
+            {
+              "nation": "usa",
+              "kind": "bb",
+              "count": 1
+            }
+          ],
+          "removed": 2,
+          "orders": [
+            {
+              "nation": "britain",
+              "kind": "ca",
+              "count": 2
+            },
+            {
+              "nation": "britain",
+              "kind": "tb",
+              "count": 3
+            },
+            {
+              "nation": "france",
+              "kind": "ca",
+              "count": 2
+            },
+            {
+              "nation": "france",
+              "kind": "tb",
+              "count": 3
+            },
+            {
+              "nation": "usa",
+              "kind": "cl",
+              "count": 3
+            },
+            {
+              "nation": "usa",
+              "kind": "tb",
+              "count": 3
+            }
+          ],
+          "builds": 16,
+          "linked_new_hulls": 0,
+          "treasury": 1018016384.0
+        },
+        "failures": 3,
+        "starts": 2,
+        "retries": 3,
+        "limits": 0,
+        "stop": "complete",
+        "map": {
+          "elapsed_ms": 45683,
+          "answers": 4,
+          "prompt_ms": 65
+        },
+        "frequency": 10000000,
+        "game_ms": 45118,
+        "management_ms": 43418,
+        "dispatch_ticks": 452165107,
+        "calls": {
+          "Turn": {
+            "calls": 46,
+            "ticks": 3434283
+          },
+          "UpdateCost": {
+            "calls": 1,
+            "ticks": 2048
+          },
+          "Cache": {
+            "calls": 10,
+            "ticks": 64245
+          },
+          "Advance": {
+            "calls": 10,
+            "ticks": 232490
+          },
+          "CheckTech": {
+            "calls": 10,
+            "ticks": 1553327
+          },
+          "Tasks": {
+            "calls": 27,
+            "ticks": 1470400
+          },
+          "Navmesh": {
+            "calls": 52,
+            "ticks": 3428
+          },
+          "Refit": {
+            "calls": 10,
+            "ticks": 282950
+          },
+          "Manage": {
+            "calls": 18,
+            "ticks": 523371
+          },
+          "DeleteDesigns": {
+            "calls": 9,
+            "ticks": 30002
+          },
+          "GenerateDesigns": {
+            "calls": 13,
+            "ticks": 484900
+          },
+          "Build": {
+            "calls": 9,
+            "ticks": 642834
+          },
+          "Clone": {
+            "calls": 16,
+            "ticks": 773934
+          },
+          "BuildSubs": {
+            "calls": 9,
+            "ticks": 29031
+          },
+          "Shared": {
+            "calls": 2,
+            "ticks": 944
+          },
+          "Model": {
+            "calls": 4,
+            "ticks": 9613820
+          },
+          "GenerateShip": {
+            "calls": 87,
+            "ticks": 118086070
+          },
+          "Parts": {
+            "calls": 182,
+            "ticks": 272757292
+          },
+          "Reduce": {
+            "calls": 5,
+            "ticks": 9147000
+          },
+          "Tonnage": {
+            "calls": 5,
+            "ticks": 2358225
+          },
+          "Move": {
+            "calls": 18,
+            "ticks": 1195541
+          },
+          "Save": {
+            "calls": 1,
+            "ticks": 2501762
+          }
+        }
+      }
+    ],
+    "sequence": {
+      "matched_prefix": 544,
+      "lengths": [
+        544,
+        544
+      ],
+      "same": true,
+      "first_left": null,
+      "first_right": null
+    },
+    "opening": {
+      "different_development": 0,
+      "wealth_equal": true
+    },
+    "outcomes": {
+      "compared_fields": 33,
+      "changed_fields": [
+        "Ships",
+        "MovingGroups"
+      ],
+      "changed_count": 2,
+      "equivalent_except_timestamp": false,
+      "players": {
+        "all_players": {
+          "rows": 224,
+          "changed_rows": 0,
+          "changed": {
+            "cash": 0,
+            "wealth_growth": 0,
+            "research": 0,
+            "training": 0,
+            "transport": 0,
+            "capacity": 0
+          }
+        },
+        "major_powers": {
+          "rows": 10,
+          "changed_rows": 0,
+          "changed": {
+            "cash": 0,
+            "wealth_growth": 0,
+            "research": 0,
+            "training": 0,
+            "transport": 0,
+            "capacity": 0
+          }
+        },
+        "human": {
+          "rows": 1,
+          "changed_rows": 0,
+          "changed": {
+            "cash": 0,
+            "wealth_growth": 0,
+            "research": 0,
+            "training": 0,
+            "transport": 0,
+            "capacity": 0
+          }
+        }
+      },
+      "provinces": {
+        "rows": 332,
+        "changed_rows": 0,
+        "changed": {
+          "controller": 0,
+          "income_growth": 0,
+          "population_growth": 0,
+          "population": 0,
+          "oil": 0
+        }
+      },
+      "ports": {
+        "rows": 365,
+        "changed_rows": 0,
+        "changed": {
+          "capacity_growth": 0
+        }
+      },
+      "surface": {
+        "common": {
+          "rows": 993,
+          "changed_rows": 130,
+          "changed": {
+            "design_key": 0,
+            "ship_type": 0,
+            "refit_progress": 0,
+            "status": 0
+          }
+        },
+        "rows": [
+          1011,
+          1011
+        ],
+        "opening_rows": 997,
+        "new_keys": [
+          18,
+          18
+        ],
+        "shared_new_keys": 0,
+        "opening_keys_missing_at_exit": [
+          4,
+          4
+        ]
+      },
+      "submarines": {
+        "common": {
+          "rows": 0,
+          "changed_rows": 0,
+          "changed": {
+            "status": 0
+          }
+        },
+        "rows": [
+          0,
+          0
+        ],
+        "opening_rows": 0,
+        "new_keys": [
+          0,
+          0
+        ],
+        "shared_new_keys": 0,
+        "opening_keys_missing_at_exit": [
+          0,
+          0
+        ]
+      },
+      "events": {
+        "counts": [
+          1,
+          1
+        ],
+        "ordered_equal": true,
+        "ordered_equal_excluding_seeds": true,
+        "different_seed_positions": 0
+      }
+    },
+    "disagreements": [
+      "saved_state"
+    ],
+    "ship_roles": {
+      "compared": 993,
+      "changed": 0,
+      "building": 0
+    },
+    "identity_check": {
+      "bijection": true,
+      "counts": {
+        "ships": 18,
+        "parts": 44,
+        "groups": 14
+      },
+      "references": 130,
+      "changed_sections": [],
+      "residual_ship_slots": {},
+      "equal_after_mapping": true
+    },
+    "observed_match": false,
+    "hidden_search_verified": false,
+    "whole_turn_overhead_ms": null
+  },
+  "against_c009": [
+    {
+      "reasons": [],
+      "path": {
+        "matched_prefix": 544,
+        "lengths": [
+          544,
+          544
+        ],
+        "same": true,
+        "first_left": null,
+        "first_right": null
+      },
+      "labels": {
+        "bijection": true,
+        "counts": {
+          "ships": 18,
+          "parts": 44,
+          "groups": 14
+        },
+        "references": 130,
+        "changed_sections": [],
+        "residual_ship_slots": {},
+        "equal_after_mapping": true
+      }
+    },
+    {
+      "reasons": [],
+      "path": {
+        "matched_prefix": 544,
+        "lengths": [
+          544,
+          544
+        ],
+        "same": true,
+        "first_left": null,
+        "first_right": null
+      },
+      "labels": {
+        "bijection": true,
+        "counts": {
+          "ships": 18,
+          "parts": 44,
+          "groups": 14
+        },
+        "references": 130,
+        "changed_sections": [],
+        "residual_ship_slots": {},
+        "equal_after_mapping": true
+      }
+    }
+  ],
+  "placements": [
+    {
+      "steps": 182,
+      "ticks": 264285297,
+      "covered": 130994606,
+      "unassigned": 133290691,
+      "methods": {
+        "LoadModel": {
+          "count": 20745,
+          "active_steps": 177,
+          "inclusive": 13796800,
+          "exclusive": 9144614,
+          "maximum": 94245
+        },
+        "Colliders": {
+          "count": 20062,
+          "active_steps": 177,
+          "inclusive": 10528539,
+          "exclusive": 10528539,
+          "maximum": 52868
+        },
+        "FindMount": {
+          "count": 21630,
+          "active_steps": 177,
+          "inclusive": 4781494,
+          "exclusive": 4774734,
+          "maximum": 1602
+        },
+        "CanPlace": {
+          "count": 312,
+          "active_steps": 9,
+          "inclusive": 640587,
+          "exclusive": 640587,
+          "maximum": 16398
+        },
+        "Soft": {
+          "count": 8364,
+          "active_steps": 50,
+          "inclusive": 77950711,
+          "exclusive": 77950711,
+          "maximum": 86267
+        },
+        "Mount": {
+          "count": 3316,
+          "active_steps": 80,
+          "inclusive": 906793,
+          "exclusive": 906793,
+          "maximum": 173726
+        },
+        "Unmount": {
+          "count": 3921,
+          "active_steps": 136,
+          "inclusive": 913196,
+          "exclusive": 913196,
+          "maximum": 3557
+        },
+        "Add": {
+          "count": 20745,
+          "active_steps": 177,
+          "inclusive": 168993,
+          "exclusive": 168993,
+          "maximum": 265
+        },
+        "Remove": {
+          "count": 20637,
+          "active_steps": 177,
+          "inclusive": 25921641,
+          "exclusive": 25921641,
+          "maximum": 151289
+        },
+        "Groups": {
+          "count": 137,
+          "active_steps": 52,
+          "inclusive": 44798,
+          "exclusive": 44798,
+          "maximum": 7724
+        }
+      }
+    },
+    {
+      "steps": 182,
+      "ticks": 272757292,
+      "covered": 136727211,
+      "unassigned": 136030081,
+      "methods": {
+        "LoadModel": {
+          "count": 20745,
+          "active_steps": 177,
+          "inclusive": 14246294,
+          "exclusive": 9403844,
+          "maximum": 100493
+        },
+        "Colliders": {
+          "count": 20062,
+          "active_steps": 177,
+          "inclusive": 11116542,
+          "exclusive": 11116542,
+          "maximum": 92976
+        },
+        "FindMount": {
+          "count": 21630,
+          "active_steps": 177,
+          "inclusive": 4974352,
+          "exclusive": 4966116,
+          "maximum": 1790
+        },
+        "CanPlace": {
+          "count": 312,
+          "active_steps": 9,
+          "inclusive": 715438,
+          "exclusive": 715438,
+          "maximum": 24357
+        },
+        "Soft": {
+          "count": 8364,
+          "active_steps": 50,
+          "inclusive": 81199519,
+          "exclusive": 81199519,
+          "maximum": 131932
+        },
+        "Mount": {
+          "count": 3316,
+          "active_steps": 80,
+          "inclusive": 814911,
+          "exclusive": 814911,
+          "maximum": 46936
+        },
+        "Unmount": {
+          "count": 3921,
+          "active_steps": 136,
+          "inclusive": 1000865,
+          "exclusive": 1000865,
+          "maximum": 50893
+        },
+        "Add": {
+          "count": 20745,
+          "active_steps": 177,
+          "inclusive": 181175,
+          "exclusive": 181175,
+          "maximum": 196
+        },
+        "Remove": {
+          "count": 20637,
+          "active_steps": 177,
+          "inclusive": 27278027,
+          "exclusive": 27278027,
+          "maximum": 194865
+        },
+        "Groups": {
+          "count": 137,
+          "active_steps": 52,
+          "inclusive": 50774,
+          "exclusive": 50774,
+          "maximum": 10077
+        }
+      }
+    }
+  ],
+  "same_child_counts_and_cursors": true,
+  "observed_difference_ms": {
+    "game_ms": -962,
+    "dispatch_ms": -963.4437,
+    "map_ms": -826
+  },
+  "causal_overhead_ms": null,
+  "replay": {
+    "calls": 8364,
+    "rejected": 41,
+    "ticks": 77950711,
+    "changed_snapshot": 0,
+    "changed_epoch": 0,
+    "strategies": {
+      "ship_type": {
+        "hits": 8349,
+        "rejected_hits": 41,
+        "wrong_accept": 41,
+        "wrong_reject": 0,
+        "conflicting_keys": 2,
+        "changed_hits": 0,
+        "covered_ticks": 77867040
+      },
+      "part": {
+        "hits": 8307,
+        "rejected_hits": 40,
+        "wrong_accept": 40,
+        "wrong_reject": 0,
+        "conflicting_keys": 5,
+        "changed_hits": 0,
+        "covered_ticks": 77693730
+      },
+      "ship_type_pose": {
+        "hits": 8267,
+        "rejected_hits": 40,
+        "wrong_accept": 40,
+        "wrong_reject": 0,
+        "conflicting_keys": 5,
+        "changed_hits": 0,
+        "covered_ticks": 77555147
+      },
+      "part_pose": {
+        "hits": 8253,
+        "rejected_hits": 40,
+        "wrong_accept": 40,
+        "wrong_reject": 0,
+        "conflicting_keys": 5,
+        "changed_hits": 0,
+        "covered_ticks": 77442659
+      },
+      "observed": {
+        "hits": 7980,
+        "rejected_hits": 40,
+        "wrong_accept": 40,
+        "wrong_reject": 0,
+        "conflicting_keys": 5,
+        "changed_hits": 0,
+        "covered_ticks": 75351347
+      },
+      "step_only_observed": {
+        "hits": 7645,
+        "rejected_hits": 33,
+        "wrong_accept": 27,
+        "wrong_reject": 4,
+        "conflicting_keys": 16,
+        "changed_hits": 0,
+        "covered_ticks": 72511319
+      },
+      "step_edit_ship_type": {
+        "hits": 5165,
+        "rejected_hits": 26,
+        "wrong_accept": 26,
+        "wrong_reject": 0,
+        "conflicting_keys": 26,
+        "changed_hits": 0,
+        "covered_ticks": 47847278
+      },
+      "step_edit_observed": {
+        "hits": 906,
+        "rejected_hits": 0,
+        "wrong_accept": 0,
+        "wrong_reject": 0,
+        "conflicting_keys": 0,
+        "changed_hits": 0,
+        "covered_ticks": 6850141
+      }
+    },
+    "approved_for_reuse": false,
+    "speedup": null
+  },
+  "edit_entries": 111056
+}

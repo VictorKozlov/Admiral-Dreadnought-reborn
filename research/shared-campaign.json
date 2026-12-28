@@ -1,0 +1,3546 @@
+{
+  "build": 20510515,
+  "cases": {
+    "bid": {
+      "exposure": {
+        "first_restoration": {
+          "capacity": 1.000666856765747,
+          "month": 3,
+          "phase": "invested"
+        },
+        "first_shortfall": {
+          "capacity": 0.990027129650116,
+          "month": 1,
+          "phase": "damaged"
+        },
+        "minimum_capacity": 0.990027129650116
+      },
+      "input_digest": "45183cdaa90efe61a95f85f5455367ec88a3e80f6a65bb8d80e08ec9ad4a42ce",
+      "months": [
+        {
+          "budget": 82334464.0,
+          "capacity": 0.990027129650116,
+          "cash": 28809492.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 59524972.0,
+          "fee": 9143996.0,
+          "limit": 19000.0,
+          "loss_bill": 0.0,
+          "month": 1,
+          "opening": 6000000.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 6.666666507720947,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 81595344.0,
+          "capacity": 0.990027129650116,
+          "cash": 30516876.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "elm": {
+              "construction": 20000000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 79887960.0,
+          "fee": 9240481.0,
+          "limit": 19191.91919191919,
+          "loss_bill": 635821.0625,
+          "month": 2,
+          "opening": 28809492.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 12.5,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [
+            {
+              "accepted": true,
+              "available": 28809492.0,
+              "id": "elm",
+              "installment_quote": 20000000.0,
+              "margin": 302492.0,
+              "prior_quotes": 8507000.0,
+              "reason": null,
+              "reserved": 800
+            }
+          ],
+          "side": "under",
+          "work": 15000.0
+        },
+        {
+          "budget": 75056224.0,
+          "capacity": 1.000666856765747,
+          "cash": 23856716.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "elm": {
+              "construction": 20000000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 81716384.0,
+          "fee": 10987607.0,
+          "limit": 19000.0,
+          "loss_bill": 3956629.25,
+          "month": 3,
+          "opening": 30516876.0,
+          "operational": 3,
+          "order": 0.18000000715255737,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 25.0,
+            "oak": 20.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 15000.0
+        },
+        {
+          "budget": 84432672.0,
+          "capacity": 1.000666856765747,
+          "cash": 27513692.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "elm": {
+              "construction": 20000000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 80775696.0,
+          "fee": 9367142.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 4,
+          "opening": 23856716.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 37.5,
+            "oak": 26.66666603088379,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 15000.0
+        },
+        {
+          "budget": 85139328.0,
+          "capacity": 1.000666856765747,
+          "cash": 31455044.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "elm": {
+              "construction": 20000000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 81197976.0,
+          "fee": 9443511.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 5,
+          "opening": 27513692.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 50.0,
+            "oak": 33.33333206176758,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 15000.0
+        },
+        {
+          "budget": 85852936.0,
+          "capacity": 1.000666856765747,
+          "cash": 35683732.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "elm": {
+              "construction": 20000000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 81624248.0,
+          "fee": 9520509.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 6,
+          "opening": 31455044.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 62.5,
+            "oak": 40.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 15000.0
+        },
+        {
+          "budget": 86572528.0,
+          "capacity": 1.000666856765747,
+          "cash": 40202268.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "elm": {
+              "construction": 20000000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 82053992.0,
+          "fee": 9598138.0,
+          "limit": 18999.0,
+          "loss_bill": 0.0,
+          "month": 7,
+          "opening": 35683732.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 75.0,
+            "oak": 46.66666793823242,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 15000.0
+        }
+      ],
+      "totals": {
+        "annual": 17081710592.0,
+        "below_full_months": 2,
+        "budget": 580983496.0,
+        "capacity": 1.000666856765747,
+        "cash": 40202268.0,
+        "cash_change": 34202268.0,
+        "cash_rounding": 0.0,
+        "commissioned": 0,
+        "credit": 34202268.0,
+        "crew_pool": 7250,
+        "deficit_months": 1,
+        "expenses": 546781228.0,
+        "first_negative": null,
+        "first_overload": null,
+        "first_unfunded": null,
+        "loss_bill": 4592450.3125,
+        "loss_bill_months": 2,
+        "loss_income": 0.0,
+        "minimum_capacity": 0.990027129650116,
+        "minimum_cash": 6000000.0,
+        "months": 7,
+        "national_stock": 210056608.0,
+        "net": 34202268.0,
+        "net_rounding": -15.9375,
+        "opening": 6000000.0,
+        "operational": 3,
+        "regional_stock": 731653388.0,
+        "research": 287347764.0,
+        "shipping": 67301384.0,
+        "spending": {
+          "ammunition": 8400.0,
+          "commissioning": 0.0,
+          "construction": 176000000.0,
+          "direct": 4592450.3125,
+          "fee": 67301384.0,
+          "fuel": 455000.0,
+          "refit": 0.0,
+          "repairs": 0.0,
+          "research": 287347764.0,
+          "training": 7527213.75,
+          "upkeep": 3549000.0,
+          "yard": 0.0
+        },
+        "training": 7527213.75
+      }
+    },
+    "continuous": {
+      "exposure": {
+        "first_restoration": {
+          "capacity": 1.000666856765747,
+          "month": 3,
+          "phase": "invested"
+        },
+        "first_shortfall": {
+          "capacity": 0.990027129650116,
+          "month": 1,
+          "phase": "damaged"
+        },
+        "minimum_capacity": 0.990027129650116
+      },
+      "input_digest": "2bd766211cca08bd4f85e6f8ecb657d44ef5db89d86d50a99b8b312827771e97",
+      "months": [
+        {
+          "budget": 82334464.0,
+          "capacity": 0.990027129650116,
+          "cash": 79338848.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 59524972.0,
+          "fee": 9143996.0,
+          "limit": 19000.0,
+          "loss_bill": 0.0,
+          "month": 1,
+          "opening": 56529352.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "oak": 6.666666507720947,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 81595344.0,
+          "capacity": 0.990027129650116,
+          "cash": 99157904.0,
+          "charges": {
+            "ash": {
+              "repairs": 2083333.375
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61776292.0,
+          "fee": 9240481.0,
+          "limit": 19191.91919191919,
+          "loss_bill": 635821.0625,
+          "month": 2,
+          "opening": 79338848.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 40.0,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 19000.0
+        },
+        {
+          "budget": 75056224.0,
+          "capacity": 1.000666856765747,
+          "cash": 110609416.0,
+          "charges": {
+            "ash": {
+              "repairs": 2083333.375
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 63604712.0,
+          "fee": 10987607.0,
+          "limit": 19000.0,
+          "loss_bill": 3956629.25,
+          "month": 3,
+          "opening": 99157904.0,
+          "operational": 2,
+          "order": 0.18000000715255737,
+          "paused": [],
+          "progress": {
+            "ash": 60.0,
+            "oak": 20.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "at",
+          "work": 19000.0
+        },
+        {
+          "budget": 84432672.0,
+          "capacity": 1.000666856765747,
+          "cash": 121939376.0,
+          "charges": {
+            "ash": {
+              "repairs": 4187500.0
+            },
+            "oak": {
+              "construction": 16080000.0
+            },
+            "pine": {
+              "upkeep": 506520.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 73102712.0,
+          "fee": 9367142.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 4,
+          "opening": 110609416.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 69.09091186523438,
+            "oak": 23.33333396911621,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "over",
+          "work": 19000.0
+        },
+        {
+          "budget": 85139328.0,
+          "capacity": 1.000666856765747,
+          "cash": 133553712.0,
+          "charges": {
+            "ash": {
+              "repairs": 4187500.0
+            },
+            "oak": {
+              "construction": 16080000.0
+            },
+            "pine": {
+              "upkeep": 506520.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 73524992.0,
+          "fee": 9443511.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 5,
+          "opening": 121939376.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 78.18182373046875,
+            "oak": 26.666667938232422,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "over",
+          "work": 19000.0
+        },
+        {
+          "budget": 85852936.0,
+          "capacity": 1.000666856765747,
+          "cash": 145455392.0,
+          "charges": {
+            "ash": {
+              "repairs": 4187500.0
+            },
+            "oak": {
+              "construction": 16080000.0
+            },
+            "pine": {
+              "upkeep": 506520.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 73951264.0,
+          "fee": 9520509.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 6,
+          "opening": 133553712.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 87.27273559570312,
+            "oak": 30.000001907348633,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "over",
+          "work": 19000.0
+        },
+        {
+          "budget": 86572528.0,
+          "capacity": 1.000666856765747,
+          "cash": 157749728.0,
+          "charges": {
+            "ash": {
+              "repairs": 4166776.5
+            },
+            "oak": {
+              "construction": 16000422.0
+            },
+            "pine": {
+              "upkeep": 504013.28125
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 74278200.0,
+          "fee": 9598138.0,
+          "limit": 18999.0,
+          "loss_bill": 0.0,
+          "month": 7,
+          "opening": 145455392.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 96.3636474609375,
+            "oak": 33.44827651977539,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "over",
+          "work": 19000.0
+        }
+      ],
+      "totals": {
+        "annual": 17081710592.0,
+        "below_full_months": 2,
+        "budget": 580983496.0,
+        "capacity": 1.000666856765747,
+        "cash": 157749728.0,
+        "cash_change": 101220376.0,
+        "cash_rounding": 24.0,
+        "commissioned": 0,
+        "credit": 101220352.0,
+        "crew_pool": 7250,
+        "deficit_months": 0,
+        "expenses": 479763144.0,
+        "first_negative": null,
+        "first_overload": 4,
+        "first_unfunded": null,
+        "loss_bill": 4592450.3125,
+        "loss_bill_months": 2,
+        "loss_income": 0.0,
+        "minimum_capacity": 0.990027129650116,
+        "minimum_cash": 56529352.0,
+        "months": 7,
+        "national_stock": 210056608.0,
+        "net": 101220352.0,
+        "net_rounding": 6.5625,
+        "opening": 56529352.0,
+        "operational": 2,
+        "regional_stock": 731653388.0,
+        "research": 287347764.0,
+        "shipping": 67301384.0,
+        "spending": {
+          "ammunition": 8400.0,
+          "commissioning": 0.0,
+          "construction": 88240422.0,
+          "direct": 4592450.3125,
+          "fee": 67301384.0,
+          "fuel": 455000.0,
+          "refit": 0.0,
+          "repairs": 20895943.25,
+          "research": 287347764.0,
+          "training": 7527213.75,
+          "upkeep": 3394573.25,
+          "yard": 0.0
+        },
+        "training": 7527213.75
+      }
+    },
+    "control": {
+      "exposure": {
+        "first_restoration": {
+          "capacity": 1.000666856765747,
+          "month": 3,
+          "phase": "invested"
+        },
+        "first_shortfall": {
+          "capacity": 0.990027129650116,
+          "month": 1,
+          "phase": "damaged"
+        },
+        "minimum_capacity": 0.990027129650116
+      },
+      "input_digest": "ecf7531fd2fa1881545c64eb8c299d34504cba6b1e7355862db7276fb90143c1",
+      "months": [
+        {
+          "budget": 82334464.0,
+          "capacity": 0.990027129650116,
+          "cash": 79338848.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 59524972.0,
+          "fee": 9143996.0,
+          "limit": 19000.0,
+          "loss_bill": 0.0,
+          "month": 1,
+          "opening": 56529352.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "oak": 6.666666507720947,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 81595344.0,
+          "capacity": 0.990027129650116,
+          "cash": 101046232.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 59887960.0,
+          "fee": 9240481.0,
+          "limit": 19191.91919191919,
+          "loss_bill": 635821.0625,
+          "month": 2,
+          "opening": 79338848.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 75056224.0,
+          "capacity": 1.000666856765747,
+          "cash": 114386080.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61716380.0,
+          "fee": 10987607.0,
+          "limit": 19000.0,
+          "loss_bill": 3956629.25,
+          "month": 3,
+          "opening": 101046232.0,
+          "operational": 3,
+          "order": 0.18000000715255737,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "oak": 20.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 84432672.0,
+          "capacity": 1.000666856765747,
+          "cash": 138043072.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 60775688.0,
+          "fee": 9367142.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 4,
+          "opening": 114386080.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "oak": 26.66666603088379,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 85139328.0,
+          "capacity": 1.000666856765747,
+          "cash": 161984416.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61197976.0,
+          "fee": 9443511.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 5,
+          "opening": 138043072.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "oak": 33.33333206176758,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 85852936.0,
+          "capacity": 1.000666856765747,
+          "cash": 186213120.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61624240.0,
+          "fee": 9520509.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 6,
+          "opening": 161984416.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "oak": 40.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 86572528.0,
+          "capacity": 1.000666856765747,
+          "cash": 210731648.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 62053992.0,
+          "fee": 9598138.0,
+          "limit": 18999.0,
+          "loss_bill": 0.0,
+          "month": 7,
+          "opening": 186213120.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "oak": 46.66666793823242,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        }
+      ],
+      "totals": {
+        "annual": 17081710592.0,
+        "below_full_months": 2,
+        "budget": 580983496.0,
+        "capacity": 1.000666856765747,
+        "cash": 210731648.0,
+        "cash_change": 154202296.0,
+        "cash_rounding": 8.0,
+        "commissioned": 0,
+        "credit": 154202288.0,
+        "crew_pool": 7250,
+        "deficit_months": 0,
+        "expenses": 426781208.0,
+        "first_negative": null,
+        "first_overload": null,
+        "first_unfunded": null,
+        "loss_bill": 4592450.3125,
+        "loss_bill_months": 2,
+        "loss_income": 0.0,
+        "minimum_capacity": 0.990027129650116,
+        "minimum_cash": 56529352.0,
+        "months": 7,
+        "national_stock": 210056608.0,
+        "net": 154202288.0,
+        "net_rounding": 4.0625,
+        "opening": 56529352.0,
+        "operational": 3,
+        "regional_stock": 731653388.0,
+        "research": 287347764.0,
+        "shipping": 67301384.0,
+        "spending": {
+          "ammunition": 8400.0,
+          "commissioning": 0.0,
+          "construction": 56000000.0,
+          "direct": 4592450.3125,
+          "fee": 67301384.0,
+          "fuel": 455000.0,
+          "refit": 0.0,
+          "repairs": 0.0,
+          "research": 287347764.0,
+          "training": 7527213.75,
+          "upkeep": 3549000.0,
+          "yard": 0.0
+        },
+        "training": 7527213.75
+      }
+    },
+    "early": {
+      "exposure": {
+        "first_restoration": {
+          "capacity": 1.0018600225448608,
+          "month": 1,
+          "phase": "invested"
+        },
+        "first_shortfall": {
+          "capacity": 0.990027129650116,
+          "month": 1,
+          "phase": "damaged"
+        },
+        "minimum_capacity": 0.990027129650116
+      },
+      "input_digest": "d8131f618c825c68d7876f93f49070932687f474aec483595393d0d5ce366105",
+      "months": [
+        {
+          "budget": 82334464.0,
+          "capacity": 1.0018600225448608,
+          "cash": 26980692.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61353772.0,
+          "fee": 10972796.0,
+          "limit": 19000.0,
+          "loss_bill": 0.0,
+          "month": 1,
+          "opening": 6000000.0,
+          "operational": 3,
+          "order": 0.20000000298023224,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 6.666666507720947,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 83065024.0,
+          "capacity": 1.0018600225448608,
+          "cash": 50092456.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 59953260.0,
+          "fee": 9214264.0,
+          "limit": 19191.91919191919,
+          "loss_bill": 0.0,
+          "month": 2,
+          "opening": 26980692.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [
+            {
+              "accepted": false,
+              "available": 26980692.0,
+              "id": "elm",
+              "installment_quote": 20000000.0,
+              "margin": -1526308.0,
+              "prior_quotes": 8507000.0,
+              "reason": "cash",
+              "reserved": 800
+            }
+          ],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 83761720.0,
+          "capacity": 1.0124218463897705,
+          "cash": 71812544.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 62041632.0,
+          "fee": 10961464.0,
+          "limit": 19000.0,
+          "loss_bill": 0.0,
+          "month": 3,
+          "opening": 50092456.0,
+          "operational": 3,
+          "order": 0.18000000715255737,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 20.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 84693768.0,
+          "capacity": 1.0124218463897705,
+          "cash": 95628112.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 60878196.0,
+          "fee": 9340492.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 4,
+          "opening": 71812544.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 26.66666603088379,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 85403672.0,
+          "capacity": 1.0124218463897705,
+          "cash": 119729920.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61301864.0,
+          "fee": 9416645.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 5,
+          "opening": 95628112.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 33.33333206176758,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 86119552.0,
+          "capacity": 1.0124218463897705,
+          "cash": 144120448.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61729016.0,
+          "fee": 9493423.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 6,
+          "opening": 119729920.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 40.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 86841328.0,
+          "capacity": 1.0124218463897705,
+          "cash": 168802144.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 62159624.0,
+          "fee": 9570833.0,
+          "limit": 18999.0,
+          "loss_bill": 0.0,
+          "month": 7,
+          "opening": 144120448.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 46.66666793823242,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        }
+      ],
+      "totals": {
+        "annual": 17083068416.0,
+        "below_full_months": 0,
+        "budget": 592219528.0,
+        "capacity": 1.0124218463897705,
+        "cash": 168802144.0,
+        "cash_change": 162802144.0,
+        "cash_rounding": -20.0,
+        "commissioned": 0,
+        "credit": 162802164.0,
+        "crew_pool": 7250,
+        "deficit_months": 0,
+        "expenses": 429417364.0,
+        "first_negative": null,
+        "first_overload": null,
+        "first_unfunded": 2,
+        "loss_bill": 0.0,
+        "loss_bill_months": 0,
+        "loss_income": 0.0,
+        "minimum_capacity": 1.0,
+        "minimum_cash": 6000000.0,
+        "months": 7,
+        "national_stock": 210359280.0,
+        "net": 162802164.0,
+        "net_rounding": 2.875,
+        "opening": 6000000.0,
+        "operational": 3,
+        "regional_stock": 732708210.0,
+        "research": 292905248.0,
+        "shipping": 68969917.0,
+        "spending": {
+          "ammunition": 8400.0,
+          "commissioning": 0.0,
+          "construction": 56000000.0,
+          "direct": 0.0,
+          "fee": 68969917.0,
+          "fuel": 455000.0,
+          "refit": 0.0,
+          "repairs": 0.0,
+          "research": 292905248.0,
+          "training": 7529801.875,
+          "upkeep": 3549000.0,
+          "yard": 0.0
+        },
+        "training": 7529801.875
+      }
+    },
+    "interrupt": {
+      "exposure": {
+        "first_restoration": {
+          "capacity": 1.000666856765747,
+          "month": 3,
+          "phase": "invested"
+        },
+        "first_shortfall": {
+          "capacity": 0.990027129650116,
+          "month": 1,
+          "phase": "damaged"
+        },
+        "minimum_capacity": 0.990027129650116
+      },
+      "input_digest": "85309384cd6705388ccdeb61ced4f983665a68a3b899ccd7d98a5298496616d0",
+      "months": [
+        {
+          "budget": 82334464.0,
+          "capacity": 0.990027129650116,
+          "cash": 79338848.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 59524972.0,
+          "fee": 9143996.0,
+          "limit": 19000.0,
+          "loss_bill": 0.0,
+          "month": 1,
+          "opening": 56529352.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "oak": 6.666666507720947,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 81595344.0,
+          "capacity": 0.990027129650116,
+          "cash": 99157904.0,
+          "charges": {
+            "ash": {
+              "repairs": 2083333.375
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61776292.0,
+          "fee": 9240481.0,
+          "limit": 19191.91919191919,
+          "loss_bill": 635821.0625,
+          "month": 2,
+          "opening": 79338848.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 40.0,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 19000.0
+        },
+        {
+          "budget": 75056224.0,
+          "capacity": 1.000666856765747,
+          "cash": 110609416.0,
+          "charges": {
+            "ash": {
+              "repairs": 2083333.375
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 63604712.0,
+          "fee": 10987607.0,
+          "limit": 19000.0,
+          "loss_bill": 3956629.25,
+          "month": 3,
+          "opening": 99157904.0,
+          "operational": 2,
+          "order": 0.18000000715255737,
+          "paused": [],
+          "progress": {
+            "ash": 60.0,
+            "oak": 20.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "at",
+          "work": 19000.0
+        },
+        {
+          "budget": 84432672.0,
+          "capacity": 1.000666856765747,
+          "cash": 121939376.0,
+          "charges": {
+            "ash": {
+              "repairs": 4187500.0
+            },
+            "oak": {
+              "construction": 16080000.0
+            },
+            "pine": {
+              "upkeep": 506520.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 73102712.0,
+          "fee": 9367142.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 4,
+          "opening": 110609416.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 69.09091186523438,
+            "oak": 23.33333396911621,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "over",
+          "work": 19000.0
+        },
+        {
+          "budget": 85139328.0,
+          "capacity": 1.000666856765747,
+          "cash": 143992400.0,
+          "charges": {
+            "ash": {
+              "repairs": 2083333.375
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 63086308.0,
+          "fee": 9443511.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 5,
+          "opening": 121939376.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [
+            "ash"
+          ],
+          "progress": {
+            "ash": 69.09091186523438,
+            "oak": 30.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 85852936.0,
+          "capacity": 1.000666856765747,
+          "cash": 155894080.0,
+          "charges": {
+            "ash": {
+              "repairs": 4187500.0
+            },
+            "oak": {
+              "construction": 16080000.0
+            },
+            "pine": {
+              "upkeep": 506520.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 73951264.0,
+          "fee": 9520509.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 6,
+          "opening": 143992400.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 78.18182373046875,
+            "oak": 33.33333206176758,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "over",
+          "work": 19000.0
+        },
+        {
+          "budget": 86572528.0,
+          "capacity": 1.000666856765747,
+          "cash": 168188416.0,
+          "charges": {
+            "ash": {
+              "repairs": 4166776.5
+            },
+            "oak": {
+              "construction": 16000422.0
+            },
+            "pine": {
+              "upkeep": 504013.28125
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 74278200.0,
+          "fee": 9598138.0,
+          "limit": 18999.0,
+          "loss_bill": 0.0,
+          "month": 7,
+          "opening": 155894080.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 87.27273559570312,
+            "oak": 36.78160858154297,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "over",
+          "work": 19000.0
+        }
+      ],
+      "totals": {
+        "annual": 17081710592.0,
+        "below_full_months": 2,
+        "budget": 580983496.0,
+        "capacity": 1.000666856765747,
+        "cash": 168188416.0,
+        "cash_change": 111659064.0,
+        "cash_rounding": 28.0,
+        "commissioned": 0,
+        "credit": 111659036.0,
+        "crew_pool": 7250,
+        "deficit_months": 0,
+        "expenses": 469324460.0,
+        "first_negative": null,
+        "first_overload": 4,
+        "first_unfunded": null,
+        "loss_bill": 4592450.3125,
+        "loss_bill_months": 2,
+        "loss_income": 0.0,
+        "minimum_capacity": 0.990027129650116,
+        "minimum_cash": 56529352.0,
+        "months": 7,
+        "national_stock": 210056608.0,
+        "net": 111659036.0,
+        "net_rounding": 3.9375,
+        "opening": 56529352.0,
+        "operational": 2,
+        "regional_stock": 731653388.0,
+        "research": 287347764.0,
+        "shipping": 67301384.0,
+        "spending": {
+          "ammunition": 8400.0,
+          "commissioning": 0.0,
+          "construction": 80160422.0,
+          "direct": 4592450.3125,
+          "fee": 67301384.0,
+          "fuel": 455000.0,
+          "refit": 0.0,
+          "repairs": 18791776.625,
+          "research": 287347764.0,
+          "training": 7527213.75,
+          "upkeep": 3140053.25,
+          "yard": 0.0
+        },
+        "training": 7527213.75
+      }
+    },
+    "no_hit": {
+      "exposure": {
+        "first_restoration": null,
+        "first_shortfall": null,
+        "minimum_capacity": 1.0
+      },
+      "input_digest": "ade9b44ffb0e8e549851dd2628c369a94b12efdd2e217146ef33f20da63dcbcb",
+      "months": [
+        {
+          "budget": 82334464.0,
+          "capacity": 1.0,
+          "cash": 79338848.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 59524972.0,
+          "fee": 9143996.0,
+          "limit": 19000.0,
+          "loss_bill": 0.0,
+          "month": 1,
+          "opening": 56529352.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "oak": 6.666666507720947,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 83025264.0,
+          "capacity": 1.0,
+          "cash": 100537936.0,
+          "charges": {
+            "ash": {
+              "repairs": 2083333.375
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61826176.0,
+          "fee": 9218530.0,
+          "limit": 19191.91919191919,
+          "loss_bill": 0.0,
+          "month": 2,
+          "opening": 79338848.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 40.0,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 19000.0
+        },
+        {
+          "budget": 83721632.0,
+          "capacity": 1.0105741024017334,
+          "cash": 120344368.0,
+          "charges": {
+            "ash": {
+              "repairs": 2083333.375
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 63915200.0,
+          "fee": 10966541.0,
+          "limit": 19000.0,
+          "loss_bill": 0.0,
+          "month": 3,
+          "opening": 100537936.0,
+          "operational": 2,
+          "order": 0.18000000715255737,
+          "paused": [],
+          "progress": {
+            "ash": 60.0,
+            "oak": 20.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "at",
+          "work": 19000.0
+        },
+        {
+          "budget": 84653616.0,
+          "capacity": 1.0105741024017334,
+          "cash": 131808328.0,
+          "charges": {
+            "ash": {
+              "repairs": 4187500.0
+            },
+            "oak": {
+              "construction": 16080000.0
+            },
+            "pine": {
+              "upkeep": 506520.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 73189656.0,
+          "fee": 9344798.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 4,
+          "opening": 120344368.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 69.09091186523438,
+            "oak": 23.33333396911621,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "over",
+          "work": 19000.0
+        },
+        {
+          "budget": 85363208.0,
+          "capacity": 1.0105741024017334,
+          "cash": 153997024.0,
+          "charges": {
+            "ash": {
+              "repairs": 2083333.375
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 63174520.0,
+          "fee": 9420986.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 5,
+          "opening": 131808328.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [
+            "ash"
+          ],
+          "progress": {
+            "ash": 69.09091186523438,
+            "oak": 30.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 86078768.0,
+          "capacity": 1.0105741024017334,
+          "cash": 166035552.0,
+          "charges": {
+            "ash": {
+              "repairs": 4187500.0
+            },
+            "oak": {
+              "construction": 16080000.0
+            },
+            "pine": {
+              "upkeep": 506520.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 74040240.0,
+          "fee": 9497800.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 6,
+          "opening": 153997024.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 78.18182373046875,
+            "oak": 33.33333206176758,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "over",
+          "work": 19000.0
+        },
+        {
+          "budget": 86800200.0,
+          "capacity": 1.0105741024017334,
+          "cash": 178467840.0,
+          "charges": {
+            "ash": {
+              "repairs": 4166776.5
+            },
+            "oak": {
+              "construction": 16000422.0
+            },
+            "pine": {
+              "upkeep": 504013.28125
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 74367912.0,
+          "fee": 9575244.0,
+          "limit": 18999.0,
+          "loss_bill": 0.0,
+          "month": 7,
+          "opening": 166035552.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 87.27273559570312,
+            "oak": 36.78160858154297,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "over",
+          "work": 19000.0
+        }
+      ],
+      "totals": {
+        "annual": 17083068416.0,
+        "below_full_months": 0,
+        "budget": 591977152.0,
+        "capacity": 1.0105741024017334,
+        "cash": 178467840.0,
+        "cash_change": 121938488.0,
+        "cash_rounding": 12.0,
+        "commissioned": 0,
+        "credit": 121938476.0,
+        "crew_pool": 7250,
+        "deficit_months": 0,
+        "expenses": 470038676.0,
+        "first_negative": null,
+        "first_overload": 4,
+        "first_unfunded": null,
+        "loss_bill": 0.0,
+        "loss_bill_months": 0,
+        "loss_income": 0.0,
+        "minimum_capacity": 1.0,
+        "minimum_cash": 56529352.0,
+        "months": 7,
+        "national_stock": 210359424.0,
+        "net": 121938476.0,
+        "net_rounding": 0.375,
+        "opening": 56529352.0,
+        "operational": 2,
+        "regional_stock": 732708576.0,
+        "research": 292785384.0,
+        "shipping": 67167895.0,
+        "spending": {
+          "ammunition": 8400.0,
+          "commissioning": 0.0,
+          "construction": 80160422.0,
+          "direct": 0.0,
+          "fee": 67167895.0,
+          "fuel": 455000.0,
+          "refit": 0.0,
+          "repairs": 18791776.625,
+          "research": 292785384.0,
+          "training": 7529745.5,
+          "upkeep": 3140053.25,
+          "yard": 0.0
+        },
+        "training": 7529745.5
+      }
+    },
+    "no_investment": {
+      "exposure": {
+        "first_restoration": null,
+        "first_shortfall": {
+          "capacity": 0.990027129650116,
+          "month": 1,
+          "phase": "damaged"
+        },
+        "minimum_capacity": 0.990027129650116
+      },
+      "input_digest": "6959edac134eac5c95f93825b207692902544795761d9d9820dfc3286a28cfe3",
+      "months": [
+        {
+          "budget": 82334464.0,
+          "capacity": 0.990027129650116,
+          "cash": 79338848.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 59524972.0,
+          "fee": 9143996.0,
+          "limit": 19000.0,
+          "loss_bill": 0.0,
+          "month": 1,
+          "opening": 56529352.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "oak": 6.666666507720947,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 81595344.0,
+          "capacity": 0.990027129650116,
+          "cash": 99157904.0,
+          "charges": {
+            "ash": {
+              "repairs": 2083333.375
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61776292.0,
+          "fee": 9240481.0,
+          "limit": 19191.91919191919,
+          "loss_bill": 635821.0625,
+          "month": 2,
+          "opening": 79338848.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 40.0,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 19000.0
+        },
+        {
+          "budget": 75056224.0,
+          "capacity": 0.990027129650116,
+          "cash": 112285488.0,
+          "charges": {
+            "ash": {
+              "repairs": 2083333.375
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61928636.0,
+          "fee": 9311531.0,
+          "limit": 19000.0,
+          "loss_bill": 3956629.25,
+          "month": 3,
+          "opening": 99157904.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 60.0,
+            "oak": 20.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "at",
+          "work": 19000.0
+        },
+        {
+          "budget": 75685520.0,
+          "capacity": 0.990027129650116,
+          "cash": 115187984.0,
+          "charges": {
+            "ash": {
+              "repairs": 4187500.0
+            },
+            "oak": {
+              "construction": 16080000.0
+            },
+            "pine": {
+              "upkeep": 506520.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 72783024.0,
+          "fee": 9387034.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 3988700.75,
+          "month": 4,
+          "opening": 112285488.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 69.09091186523438,
+            "oak": 23.33333396911621,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "over",
+          "work": 19000.0
+        },
+        {
+          "budget": 76319048.0,
+          "capacity": 0.990027129650116,
+          "cash": 128744096.0,
+          "charges": {
+            "ash": {
+              "repairs": 2083333.375
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 62762932.0,
+          "fee": 9463155.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 4021034.0,
+          "month": 5,
+          "opening": 115187984.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [
+            "ash"
+          ],
+          "progress": {
+            "ash": 69.09091186523438,
+            "oak": 30.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 76957752.0,
+          "capacity": 0.990027129650116,
+          "cash": 132078272.0,
+          "charges": {
+            "ash": {
+              "repairs": 4187500.0
+            },
+            "oak": {
+              "construction": 16080000.0
+            },
+            "pine": {
+              "upkeep": 506520.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 73623576.0,
+          "fee": 9539898.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 4053631.75,
+          "month": 6,
+          "opening": 128744096.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 78.18182373046875,
+            "oak": 33.33333206176758,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "over",
+          "work": 19000.0
+        },
+        {
+          "budget": 77601688.0,
+          "capacity": 0.990027129650116,
+          "cash": 135733824.0,
+          "charges": {
+            "ash": {
+              "repairs": 4166776.5
+            },
+            "oak": {
+              "construction": 16000422.0
+            },
+            "pine": {
+              "upkeep": 504013.28125
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 73946128.0,
+          "fee": 9617269.0,
+          "limit": 18999.0,
+          "loss_bill": 4086495.25,
+          "month": 7,
+          "opening": 132078272.0,
+          "operational": 2,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 87.27273559570312,
+            "oak": 36.78160858154297,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "over",
+          "work": 19000.0
+        }
+      ],
+      "totals": {
+        "annual": 17079011328.0,
+        "below_full_months": 6,
+        "budget": 545550040.0,
+        "capacity": 0.990027129650116,
+        "cash": 135733824.0,
+        "cash_change": 79204472.0,
+        "cash_rounding": -8.0,
+        "commissioned": 0,
+        "credit": 79204480.0,
+        "crew_pool": 7250,
+        "deficit_months": 0,
+        "expenses": 466345560.0,
+        "first_negative": null,
+        "first_overload": 4,
+        "first_unfunded": null,
+        "loss_bill": 20742312.0625,
+        "loss_bill_months": 6,
+        "loss_income": 0.10000000149011612,
+        "minimum_capacity": 0.990027129650116,
+        "minimum_cash": 56529352.0,
+        "months": 7,
+        "national_stock": 209458112.0,
+        "net": 79204480.0,
+        "net_rounding": 3.3125,
+        "opening": 56529352.0,
+        "operational": 2,
+        "regional_stock": 729552330.0,
+        "research": 269825204.0,
+        "shipping": 65703364.0,
+        "spending": {
+          "ammunition": 8400.0,
+          "commissioning": 0.0,
+          "construction": 80160422.0,
+          "direct": 20742312.0625,
+          "fee": 65703364.0,
+          "fuel": 455000.0,
+          "refit": 0.0,
+          "repairs": 18791776.625,
+          "research": 269825204.0,
+          "training": 7519031.375,
+          "upkeep": 3140053.25,
+          "yard": 0.0
+        },
+        "training": 7519031.375
+      }
+    },
+    "tight": {
+      "exposure": {
+        "first_restoration": {
+          "capacity": 1.000666856765747,
+          "month": 3,
+          "phase": "invested"
+        },
+        "first_shortfall": {
+          "capacity": 0.990027129650116,
+          "month": 1,
+          "phase": "damaged"
+        },
+        "minimum_capacity": 0.990027129650116
+      },
+      "input_digest": "fe3b3d55ac277245bbd2db0c8543b1253e1d9fd648d350184742ec6c3ffe26c8",
+      "months": [
+        {
+          "budget": 82334464.0,
+          "capacity": 0.990027129650116,
+          "cash": 27809492.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 59524972.0,
+          "fee": 9143996.0,
+          "limit": 19000.0,
+          "loss_bill": 0.0,
+          "month": 1,
+          "opening": 5000000.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 6.666666507720947,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 81595344.0,
+          "capacity": 0.990027129650116,
+          "cash": 49516876.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 59887960.0,
+          "fee": 9240481.0,
+          "limit": 19191.91919191919,
+          "loss_bill": 635821.0625,
+          "month": 2,
+          "opening": 27809492.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [
+            {
+              "accepted": false,
+              "available": 27809492.0,
+              "id": "elm",
+              "installment_quote": 20000000.0,
+              "margin": -697508.0,
+              "prior_quotes": 8507000.0,
+              "reason": "cash",
+              "reserved": 800
+            }
+          ],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 75056224.0,
+          "capacity": 1.000666856765747,
+          "cash": 62856720.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61716380.0,
+          "fee": 10987607.0,
+          "limit": 19000.0,
+          "loss_bill": 3956629.25,
+          "month": 3,
+          "opening": 49516876.0,
+          "operational": 3,
+          "order": 0.18000000715255737,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 20.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 84432672.0,
+          "capacity": 1.000666856765747,
+          "cash": 86513704.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 60775688.0,
+          "fee": 9367142.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 4,
+          "opening": 62856720.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 26.66666603088379,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 85139328.0,
+          "capacity": 1.000666856765747,
+          "cash": 110455056.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61197976.0,
+          "fee": 9443511.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 5,
+          "opening": 86513704.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 33.33333206176758,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 85852936.0,
+          "capacity": 1.000666856765747,
+          "cash": 134683744.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 61624240.0,
+          "fee": 9520509.0,
+          "limit": 18811.881188118812,
+          "loss_bill": 0.0,
+          "month": 6,
+          "opening": 110455056.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 40.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        },
+        {
+          "budget": 86572528.0,
+          "capacity": 1.000666856765747,
+          "cash": 159202272.0,
+          "charges": {
+            "ash": {
+              "upkeep": 195000.0
+            },
+            "oak": {
+              "construction": 8000000.0
+            },
+            "pine": {
+              "upkeep": 252000.0
+            },
+            "reef": {
+              "upkeep": 60000.0
+            }
+          },
+          "expenses": 62053992.0,
+          "fee": 9598138.0,
+          "limit": 18999.0,
+          "loss_bill": 0.0,
+          "month": 7,
+          "opening": 134683744.0,
+          "operational": 3,
+          "order": 0.0,
+          "paused": [],
+          "progress": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 46.66666793823242,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "proposals": [],
+          "side": "under",
+          "work": 13000.0
+        }
+      ],
+      "totals": {
+        "annual": 17081710592.0,
+        "below_full_months": 2,
+        "budget": 580983496.0,
+        "capacity": 1.000666856765747,
+        "cash": 159202272.0,
+        "cash_change": 154202272.0,
+        "cash_rounding": -16.0,
+        "commissioned": 0,
+        "credit": 154202288.0,
+        "crew_pool": 7250,
+        "deficit_months": 0,
+        "expenses": 426781208.0,
+        "first_negative": null,
+        "first_overload": null,
+        "first_unfunded": 2,
+        "loss_bill": 4592450.3125,
+        "loss_bill_months": 2,
+        "loss_income": 0.0,
+        "minimum_capacity": 0.990027129650116,
+        "minimum_cash": 5000000.0,
+        "months": 7,
+        "national_stock": 210056608.0,
+        "net": 154202288.0,
+        "net_rounding": 4.0625,
+        "opening": 5000000.0,
+        "operational": 3,
+        "regional_stock": 731653388.0,
+        "research": 287347764.0,
+        "shipping": 67301384.0,
+        "spending": {
+          "ammunition": 8400.0,
+          "commissioning": 0.0,
+          "construction": 56000000.0,
+          "direct": 4592450.3125,
+          "fee": 67301384.0,
+          "fuel": 455000.0,
+          "refit": 0.0,
+          "repairs": 0.0,
+          "research": 287347764.0,
+          "training": 7527213.75,
+          "upkeep": 3549000.0,
+          "yard": 0.0
+        },
+        "training": 7527213.75
+      }
+    }
+  },
+  "clean_acceptance_eligible": false,
+  "contrasts": {
+    "continuous_minus_control": {
+      "cash_difference": -52981920.0,
+      "cash_terms": {
+        "ammunition": 0.0,
+        "budget": 0.0,
+        "cash_rounding": 16.0,
+        "commissioning": 0.0,
+        "construction": -32240422.0,
+        "direct": 0.0,
+        "fee": 0.0,
+        "fuel": 0.0,
+        "net_rounding": 2.5,
+        "opening": 0.0,
+        "refit": 0.0,
+        "repairs": -20895943.25,
+        "research": 0.0,
+        "training": 0.0,
+        "upkeep": 154426.75,
+        "yard": 0.0
+      },
+      "changed_digest": "2bd766211cca08bd4f85e6f8ecb657d44ef5db89d86d50a99b8b312827771e97",
+      "control_digest": "ecf7531fd2fa1881545c64eb8c299d34504cba6b1e7355862db7276fb90143c1",
+      "first": {
+        "admission": null,
+        "ammunition": null,
+        "annual": null,
+        "arrival_service": null,
+        "assigned": null,
+        "bill": null,
+        "billed_service": null,
+        "blockade": null,
+        "budget": null,
+        "capacity": null,
+        "cash": {
+          "arrival": "1890-03",
+          "changed": 99157904.0,
+          "control": 101046232.0,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "posting"
+        },
+        "commissioning": null,
+        "construction": {
+          "changed": 16080000.0,
+          "control": 8000000.0,
+          "month": 4
+        },
+        "crew_pool": null,
+        "direct": null,
+        "expenses": {
+          "changed": 61776292.0,
+          "control": 59887960.0,
+          "month": 2
+        },
+        "fee": null,
+        "fuel": null,
+        "growth_loss": null,
+        "income_loss": null,
+        "national_stock": null,
+        "opening_cash": {
+          "changed": 99157904.0,
+          "control": 101046232.0,
+          "month": 3
+        },
+        "operational": {
+          "changed": 2,
+          "control": 3,
+          "month": 2
+        },
+        "refit": null,
+        "regional_stock": null,
+        "repairs": {
+          "changed": 2083333.375,
+          "control": 0.0,
+          "month": 2
+        },
+        "research": null,
+        "service": null,
+        "training": null,
+        "upkeep": {
+          "changed": 312000.0,
+          "control": 507000.0,
+          "month": 2
+        },
+        "work_progress": {
+          "changed": {
+            "ash": 40.0,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "control": {
+            "ash": 0.0,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "month": 2
+        },
+        "work_tons": {
+          "changed": 19000.0,
+          "control": 13000.0,
+          "month": 2
+        },
+        "yard": null
+      },
+      "residual": 0.0
+    },
+    "early_minus_bid": {
+      "cash_difference": 128599876.0,
+      "cash_terms": {
+        "ammunition": 0.0,
+        "budget": 11236032.0,
+        "cash_rounding": -20.0,
+        "commissioning": 0.0,
+        "construction": 120000000.0,
+        "direct": 4592450.3125,
+        "fee": -1668533.0,
+        "fuel": 0.0,
+        "net_rounding": 18.8125,
+        "opening": 0.0,
+        "refit": 0.0,
+        "repairs": 0.0,
+        "research": -5557484.0,
+        "training": -2588.125,
+        "upkeep": 0.0,
+        "yard": 0.0
+      },
+      "changed_digest": "d8131f618c825c68d7876f93f49070932687f474aec483595393d0d5ce366105",
+      "control_digest": "45183cdaa90efe61a95f85f5455367ec88a3e80f6a65bb8d80e08ec9ad4a42ce",
+      "first": {
+        "admission": {
+          "changed": [
+            {
+              "accepted": false,
+              "id": "elm",
+              "reason": "cash"
+            }
+          ],
+          "control": [
+            {
+              "accepted": true,
+              "id": "elm",
+              "reason": null
+            }
+          ],
+          "month": 2
+        },
+        "ammunition": null,
+        "annual": {
+          "arrival": "1890-03",
+          "changed": 16374405120.0,
+          "control": 16373889024.0,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "posting"
+        },
+        "arrival_service": {
+          "arrival": "1890-02",
+          "changed": true,
+          "control": false,
+          "departure": "1890-01",
+          "month": 1,
+          "phase": "arrival"
+        },
+        "assigned": null,
+        "bill": {
+          "arrival": "1890-03",
+          "changed": 0.0,
+          "control": 635821.0625,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "posting"
+        },
+        "billed_service": {
+          "arrival": "1890-03",
+          "changed": true,
+          "control": false,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "billed"
+        },
+        "blockade": null,
+        "budget": {
+          "arrival": "1890-03",
+          "changed": 83065024.0,
+          "control": 81595344.0,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "posting"
+        },
+        "capacity": {
+          "arrival": "1890-02",
+          "changed": 1.0018600225448608,
+          "control": 0.990027129650116,
+          "departure": "1890-01",
+          "month": 1,
+          "phase": "invested"
+        },
+        "cash": {
+          "arrival": "1890-02",
+          "changed": 26980692.0,
+          "control": 28809492.0,
+          "departure": "1890-01",
+          "month": 1,
+          "phase": "posting"
+        },
+        "commissioning": null,
+        "construction": {
+          "changed": 8000000.0,
+          "control": 28000000.0,
+          "month": 2
+        },
+        "crew_pool": null,
+        "direct": {
+          "changed": 0.0,
+          "control": 635821.0625,
+          "month": 2
+        },
+        "expenses": {
+          "changed": 61353772.0,
+          "control": 59524972.0,
+          "month": 1
+        },
+        "fee": {
+          "arrival": "1890-02",
+          "changed": 10972796.0,
+          "control": 9143996.0,
+          "departure": "1890-01",
+          "month": 1,
+          "phase": "posting"
+        },
+        "fuel": null,
+        "growth_loss": null,
+        "income_loss": {
+          "arrival": "1890-03",
+          "changed": 0.0,
+          "control": 0.10000000149011612,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "stored"
+        },
+        "national_stock": {
+          "arrival": "1890-03",
+          "changed": 58880156.0,
+          "control": 58732744.0,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "arrival"
+        },
+        "opening_cash": {
+          "changed": 26980692.0,
+          "control": 28809492.0,
+          "month": 2
+        },
+        "operational": null,
+        "refit": null,
+        "regional_stock": {
+          "arrival": "1890-03",
+          "changed": 205085591.5,
+          "control": 204569604.0,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "arrival"
+        },
+        "repairs": null,
+        "research": {
+          "changed": 41090468.0,
+          "control": 40363464.0,
+          "month": 2
+        },
+        "service": {
+          "arrival": "1890-02",
+          "changed": true,
+          "control": false,
+          "departure": "1890-01",
+          "month": 1,
+          "phase": "invested"
+        },
+        "training": {
+          "changed": 1075329.25,
+          "control": 1074998.0,
+          "month": 2
+        },
+        "upkeep": null,
+        "work_progress": {
+          "changed": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "control": {
+            "ash": 0.0,
+            "elm": 12.5,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "month": 2
+        },
+        "work_tons": {
+          "changed": 13000.0,
+          "control": 15000.0,
+          "month": 2
+        },
+        "yard": null
+      },
+      "residual": 0.0
+    },
+    "interrupt_minus_continuous": {
+      "cash_difference": 10438688.0,
+      "cash_terms": {
+        "ammunition": 0.0,
+        "budget": 0.0,
+        "cash_rounding": 4.0,
+        "commissioning": 0.0,
+        "construction": 8080000.0,
+        "direct": 0.0,
+        "fee": 0.0,
+        "fuel": 0.0,
+        "net_rounding": -2.625,
+        "opening": 0.0,
+        "refit": 0.0,
+        "repairs": 2104166.625,
+        "research": 0.0,
+        "training": 0.0,
+        "upkeep": 254520.0,
+        "yard": 0.0
+      },
+      "changed_digest": "85309384cd6705388ccdeb61ced4f983665a68a3b899ccd7d98a5298496616d0",
+      "control_digest": "2bd766211cca08bd4f85e6f8ecb657d44ef5db89d86d50a99b8b312827771e97",
+      "first": {
+        "admission": null,
+        "ammunition": null,
+        "annual": null,
+        "arrival_service": null,
+        "assigned": null,
+        "bill": null,
+        "billed_service": null,
+        "blockade": null,
+        "budget": null,
+        "capacity": null,
+        "cash": {
+          "arrival": "1890-06",
+          "changed": 143992400.0,
+          "control": 133553712.0,
+          "departure": "1890-05",
+          "month": 5,
+          "phase": "posting"
+        },
+        "commissioning": null,
+        "construction": {
+          "changed": 8000000.0,
+          "control": 16080000.0,
+          "month": 5
+        },
+        "crew_pool": null,
+        "direct": null,
+        "expenses": {
+          "changed": 63086308.0,
+          "control": 73524992.0,
+          "month": 5
+        },
+        "fee": null,
+        "fuel": null,
+        "growth_loss": null,
+        "income_loss": null,
+        "national_stock": null,
+        "opening_cash": {
+          "changed": 143992400.0,
+          "control": 133553712.0,
+          "month": 6
+        },
+        "operational": null,
+        "refit": null,
+        "regional_stock": null,
+        "repairs": {
+          "changed": 2083333.375,
+          "control": 4187500.0,
+          "month": 5
+        },
+        "research": null,
+        "service": null,
+        "training": null,
+        "upkeep": {
+          "changed": 312000.0,
+          "control": 566520.0,
+          "month": 5
+        },
+        "work_progress": {
+          "changed": {
+            "ash": 69.09091186523438,
+            "oak": 30.0,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "control": {
+            "ash": 78.18182373046875,
+            "oak": 26.666667938232422,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "month": 5
+        },
+        "work_tons": {
+          "changed": 13000.0,
+          "control": 19000.0,
+          "month": 5
+        },
+        "yard": null
+      },
+      "residual": 0.0
+    },
+    "interrupt_minus_no_hit": {
+      "cash_difference": -10279424.0,
+      "cash_terms": {
+        "ammunition": 0.0,
+        "budget": -10993656.0,
+        "cash_rounding": 16.0,
+        "commissioning": 0.0,
+        "construction": 0.0,
+        "direct": -4592450.3125,
+        "fee": -133489.0,
+        "fuel": 0.0,
+        "net_rounding": 3.5625,
+        "opening": 0.0,
+        "refit": 0.0,
+        "repairs": 0.0,
+        "research": 5437620.0,
+        "training": 2531.75,
+        "upkeep": 0.0,
+        "yard": 0.0
+      },
+      "changed_digest": "85309384cd6705388ccdeb61ced4f983665a68a3b899ccd7d98a5298496616d0",
+      "control_digest": "ade9b44ffb0e8e549851dd2628c369a94b12efdd2e217146ef33f20da63dcbcb",
+      "first": {
+        "admission": null,
+        "ammunition": null,
+        "annual": {
+          "arrival": "1890-03",
+          "changed": 16373889024.0,
+          "control": 16374405120.0,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "posting"
+        },
+        "arrival_service": {
+          "arrival": "1890-02",
+          "changed": false,
+          "control": true,
+          "departure": "1890-01",
+          "month": 1,
+          "phase": "arrival"
+        },
+        "assigned": null,
+        "bill": {
+          "arrival": "1890-03",
+          "changed": 635821.0625,
+          "control": 0.0,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "posting"
+        },
+        "billed_service": {
+          "arrival": "1890-03",
+          "changed": false,
+          "control": true,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "billed"
+        },
+        "blockade": null,
+        "budget": {
+          "arrival": "1890-03",
+          "changed": 81595344.0,
+          "control": 83025264.0,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "posting"
+        },
+        "capacity": {
+          "arrival": "1890-02",
+          "changed": 0.990027129650116,
+          "control": 1.0,
+          "departure": "1890-01",
+          "month": 1,
+          "phase": "damaged"
+        },
+        "cash": {
+          "arrival": "1890-03",
+          "changed": 99157904.0,
+          "control": 100537936.0,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "posting"
+        },
+        "commissioning": null,
+        "construction": null,
+        "crew_pool": null,
+        "direct": {
+          "changed": 635821.0625,
+          "control": 0.0,
+          "month": 2
+        },
+        "expenses": {
+          "changed": 61776292.0,
+          "control": 61826176.0,
+          "month": 2
+        },
+        "fee": {
+          "arrival": "1890-03",
+          "changed": 9240481.0,
+          "control": 9218530.0,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "posting"
+        },
+        "fuel": null,
+        "growth_loss": {
+          "arrival": "1890-02",
+          "changed": 0.006074999924749136,
+          "control": 0.0,
+          "departure": "1890-01",
+          "month": 1,
+          "phase": "damaged"
+        },
+        "income_loss": {
+          "arrival": "1890-02",
+          "changed": 0.016200000420212746,
+          "control": 0.0,
+          "departure": "1890-01",
+          "month": 1,
+          "phase": "damaged"
+        },
+        "national_stock": {
+          "arrival": "1890-03",
+          "changed": 58732744.0,
+          "control": 58880176.0,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "arrival"
+        },
+        "opening_cash": {
+          "changed": 99157904.0,
+          "control": 100537936.0,
+          "month": 3
+        },
+        "operational": null,
+        "refit": null,
+        "regional_stock": {
+          "arrival": "1890-03",
+          "changed": 204569604.0,
+          "control": 205085591.5,
+          "departure": "1890-02",
+          "month": 2,
+          "phase": "arrival"
+        },
+        "repairs": null,
+        "research": {
+          "changed": 40363464.0,
+          "control": 41070796.0,
+          "month": 2
+        },
+        "service": {
+          "arrival": "1890-02",
+          "changed": false,
+          "control": true,
+          "departure": "1890-01",
+          "month": 1,
+          "phase": "damaged"
+        },
+        "training": {
+          "changed": 1074998.0,
+          "control": 1075320.0,
+          "month": 2
+        },
+        "upkeep": null,
+        "work_progress": null,
+        "work_tons": null,
+        "yard": null
+      },
+      "residual": 0.0
+    },
+    "interrupt_minus_no_investment": {
+      "cash_difference": 32454592.0,
+      "cash_terms": {
+        "ammunition": 0.0,
+        "budget": 35433456.0,
+        "cash_rounding": 36.0,
+        "commissioning": 0.0,
+        "construction": 0.0,
+        "direct": 16149861.75,
+        "fee": -1598020.0,
+        "fuel": 0.0,
+        "net_rounding": 0.625,
+        "opening": 0.0,
+        "refit": 0.0,
+        "repairs": 0.0,
+        "research": -17522560.0,
+        "training": -8182.375,
+        "upkeep": 0.0,
+        "yard": 0.0
+      },
+      "changed_digest": "85309384cd6705388ccdeb61ced4f983665a68a3b899ccd7d98a5298496616d0",
+      "control_digest": "6959edac134eac5c95f93825b207692902544795761d9d9820dfc3286a28cfe3",
+      "first": {
+        "admission": null,
+        "ammunition": null,
+        "annual": {
+          "arrival": "1890-05",
+          "changed": 16640911360.0,
+          "control": 16640387072.0,
+          "departure": "1890-04",
+          "month": 4,
+          "phase": "posting"
+        },
+        "arrival_service": {
+          "arrival": "1890-04",
+          "changed": true,
+          "control": false,
+          "departure": "1890-03",
+          "month": 3,
+          "phase": "arrival"
+        },
+        "assigned": null,
+        "bill": {
+          "arrival": "1890-05",
+          "changed": 0.0,
+          "control": 3988700.75,
+          "departure": "1890-04",
+          "month": 4,
+          "phase": "posting"
+        },
+        "billed_service": {
+          "arrival": "1890-05",
+          "changed": true,
+          "control": false,
+          "departure": "1890-04",
+          "month": 4,
+          "phase": "billed"
+        },
+        "blockade": null,
+        "budget": {
+          "arrival": "1890-05",
+          "changed": 84432672.0,
+          "control": 75685520.0,
+          "departure": "1890-04",
+          "month": 4,
+          "phase": "posting"
+        },
+        "capacity": {
+          "arrival": "1890-04",
+          "changed": 1.000666856765747,
+          "control": 0.990027129650116,
+          "departure": "1890-03",
+          "month": 3,
+          "phase": "invested"
+        },
+        "cash": {
+          "arrival": "1890-04",
+          "changed": 110609416.0,
+          "control": 112285488.0,
+          "departure": "1890-03",
+          "month": 3,
+          "phase": "posting"
+        },
+        "commissioning": null,
+        "construction": null,
+        "crew_pool": null,
+        "direct": {
+          "changed": 0.0,
+          "control": 3988700.75,
+          "month": 4
+        },
+        "expenses": {
+          "changed": 63604712.0,
+          "control": 61928636.0,
+          "month": 3
+        },
+        "fee": {
+          "arrival": "1890-04",
+          "changed": 10987607.0,
+          "control": 9311531.0,
+          "departure": "1890-03",
+          "month": 3,
+          "phase": "posting"
+        },
+        "fuel": null,
+        "growth_loss": null,
+        "income_loss": {
+          "arrival": "1890-05",
+          "changed": 0.0,
+          "control": 0.10000000149011612,
+          "departure": "1890-04",
+          "month": 4,
+          "phase": "stored"
+        },
+        "national_stock": {
+          "arrival": "1890-05",
+          "changed": 118434800.0,
+          "control": 118288704.0,
+          "departure": "1890-04",
+          "month": 4,
+          "phase": "arrival"
+        },
+        "opening_cash": {
+          "changed": 110609416.0,
+          "control": 112285488.0,
+          "month": 4
+        },
+        "operational": null,
+        "refit": null,
+        "regional_stock": {
+          "arrival": "1890-05",
+          "changed": 412521312.0,
+          "control": 411996928.0,
+          "departure": "1890-04",
+          "month": 4,
+          "phase": "arrival"
+        },
+        "repairs": null,
+        "research": {
+          "changed": 41759700.0,
+          "control": 37433444.0,
+          "month": 4
+        },
+        "service": {
+          "arrival": "1890-04",
+          "changed": true,
+          "control": false,
+          "departure": "1890-03",
+          "month": 3,
+          "phase": "invested"
+        },
+        "training": {
+          "changed": 1075646.125,
+          "control": 1073626.5,
+          "month": 4
+        },
+        "upkeep": null,
+        "work_progress": null,
+        "work_tons": null,
+        "yard": null
+      },
+      "residual": 0.0
+    },
+    "tight_minus_bid": {
+      "cash_difference": 119000004.0,
+      "cash_terms": {
+        "ammunition": 0.0,
+        "budget": 0.0,
+        "cash_rounding": -16.0,
+        "commissioning": 0.0,
+        "construction": 120000000.0,
+        "direct": 0.0,
+        "fee": 0.0,
+        "fuel": 0.0,
+        "net_rounding": 20.0,
+        "opening": -1000000.0,
+        "refit": 0.0,
+        "repairs": 0.0,
+        "research": 0.0,
+        "training": 0.0,
+        "upkeep": 0.0,
+        "yard": 0.0
+      },
+      "changed_digest": "fe3b3d55ac277245bbd2db0c8543b1253e1d9fd648d350184742ec6c3ffe26c8",
+      "control_digest": "45183cdaa90efe61a95f85f5455367ec88a3e80f6a65bb8d80e08ec9ad4a42ce",
+      "first": {
+        "admission": {
+          "changed": [
+            {
+              "accepted": false,
+              "id": "elm",
+              "reason": "cash"
+            }
+          ],
+          "control": [
+            {
+              "accepted": true,
+              "id": "elm",
+              "reason": null
+            }
+          ],
+          "month": 2
+        },
+        "ammunition": null,
+        "annual": null,
+        "arrival_service": null,
+        "assigned": null,
+        "bill": null,
+        "billed_service": null,
+        "blockade": null,
+        "budget": null,
+        "capacity": null,
+        "cash": {
+          "arrival": "1890-02",
+          "changed": 27809492.0,
+          "control": 28809492.0,
+          "departure": "1890-01",
+          "month": 1,
+          "phase": "posting"
+        },
+        "commissioning": null,
+        "construction": {
+          "changed": 8000000.0,
+          "control": 28000000.0,
+          "month": 2
+        },
+        "crew_pool": null,
+        "direct": null,
+        "expenses": {
+          "changed": 59887960.0,
+          "control": 79887960.0,
+          "month": 2
+        },
+        "fee": null,
+        "fuel": null,
+        "growth_loss": null,
+        "income_loss": null,
+        "national_stock": null,
+        "opening_cash": {
+          "changed": 5000000.0,
+          "control": 6000000.0,
+          "month": 1
+        },
+        "operational": null,
+        "refit": null,
+        "regional_stock": null,
+        "repairs": null,
+        "research": null,
+        "service": null,
+        "training": null,
+        "upkeep": null,
+        "work_progress": {
+          "changed": {
+            "ash": 0.0,
+            "elm": 0.0,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "control": {
+            "ash": 0.0,
+            "elm": 12.5,
+            "oak": 13.333333015441895,
+            "pine": 0.0,
+            "reef": 0.0
+          },
+          "month": 2
+        },
+        "work_tons": {
+          "changed": 13000.0,
+          "control": 15000.0,
+          "month": 2
+        },
+        "yard": null
+      },
+      "residual": 0.0
+    }
+  },
+  "holdout_eligible": false,
+  "limits": [
+    "One synthetic Italy, 1 to 11 departures from January. No year rollover or actual orders.",
+    "The generated roster replaces the entire fixed fleet and assigned crew. No expiry surcharge.",
+    "Fund new builds against opening cash after ongoing vessel quotes. No loan or advance on income.",
+    "Training uses assigned crew at charge and opening reserves. Recruits arrive after assignments.",
+    "No return of displaced crew, partial crews, movement, automatic strategy or expansion projects.",
+    "Operations are fixed monthly inputs. Port and shipping scenarios are independent supplied controls.",
+    "Conditional shipping and province rules only. No territorial change or wartime fiscal settlement."
+  ],
+  "live_payments": 0,
+  "model": "shared-campaign-v1",
+  "parity": {
+    "input_digest": "4b4d2e3fadeee89f8bfc0634af6aa7650736c34c6cb41a547bf79fe933dc858a",
+    "neutral_closing": 222577568.0,
+    "province_postings": 7,
+    "yard_full_invoices": 1,
+    "yard_selections_and_jobs": 7
+  },
+  "replayed_after_month_five": 8,
+  "scenarios": 8,
+  "schema": 1,
+  "simulated_months": 56,
+  "split": "conditional-simulation",
+  "stock_gate": "inconclusive",
+  "verified_game_replay": false
+}

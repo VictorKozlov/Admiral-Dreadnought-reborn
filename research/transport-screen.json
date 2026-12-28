@@ -1,0 +1,388 @@
+{
+  "schema": 1,
+  "build": 20510515,
+  "split": "detached-mode-histories",
+  "runs": [
+    {
+      "start": 1,
+      "mode": "mixed",
+      "advances": 30,
+      "country_months": 300,
+      "counts": {
+        "below_capacity": 5,
+        "increased_income_loss": 4,
+        "recoveries": 4,
+        "gdp_stock_changes": 0,
+        "shortage_step_mismatches": 0,
+        "blockade_boundaries": 0,
+        "recovered_with_rising_loss": 3
+      },
+      "first_examples": {
+        "below_capacity": {
+          "month": 2,
+          "nation": "austria",
+          "opening_capacity": 1.038538932800293,
+          "closing_capacity": 0.9809287786483765,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.0,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.0
+        },
+        "increased_income_loss": {
+          "month": 3,
+          "nation": "austria",
+          "opening_capacity": 0.9809287786483765,
+          "closing_capacity": 0.9928683638572693,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        },
+        "recoveries": {
+          "month": 3,
+          "nation": "spain",
+          "opening_capacity": 0.991454541683197,
+          "closing_capacity": 1.0035977363586426,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        },
+        "recovered_with_rising_loss": {
+          "month": 3,
+          "nation": "spain",
+          "opening_capacity": 0.991454541683197,
+          "closing_capacity": 1.0035977363586426,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        }
+      }
+    },
+    {
+      "start": 2,
+      "mode": "fast",
+      "advances": 19,
+      "country_months": 190,
+      "counts": {
+        "below_capacity": 3,
+        "increased_income_loss": 2,
+        "recoveries": 2,
+        "gdp_stock_changes": 0,
+        "shortage_step_mismatches": 0,
+        "blockade_boundaries": 0,
+        "recovered_with_rising_loss": 1
+      },
+      "first_examples": {
+        "below_capacity": {
+          "month": 2,
+          "nation": "austria",
+          "opening_capacity": 1.0365164279937744,
+          "closing_capacity": 0.9833883047103882,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.0,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.0
+        },
+        "increased_income_loss": {
+          "month": 3,
+          "nation": "austria",
+          "opening_capacity": 0.9833883047103882,
+          "closing_capacity": 0.9952703714370728,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        },
+        "recoveries": {
+          "month": 3,
+          "nation": "spain",
+          "opening_capacity": 0.9936059713363647,
+          "closing_capacity": 1.0057168006896973,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        },
+        "recovered_with_rising_loss": {
+          "month": 3,
+          "nation": "spain",
+          "opening_capacity": 0.9936059713363647,
+          "closing_capacity": 1.0057168006896973,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        }
+      }
+    },
+    {
+      "start": 3,
+      "mode": "fast",
+      "advances": 23,
+      "country_months": 230,
+      "counts": {
+        "below_capacity": 5,
+        "increased_income_loss": 5,
+        "recoveries": 5,
+        "gdp_stock_changes": 0,
+        "shortage_step_mismatches": 0,
+        "blockade_boundaries": 0,
+        "recovered_with_rising_loss": 5
+      },
+      "first_examples": {
+        "below_capacity": {
+          "month": 2,
+          "nation": "austria",
+          "opening_capacity": 1.038719892501831,
+          "closing_capacity": 0.9954366087913513,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.0,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.0
+        },
+        "increased_income_loss": {
+          "month": 3,
+          "nation": "austria",
+          "opening_capacity": 0.9954366087913513,
+          "closing_capacity": 1.0072699785232544,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        },
+        "recoveries": {
+          "month": 3,
+          "nation": "austria",
+          "opening_capacity": 0.9954366087913513,
+          "closing_capacity": 1.0072699785232544,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        },
+        "recovered_with_rising_loss": {
+          "month": 3,
+          "nation": "austria",
+          "opening_capacity": 0.9954366087913513,
+          "closing_capacity": 1.0072699785232544,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        }
+      }
+    },
+    {
+      "start": 4,
+      "mode": "mixed",
+      "advances": 21,
+      "country_months": 210,
+      "counts": {
+        "below_capacity": 6,
+        "increased_income_loss": 5,
+        "recoveries": 5,
+        "gdp_stock_changes": 0,
+        "shortage_step_mismatches": 0,
+        "blockade_boundaries": 0,
+        "recovered_with_rising_loss": 4
+      },
+      "first_examples": {
+        "below_capacity": {
+          "month": 2,
+          "nation": "austria",
+          "opening_capacity": 1.0353552103042603,
+          "closing_capacity": 0.9822483658790588,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.0,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.0
+        },
+        "increased_income_loss": {
+          "month": 3,
+          "nation": "austria",
+          "opening_capacity": 0.9822483658790588,
+          "closing_capacity": 0.9941428303718567,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        },
+        "recoveries": {
+          "month": 3,
+          "nation": "japan",
+          "opening_capacity": 0.9908690452575684,
+          "closing_capacity": 1.0034446716308594,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        },
+        "recovered_with_rising_loss": {
+          "month": 3,
+          "nation": "japan",
+          "opening_capacity": 0.9908690452575684,
+          "closing_capacity": 1.0034446716308594,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        }
+      }
+    },
+    {
+      "start": 5,
+      "mode": "mixed",
+      "advances": 19,
+      "country_months": 190,
+      "counts": {
+        "below_capacity": 6,
+        "increased_income_loss": 6,
+        "recoveries": 6,
+        "gdp_stock_changes": 0,
+        "shortage_step_mismatches": 0,
+        "blockade_boundaries": 0,
+        "recovered_with_rising_loss": 6
+      },
+      "first_examples": {
+        "below_capacity": {
+          "month": 2,
+          "nation": "france",
+          "opening_capacity": 1.0434287786483765,
+          "closing_capacity": 0.9886669516563416,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.0,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.0
+        },
+        "increased_income_loss": {
+          "month": 3,
+          "nation": "france",
+          "opening_capacity": 0.9886669516563416,
+          "closing_capacity": 1.0463759899139404,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        },
+        "recoveries": {
+          "month": 3,
+          "nation": "france",
+          "opening_capacity": 0.9886669516563416,
+          "closing_capacity": 1.0463759899139404,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        },
+        "recovered_with_rising_loss": {
+          "month": 3,
+          "nation": "france",
+          "opening_capacity": 0.9886669516563416,
+          "closing_capacity": 1.0463759899139404,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        }
+      }
+    },
+    {
+      "start": 6,
+      "mode": "fast",
+      "advances": 21,
+      "country_months": 210,
+      "counts": {
+        "below_capacity": 1,
+        "increased_income_loss": 1,
+        "recoveries": 1,
+        "gdp_stock_changes": 0,
+        "shortage_step_mismatches": 0,
+        "blockade_boundaries": 0,
+        "recovered_with_rising_loss": 1
+      },
+      "first_examples": {
+        "below_capacity": {
+          "month": 2,
+          "nation": "usa",
+          "opening_capacity": 1.0463587045669556,
+          "closing_capacity": 0.9887344241142273,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.0,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.0
+        },
+        "increased_income_loss": {
+          "month": 3,
+          "nation": "usa",
+          "opening_capacity": 0.9887344241142273,
+          "closing_capacity": 1.0484548807144165,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        },
+        "recoveries": {
+          "month": 3,
+          "nation": "usa",
+          "opening_capacity": 0.9887344241142273,
+          "closing_capacity": 1.0484548807144165,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        },
+        "recovered_with_rising_loss": {
+          "month": 3,
+          "nation": "usa",
+          "opening_capacity": 0.9887344241142273,
+          "closing_capacity": 1.0484548807144165,
+          "opening_income_loss": 0.0,
+          "closing_income_loss": 0.10000000149011612,
+          "opening_gdp_loss": 0.0,
+          "closing_gdp_loss": 0.0,
+          "expected_income_loss": 0.10000000149011612
+        }
+      }
+    }
+  ],
+  "advances": 133,
+  "country_months": 1330,
+  "counts": {
+    "below_capacity": 26,
+    "increased_income_loss": 23,
+    "recoveries": 23,
+    "gdp_stock_changes": 0,
+    "shortage_step_mismatches": 0,
+    "blockade_boundaries": 0,
+    "recovered_with_rising_loss": 20
+  },
+  "itemized_payments": false,
+  "combat_path_observed": false,
+  "blockade_lift_observed": false,
+  "clean_calibration": false
+}

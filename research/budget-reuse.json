@@ -1,0 +1,125 @@
+{
+  "build": 20510515,
+  "clean_calibration": false,
+  "eligible_for_timing": false,
+  "estimated_speedup": null,
+  "live_change": false,
+  "observed": {
+    "conditional_ai_screen": {
+      "extra_matches_positive": 9,
+      "positive_second_review": 7
+    },
+    "income_arithmetic": {
+      "addition_rounded": 4,
+      "reassociation_changes_close": 4,
+      "subtraction_rounded": 0
+    },
+    "pairs": {
+      "bit_equal_pairs": 46,
+      "income_pairs": 10,
+      "pairs": 46
+    },
+    "patterns": [
+      {
+        "actors": 1,
+        "budget": "AA",
+        "expenses": "A",
+        "maintenance": "A",
+        "review_roots": 0
+      },
+      {
+        "actors": 2,
+        "budget": "AABBBBBBBB",
+        "expenses": "ABCDE",
+        "maintenance": "ABBBB",
+        "review_roots": 8
+      },
+      {
+        "actors": 6,
+        "budget": "AABBBBBBBBB",
+        "expenses": "ABCDE",
+        "maintenance": "AAAAA",
+        "review_roots": 9
+      },
+      {
+        "actors": 1,
+        "budget": "AABBBBBBBBB",
+        "expenses": "ABCDE",
+        "maintenance": "ABBBB",
+        "review_roots": 9
+      }
+    ],
+    "step_calls": {
+      "Budget": 99,
+      "Desired": 10,
+      "Expenses": 46,
+      "Growth": 20,
+      "Income": 10,
+      "Maintenance": 46
+    }
+  },
+  "replay": {
+    "adjacent_budget": {
+      "reuses": 46,
+      "wrong_returns": 0
+    },
+    "first_per_actor": {
+      "Budget": {
+        "reuses": 89,
+        "wrong_returns": 79
+      },
+      "Expenses": {
+        "reuses": 36,
+        "wrong_returns": 36
+      },
+      "Maintenance": {
+        "reuses": 36,
+        "wrong_returns": 12
+      }
+    },
+    "first_per_actor_and_stage": {
+      "Budget": {
+        "reuses": 80,
+        "wrong_returns": 0
+      },
+      "Expenses": {
+        "reuses": 27,
+        "wrong_returns": 27
+      },
+      "Maintenance": {
+        "reuses": 27,
+        "wrong_returns": 0
+      }
+    },
+    "synthetic_mutation": {
+      "complete_invalidation": {
+        "reuses_per_trial": 45,
+        "trials": 46,
+        "wrong_trials": 0
+      },
+      "invisible": {
+        "reuses_per_trial": 46,
+        "trials": 46,
+        "wrong_trials": 46
+      }
+    },
+    "synthetic_wealth": {
+      "changed_second_returns": 1,
+      "trials": 3
+    },
+    "without_purity_proof": {
+      "reuses": 0,
+      "wrong_returns": 0
+    }
+  },
+  "schema": 1,
+  "split": "offline-budget-reuse",
+  "static_sites": {
+    "ai_decision_sites": 4,
+    "conditional_army_cache_writes": true,
+    "direct_calls": 21,
+    "observed_cache_hits": null,
+    "purity_established": false,
+    "wealth_write": true
+  }
+}

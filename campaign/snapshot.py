@@ -140,6 +140,7 @@ def areas(save, tables, people, year, governments):
         amount=dev*national.EXPECTED["province_income"]*y*governments[holder]["region_gov"]+r[5]
         group["regions"]+=max(.01,amount+oil_income)-oil_income
     check(backlinks.keys()==ports.keys(),"Not every port has exactly one province")
+    check(backlinks==tables.port_map,"Port geography differs from installed tables")
     return regions,owners,backlinks
 
 
@@ -152,6 +153,8 @@ def fleet(save, people, ports):
             key=sha256(row[1]).hexdigest()
             owner=text_id(row[62])
             check(key not in ships and owner in people,"Duplicate vessel or unknown owner")
+            # Stock schema 53 stores an absent port as empty bytes.
+            check(type(row[74]) is bytes,"Invalid vessel port field")
             port=text_id(row[74]) if row[74] else None
             check(port is None or port in ports,"Unknown vessel port")
             status=enum(save_summary.STATUS,row[66],"vessel status")

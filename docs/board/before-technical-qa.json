@@ -1,0 +1,31 @@
+{
+  "gate": "One independent reviewer checks parallel work before it merges, after shared changes and before release. Unverified claims and conflicting changes stay open.",
+  "legacy": {
+    "QA-01": {
+      "deliverable": "Initial overlap and evidence review. Repeat an independent check when ownership changes."
+    },
+    "QA-02": {
+      "criteria": [
+        "Review the work in isolation and together, including reproducibility and negative cases",
+        "Verify fixes or retain named blockers for unresolved issues",
+        "Confirm the actual board and repository match the work being accepted"
+      ]
+    },
+    "QA-03": {
+      "description": "Coordinate independent acceptance of all work. Engineering, economy, performance, data and design owners implement and test. A single independent reviewer checks priorities, conflicts, evidence and handoffs at starts, integration and release. Record missing clean evidence explicitly.",
+      "criteria": [
+        "Review every outstanding task including any later additions before sign-off",
+        "Check the separate clean simulation, campaign balance, player design and game speed gates",
+        "Reconcile independent QA findings and record final evidence and rollback status"
+      ]
+    },
+    "REL-10": {
+      "description": "Include the existing QA work and review checkpoints in the portable template. Retain local users, progress, evidence and release gates when upgrading. Keep clean-play observations private."
+    },
+    "QA-04": {
+      "title": "Review priorities and reconcile the board at each handoff",
+      "description": "One independent reviewer checks dependencies, duplicate work, owners, priorities, missing proof and stale human requirements at starts, handoffs, integration and release. Implementers apply accepted findings through the API.",
+      "deliverable": "Repeatable read-only board audit and a dated review trail with findings, resolutions and retained evidence gaps."
+    }
+  }
+}

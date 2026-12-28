@@ -1,0 +1,774 @@
+{
+  "answer_count": 265,
+  "arms": {
+    "hard": [
+      {
+        "answers": [],
+        "counts": {
+          "completed": 18,
+          "laid_down": 14
+        },
+        "date": "1920-01",
+        "new_foreign_work": null,
+        "orders": [],
+        "pending": [],
+        "stored_comparison": null
+      },
+      {
+        "answers": [
+          {
+            "actor": "russia",
+            "actor_percent": -50.0,
+            "answer": "9_a",
+            "budget_points": 0.0,
+            "event": "9",
+            "named_roles": {
+              "ENEMY": "japan"
+            },
+            "posted_amount": null,
+            "prestige": 5.0,
+            "rendered_money_role": null
+          },
+          {
+            "actor": "russia",
+            "actor_percent": 0.0,
+            "answer": "12_c",
+            "budget_points": 0.0,
+            "event": "12",
+            "named_roles": {
+              "ENEMY": "britain"
+            },
+            "posted_amount": null,
+            "prestige": -5.0,
+            "rendered_money_role": null
+          },
+          {
+            "actor": "usa",
+            "actor_percent": 0.0,
+            "answer": "13_b",
+            "budget_points": 0.0,
+            "event": "13",
+            "named_roles": {
+              "ENEMY": "japan"
+            },
+            "posted_amount": null,
+            "prestige": -5.0,
+            "rendered_money_role": null
+          }
+        ],
+        "counts": {
+          "answer": 3,
+          "completed": 2,
+          "diplomacy": 1,
+          "laid_down": 25,
+          "provocation": 1
+        },
+        "date": "1920-02",
+        "new_foreign_work": {
+          "matched_counts": false,
+          "new_jobs": 0,
+          "notices": 0
+        },
+        "orders": [],
+        "pending": [],
+        "stored_comparison": [
+          {
+            "actor": "austria",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "britain",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": -2.0
+          },
+          {
+            "actor": "china",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": -5.0
+          },
+          {
+            "actor": "france",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "germany",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 5.0
+          },
+          {
+            "actor": "italy",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "japan",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": -2.0
+          },
+          {
+            "actor": "russia",
+            "answers": [
+              "9_a",
+              "12_c"
+            ],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0.0,
+            "listed_prestige": 0.0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "spain",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "usa",
+            "answers": [
+              "13_b"
+            ],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0.0,
+            "listed_prestige": -5.0,
+            "prestige_change": -5.0
+          }
+        ]
+      },
+      {
+        "answers": [
+          {
+            "actor": "china",
+            "actor_percent": 0.0,
+            "answer": "98_a",
+            "budget_points": 0.0,
+            "event": "98",
+            "named_roles": {
+              "FRIEND": "france"
+            },
+            "posted_amount": null,
+            "prestige": 0.0,
+            "rendered_money_role": null
+          },
+          {
+            "actor": "spain",
+            "actor_percent": -10.0,
+            "answer": "96_a",
+            "budget_points": 0.0,
+            "event": "96",
+            "named_roles": {
+              "FRIEND": "germany"
+            },
+            "posted_amount": null,
+            "prestige": -2.0,
+            "rendered_money_role": "germany"
+          },
+          {
+            "actor": "russia",
+            "actor_percent": 0.0,
+            "answer": "24_b",
+            "budget_points": 0.0,
+            "event": "24",
+            "named_roles": {},
+            "posted_amount": null,
+            "prestige": -2.0,
+            "rendered_money_role": null
+          }
+        ],
+        "counts": {
+          "answer": 3,
+          "commissioned": 1,
+          "completed": 1,
+          "laid_down": 25,
+          "provocation": 1,
+          "technology": 1
+        },
+        "date": "1920-03",
+        "new_foreign_work": {
+          "matched_counts": false,
+          "new_jobs": 0,
+          "notices": 0
+        },
+        "orders": [],
+        "pending": [
+          {
+            "actor": "italy",
+            "event": "13"
+          },
+          {
+            "actor": "italy",
+            "event": "5"
+          },
+          {
+            "actor": "russia",
+            "event": "83"
+          }
+        ],
+        "stored_comparison": [
+          {
+            "actor": "austria",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "britain",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "china",
+            "answers": [
+              "98_a"
+            ],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0.0,
+            "listed_prestige": 0.0,
+            "prestige_change": -5.0
+          },
+          {
+            "actor": "france",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "germany",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "italy",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "japan",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "russia",
+            "answers": [
+              "24_b"
+            ],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0.0,
+            "listed_prestige": -2.0,
+            "prestige_change": -4.0
+          },
+          {
+            "actor": "spain",
+            "answers": [
+              "96_a"
+            ],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0.0,
+            "listed_prestige": -2.0,
+            "prestige_change": -2.0
+          },
+          {
+            "actor": "usa",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": -2.0
+          }
+        ]
+      },
+      {
+        "answers": [],
+        "counts": {
+          "completed": 1,
+          "laid_down": 30,
+          "technology": 1
+        },
+        "date": "1920-04",
+        "new_foreign_work": {
+          "matched_counts": false,
+          "new_jobs": 0,
+          "notices": 0
+        },
+        "orders": [],
+        "pending": [],
+        "stored_comparison": [
+          {
+            "actor": "austria",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 5.0
+          },
+          {
+            "actor": "britain",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": -2.0
+          },
+          {
+            "actor": "china",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "france",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "germany",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "italy",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": -2.0
+          },
+          {
+            "actor": "japan",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "russia",
+            "answers": [],
+            "budget_change": 1.25,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": -25.0
+          },
+          {
+            "actor": "spain",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 5.0
+          },
+          {
+            "actor": "usa",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": -2.0
+          }
+        ]
+      },
+      {
+        "answers": [
+          {
+            "actor": "russia",
+            "actor_percent": 25.0,
+            "answer": "43_c",
+            "budget_points": 0.0,
+            "event": "43",
+            "named_roles": {
+              "ENEMY": "china"
+            },
+            "posted_amount": null,
+            "prestige": -5.0,
+            "rendered_money_role": null
+          },
+          {
+            "actor": "russia",
+            "actor_percent": -50.0,
+            "answer": "50_b",
+            "budget_points": 0.0,
+            "event": "50",
+            "named_roles": {},
+            "posted_amount": null,
+            "prestige": 2.0,
+            "rendered_money_role": null
+          }
+        ],
+        "counts": {
+          "answer": 2,
+          "commissioned": 2,
+          "completed": 2,
+          "design": 1,
+          "discarded_design": 2,
+          "laid_down": 20,
+          "order": 1,
+          "technology": 2
+        },
+        "date": "1920-05",
+        "new_foreign_work": {
+          "matched_counts": true,
+          "new_jobs": 1,
+          "notices": 1
+        },
+        "orders": [
+          {
+            "buyer": "bulgaria",
+            "count": 1,
+            "identity_matched": false,
+            "months": 20,
+            "receipt": null,
+            "seller": "usa"
+          }
+        ],
+        "pending": [],
+        "stored_comparison": [
+          {
+            "actor": "austria",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "britain",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "china",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": -5.0
+          },
+          {
+            "actor": "france",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "germany",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": -2.0
+          },
+          {
+            "actor": "italy",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "japan",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": -2.0
+          },
+          {
+            "actor": "russia",
+            "answers": [
+              "43_c",
+              "50_b"
+            ],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0.0,
+            "listed_prestige": -3.0,
+            "prestige_change": -3.0
+          },
+          {
+            "actor": "spain",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": -2.0
+          },
+          {
+            "actor": "usa",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          }
+        ]
+      }
+    ],
+    "normal": [
+      {
+        "answers": [],
+        "counts": {
+          "completed": 19,
+          "laid_down": 13
+        },
+        "date": "1920-01",
+        "new_foreign_work": null,
+        "orders": [],
+        "pending": [],
+        "stored_comparison": null
+      },
+      {
+        "answers": [
+          {
+            "actor": "japan",
+            "actor_percent": 0.0,
+            "answer": "33_c",
+            "budget_points": 0.0,
+            "event": "33",
+            "named_roles": {},
+            "posted_amount": null,
+            "prestige": -5.0,
+            "rendered_money_role": null
+          },
+          {
+            "actor": "japan",
+            "actor_percent": -75.0,
+            "answer": "14_b",
+            "budget_points": -2.5,
+            "event": "14",
+            "named_roles": {},
+            "posted_amount": null,
+            "prestige": 2.0,
+            "rendered_money_role": null
+          }
+        ],
+        "counts": {
+          "answer": 2,
+          "completed": 1,
+          "design": 1,
+          "discarded_design": 8,
+          "laid_down": 20
+        },
+        "date": "1920-02",
+        "new_foreign_work": {
+          "matched_counts": false,
+          "new_jobs": 0,
+          "notices": 0
+        },
+        "orders": [],
+        "pending": [],
+        "stored_comparison": [
+          {
+            "actor": "austria",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 5.0
+          },
+          {
+            "actor": "britain",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "china",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "france",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": -2.0
+          },
+          {
+            "actor": "germany",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "italy",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "japan",
+            "answers": [
+              "33_c",
+              "14_b"
+            ],
+            "budget_change": -2.5,
+            "difference": false,
+            "listed_budget": -2.5,
+            "listed_prestige": -3.0,
+            "prestige_change": -3.0
+          },
+          {
+            "actor": "russia",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "spain",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": false,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 0.0
+          },
+          {
+            "actor": "usa",
+            "answers": [],
+            "budget_change": 0.0,
+            "difference": true,
+            "listed_budget": 0,
+            "listed_prestige": 0,
+            "prestige_change": 5.0
+          }
+        ]
+      }
+    ]
+  },
+  "build": 20510515,
+  "complete_register": false,
+  "counts": {
+    "answer": 10,
+    "commissioned": 3,
+    "completed": 44,
+    "design": 2,
+    "diplomacy": 1,
+    "discarded_design": 10,
+    "laid_down": 147,
+    "order": 1,
+    "provocation": 2,
+    "technology": 4
+  },
+  "holdout": false,
+  "italian": {
+    "commissioned": 2,
+    "completed": 6
+  },
+  "italian_ledger_accepted": false,
+  "proven_receipts": null,
+  "question_count": 98,
+  "schema": 1,
+  "split": "stock-italy-1920-retrospective"
+}

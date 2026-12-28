@@ -91,7 +91,7 @@ function setBoard(snapshot) {
   fill('epic','All epics',epicOptions());
   fill('role','All roles',Object.entries(meta.roles));
   fill('priority','Priority',[['P0','P0 · Critical'],['P1','P1 · Core'],['P2','P2 · Later']]);
-  fill('build','All areas',pairs([...new Set(['Economy','Simulator','Performance','Playtest','Project',...tasks.map(t=>t.scope)])]));
+  fill('build','All areas',pairs([...new Set(['Economy','Simulator','Performance','Regression','Project',...tasks.map(t=>t.scope)])]));
   $('undo').disabled=db.revision<=1;
   $('storage').innerHTML=icon('check',15)+' Saved · r'+db.revision;
   $('storage').title='Saved on this PC · revision '+db.revision;
@@ -295,7 +295,7 @@ function editTask(id='') {
       ${input('kind','Type',t.kind,'list="kinds"')}
       ${input('assigned','Assigned to',t.assignee,'maxlength="100"')}
       ${!id?select('initialStatus','Starting status',pairs(states().slice(0,4)),t.status):''}</div>
-      <datalist id="areas">${options(pairs(['Project','Economy','Simulator','Performance','Playtest']))}</datalist>
+      <datalist id="areas">${options(pairs(['Project','Economy','Simulator','Performance','Regression']))}</datalist>
       <datalist id="kinds">${options(pairs(['Engineering','Design','Documentation','Decision','Verification','Bug']))}</datalist>`+
     area('description','Description',t.description,4)+area('deliverable','Deliverable',t.deliverable,2)+
     area('criteria','Acceptance checks · one per line',t.criteria.join('\n'),4)+
@@ -551,6 +551,8 @@ async function init() {
   try {
     const [info,snapshot]=await Promise.all([get('meta'),get('board')]);
     meta=info;
+    // A running board server can still have the original label cached.
+    if(meta.roles.QA==='Playtest') meta.roles.QA='Verification';
     $('app').hidden=false;
     setBoard(snapshot);
     openHash();

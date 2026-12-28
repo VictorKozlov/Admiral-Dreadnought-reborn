@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "source": "synthetic",
+  "build": 20510515,
+  "nation": "italy",
+  "year": 1890,
+  "month": 1,
+  "difficulty": "normal",
+  "mode": "Mixed",
+  "conditions": {
+    "war": false, "blockade": false, "capacity": 1, "stored_loss": 0,
+    "tech": 0.5, "training": 0.25, "transport": 0
+  },
+  "capture": {
+    "errors": 0,
+    "dropped": 0,
+    "hulls": 1,
+    "decisions": 1,
+    "register": [
+      {"id": 1, "kind": "operating", "phase": "pricing"},
+      {"id": 2, "kind": "answer", "phase": "before_answer"}
+    ]
+  },
+  "timeline": [
+    {
+      "seq": 1, "kind": "opening", "turn": 0, "cash": 8000000,
+      "quote": 600000, "group_total": 600000,
+      "group": [{"slot": 1, "base": 500000, "through": 0, "scaled": 600000, "charge": 600000}]
+    },
+    {"seq": 2, "kind": "advance", "turn": 1, "cash": 8000000},
+    {
+      "seq": 3, "kind": "pricing", "turn": 1, "cash": 8000000,
+      "state": 600000000, "army": 45000000, "allocation": 2000000, "expenses": 1300000,
+      "charges": {
+        "maintenance": 500000, "training": 100000, "research": 400000,
+        "shipping": 200000, "loss": 0, "construction": 100000, "commissioning": 0,
+        "refit": 0, "repair": 0, "yard": 0, "ammunition": 0, "fuel": 0, "other": 0
+      },
+      "group": [{"slot": 1, "base": 500000, "through": 0, "scaled": 500000, "charge": 500000}]
+    },
+    {
+      "seq": 4, "kind": "operating", "turn": 1, "id": 1,
+      "before": 8000000, "amount": 700000, "after": 8700000
+    },
+    {"seq": 5, "kind": "arrival", "turn": 1, "cash": 8700000, "quote": 500000},
+    {"seq": 6, "kind": "before_answer", "turn": 1, "cash": 8700000, "response": "15_b", "allocation": 2000000},
+    {
+      "seq": 7, "kind": "answer", "turn": 1, "id": 2,
+      "before": 8700000, "amount": -500000, "after": 8200000
+    },
+    {"seq": 8, "kind": "after_answer", "turn": 1, "cash": 8200000}
+  ]
+}

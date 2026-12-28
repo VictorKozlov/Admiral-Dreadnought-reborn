@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "start": "1890-01",
+  "months": 12,
+  "seed": 7,
+  "nations": [
+    {
+      "id": "open",
+      "inputs": {
+        "annual": 12000000000,
+        "army": 1200000000,
+        "gov": 1,
+        "cash": 0,
+        "growable": 0,
+        "raw_growth": 0,
+        "capacity": 0.99,
+        "loss_income": 0,
+        "transport": 0,
+        "tech": 0,
+        "training": 0,
+        "fleet": 0,
+        "orders": 0
+      }
+    },
+    {
+      "id": "blockaded",
+      "inputs": {
+        "annual": 12000000000,
+        "army": 1200000000,
+        "gov": 1,
+        "cash": 0,
+        "growable": 0,
+        "raw_growth": 0,
+        "capacity": 0.99,
+        "loss_income": 0,
+        "transport": 0,
+        "tech": 0,
+        "training": 0,
+        "fleet": 0,
+        "orders": 0
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "blockade",
+      "month": 1,
+      "duration": 2,
+      "nation": "blockaded",
+      "kind": "blockade"
+    },
+    {
+      "id": "escort_open",
+      "month": 3,
+      "nation": "open",
+      "kind": "order",
+      "cost": 18000000,
+      "duration": 1,
+      "upkeep": 120000
+    },
+    {
+      "id": "escort_blockaded",
+      "month": 3,
+      "nation": "blockaded",
+      "kind": "order",
+      "cost": 18000000,
+      "duration": 1,
+      "upkeep": 120000
+    }
+  ],
+  "transport_rule": {
+    "version": 1,
+    "rule": "inherited",
+    "orders": [
+      {
+        "nation": "blockaded",
+        "month": 1,
+        "investment": 1
+      },
+      {
+        "nation": "open",
+        "month": 1,
+        "investment": 1
+      },
+      {
+        "nation": "blockaded",
+        "month": 2,
+        "investment": 0
+      },
+      {
+        "nation": "open",
+        "month": 2,
+        "investment": 0
+      }
+    ]
+  }
+}

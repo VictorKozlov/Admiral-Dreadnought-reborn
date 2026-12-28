@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "build": 20510515,
+  "start": "1920-01",
+  "months": 4,
+  "opening": {
+    "cash": 2577915648,
+    "capacity": 1.0,
+    "loss_income": 0.0,
+    "transport": 0.0,
+    "wealth": 0.01957680657505989,
+    "raw_growth": 0.0037260851822793484,
+    "regional_base": 95487829097.1993,
+    "regional_stock": 0.0,
+    "national_base": 3825000000,
+    "national_stock": 0.0,
+    "home_population": 47901785.71428571,
+    "population": 50690852.32142857,
+    "crew_pool": 9580
+  },
+  "controls": {
+    "gov": 1.41,
+    "budget_mod": -2,
+    "tech": 0.5,
+    "training": 0.25,
+    "army_fraction": 1.0
+  },
+  "external": {
+    "peace_rate": 0.015,
+    "high_tension": false,
+    "crew_required": 45677,
+    "recruits": 47,
+    "upkeep": 62452710,
+    "expiry": true,
+    "construction": 427108700,
+    "commissioning": 0,
+    "population_draw": 0.065,
+    "national_growth_factor": 1.0
+  },
+  "orders": [0, -0.1, 0, 0.25]
+}

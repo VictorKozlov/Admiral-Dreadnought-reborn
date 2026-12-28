@@ -1,0 +1,29 @@
+{
+  "build": 20510515,
+  "schema": 53,
+  "split": "calibration",
+  "nation": "italy",
+  "year": 1890,
+  "january_quote": {"display_tons": 2196, "class_price": 4301197, "months": 9, "crew": 221, "yard_tons": 9500},
+  "matched": {
+    "turns": [0, 1, 2, 3, 4, 5],
+    "same_cruiser": true,
+    "holder_rows": 56,
+    "excluded_designs": 8,
+    "other_normal": 47,
+    "same_role_count": 48,
+    "role": 2,
+    "in_sea": 0,
+    "submarines": 0,
+    "base_tons": 2129.687255859375,
+    "beam": -4.2878828048706055,
+    "draught": 11.959444046020508,
+    "beam_coef": 0.6,
+    "draught_coef": 0.505,
+    "status": [2, 2, 2, 2, 11, 1],
+    "building_progress": [55.5555534362793, 66.66666412353516, 77.77777099609375, 88.88888549804688, 0, 0],
+    "building_paused": [false, false, false, false, false, false],
+    "slot69": [100, 100, 100, 100, 0, 100],
+    "crew_fraction": [0, 0, 0, 0, 1, 1]
+  }
+}

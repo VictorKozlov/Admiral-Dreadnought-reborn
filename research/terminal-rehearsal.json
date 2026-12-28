@@ -1,0 +1,85 @@
+{
+  "arms": 3,
+  "build": 20510515,
+  "clock_overhead_ms": null,
+  "expected_save_callbacks": 6,
+  "input": 10000,
+  "live_timing_eligible": false,
+  "no_observer_reference": null,
+  "observed_game_turns": 0,
+  "operations_per_run": 21,
+  "output": 10231,
+  "receipts_expected": 6,
+  "scenarios": 2,
+  "schema": 1,
+  "split": "offline-terminal-control",
+  "verified_arms": [
+    {
+      "arm": "terminal",
+      "callbacks": 0,
+      "eligible_for_timing": false,
+      "marks": 19,
+      "rows": 5,
+      "saves": 1,
+      "scenario": "oil",
+      "trace_ticks": null,
+      "turns": 4
+    },
+    {
+      "arm": "noop",
+      "callbacks": 0,
+      "eligible_for_timing": false,
+      "marks": 19,
+      "rows": 5,
+      "saves": 1,
+      "scenario": "oil",
+      "trace_ticks": null,
+      "turns": 4
+    },
+    {
+      "arm": "full",
+      "callbacks": 0,
+      "eligible_for_timing": false,
+      "marks": 19,
+      "rows": 26,
+      "saves": 1,
+      "scenario": "oil",
+      "trace_ticks": null,
+      "turns": 4
+    },
+    {
+      "arm": "terminal",
+      "callbacks": 0,
+      "eligible_for_timing": false,
+      "marks": 13,
+      "rows": 5,
+      "saves": 1,
+      "scenario": "quiet",
+      "trace_ticks": null,
+      "turns": 4
+    },
+    {
+      "arm": "noop",
+      "callbacks": 0,
+      "eligible_for_timing": false,
+      "marks": 13,
+      "rows": 5,
+      "saves": 1,
+      "scenario": "quiet",
+      "trace_ticks": null,
+      "turns": 4
+    },
+    {
+      "arm": "full",
+      "callbacks": 0,
+      "eligible_for_timing": false,
+      "marks": 13,
+      "rows": 26,
+      "saves": 1,
+      "scenario": "quiet",
+      "trace_ticks": null,
+      "turns": 4
+    }
+  ],
+  "workload_equivalence_proved": false
+}

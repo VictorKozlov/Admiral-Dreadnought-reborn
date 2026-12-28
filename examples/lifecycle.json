@@ -1,0 +1,26 @@
+{
+  "version": 1, "start": "1910-01", "months": 6, "seed": 17,
+  "nations": [
+    {"id":"north", "inputs":{"annual":12000000000,"army":1200000000,"cash":200000000,"orders":0}},
+    {"id":"south", "inputs":{"annual":9000000000,"army":950000000,"cash":150000000,"orders":0}},
+    {"id":"west", "inputs":{"annual":9500000000,"army":980000000,"cash":160000000,"orders":0}}
+  ],
+  "events": [
+    {"month":1,"id":"escort","nation":"north","kind":"order","cost":6000000,"duration":3,"upkeep":36000},
+    {"month":2,"id":"payment","nation":"south","kind":"transfer","to":"west","amount":200000},
+    {"month":3,"id":"cancelled_payment","nation":"south","kind":"transfer","to":"north","amount":300000},
+    {"month":4,"id":"later_order","nation":"west","kind":"order","cost":1000000,"duration":2,"upkeep":6000}
+  ],
+  "lifecycle": {
+    "focus":"north", "max_months":5,
+    "cash_loss":{"below":0,"months":2},
+    "victory":{"last_active":true,"delivered_at_least":1},
+    "decisions":[
+      {"month":1,"id":"stay","nation":"north","default":"loss","choice":"no_op"},
+      {"month":2,"id":"stand_by","nation":"north","default":"no_op"},
+      {"month":2,"id":"withdraw_south","nation":"south","default":"loss"},
+      {"month":3,"id":"missed_notice","nation":"south","default":"no_op"},
+      {"month":3,"id":"withdraw_west","nation":"west","default":"no_op","choice":"loss"}
+    ]
+  }
+}

@@ -1,0 +1,755 @@
+{
+  "build": 20510515,
+  "cases": {
+    "asymmetric": {
+      "countries": {
+        "north": {
+          "admitted": true,
+          "august_cash": 40202264.0,
+          "elm_progress": 75.0,
+          "february_margin": 302490.0,
+          "january": {
+            "after": 28809492.0,
+            "allocation": 82334464.0,
+            "before": 6000000.0,
+            "cash_change": 22809490.0,
+            "closing": 28809490.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 0.0,
+            "gross_out": 2.0,
+            "group_rounding": 0.0,
+            "instructed_net": -2.0,
+            "opening": 6000000.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": -2.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": 0.0
+          },
+          "months_negative": 0
+        },
+        "south": {
+          "admitted": true,
+          "august_cash": 168420000.0,
+          "elm_progress": 75.0,
+          "february_margin": 128520216.0,
+          "january": {
+            "after": 157027216.0,
+            "allocation": 82334464.0,
+            "before": 134217728.0,
+            "cash_change": 22809488.0,
+            "closing": 157027216.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 2.0,
+            "gross_out": 0.0,
+            "group_rounding": 0.0,
+            "instructed_net": 2.0,
+            "opening": 134217728.0,
+            "operating_rounding": -4.0,
+            "posted_transfer_change": 0.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": -2.0
+          },
+          "months_negative": 0
+        }
+      },
+      "input_digest": "d593e12cf7d2533f8bb61cfabd3b3cf39935c864b0a56e0572e75ce33a3277b9",
+      "transfers": 1,
+      "world": {
+        "allocation": 1161966992.0,
+        "cash_change": 68404536.0,
+        "closing": 208622264.0,
+        "credit": 68404536.0,
+        "credit_rounding": 0.0,
+        "expense_rounding": 31.875,
+        "gross_in": 2.0,
+        "gross_out": 2.0,
+        "group_rounding": 0.0,
+        "opening": 140217728.0,
+        "operating_rounding": 2.0,
+        "raw_costs": 1093562424.125,
+        "transfer_rounding": -2.0
+      }
+    },
+    "control": {
+      "countries": {
+        "north": {
+          "admitted": true,
+          "august_cash": 40202268.0,
+          "elm_progress": 75.0,
+          "february_margin": 302492.0,
+          "january": {
+            "after": 28809492.0,
+            "allocation": 82334464.0,
+            "before": 6000000.0,
+            "cash_change": 22809492.0,
+            "closing": 28809492.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 0.0,
+            "gross_out": 0.0,
+            "group_rounding": 0.0,
+            "instructed_net": 0.0,
+            "opening": 6000000.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": 0.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": 0.0
+          },
+          "months_negative": 0
+        },
+        "south": {
+          "admitted": false,
+          "august_cash": 159202272.0,
+          "elm_progress": 0.0,
+          "february_margin": -697508.0,
+          "january": {
+            "after": 27809492.0,
+            "allocation": 82334464.0,
+            "before": 5000000.0,
+            "cash_change": 22809492.0,
+            "closing": 27809492.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 0.0,
+            "gross_out": 0.0,
+            "group_rounding": 0.0,
+            "instructed_net": 0.0,
+            "opening": 5000000.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": 0.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": 0.0
+          },
+          "months_negative": 0
+        }
+      },
+      "input_digest": "7b87a4805e834126bfe71726a895ace98559c05ff6e1417272b676ee1030c902",
+      "transfers": 0,
+      "world": {
+        "allocation": 1161966992.0,
+        "cash_change": 188404540.0,
+        "closing": 199404540.0,
+        "credit": 188404556.0,
+        "credit_rounding": 0.0,
+        "expense_rounding": 11.875,
+        "gross_in": 0.0,
+        "gross_out": 0.0,
+        "group_rounding": 0.0,
+        "opening": 11000000.0,
+        "operating_rounding": -16.0,
+        "raw_costs": 973562424.125,
+        "transfer_rounding": 0.0
+      }
+    },
+    "double_first": {
+      "countries": {
+        "north": {
+          "admitted": true,
+          "august_cash": 39899776.0,
+          "elm_progress": 75.0,
+          "february_margin": 0.0,
+          "january": {
+            "after": 28507000.0,
+            "allocation": 82334464.0,
+            "before": 5697508.0,
+            "cash_change": 22809492.0,
+            "closing": 28507000.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 2.0,
+            "gross_out": 2.0,
+            "group_rounding": 0.0,
+            "instructed_net": 0.0,
+            "opening": 5697508.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": 0.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": 0.0
+          },
+          "months_negative": 0
+        },
+        "south": {
+          "admitted": false,
+          "august_cash": 159202272.0,
+          "elm_progress": 0.0,
+          "february_margin": -697508.0,
+          "january": {
+            "after": 27809492.0,
+            "allocation": 82334464.0,
+            "before": 5000000.0,
+            "cash_change": 22809492.0,
+            "closing": 27809492.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 2.0,
+            "gross_out": 2.0,
+            "group_rounding": 0.0,
+            "instructed_net": 0.0,
+            "opening": 5000000.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": 0.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": 0.0
+          },
+          "months_negative": 0
+        }
+      },
+      "input_digest": "8cb65f3dec79b69225f923239c8043065d2855f4d95fd064e31fbe16fea21c4a",
+      "transfers": 3,
+      "world": {
+        "allocation": 1161966992.0,
+        "cash_change": 188404540.0,
+        "closing": 199102048.0,
+        "credit": 188404556.0,
+        "credit_rounding": 0.0,
+        "expense_rounding": 11.875,
+        "gross_in": 4.0,
+        "gross_out": 4.0,
+        "group_rounding": 0.0,
+        "opening": 10697508.0,
+        "operating_rounding": -16.0,
+        "raw_costs": 973562424.125,
+        "transfer_rounding": 0.0
+      }
+    },
+    "funding": {
+      "countries": {
+        "north": {
+          "admitted": false,
+          "august_cash": 159202272.0,
+          "elm_progress": 0.0,
+          "february_margin": -697508.0,
+          "january": {
+            "after": 28809492.0,
+            "allocation": 82334464.0,
+            "before": 6000000.0,
+            "cash_change": 21809492.0,
+            "closing": 27809492.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 0.0,
+            "gross_out": 1000000.0,
+            "group_rounding": 0.0,
+            "instructed_net": -1000000.0,
+            "opening": 6000000.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": -1000000.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": 0.0
+          },
+          "months_negative": 0
+        },
+        "south": {
+          "admitted": true,
+          "august_cash": 40202268.0,
+          "elm_progress": 75.0,
+          "february_margin": 302492.0,
+          "january": {
+            "after": 27809492.0,
+            "allocation": 82334464.0,
+            "before": 5000000.0,
+            "cash_change": 23809492.0,
+            "closing": 28809492.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 1000000.0,
+            "gross_out": 0.0,
+            "group_rounding": 0.0,
+            "instructed_net": 1000000.0,
+            "opening": 5000000.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": 1000000.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": 0.0
+          },
+          "months_negative": 0
+        }
+      },
+      "input_digest": "9ad08491e6b2ed8e6d54906bda8a6a91289d4f886b9141983d5ec6e6b160f29c",
+      "transfers": 1,
+      "world": {
+        "allocation": 1161966992.0,
+        "cash_change": 188404540.0,
+        "closing": 199404540.0,
+        "credit": 188404556.0,
+        "credit_rounding": 0.0,
+        "expense_rounding": 11.875,
+        "gross_in": 1000000.0,
+        "gross_out": 1000000.0,
+        "group_rounding": 0.0,
+        "opening": 11000000.0,
+        "operating_rounding": -16.0,
+        "raw_costs": 973562424.125,
+        "transfer_rounding": 0.0
+      }
+    },
+    "offset": {
+      "countries": {
+        "north": {
+          "admitted": true,
+          "august_cash": 40202268.0,
+          "elm_progress": 75.0,
+          "february_margin": 302492.0,
+          "january": {
+            "after": 28809492.0,
+            "allocation": 82334464.0,
+            "before": 6000000.0,
+            "cash_change": 22809492.0,
+            "closing": 28809492.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 1000000.0,
+            "gross_out": 1000000.0,
+            "group_rounding": 0.0,
+            "instructed_net": 0.0,
+            "opening": 6000000.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": 0.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": 0.0
+          },
+          "months_negative": 0
+        },
+        "south": {
+          "admitted": false,
+          "august_cash": 159202272.0,
+          "elm_progress": 0.0,
+          "february_margin": -697508.0,
+          "january": {
+            "after": 27809492.0,
+            "allocation": 82334464.0,
+            "before": 5000000.0,
+            "cash_change": 22809492.0,
+            "closing": 27809492.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 1000000.0,
+            "gross_out": 1000000.0,
+            "group_rounding": 0.0,
+            "instructed_net": 0.0,
+            "opening": 5000000.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": 0.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": 0.0
+          },
+          "months_negative": 0
+        }
+      },
+      "input_digest": "dfd126cb4668463723811847190b9945a8f9a5d486510c66bc0e7f8474a55c91",
+      "transfers": 2,
+      "world": {
+        "allocation": 1161966992.0,
+        "cash_change": 188404540.0,
+        "closing": 199404540.0,
+        "credit": 188404556.0,
+        "credit_rounding": 0.0,
+        "expense_rounding": 11.875,
+        "gross_in": 2000000.0,
+        "gross_out": 2000000.0,
+        "group_rounding": 0.0,
+        "opening": 11000000.0,
+        "operating_rounding": -16.0,
+        "raw_costs": 973562424.125,
+        "transfer_rounding": 0.0
+      }
+    },
+    "prior": {
+      "countries": {
+        "north": {
+          "admitted": true,
+          "august_cash": 39899776.0,
+          "elm_progress": 75.0,
+          "february_margin": 0.0,
+          "january": {
+            "after": 28507000.0,
+            "allocation": 82334464.0,
+            "before": 5697508.0,
+            "cash_change": 22809492.0,
+            "closing": 28507000.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 2.0,
+            "gross_out": 2.0,
+            "group_rounding": 0.0,
+            "instructed_net": 0.0,
+            "opening": 5697508.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": 0.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": 0.0
+          },
+          "months_negative": 0
+        },
+        "south": {
+          "admitted": false,
+          "august_cash": 159202272.0,
+          "elm_progress": 0.0,
+          "february_margin": -697508.0,
+          "january": {
+            "after": 27809492.0,
+            "allocation": 82334464.0,
+            "before": 5000000.0,
+            "cash_change": 22809492.0,
+            "closing": 27809492.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 2.0,
+            "gross_out": 2.0,
+            "group_rounding": 0.0,
+            "instructed_net": 0.0,
+            "opening": 5000000.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": 0.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": 0.0
+          },
+          "months_negative": 0
+        }
+      },
+      "input_digest": "a93efeb039a38e9126902fddcb7376392ce3dce2119e947a1ddb7ecedb34ac3b",
+      "transfers": 3,
+      "world": {
+        "allocation": 1161966992.0,
+        "cash_change": 188404540.0,
+        "closing": 199102048.0,
+        "credit": 188404556.0,
+        "credit_rounding": 0.0,
+        "expense_rounding": 11.875,
+        "gross_in": 4.0,
+        "gross_out": 4.0,
+        "group_rounding": 0.0,
+        "opening": 10697508.0,
+        "operating_rounding": -16.0,
+        "raw_costs": 973562424.125,
+        "transfer_rounding": 0.0
+      }
+    },
+    "singles_first": {
+      "countries": {
+        "north": {
+          "admitted": false,
+          "august_cash": 159899808.0,
+          "elm_progress": 0.0,
+          "february_margin": -2.0,
+          "january": {
+            "after": 28507000.0,
+            "allocation": 82334464.0,
+            "before": 5697508.0,
+            "cash_change": 22809490.0,
+            "closing": 28506998.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 2.0,
+            "gross_out": 2.0,
+            "group_rounding": 0.0,
+            "instructed_net": 0.0,
+            "opening": 5697508.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": -2.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": -2.0
+          },
+          "months_negative": 0
+        },
+        "south": {
+          "admitted": false,
+          "august_cash": 159202304.0,
+          "elm_progress": 0.0,
+          "february_margin": -697506.0,
+          "january": {
+            "after": 27809492.0,
+            "allocation": 82334464.0,
+            "before": 5000000.0,
+            "cash_change": 22809494.0,
+            "closing": 27809494.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 2.0,
+            "gross_out": 2.0,
+            "group_rounding": 0.0,
+            "instructed_net": 0.0,
+            "opening": 5000000.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": 2.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": 2.0
+          },
+          "months_negative": 0
+        }
+      },
+      "input_digest": "3b32043bf0292b174f0517a467b090da9856089ee199acb85b8ee66a27ebbe2d",
+      "transfers": 3,
+      "world": {
+        "allocation": 1161966992.0,
+        "cash_change": 308404604.0,
+        "closing": 319102112.0,
+        "credit": 308404576.0,
+        "credit_rounding": 0.0,
+        "expense_rounding": -8.125,
+        "gross_in": 4.0,
+        "gross_out": 4.0,
+        "group_rounding": 0.0,
+        "opening": 10697508.0,
+        "operating_rounding": 28.0,
+        "raw_costs": 853562424.125,
+        "transfer_rounding": 0.0
+      }
+    },
+    "tiny": {
+      "countries": {
+        "north": {
+          "admitted": true,
+          "august_cash": 40202268.0,
+          "elm_progress": 75.0,
+          "february_margin": 302492.0,
+          "january": {
+            "after": 28809492.0,
+            "allocation": 82334464.0,
+            "before": 6000000.0,
+            "cash_change": 22809492.0,
+            "closing": 28809492.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 0.0,
+            "gross_out": 0.5,
+            "group_rounding": 0.0,
+            "instructed_net": -0.5,
+            "opening": 6000000.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": 0.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": 0.5
+          },
+          "months_negative": 0
+        },
+        "south": {
+          "admitted": false,
+          "august_cash": 159202272.0,
+          "elm_progress": 0.0,
+          "february_margin": -697508.0,
+          "january": {
+            "after": 27809492.0,
+            "allocation": 82334464.0,
+            "before": 5000000.0,
+            "cash_change": 22809492.0,
+            "closing": 27809492.0,
+            "credit": 22809492.0,
+            "credit_rounding": 0.0,
+            "expense_rounding": 0.25,
+            "gross_in": 0.5,
+            "gross_out": 0.0,
+            "group_rounding": 0.0,
+            "instructed_net": 0.5,
+            "opening": 5000000.0,
+            "operating_rounding": 0.0,
+            "posted_transfer_change": 0.0,
+            "raw_costs": 59524971.75,
+            "residual": 0.0,
+            "transfer_rounding": -0.5
+          },
+          "months_negative": 0
+        }
+      },
+      "input_digest": "4ed670043654b6402577735826e6bc52a60b57541a548ae3e3fd3ec102c5e60d",
+      "transfers": 1,
+      "world": {
+        "allocation": 1161966992.0,
+        "cash_change": 188404540.0,
+        "closing": 199404540.0,
+        "credit": 188404556.0,
+        "credit_rounding": 0.0,
+        "expense_rounding": 11.875,
+        "gross_in": 0.5,
+        "gross_out": 0.5,
+        "group_rounding": 0.0,
+        "opening": 11000000.0,
+        "operating_rounding": -16.0,
+        "raw_costs": 973562424.125,
+        "transfer_rounding": 0.0
+      }
+    }
+  },
+  "clean_acceptance_eligible": false,
+  "comparisons": {
+    "control_to_funding": {
+      "north": {
+        "cash_delta": 119000004.0,
+        "first_admission": 2,
+        "first_cash": 1,
+        "first_work": 2,
+        "residual": 0.0,
+        "terms": {
+          "instructed_net": -1000000.0,
+          "operating_credit": 120000020.0,
+          "operating_rounding": -16.0,
+          "transfer_rounding": 0.0
+        }
+      },
+      "south": {
+        "cash_delta": -119000004.0,
+        "first_admission": 2,
+        "first_cash": 1,
+        "first_work": 2,
+        "residual": 0.0,
+        "terms": {
+          "instructed_net": 1000000.0,
+          "operating_credit": -120000020.0,
+          "operating_rounding": 16.0,
+          "transfer_rounding": 0.0
+        }
+      }
+    },
+    "control_to_offset": {
+      "north": {
+        "cash_delta": 0.0,
+        "first_admission": null,
+        "first_cash": null,
+        "first_work": null,
+        "residual": 0.0,
+        "terms": {
+          "instructed_net": 0.0,
+          "operating_credit": 0.0,
+          "operating_rounding": 0.0,
+          "transfer_rounding": 0.0
+        }
+      },
+      "south": {
+        "cash_delta": 0.0,
+        "first_admission": null,
+        "first_cash": null,
+        "first_work": null,
+        "residual": 0.0,
+        "terms": {
+          "instructed_net": 0.0,
+          "operating_credit": 0.0,
+          "operating_rounding": 0.0,
+          "transfer_rounding": 0.0
+        }
+      }
+    },
+    "control_to_tiny": {
+      "north": {
+        "cash_delta": 0.0,
+        "first_admission": null,
+        "first_cash": null,
+        "first_work": null,
+        "residual": 0.0,
+        "terms": {
+          "instructed_net": -0.5,
+          "operating_credit": 0.0,
+          "operating_rounding": 0.0,
+          "transfer_rounding": 0.5
+        }
+      },
+      "south": {
+        "cash_delta": 0.0,
+        "first_admission": null,
+        "first_cash": null,
+        "first_work": null,
+        "residual": 0.0,
+        "terms": {
+          "instructed_net": 0.5,
+          "operating_credit": 0.0,
+          "operating_rounding": 0.0,
+          "transfer_rounding": -0.5
+        }
+      }
+    },
+    "double_first_to_singles_first": {
+      "north": {
+        "cash_delta": 120000032.0,
+        "first_admission": 2,
+        "first_cash": 1,
+        "first_work": 2,
+        "residual": 0.0,
+        "terms": {
+          "instructed_net": 0.0,
+          "operating_credit": 120000020.0,
+          "operating_rounding": 14.0,
+          "transfer_rounding": -2.0
+        }
+      },
+      "south": {
+        "cash_delta": 32.0,
+        "first_admission": null,
+        "first_cash": 1,
+        "first_work": null,
+        "residual": 0.0,
+        "terms": {
+          "instructed_net": 0.0,
+          "operating_credit": 0.0,
+          "operating_rounding": 30.0,
+          "transfer_rounding": 2.0
+        }
+      }
+    },
+    "singles_first_to_prior": {
+      "north": {
+        "cash_delta": -120000032.0,
+        "first_admission": 2,
+        "first_cash": 1,
+        "first_work": 2,
+        "residual": 0.0,
+        "terms": {
+          "instructed_net": 0.0,
+          "operating_credit": -120000020.0,
+          "operating_rounding": -14.0,
+          "transfer_rounding": 2.0
+        }
+      },
+      "south": {
+        "cash_delta": -32.0,
+        "first_admission": null,
+        "first_cash": 1,
+        "first_work": null,
+        "residual": 0.0,
+        "terms": {
+          "instructed_net": 0.0,
+          "operating_credit": 0.0,
+          "operating_rounding": -30.0,
+          "transfer_rounding": -2.0
+        }
+      }
+    }
+  },
+  "holdout_eligible": false,
+  "live_payments": 0,
+  "model": "shared-transfers-v1",
+  "schema": 1,
+  "split": "conditional-simulation",
+  "stock_gate": "inconclusive",
+  "verified_game_replay": false
+}

@@ -1,0 +1,101 @@
+{
+  "epics": {
+    "REL": {
+      "name": "Playtest & release"
+    },
+    "DES": {
+      "gate": "At least two viable plans, an understood consequence and an earned recovery survive observed play. Record who disengages and why."
+    }
+  },
+  "tasks": {
+    "ECO-03": {
+      "description": "Use copies of the fresh start. Hold orders and sliders fixed for the first comparison. Record payments outside the finance screen, then trace the first month that forces a spending cut.",
+      "owner": "QA",
+      "criteria": [
+        "Record pre-decision, post-order and next interactive state with build, mode, difficulty and all controls",
+        "Reconcile state, army, allocation, expense groups and the actual cash change including transfers",
+        "Compare peace with a war or loss month and locate the first forced cut without using a holdout to tune"
+      ]
+    },
+    "ECO-05": {
+      "priority": "P1"
+    },
+    "ECO-06": {
+      "priority": "P1"
+    },
+    "SIM-02": {
+      "owner": "QA"
+    },
+    "SIM-05": {
+      "priority": "P2"
+    },
+    "BAL-04": {
+      "deliverable": "Paired playtest with a recommendation for adoption.",
+      "owner": "QA"
+    },
+    "PERF-03": {
+      "owner": "QA"
+    },
+    "PERF-07": {
+      "owner": "QA"
+    },
+    "REL-02": {
+      "scope": "Playtest",
+      "owner": "QA"
+    },
+    "PROOF-02": {
+      "owner": "QA"
+    },
+    "PROOF-03": {
+      "owner": "QA"
+    },
+    "PROOF-06": {
+      "owner": "QA"
+    },
+    "SIM-06": {
+      "owner": "QA"
+    },
+    "DES-03": {
+      "title": "Observe a first command without coaching",
+      "description": "Run a small formative test with first-time players, with consent. Compare the same orders in a plain ledger and the preview, alternating order. Separate confusion and passive waiting from time spent making decisions.",
+      "deliverable": "An anonymized count of independent choices, misunderstandings, voluntary second attempts and reasons for stopping.",
+      "kind": "Playtest",
+      "owner": "QA",
+      "criteria": [
+        "Try five first-time sessions. Capture first meaningful order, forecast, actual consequence, time to decision and months without a decision",
+        "Proposed iteration target of four of five explain the cost and choose a viable response without hints. Record help and all failures",
+        "Offer an optional replay with the other objective. Record whether and why they switch or stop, revise and retest failures without inferring population retention"
+      ]
+    },
+    "DES-06": {
+      "description": "Compare a readable fleet story with plain reports, using matched setbacks and balanced order. A lower cash deficit or faster turns alone cannot establish enjoyment.",
+      "deliverable": "Playtest notes by opening, recovery and late decision. Identify where people stopped, what they changed and which choices mattered.",
+      "kind": "Playtest",
+      "owner": "QA",
+      "criteria": [
+        "Log first unaided recovery and a later refit decision for both doctrines. Report attempts, reasons to quit and repeated click burden",
+        "Ask players to name a ship, its job, what went wrong and the alternative they would try. Record voluntary continuation separately from prompts",
+        "Revise a dominant plan, unclear consequence or forced dead end and retest before recommending a live pilot"
+      ],
+      "gate": "At least two strategies have distinct observed uses and comprehensible trade-offs. A setback has an affordable response. Record negative results and unresolved risks."
+    },
+    "DES-07": {
+      "title": "Decide whether the campaign redesign earns a live trial",
+      "description": "Decide whether to test the smallest useful change to planning and aftermath in a reversible, opt-in build. Keep the original interface available. Separate the value of information from different economic rules.",
+      "deliverable": "A scoped stock-versus-preview comparison on the same economy, or a documented decision to defer exposure.",
+      "kind": "Playtest",
+      "owner": "QA",
+      "criteria": [
+        "If feasible compare an isolated preview on and off, keeping outcomes fixed for identical orders and excluding hidden subsidies",
+        "Measure unaided decisions, forecast comprehension, passive waiting and recovery. Check back, skip, reload and full removal",
+        "Give an adopt, revise or defer decision with evidence and unresolved risks. A deferred feature stays off"
+      ]
+    },
+    "QA-03": {
+      "description": "Coordinate independent acceptance of the whole Admiral board. Engineering, economy, performance, design and playtest operators implement the work. Reviewers reconcile conflicting changes and verify evidence before sign-off. Check at work-group starts, integration, changes of ownership and release. Maintain an open list of missing clean evidence."
+    },
+    "PERF-10": {
+      "priority": "P1"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "changed": [
+    {
+      "offset": 295,
+      "classes": [
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "offset": 312,
+      "classes": [
+        0,
+        0,
+        2,
+        0
+      ]
+    }
+  ],
+  "trace": [
+    {
+      "key": "C021",
+      "frequency": 10000000,
+      "adjacent_ticks": 18508376,
+      "elsewhere_ticks": 470481481,
+      "near": [
+        {
+          "frame": 294,
+          "kind": "GenerateShip",
+          "nation": "china",
+          "state": 2,
+          "ticks": 10758926
+        },
+        {
+          "frame": 295,
+          "kind": "GenerateShip",
+          "nation": "china",
+          "state": 3,
+          "ticks": 1692714
+        },
+        {
+          "frame": 311,
+          "kind": "GenerateShip",
+          "nation": "china",
+          "state": 13,
+          "ticks": 66475
+        },
+        {
+          "frame": 311,
+          "kind": "Reduce",
+          "nation": null,
+          "state": -1,
+          "ticks": 5733247
+        },
+        {
+          "frame": 312,
+          "kind": "GenerateShip",
+          "nation": "china",
+          "state": 14,
+          "ticks": 99
+        },
+        {
+          "frame": 312,
+          "kind": "Tonnage",
+          "nation": null,
+          "state": -1,
+          "ticks": 256915
+        }
+      ]
+    },
+    {
+      "key": "C022",
+      "frequency": 10000000,
+      "adjacent_ticks": 18523067,
+      "elsewhere_ticks": 471011586,
+      "near": [
+        {
+          "frame": 294,
+          "kind": "GenerateShip",
+          "nation": "china",
+          "state": 2,
+          "ticks": 10432881
+        },
+        {
+          "frame": 295,
+          "kind": "GenerateShip",
+          "nation": "china",
+          "state": 3,
+          "ticks": 1852033
+        },
+        {
+          "frame": 311,
+          "kind": "GenerateShip",
+          "nation": "china",
+          "state": 13,
+          "ticks": 67516
+        },
+        {
+          "frame": 311,
+          "kind": "Reduce",
+          "nation": null,
+          "state": -1,
+          "ticks": 5909700
+        },
+        {
+          "frame": 312,
+          "kind": "GenerateShip",
+          "nation": "china",
+          "state": 14,
+          "ticks": 130
+        },
+        {
+          "frame": 312,
+          "kind": "Tonnage",
+          "nation": null,
+          "state": -1,
+          "ticks": 260807
+        }
+      ]
+    }
+  ],
+  "causal_attribution": null,
+  "overhead_ms": null,
+  "dispatch": {
+    "C021": {
+      "exclusive_ticks": 488989857,
+      "cross_frame_gaps": 324,
+      "cross_frame_ticks": 38342955,
+      "same_frame_gaps": 155,
+      "same_frame_ticks": 357258,
+      "edge_ticks": 937030,
+      "owner_cpu_100ns": 476406250
+    },
+    "C022": {
+      "exclusive_ticks": 489534653,
+      "cross_frame_gaps": 324,
+      "cross_frame_ticks": 14220006,
+      "same_frame_gaps": 155,
+      "same_frame_ticks": 404840,
+      "edge_ticks": 774725,
+      "owner_cpu_100ns": 477187500
+    }
+  },
+  "prelude": {
+    "C020": {
+      "updates": 56,
+      "elapsed_ms": 1076
+    },
+    "C021": {
+      "updates": 62,
+      "elapsed_ms": 1072
+    },
+    "C022": {
+      "updates": 193,
+      "elapsed_ms": 1053
+    },
+    "C023": {
+      "updates": 62,
+      "elapsed_ms": 1076
+    }
+  }
+}

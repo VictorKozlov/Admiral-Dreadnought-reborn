@@ -2,7 +2,79 @@
 
 **Goal 01** is the [headless campaign simulator](http://127.0.0.1:8774/#simulator). The requirements, engineering review and release gates follow the API examples below. Use [SIM-06](http://127.0.0.1:8774/#SIM-06) to inspect final acceptance.
 
-Existing boards can preview the additive plan with `python scripts/plan_api.py`. Add `--apply` to send a merged snapshot to the loopback API in one revision. The command preserves existing records, refuses ID conflicts, checks the current revision and verifies the saved document. Repeating it on an updated board adds nothing.
+The starting plan contains **146 cards, 413 prerequisites and 13 epics**. All 146 cards lead to [project acceptance](http://127.0.0.1:8774/#QA-03). The **Simulator** view follows the 83 cards required for the SIM-06 goal. Use **All areas** for subsequent experiments, [campaign design](http://127.0.0.1:8774/#DES-01), [turn timing](http://127.0.0.1:8774/#PERF-02) and [balance trials](http://127.0.0.1:8774/#BAL-01). Read [The February repair](../../research/first-orders.md) for design decisions, evidence and the starting queue.
+
+## Start with simulation
+
+Timing notes are preserved through [revision 561](performance-through-561.md) and [revision 746](performance-through-746.md). Past findings remain available in the [first archive](qa-through-431.md), [second archive](qa-through-561.md) and [third archive](qa-through-778.md). The combined description, deliverable, gate and note, including blank lines, must fit 10,000 UTF-16 units in the portable backup. The adapter previews a replacement note before sending it. After a service restart the SQL writer also checks the limit before committing a revision.
+
+Run independent cases in parallel offline. Reserve game sessions for observations the model cannot supply. Keep unmodified measurements, instrumented observations and model estimates separate. Use **All areas** to see every workstream in the table.
+
+| Work | Cards |
+| --- | --- |
+| Model the AI refit decision, replay fleet workloads and compare cash crises with recovery | [SIM-08](http://127.0.0.1:8774/#SIM-08), [SIM-09](http://127.0.0.1:8774/#SIM-09), [SIM-10](http://127.0.0.1:8774/#SIM-10) |
+| Separate operating income from later changes in one [private diagnostic](../../research/posting-observer.md). Track clean payments separately on ECO-03 | [ECO-15](http://127.0.0.1:8774/#ECO-15) |
+| Verify first-command policies against independent bounds | [DES-03](http://127.0.0.1:8774/#DES-03), [DES-08](http://127.0.0.1:8774/#DES-08) |
+| Check the replay instructions before scoring outcomes | [PROOF-09](http://127.0.0.1:8774/#PROOF-09) |
+| Choose the minimum set of tests for competing economy rules | [ECO-14](http://127.0.0.1:8774/#ECO-14) |
+| Test invoice timing and recovery without changing reference runs | [RULE-07](http://127.0.0.1:8774/#RULE-07) |
+| Post the current player order and simulate provincial and national growth separately | [RULE-08](http://127.0.0.1:8774/#RULE-08) |
+| Freeze commands before inspecting an arrival for scoring | [PROOF-10](http://127.0.0.1:8774/#PROOF-10) |
+| Trace investment, losses and land damage | [ECO-13](http://127.0.0.1:8774/#ECO-13) |
+| Check [saved refit targets](../../research/refit-targets.md) with separate counts for hulls and erased designs | [PERF-12](http://127.0.0.1:8774/#PERF-12) |
+| Separate [April’s fleet management delay](../../research/fleet-spike.md) from costs measured on a private reload | [PERF-13](http://127.0.0.1:8774/#PERF-13) |
+| Check what the stock reports and fleet changes can establish | [ECO-20](http://127.0.0.1:8774/#ECO-20) |
+| Reconcile the shared treasury and stress recovery over time | [SIM-11](http://127.0.0.1:8774/#SIM-11) · [BAL-11](http://127.0.0.1:8774/#BAL-11) · [SIM-12](http://127.0.0.1:8774/#SIM-12) |
+| Test the cost of losing ground near full and half service | [BAL-09](http://127.0.0.1:8774/#BAL-09) · [BAL-10](http://127.0.0.1:8774/#BAL-10) |
+| Preserve deck choice, placement and initialization draws | [PERF-19](http://127.0.0.1:8774/#PERF-19) |
+| Time parts placement during the German replay | [PERF-20](http://127.0.0.1:8774/#PERF-20) |
+| Match ship construction and financial outcomes | [PERF-21](http://127.0.0.1:8774/#PERF-21) |
+| Check for safe reuse of part placement decisions | [PERF-22](http://127.0.0.1:8774/#PERF-22) |
+| Locate the missing national growth adjustment | [ECO-16](http://127.0.0.1:8774/#ECO-16) |
+| Follow development through a simulated restart | [RULE-10](http://127.0.0.1:8774/#RULE-10) |
+| Trace the individual charges within one posting | [ECO-19](http://127.0.0.1:8774/#ECO-19), [ECO-21](http://127.0.0.1:8774/#ECO-21) |
+| Measure a shortage payment through the programmatic pilot | [ECO-22](http://127.0.0.1:8774/#ECO-22), [report](../../research/transport-payment.md) |
+| Check growth and rounding province by province | [ECO-18](http://127.0.0.1:8774/#ECO-18) |
+| Identify when a design check actually starts a generation attempt | [PERF-14](http://127.0.0.1:8774/#PERF-14) |
+| Explore signed orders, yard pressure and the [two April workloads](../../research/construction-study.md) | [EXP-15](http://127.0.0.1:8774/#EXP-15) |
+| Carry both growth updates through a player campaign | [RULE-09](http://127.0.0.1:8774/#RULE-09) |
+| Reconcile ship-level charges and ordinary income | [ECO-17](http://127.0.0.1:8774/#ECO-17) |
+| Screen repeated hull work before implementing a serial fix | [PERF-15](http://127.0.0.1:8774/#PERF-15) |
+| Compare the smallest shipping orders at current and higher demand | [DES-09](http://127.0.0.1:8774/#DES-09) |
+| Compare all March orders at a chosen reserve | [DES-10](http://127.0.0.1:8774/#DES-10) |
+| Simulate province shocks and continuing yard work | [RULE-11](http://127.0.0.1:8774/#RULE-11) · [RULE-12](http://127.0.0.1:8774/#RULE-12) |
+| Check the speed and order of deck placement | [PERF-18](http://127.0.0.1:8774/#PERF-18) |
+| Identify the cost inside each hull update | [PERF-17](http://127.0.0.1:8774/#PERF-17) |
+| Measure nested hull and model work under refit pressure | [PERF-16](http://127.0.0.1:8774/#PERF-16) |
+| Check diplomatic tension and price an emergency payment | [ECO-12](http://127.0.0.1:8774/#ECO-12), [ECO-11](http://127.0.0.1:8774/#ECO-11) |
+| Preview a spending decision under an unexpected loss | [BAL-07](http://127.0.0.1:8774/#BAL-07) |
+| Stress-test the penalty just below full capacity | [BAL-08](http://127.0.0.1:8774/#BAL-08) |
+| Compare measured and modeled results in a portable report | [EXP-14](http://127.0.0.1:8774/#EXP-14) |
+| Check sea passage notices, measure isolated turns and stress simultaneous refits | [PERF-09](http://127.0.0.1:8774/#PERF-09), [PERF-10](http://127.0.0.1:8774/#PERF-10), [PERF-11](http://127.0.0.1:8774/#PERF-11) |
+| Resolve reported priority, dependency and evidence discrepancies | [QA-04](http://127.0.0.1:8774/#QA-04) |
+| Maintain the architecture guide, simulation instructions and board template | [REL-12](http://127.0.0.1:8774/#REL-12), [REL-13](http://127.0.0.1:8774/#REL-13), [REL-14](http://127.0.0.1:8774/#REL-14) |
+
+Use simulated decisions for all player interactions. Count distinct starts and objectives separately from repeated policy draws. Enjoyment remains unmeasured. Automated engine timing, independent campaign measurements and rollback still need their own evidence.
+
+**Technical QA** checks shared inputs, integration, regression results and rollback. Record failures and corrections on the affected tasks. Keep the [project goal](http://127.0.0.1:8774/#QA-03) pending until the implementation and release criteria pass. There is no separate board review at startup, handoff or release.
+
+## Upgrade an existing board
+
+Run `python scripts/plan_api.py` to preview additions and any local cards outside QA-03. Add `--apply` to send one merged revision through the local API. The command checks the revision, verifies the saved document and leaves an updated board unchanged.
+
+QA-04 remains a release prerequisite. Its scope covers specific discrepancies as they arise. Upgrades preserve its status, assignment, checklist, evidence and links. Only matching default wording from `before-technical-qa.json` is updated.
+
+The 93-card plan gains 53 tasks. ECO-22 adds the programmatic transport payment pilot. PERF-20 records the German ship generation replay. PERF-21 checks whether the AI actually repeats the same work before comparing timings. PERF-22 tests whether repeated placement checks can safely use a previous answer. Older upgrades preserve simulation evidence requirements, link refit and pressure tests to their models, and replace participant requirements with simulated decisions. The latter migration uses the historical fields in `before-simulation.json`. SIM-11 joins the monthly ledgers, BAL-11 tests prolonged recovery and SIM-12 reconciles both sides of payments. The release criteria still require the original clean evidence. Check the proposed changes before applying an upgrade.
+
+Preserve local notes, personal assignments, priority overrides and extra links. Changed criteria with checked evidence, active acceptance changes and divergent wording require review. The original upgrade that introduced the DES epic uses `before-review.json`.
+
+The [1920 cash comparison](../../research/settlement-1920.md) informs two development tasks. RULE-08 precedes RULE-03 and RULE-04. PROOF-10 precedes PROOF-02. All previous clean evidence, timing and transfer requirements still apply. Upgrading an active downstream card requires a review. Existing assignments and study notes are retained.
+
+The shipping experiment on RULE-07 uses ECO-13 and its evidence chain. This brings those earlier checks into the simulator view. When adding RULE-07, the upgrade moves the dependency on RULE-04 to WORLD-03 and the joint war and encounter checks to SIM-05. Isolated lifecycle and trade fixtures can then run without releasing an unverified rule. Custom or active prerequisites need review before migration.
+
+The component studies ECO-04 through ECO-08 can use the verified opening while ECO-03 is being reconciled. RULE-03, RULE-04, RULE-05 and PROOF-02 still require that reconciliation. The upgrade recognizes the complete earlier eight-card dependency pattern. On a partly migrated 109-card board, preview `python scripts/plan_api.py --finance` to review the remaining exact matches before adding `--apply`. It refuses ambiguous or active edits.
+
+Resolve reported conflicts on the board before retrying. The preview refuses allocated IDs, conflicting titles, active work that would acquire a new prerequisite and additions outside QA-03. Run `python -B -m unittest discover -s tests -p test_board.py` to check fresh boards, partial upgrades and API behavior against temporary databases.
 
 From the repository root, run `Campaign.cmd` to compare a synthetic two-nation campaign with a research reserve policy. The [runner guide](../../research/runner.md) covers parameter overrides, trusted policy and rule code, benchmarks, checkpoints and validation limits. The first experiment uses nine checked numeric inputs and inferred formulas. A recorded event and an autonomous prediction have separate acceptance tests.
 
@@ -42,7 +114,7 @@ python scripts/kanban.py list --status Ready --fields id,title,requires
 python scripts/kanban.py get ECO-02
 python scripts/kanban.py changes 1
 python scripts/kanban.py --db local/demo.sqlite3 add epic=ECO 'title=Check a new observation'
-python scripts/kanban.py --db local/demo.sqlite3 update ECO-07 'status=In progress' --rev 2
+python scripts/kanban.py --db local/demo.sqlite3 update ECO-13 'status=In progress' --rev 2
 ```
 
 ## HTTP API
@@ -87,16 +159,16 @@ The primary user is a mod developer deciding whether a change deserves a playtes
 | ID | Acceptance requirement | Primary verification cards |
 | --- | --- | --- |
 | R01 | **Run a campaign unattended.** A versioned scenario starts multiple nations, moves time forward and exits with a reason. No Unity process, graphics, UI input, network or live profile writes. | CORE-01, CORE-02, CORE-04, CORE-05, WORLD-01, PROOF-04, PROOF-07, WORLD-05 |
-| R02 | **Use evidenced game rules.** Each game-derived formula has a build, source method or numeric key, inputs, units, timing, test and evidence grade. Missing required rules stop a strict run. Every estimated rule appears in the report. | RULE-01, RULE-02, RULE-03, RULE-04, RULE-05, WORLD-04, PROOF-01, PROOF-02, WORLD-05, RULE-06 |
-| R03 | **Make runs repeatable.** A start, ordered inputs, rule version and seed reproduce the same state each month. Restarting from a checkpoint gives the same continuation. Report the first difference, excluding wall time. | CORE-02, CORE-03, CORE-04, EXP-01, EXP-02, EXP-04, PROOF-02, PROOF-05, PROOF-07, RULE-06 |
-| R04 | **Account for each nation.** Reconcile cash, army, naval budget, transport, growth, costs and one-time transfers. Process all participating nations from consistent phase inputs. Check both sides of transfers. | CORE-02, RULE-01, RULE-02, RULE-03, RULE-04, RULE-05, WORLD-01, WORLD-02, WORLD-03, NAVY-01, PROOF-03, WORLD-05, RULE-06 |
-| R05 | **Evolve the strategic world.** Ownership, provinces, oil, trade, diplomacy, wars and political events update later turns. Replaying a supplied event and predicting one are separately scored capabilities. | CORE-03, CORE-05, RULE-03, RULE-04, WORLD-01, WORLD-02, WORLD-03, NAVY-02, NAVY-03, NAVY-04, PROOF-03, PROOF-06, WORLD-05, RULE-06 |
+| R02 | **Use evidenced game rules.** Each game-derived formula has a build, source method or numeric key, inputs, units, timing, test and evidence grade. Missing required rules stop a strict run. Every estimated rule appears in the report. | RULE-01, RULE-02, RULE-03, RULE-04, RULE-07, RULE-08, RULE-09, ECO-16, ECO-17, RULE-05, WORLD-04, PROOF-01, PROOF-02, WORLD-05, RULE-06, PROOF-08, PROOF-09, PROOF-10 |
+| R03 | **Make runs repeatable.** A start, ordered inputs, rule version and seed reproduce the same state each month. Restarting from a checkpoint gives the same continuation. Report the first difference, excluding wall time. | CORE-02, CORE-03, CORE-04, EXP-01, EXP-02, EXP-04, PROOF-02, PROOF-05, PROOF-07, RULE-06, PROOF-09, PROOF-10, RULE-07, RULE-08 |
+| R04 | **Account for each nation.** Reconcile cash, army, naval budget, transport, growth, costs and one-time transfers. Process all participating nations from consistent phase inputs. Check both sides of transfers. | CORE-02, RULE-01, RULE-02, RULE-03, RULE-04, RULE-07, RULE-08, RULE-09, ECO-16, ECO-17, RULE-05, WORLD-01, WORLD-02, WORLD-03, NAVY-01, PROOF-03, WORLD-05, RULE-06, ECO-07, ECO-08 |
+| R05 | **Evolve the strategic world.** Ownership, provinces, oil, trade, diplomacy, wars and political events update later turns. Replaying a supplied event and predicting one are separately scored capabilities. | CORE-03, CORE-05, RULE-03, RULE-04, RULE-07, WORLD-01, WORLD-02, WORLD-03, NAVY-02, NAVY-03, NAVY-04, PROOF-03, PROOF-06, WORLD-05, RULE-06 |
 | R06 | **Evolve a working navy.** Orders consume funds and yard capacity, complete or cancel once, affect readiness and flow into movement, maintenance, losses and future AI decisions. | RULE-05, WORLD-04, NAVY-01, NAVY-02, NAVY-03, NAVY-04, PROOF-03, PROOF-06 |
-| R07 | **Track real progression.** Measure actual commissioned ships, technology unlocks, readiness, financing interruptions and recovery. Never equate dollars spent with completed research or ships. | WORLD-04, NAVY-01, NAVY-02, EXP-03, EXP-05, PROOF-03, PROOF-06 |
+| R07 | **Track real progression.** Measure actual commissioned ships, technology unlocks, readiness, financing interruptions and recovery. Never equate dollars spent with completed research or ships. | WORLD-04, NAVY-01, NAVY-02, EXP-03, EXP-05, PROOF-03, PROOF-06, EXP-13, PROOF-08, PROOF-09, PROOF-10, ECO-14 |
 | R08 | **Change configuration independently.** Load, validate and compare named scenarios and bounded parameter overrides. Freeze the original data and record every difference in the experiment manifest. | CORE-01, EXP-01, EXP-03, PROOF-07 |
 | R09 | **Replace decision code independently.** Run a trusted local implementation through a versioned interface. Identify its source version. No code loading from scenario files, saves or the board API. | EXP-02, EXP-03, EXP-04, PROOF-07 |
-| R10 | **Explain experiment results.** Match starts, seeds and external inputs. Save machine-readable monthly results, rule provenance, the first divergence and distributions across seeds. Distinguish a replay from active AI. | NAVY-04, EXP-03, EXP-04, EXP-05, PROOF-04, PROOF-05, PROOF-06, PROOF-07 |
-| R11 | **Validate against clean play.** Require untouched starts on the supported build. Separate calibration from withheld campaigns and exact checks from statistical tests. A failed gate stays visible and blocks release. | WORLD-01, PROOF-01, PROOF-02, PROOF-03, PROOF-06 |
+| R10 | **Explain experiment results.** Match starts, seeds and external inputs. Save machine-readable monthly results, rule provenance, the first divergence and distributions across seeds. Distinguish a replay from active AI. | NAVY-04, EXP-03, EXP-04, EXP-05, PROOF-04, PROOF-05, PROOF-06, PROOF-07, EXP-13 |
+| R11 | **Validate against clean play.** Require untouched starts on the supported build. Separate calibration from withheld campaigns and exact checks from statistical tests. A failed gate stays visible and blocks release. | WORLD-01, PROOF-01, PROOF-02, PROOF-03, PROOF-06, EXP-13, PROOF-08, PROOF-09, PROOF-10, ECO-14 |
 | R12 | **Prove speed without losing fidelity.** Measure complete campaign wall time and tail latency, including setup and output. Compare equivalent, clean workloads and retain a serial control. Release a reproducible local kit. | PROOF-04, PROOF-05, PROOF-07 |
 
 ### Principal engineering review

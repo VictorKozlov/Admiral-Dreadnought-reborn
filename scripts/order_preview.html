@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The February repair · Coast Admiralty</title>
+<style>
+:root{--ink:#102f42;--muted:#49616f;--paper:#f4f2eb;--teal:#0e605d;--rule:#ccd5d3;--alert:#8e391f;--sea:#103245}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+.wrap{width:min(1136px,93%);margin:auto}
+header{background:var(--sea);color:white;border-bottom:4px solid #c29a5c}
+header .wrap{position:relative;isolation:isolate;padding:15px 0 21px}
+header p{max-width:64ch;color:#e7eff1;font-size:16px}
+.blueprint{position:absolute;width:37%;right:0;bottom:6px;z-index:-1;color:#d2e5e5}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.eyebrow,h3{font-size:12px;font-weight:700;letter-spacing:1.35px;text-transform:uppercase;line-height:1.4;color:var(--muted)}
+header .eyebrow{color:#f0d197}
+h1,h2{font:normal clamp(34px,4vw,52px)/1.12 Georgia,serif;margin:7px 0}
+h2{font-size:clamp(25px,3vw,31px);margin:0}
+h3,p{margin:0}
+label,button,select,summary{cursor:pointer}
+input{accent-color:var(--teal);width:18px;height:18px;flex:none;margin:3px 0 0}
+.hints{display:flex;align-items:center;gap:8px;min-height:35px}
+.hints input{accent-color:#f5d598;margin:0}
+:focus-visible,.order:has(:focus-visible){outline:3px solid #ba5100;outline-offset:4px}
+header :focus-visible{outline-color:#ffda95}
+button,select{font:inherit;font-weight:650;color:var(--ink);background:#fff;border:1px solid #859aa1;border-radius:5px;min-height:42px;padding:9px 15px}
+select{padding:6px 9px;max-width:100%;min-height:38px}
+button:hover,select:hover,summary:hover{background:#eaf1f0;color:var(--teal)}
+.primary{background:var(--teal);color:white;border-color:var(--teal)}
+.primary:hover{background:#094543;color:white}
+.plain{background:transparent;border-color:transparent;color:var(--teal);text-decoration:underline;text-underline-offset:4px;padding-inline:6px}
+.ribbon{margin:18px 0 15px}
+.rule{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.layout{display:grid;grid-template-columns:minmax(288px,33%) 1fr;gap:22px;align-items:start}
+.options{min-width:0}
+fieldset,legend{margin:0;border:0;padding:0;min-width:0}
+legend{font-weight:700;margin:0 0 10px}
+.order{display:flex;align-items:flex-start;gap:12px;padding:15px 17px;background:#fff;border:1px solid #c2cecf;border-radius:6px;margin-bottom:10px}
+.order:hover{border-color:var(--teal)}
+.order:has(:checked){background:#e1efea;border-color:var(--teal);box-shadow:inset 3px 0 var(--teal)}
+.order b{font-size:17px}
+.order small{display:block;font-size:14px;margin-top:3px;color:#385664}
+.try{width:100%}
+.hint{margin:13px 3px;color:#465f6b;font-size:14px}
+.sheet,dialog{background:#fff;border:1px solid #c5cfcd;border-radius:7px;box-shadow:0 4px 14px #0d2b3c09;padding:clamp(15px,2vw,24px)}
+.sheet{border-top:4px solid var(--teal);min-width:0}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.metrics div{border-left:1px solid var(--rule);padding-left:16px}
+.metrics div:first-child{border:0;padding:0}
+.metrics strong{display:block;font:600 clamp(21px,2vw,26px)/1.4 "Segoe UI",sans-serif}
+.metrics span,small,.sub{color:var(--muted);font-size:14px}
+.metrics em{font:500 15px/1.3 "Segoe UI",sans-serif}
+.notes{font-size:14px;color:var(--muted);padding:10px 0;border-block:1px solid var(--rule)}
+.missions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.mission{background:#e5f2eb;color:#185740;padding:10px 14px;border-radius:5px}
+.mission.missed{background:#fff0df;color:#783315}
+.mission b,.mission span{display:block}
+.mission span{font-size:14px}
+.warn{color:var(--alert)!important}
+.ok{color:var(--teal)!important}
+.timeline{margin:15px 0 8px}
+.track{display:grid;grid-template-columns:42px 1fr 142px;gap:12px;align-items:center;margin:6px 0}
+.track span{text-align:right}
+.rail{background:#e7edee;height:8px;border-radius:1px}
+.rail i{background:#2b7075;display:block;height:100%;position:relative}
+.rail i::after{content:"";position:absolute;right:0;top:-2px;width:3px;height:12px;background:var(--ink)}
+.actions{padding-top:15px;margin-top:14px;border-top:1px solid var(--rule)}
+.actions .row{gap:6px}
+details{margin:14px 0 0;color:#3c5866;font-size:14px}
+summary{color:var(--teal);font-weight:600;padding:6px 0;width:fit-content}
+details p{margin:6px 0}
+#notice{color:var(--teal);font-weight:600}
+#report{max-width:850px;margin:25px auto}
+#report p{margin:12px 0}
+#trace{padding:16px;background:#f0f6f5;border-left:3px solid var(--teal)}
+#report .metrics{border-bottom:1px solid var(--rule);padding-bottom:15px}
+footer{border-top:1px solid #b5c1c1;font-size:13px;color:var(--muted);margin-top:20px;padding:16px 0 26px}
+dialog{width:min(700px,96%);max-height:90vh;color:var(--ink);margin:auto}
+dialog::backdrop{background:#082437a8}
+dialog p{margin-top:12px}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:14px}
+th,td{padding:7px 5px;border-bottom:1px solid var(--rule);text-align:right}
+th:first-child{text-align:left}
+.chosen{background:#e5f2ec;color:#10534e}
+@media(max-width:1030px){
+.blueprint{width:32%}header p{max-width:65%}
+.layout{gap:15px}
+.metrics{gap:8px}.metrics div{padding-left:10px}
+}
+@media(max-width:820px){
+.layout{display:block}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.order{gap:8px;padding:12px}
+.try{width:auto}.sheet{margin-top:15px}
+.blueprint{display:none}header p{max-width:72ch}
+}
+@media(max-width:600px){
+.wrap{width:92%}body{font-size:14px}.eyebrow,h3{font-size:11px}
+header p{font-size:14px}
+.cards{display:block}.order{gap:10px;margin-bottom:6px;padding:10px 12px}
+.order small{margin-top:0}
+.order b{font-size:16px}
+.ribbon{gap:4px;margin:12px 0}
+.metrics{display:block;margin:10px 0}
+.metrics div,.metrics div:first-child{display:grid;grid-template-columns:minmax(112px,auto) auto;align-items:center;padding:6px 0;border:none}
+.metrics div strong{text-align:right;font-size:20px}
+.metrics div small{grid-column:1 / -1;text-align:right}
+.missions{gap:6px}.mission{padding:8px}.mission span{font-size:13px}
+.track{grid-template-columns:34px 1fr 126px;gap:6px}
+.actions .row{flex-wrap:wrap}
+button{padding-inline:10px}
+table{font-size:12px;table-layout:fixed}
+th,td{padding:6px 2px;overflow-wrap:anywhere}
+dialog{padding:12px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="row">
+      <div class="eyebrow">Admiral Dreadnoughts &nbsp; / &nbsp; Coast Squadron</div>
+      <label class="hints"><input type="checkbox" id="hints" checked> Hints</label>
+    </div>
+    <h1>The February repair</h1>
+    <p>Gull, your flagship, is still under construction. Tern needs repairs. Can you send two ships to escort a convoy in January 1911 and present Gull for the July fleet review?</p>
+    <svg class="blueprint" viewBox="0 0 480 140" aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round">
+      <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" opacity=".19"/></pattern>
+      <pattern id="diagonal" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" opacity=".4"/></pattern></defs>
+      <path d="M0 0H480V140H0Z" fill="url(#grid)"/>
+      <g opacity=".55">
+        <path d="M66 98L167 17 302 23 421 97M119 97L167 17 219 92M245 94L302 23 368 93M166 25L301 32"/>
+        <path d="M167 17L167 8H188L184 13 188 17Z" fill="#e2b26e" stroke="#e2b26e"/>
+        <path d="M12 115H467M12 119H467M45 128H421M74 132H268M272 132H331"/>
+      </g>
+      <path d="M30 95H100V91H335V95L449 91 425 115H60Z" fill="url(#diagonal)"/>
+      <path d="M34 98H445M51 108H428M123 91V80H140V72H336V80H355V91M160 72L165 44V15M174 72L167 44V15M163 26H173M153 48H181L179 53H155ZM292 72L302 35V19M311 72L304 35V20M289 48H318L316 53H291ZM126 73H169M160 58H189V71M271 71V60H304M201 72L204 46H220L218 72M201 49H223M238 72L241 46H257L255 72M238 49H260M80 94V87H108V91M80 87L87 81H108L114 88H80M85 83L50 78M87 86L49 81M371 94V86H405V92M371 86L376 80H398L405 86M400 83L435 79M400 85L435 82"/>
+      <path d="M137 86H340M149 79H325M127 102H377" stroke-dasharray="2 7" stroke-width="3"/>
+    </svg>
+  </div>
+</header>
+<main class="wrap">
+<noscript>Enable JavaScript in this local file to preview and confirm an order.</noscript>
+<section id="planner" aria-label="Order preview">
+  <div class="ribbon row">
+    <h2 id="plannerTitle" tabindex="-1">February 1910 <small>· Month 2</small></h2>
+    <label class="rule">Yard rule
+      <select id="rule"><option value="reference">Inferred reference</option><option value="gradual">Gradual experiment</option></select>
+    </label>
+  </div>
+  <div class="layout">
+    <div class="options">
+      <fieldset><legend>Choose a draft schedule</legend>
+        <div class="cards">
+          <label class="order"><input type="radio" name="plan" value="continue" checked>
+            <span><b>Keep building</b><small>Continue Gull while repairing Tern. Try to start Kite in August 1911.</small></span></label>
+          <label class="order"><input type="radio" name="plan" value="flagship">
+            <span><b>Flagship first</b><small>Pause Gull for Tern. Resume Gull in May. Start Kite in August 1911.</small></span></label>
+          <label class="order"><input type="radio" name="plan" value="escort">
+            <span><b>Escort first</b><small>Pause Gull. Start Kite alongside Tern’s repairs. Resume Gull in December.</small></span></label>
+        </div>
+      </fieldset>
+      <button class="try" id="probe">Try all three jobs in February</button>
+      <p class="hint">A pause releases yard space. Gull still has a small upkeep charge and keeps its crew reservation.</p>
+      <button class="plain" id="skip">Skip planning and keep building</button>
+      <p role="status" id="notice"></p>
+    </div>
+    <section class="sheet" aria-label="Forecast">
+      <div class="row"><h2 id="planName"></h2><button id="compare">Compare plans</button></div>
+      <div aria-live="polite" aria-atomic="true">
+        <div class="metrics" id="figures"></div>
+        <div class="notes" id="crew"></div>
+        <div class="missions" id="missions"></div>
+        <div class="timeline" id="dates"></div>
+        <p class="sub" id="kiteHistory"></p>
+      </div>
+      <details id="assumptions"><summary>Cash calculation and assumptions</summary>
+        <p id="settlement"></p>
+        <p>Starting designs and spending stay fixed. A repair may overload the yard and slow active work. A new build needs enough room when ordered. Commissioning follows construction.</p>
+        <p>Each mission checks the previous month’s closing fleet. No rewards or battles are simulated. The yard rule is provisional.</p>
+      </details>
+      <div class="actions row">
+        <button class="plain" id="cancel">Cancel draft</button>
+        <button class="primary" id="review">Review order &nbsp; →</button>
+      </div>
+    </section>
+  </div>
+</section>
+<section id="report" class="sheet" hidden aria-label="Next turn">
+  <div class="eyebrow" id="accepted"></div>
+  <h2 id="reportTitle" tabindex="-1">March 1910 · Month 3</h2>
+  <p id="trace"></p>
+  <div class="metrics" id="march"></div>
+  <h3>Mission outlook</h3>
+  <div class="missions" id="outlook"></div>
+  <div class="timeline" id="future"></div>
+  <p id="recovery"></p>
+  <div class="actions row"><span>Practice run complete</span><button class="primary" id="restart">Replay February</button></div>
+</section>
+<footer>Offline prototype · Coast, a fictional two-nation scenario · Seed 17 · 60 simulated months. Orders affect this exercise only. Designs, budgets and saved games stay untouched.</footer>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <h2 id="modalTitle"></h2><div id="message"></div>
+  <div class="actions row"><button id="back">Back to draft</button><button class="primary" id="accept"></button></div>
+</dialog>
+<script id="forecasts" type="application/json"><!--FORECASTS--></script>
+<script>
+"use strict";
+const byId=id=>document.getElementById(id);
+const data=JSON.parse(byId('forecasts').textContent);
+const names={continue:'Keep building', flagship:'Flagship first', escort:'Escort first'};
+const plans=Object.keys(names);
+const money=x=>(x<0?'−':'')+'$'+(Math.abs(x)/1e6).toFixed(2)+'m';
+const num=x=>x.toLocaleString('en-US');
+const when=m=>new Date(Date.UTC(1910,m-1,1)).toLocaleString('en-GB',{month:'short',year:'numeric',timeZone:'UTC'});
+const arm=()=>data.rules[byId('rule').value];
+const ruleName=()=>byId('rule').selectedOptions[0].textContent;
+const draft=()=>arm()[document.querySelector('[name=plan]:checked').value];
+const dlg=byId('modal');
+function metric(label,value,foot){
+  return `<div><span>${label}</span><strong>${value}</strong><small>${foot}</small></div>`;
+}
+function mission(title,met,goal){
+  return `<div class="mission ${met?'':'missed'}"><b>${title} · ${met?'Ready':'Missed'}</b><span>${goal}</span></div>`;
+}
+function displayShips(row,missions,dates){
+  byId(missions).innerHTML=mission('Convoy',row.convoy,'Two ships by Jan 1911')+
+    mission('Review',row.flagship,'Gull by Jul 1911');
+  byId(dates).innerHTML='<h3>Ready by month end</h3>'+['Tern','Gull','Kite'].map(name=>{
+    const m=row[name.toLowerCase()];
+    return `<div class="track"><b>${name}</b><div class="rail" aria-hidden="true"><i style="width:${m/42*100}%"></i></div>
+            <span>${when(m)} · M${m}</span></div>`;
+  }).join('');
+}
+function kiteHistory(r){
+  const k=r.kite_order;
+  if(!k)return '';
+  const result=k.refused_for_cash
+    ?`The yard rejects Kite for lack of cash. The next scheduled attempt succeeds in M${k.accepted}.`
+    :'The yard accepts Kite on the first attempt.';
+  return `M${k.first} opens with ${money(k.opening)}. ${result} Kite enters service in M${r.kite}.`;
+}
+function render(){
+  const r=draft();
+  const spare=r.limit-r.tons;
+  byId('notice').textContent='';
+  byId('planName').textContent=names[r.plan];
+  byId('figures').innerHTML=metric('Active yard work',`${num(r.tons)} <em>/ ${num(r.limit)} t</em>`,
+      `<b class="${spare<0?'warn':'ok'}">${num(Math.abs(spare))} t ${spare<0?'over capacity':'free'}</b>`)+
+    metric('Vessel bill',money(r.bill),`${r.multiplier.toFixed(3)}× work penalty`)+
+    metric('Closing cash',money(r.cash),`${money(r.cash-r.opening)} net`);
+  byId('crew').innerHTML=`<b>${r.crew-r.reserved} crew free</b> · ${r.reserved} of ${r.crew} reserved for new ships · ${r.negative} months below zero over five years`;
+  displayShips(r,'missions','dates');
+  byId('kiteHistory').textContent=kiteHistory(r);
+  byId('settlement').textContent=`February opens with ${money(r.opening)}. Add ${money(r.budget)} in naval funding, then deduct ${money(r.other)} for research, transport and training and ${money(r.bill)} for vessels. Figures are rounded.`;
+}
+function selectPlan(plan){
+  document.querySelector('[value="'+plan+'"][name=plan]').checked=true;
+  render();
+}
+function focusDraft(){
+  document.querySelector('[name=plan]:checked').focus();
+}
+function show(title,body,action,apply){
+  byId('modalTitle').textContent=title;
+  byId('message').innerHTML=body;
+  const accept=byId('accept');
+  accept.hidden=!action;
+  accept.textContent=action||'';
+  accept.onclick=()=>{dlg.close();apply();};
+  dlg.showModal();
+  byId('back').focus();
+}
+function compare(){
+  const rows=[['Active tons',r=>num(r.tons)],['Vessel bill',r=>money(r.bill)],['Closing cash',r=>money(r.cash)],
+    ['Free crew',r=>r.crew-r.reserved],['Tern back',r=>when(r.tern)],['Gull ready',r=>when(r.gull)],
+    ['Kite ready',r=>when(r.kite)],['Convoy',r=>r.convoy?'Ready':'Missed'],['Review',r=>r.flagship?'Ready':'Missed'],
+    ['Lowest cash',r=>money(r.low)],['Months below zero',r=>r.negative]];
+  const cells=(tag,get)=>plans.map(plan=>`<${tag} class="${draft().plan===plan?'chosen':''}">${get(arm()[plan])}</${tag}>`).join('');
+  show('Compare plans',`<p>${ruleName()} · February 1910 · ${num(draft().limit)} t available.</p>
+    <table><thead><tr><th>Forecast</th>${cells('th',r=>names[r.plan])}</tr></thead>
+    <tbody>${rows.map(([label,get])=>`<tr><th scope="row">${label}</th>${cells('td',get)}</tr>`).join('')}</tbody></table>
+    <p>Your draft is <b>${names[draft().plan]}</b>. Lowest cash and months below zero cover five years.</p>`);
+}
+function probe(){
+  const a=arm(), alt=a.escort, requested=a.rejection.requested, limit=alt.limit;
+  show('Kite cannot start',`<p><strong>Yard capacity blocks the order.</strong> Gull (${num(data.tons.gull)} t), Tern (${num(data.tons.tern)} t) and Kite (${num(data.tons.kite)} t) need <b>${num(requested)} t</b>. The limit is ${num(limit)} t. That leaves a shortfall of ${num(requested-limit)} t.</p>
+    <p>Repairs can exceed capacity. A new ship cannot start above the limit. No order was issued.</p>
+    <p>Pause Gull and start Kite. The work fits in ${num(alt.tons)} t. The February vessel bill is <b>${money(alt.bill)}</b> and you finish the month with ${money(alt.cash)}.</p>`,
+    'Preview escort first',()=>{selectPlan('escort');focusDraft();});
+}
+function review(r){
+  show('Confirm February orders',`<p><b>${names[r.plan]}</b> · ${ruleName()}</p>
+    <p>${document.querySelector('[name=plan][value="'+r.plan+'"]').nextElementSibling.querySelector('small').textContent}</p>
+    <p>Use ${num(r.tons)} of ${num(r.limit)} tons. Reserve ${r.reserved} of ${r.crew} crew. Pay ${money(r.bill)} for vessels and close February with <b>${money(r.cash)}</b>.</p>
+    <p>${r.convoy?'Two ships cover the convoy. Gull misses the review.':'The convoy lacks a second ship. Gull makes the review.'} You can replay this decision after the March report.</p>`,
+    'Confirm and advance',()=>advance(r));
+}
+function advance(r){
+  const a=arm();
+  const reason={
+    continue:`Tern’s emergency repair took the yard ${num(r.tons-r.limit)} t over capacity. The ${r.multiplier.toFixed(3)}× penalty raised vessel costs and slowed work. Gull is due in ${when(r.gull)}. ${kiteHistory(r)}`,
+    flagship:`Pausing Gull cleared room for Tern’s repair. Resuming Gull in May puts the flagship in service in ${when(r.gull)}, ${a.escort.gull-r.gull} months earlier than the escort plan. Kite must wait until ${when(r.kite)}.`,
+    escort:`Kite took Gull’s place in the yard. Kite is due in ${when(r.kite)}, ${a.flagship.kite-r.kite} months earlier than the flagship plan. Gull waits until December to resume work and enters service in ${when(r.gull)}, ${r.gull-a.flagship.gull} months later.`
+  };
+  byId('accepted').textContent=`Orders issued · ${names[r.plan]} · ${ruleName()}`;
+  byId('trace').textContent=reason[r.plan];
+  byId('march').innerHTML=metric('February paid',money(r.bill),'Vessel charges')+
+    metric('March opening',money(r.cash),'February closing cash')+
+    metric('March close',money(r.next_cash),money(r.next_bill)+' vessel bill');
+  displayShips(r,'outlook','future');
+  byId('recovery').textContent=`By June 1912, the forecast shows ${r.hulls30} operational ships and ${r.crew30} crew in reserve. A missed mission stays on the record.`;
+  byId('planner').hidden=true;
+  byId('report').hidden=false;
+  byId('reportTitle').focus();
+}
+byId('hints').onchange=e=>{for(const h of document.querySelectorAll('.hint'))h.hidden=!e.target.checked;};
+byId('hints').onchange({target:byId('hints')});
+for(const input of document.querySelectorAll('[name=plan],#rule'))input.onchange=render;
+byId('back').onclick=()=>dlg.close();
+byId('compare').onclick=compare;
+byId('probe').onclick=probe;
+byId('review').onclick=()=>review(draft());
+byId('skip').onclick=()=>review(arm().continue);
+byId('cancel').onclick=()=>{
+  selectPlan('continue');
+  byId('notice').textContent='Draft cleared. No orders issued.';
+  focusDraft();
+};
+byId('restart').onclick=()=>{
+  byId('report').hidden=true;
+  byId('planner').hidden=false;
+  byId('plannerTitle').focus();
+};
+render();
+</script>
+</body>
+</html>

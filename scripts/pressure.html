@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Admiral Dreadnoughts · Campaign pressure tests</title>
+<style>
+:root{--bg:#f4f4ef;--sheet:#fffefa;--ink:#112e40;--grey:#4d6269;--line:#d4dcd7;--soft:#e7ede8;--deep:#133748;--accent:#067365;--water:#65899b;--hot:#b44b24;--hotbg:#ffeddf;--quiet:#c7d8df;--paper:#fffefa;--blue:#246391;--dot:#c08038}
+@media(prefers-color-scheme:dark){:root{--bg:#091b24;--sheet:#102833;--ink:#ecf5f2;--grey:#aec6ca;--line:#354a53;--soft:#213c44;--accent:#69d6bf;--water:#82afbd;--hot:#ff9e6f;--hotbg:#4b332c;--quiet:#486b78;--blue:#99c8ed;--dot:#edb464}}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:15px/1.52 "Segoe UI",Arial,sans-serif;margin:0;font-variant-numeric:tabular-nums}
+.wrap{width:min(1190px,93vw);margin:auto}header{background:var(--deep);color:var(--paper)}.top,.headline,.row,.legend,.nav,.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.top,.headline,.row{justify-content:space-between}.top{min-height:61px;font-size:14px;letter-spacing:.015em}.brand{display:flex;gap:14px;align-items:center;font-weight:650}.brand svg{width:65px;color:#8ddac7}.meta{font-size:12px;color:#c2d7dd}
+.nav{gap:22px}.nav button{padding:13px 2px;border:0;background:none;color:#c2d7dd;border-bottom:3px solid transparent;font-weight:600;border-radius:0}.nav button[aria-pressed=true]{color:#fff;border-color:#9ce5d5;background:none}
+main{padding-bottom:32px}.headline{margin-top:35px;margin-bottom:24px;align-items:flex-end;gap:18px}.headline>div:first-child{max-width:815px}.cap{color:var(--accent);text-transform:uppercase;letter-spacing:.13em;font-size:11.5px;font-weight:700}.aside .cap{color:var(--hot)}
+h1,h2,h3,p{margin:0}h1{font:500 clamp(33px,4vw,50px)/1.13 Georgia,serif;letter-spacing:-.035em;margin:7px 0 10px}h2{font-size:20px;line-height:1.27;letter-spacing:-.025em}h3{font-size:15px}p{color:var(--grey)}strong{color:var(--ink)}.deck{font-size:16px;max-width:775px}.hint,small{font-size:13px;line-height:1.5;color:var(--grey)}.hint{margin-top:9px}.row .hint{margin:0}
+button,select{font:inherit;font-size:14px;color:var(--ink);background:var(--sheet);border:1px solid var(--line);border-radius:7px;padding:9px 14px;min-height:42px;max-width:100%;cursor:pointer}button:hover,select:hover{border-color:var(--accent)}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--dot);outline-offset:3px}.buttons{gap:0}.buttons button{min-width:83px;border-radius:0}.buttons button:first-child{border-radius:7px 0 0 7px}.buttons button:last-child{border-radius:0 7px 7px 0}.buttons button[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+.grid{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:18px;align-items:start}.panel{min-width:0;background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:23px 25px}.panel .cap{margin-bottom:7px}.stack{display:grid;gap:19px}.legend{font-size:13px;color:var(--grey);gap:11px 20px;margin-top:16px}.legend span{display:inline-flex;align-items:center;gap:7px}.sw{height:10px;width:15px;border-radius:2px;display:inline-block;background:var(--quiet)}.tint{background:var(--hot)}.green{background:var(--accent)}.dashed{height:0;border-bottom:2px dashed var(--water);border-radius:0;background:none}
+.measure{display:grid;grid-template-columns:54px minmax(0,1fr) 62px 55px 46px;gap:9px;align-items:center;text-align:right;font-size:13px}.measure span:first-child{text-align:left}.measure b{font-weight:650}.measure .hot{color:var(--hot)}.plot{margin-top:21px}.measure.axis{font-size:11px;color:var(--grey);padding-bottom:6px}.axis i{font-style:normal}.axis span:nth-child(2){display:flex;justify-content:space-between}.measure.mark{border-top:1px solid var(--soft);min-height:46px}.label{font-size:14px;font-weight:600}.label small{display:block;font-size:10px;line-height:1.1;font-weight:400}
+.track{display:flex;height:22px;align-items:center;background:linear-gradient(to right,var(--line) 1px,transparent 1px);background-size:25% 100%}.track i{display:block;height:14px}.other{background:var(--quiet)}.note{background:var(--soft);padding:14px 17px;border-radius:7px;margin-top:16px;line-height:1.5;font-size:14px;color:var(--ink)}.note.warn{background:var(--hotbg)}.sub{margin-top:19px;padding-top:18px;border-top:1px solid var(--line)}
+.figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:18px 0 14px}.figures>div{padding:0 4px 0 11px;border-left:1px solid var(--line)}.figures>div:first-child{border-left:0;padding-left:0}.figures span{display:block;line-height:1.25;color:var(--grey);font-size:12px}.figures b{font-size:clamp(23px,2.5vw,32px);font-weight:550;letter-spacing:-.03em}.figures b.money{font-size:clamp(17px,1.8vw,25px)}.negative{color:var(--hot)}.positive{color:var(--accent)}
+.hist{height:138px;display:flex;gap:6px;align-items:flex-end;margin-top:13px}.hist div{display:flex;flex-direction:column;align-items:center;flex:1;min-width:0}.hist b{font-size:11px;font-weight:500;color:var(--grey)}.hist i{display:block;width:83%;background:var(--water);margin:3px 0 6px;border-radius:2px 2px 0 0}.hist [data-max=true] i{background:var(--accent)}.hist span{font-size:12px}
+label{display:flex;flex-direction:column;min-width:0;gap:6px;font-size:12px;font-weight:600;color:var(--grey)}label select{font-weight:450;width:100%;padding:9px 7px}.filters{display:grid;gap:12px;grid-template-columns:1fr 1fr}.full{grid-column:1/-1}
+details{margin-top:19px;border-top:1px solid var(--line);padding-top:12px}summary{font-weight:600;color:var(--accent);font-size:14px;cursor:pointer}details p{margin-top:10px}table{border-collapse:collapse;width:100%;font-size:13px;margin-top:11px}th,td{border-bottom:1px solid var(--line);text-align:right;padding:9px 6px}th{font-size:12px;color:var(--grey);font-weight:600}th:first-child,td:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:0}tbody tr:last-child td{border:0}tr.current{background:var(--soft)}.tablewrap{max-width:100%;overflow-x:auto}.tablewrap table{white-space:nowrap}.plotBox{width:100%;min-height:275px}.plotBox svg{display:block;width:100%;overflow:visible}.lowhead{margin-top:15px}footer{font-size:12px;border-top:1px solid var(--line);color:var(--grey);padding:18px 0 30px}.footnote{margin:20px 0 0}.method{max-width:810px;margin:30px auto}.method h2{margin:23px 0 6px}.method p{margin:9px 0}.method li{padding-bottom:7px}.eyeline{margin-bottom:7px;color:var(--grey);font-size:12px}code{font-size:13px;overflow-wrap:anywhere}h2+.hint{margin-top:6px}
+@media(max-width:920px){.grid{grid-template-columns:1fr}.panel{padding:21px}.top{padding-top:9px}.headline{margin-top:26px}.meta{display:none}.figures b.money{font-size:22px}}
+@media(max-width:530px){body{font-size:14px}.wrap{width:92vw}.brand{font-size:15px}.top{gap:3px}.headline{margin:24px 0 17px}.deck{font-size:15px}.nav{gap:19px}.nav button{padding:9px 1px}.brand svg{width:48px}.measure{grid-template-columns:38px minmax(0,1fr) 39px 40px 33px;font-size:12px;gap:5px}.measure.axis{font-size:10px}.panel{padding:17px 14px}.measure.mark{min-height:43px}.hist{gap:2px}.hist b{font-size:10px}.filters{grid-template-columns:1fr}select,button{font-size:16px;min-height:44px}.figures b.money{font-size:17px}.figures>div{padding-left:6px}.figures span{font-size:11px}.figures{gap:2px}th,td{padding:7px 3px;font-size:12px}.legend{gap:6px 12px}.label{font-size:12px}.nav button{font-size:14px}}
+@media print{header{background:none;color:var(--ink)}.nav,.filters,.buttons,button,.meta{display:none}.grid{display:block}.panel{break-inside:avoid;margin-bottom:14px}.track,.hist,.track i{print-color-adjust:exact}.wrap{width:100%}}
+.smallgroups{display:none}
+@media(max-width:850px){
+  #allPaths{display:none}
+  .smallgroups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:18px;margin-top:15px}
+  .smallgroups h3{margin-bottom:5px}
+  .smallgroups dl{margin:0;display:grid;grid-template-columns:1fr auto;font-size:13px}
+  .smallgroups dt,.smallgroups dd{margin:0;padding:4px 0;border-bottom:1px solid var(--line)}
+  .smallgroups dt{color:var(--grey)}.smallgroups dd{font-weight:650}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+<div class="brand"><svg viewBox="0 0 120 38" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 23h106l-9 8H16zm17 0v-5h11v5m43 0v-5h13v5M28 18l-16-3m72 3 19-4M39 23V13h9v10m6 0V9h8v14m4 0V12h7v11M43 13V2m-6 5h13m11 2 9 3M4 35h94m8 0h7"/></svg>Admiral Dreadnoughts</div>
+<nav class="nav" aria-label="Study views"><button aria-pressed="true" data-go="refits">Refits</button><button aria-pressed="false" data-go="funding">Treasury</button><button aria-pressed="false" data-go="method">Evidence</button></nav>
+<span class="meta">Campaign lab &nbsp; / &nbsp; Build 20510515</span>
+</div></header>
+<main class="wrap">
+<section id="refits">
+<div class="headline"><div><div class="cap">Turn speed &nbsp; / &nbsp; Germany</div><h1>What makes a refit turn slow?</h1><p class="deck">The refit phase took <strong>7.26 seconds</strong> when one battleship entered refit and <strong>3.60 seconds</strong> when nine cruisers did. The number of ships alone is a poor guide to the wait.</p></div>
+<div class="buttons" aria-label="Starting year"><button aria-pressed="false" data-year="1890">1890</button><button aria-pressed="true" data-year="1940">1940</button></div></div>
+<div class="grid">
+<article class="panel">
+<div class="cap">Measured &nbsp; / &nbsp; Stock game</div><h2 id="measuredTitle"></h2>
+<p class="hint">Six repetitions of the same opening. Times exclude reading and answering messages.</p>
+<div class="legend"><span><i class="sw tint"></i>Refit phase</span><span><i class="sw"></i>Other phases and residual</span></div>
+<div id="bars" class="plot" role="group" aria-labelledby="measuredTitle"></div>
+<p id="stockNote" class="note" aria-live="polite"></p>
+<details><summary>Inspect the recorded turns</summary><div class="tablewrap"><table><thead><tr><th>Run</th><th>Ships entering refit</th><th>Earlier error lines</th></tr></thead><tbody id="starts"></tbody></table></div>
+<p class="hint">All six positive observations across both openings involve France. The earlier failure message in A02 has no confirmed operation. Generator retries and failure counts remain unknown. A zero means no ship entered refit.</p></details>
+<div class="sub"><h2>One country at a time</h2><p class="hint">The game checks a random draw, available funds and a monthly rotation before looking at designs. Overriding the draw alone leaves the rotation intact.</p>
+<table><thead><tr><th>Step</th><th>Funded</th><th>Force draw</th><th>All eligible</th></tr></thead><tbody id="matrix"></tbody></table>
+<p class="hint" id="modelNote"></p></div>
+</article>
+<article class="panel aside"><div class="cap">Simulated &nbsp; / &nbsp; All nine AI powers</div><h2>What if everyone could refit?</h2><p class="hint" id="mix"></p>
+<div class="figures" id="peaks"></div>
+<h3>Share of choices by design calls</h3>
+<div class="hist" id="hist" role="img"></div><p id="histNote" class="hint"></p>
+<div class="sub"><label>Booking conditions<select id="scenario"><option value="all_unpriced">Actual prices unknown</option><option value="all_reject">No ship affordable</option><option value="all_one">One ship per country</option><option value="all_four">Up to four ships per country</option><option value="all_funded">All eligible ships affordable</option><option value="all_largest">Largest class in every country</option><option value="obsolete_only">No matching ships left</option></select></label>
+<div id="work" class="figures" aria-live="polite"></div><p id="bookingNote" class="note"></p></div>
+<details><summary>Which powers have large classes?</summary><table><thead><tr><th>Country</th><th>Active</th><th>Classes</th><th>Largest</th></tr></thead><tbody id="countries"></tbody></table>
+<p class="hint">Only normal surface ships from the opening qualify. A class with no active ship can still be drawn. Making every country eligible is a pressure test. It cannot predict the duration of a real late-game turn.</p></details>
+</article>
+</div></section>
+<section id="funding" hidden>
+<div class="headline"><div><div class="cap">Cash flow &nbsp; / &nbsp; Italy, June 1890</div><h1>Can the budget absorb a loss?</h1><p class="deck">On the recorded June decision, Italy paid <strong>$21.54m once</strong> and lost <strong>$0.64m per month</strong> from its quoted balance. Try a different spending plan after that decision.</p></div></div>
+<div class="grid">
+<article class="panel"><div class="cap">Simulated &nbsp; / &nbsp; 12 settlements</div><h2>Treasury after monthly payments</h2>
+<p class="hint">Millions of dollars. Month 0 is the cash available just after the June decision.</p>
+<div class="legend"><span><i class="sw green"></i>Selected plan</span><span><i class="sw dashed"></i>Normal spending</span><span><i class="sw tint"></i>Negative posting</span></div>
+<div id="line" class="plotBox"></div>
+<div id="budgetFigures" class="figures"></div><p id="cashNote" class="note" aria-live="polite"></p>
+<details><summary>Inspect the monthly ledger</summary><div class="tablewrap"><table><thead><tr><th>Month</th><th>Warning</th><th>Posted</th><th>Credit</th><th>Close</th></tr></thead><tbody id="months"></tbody></table></div>
+<p class="hint">A warning uses the quote before new losses arrive. A posting is cash after paying that month's bill. The close adds any emergency credit. Dollars in millions.</p></details>
+</article>
+<article class="panel aside"><div class="cap">Choose a path</div>
+<div class="filters">
+<label class="full">Spending plan<select id="plan"><option value="fixed">Keep normal funding</option><option value="high">Keep full funding through the push</option><option value="keep_research" selected>Protect research after a warning</option><option value="keep_training">Protect training after a warning</option><option value="stop">Return to normal at a warning</option></select></label>
+<label class="full">June decision<select id="event"><option value="15_b">Accept the cut · recorded</option><option value="15_a">Decline the cut · hypothetical</option></select></label>
+<label>Spending push<select id="sprint"><option value="2">2 months</option><option value="3" selected>3 months</option><option value="4">4 months</option></select></label>
+<label>Loss in months 2–4<select id="loss"><option value="none">None</option><option value="half">Moderate</option><option value="full" selected>Large</option></select></label>
+<label class="full">Emergency support<select id="aid"><option value="off">No emergency credit</option><option value="first_81">Assume one credit at first deficit</option></select></label>
+</div>
+<p class="hint" id="settingsNote"></p><div class="sub"><h2>Compare the same conditions</h2><p class="hint">Lowest cash before support, plus total research and training spending in $ millions.</p>
+<table><thead><tr><th>Plan</th><th>Low</th><th>Research</th><th>Training</th></tr></thead><tbody id="matches"></tbody></table>
+<p class="hint" id="difference"></p></div>
+</article>
+</div>
+<article class="panel footnote"><h2>How often was a warning too late?</h2><p class="hint">All 156 scenarios, including repeated conditions. These counts describe this test grid. They do not estimate player odds.</p><div class="tablewrap" id="allPaths"><table><thead><tr><th>Plan</th><th>Cases</th><th>Warned</th><th>Changed plan</th><th>Deficit</th><th>Deficit without prior warning</th><th>Still recovering at M12</th></tr></thead><tbody id="groups"></tbody></table></div><div id="smallGroups" class="smallgroups"></div>
+<p class="hint">All 12 deficits in the return-to-normal plan arrived without a prior warning. Seven paths produced a later warning. The other five had none through month 12. The model contains no verified compulsory spending cut.</p></article>
+</section>
+<section id="method" class="method" hidden>
+<div class="cap">Scope and sources</div><h1>What the tests can tell us</h1>
+<h2>Measured in the stock game</h2><p>Germany, Normal, Mixed designs. Two openings with six repetitions each. The first in each group is cold. The game logged 18 internal phases including the save. Only nine attempts have a separate input receipt. Every exit has a checked snapshot. None of the original five cheat-affected campaigns supplied these results.</p><p>New refits require a ship present at both ends, moving from Normal to unpaused simple refit with zero progress and a changed design. Game timing covers the entire refit phase. It cannot assign seconds to one vessel. No 10–15 minute turn was reproduced.</p>
+<h2>What the profiler saw</h2><p>In a separate, modified opening the game recorded 230 ms for refits. Nine AI checks accounted for 104.97 ms. Time between calls can include other work. We still need a slow trace with a known measurement cost to justify a change to the game.</p>
+<h2>Offline workload</h2><p id="methodText"></p><p>Every power draws uniformly from its own first-year designs. The exact distribution combines class frequencies mathematically. A dispatch is an entry into the model’s design generator step. Actual geometry and generator success are outside the model. Unobserved prices remain unknown. In the booking experiments one unit per hull isolates a price limit.</p>
+<p id="shared"></p><p>Time to run the simulator and time to play a campaign are different measurements. Scaling work counts into seconds would require new evidence. Missing durations are left blank.</p>
+<h2>Italy’s crisis</h2><p>The recorded June change left $125,611,904 after the player’s answer. The hypothetical alternative begins with $147,149,072. Subsequent months use fixed June conditions and a May growth input. The large loss uses 0.38 capacity, 0.20 income and 0.12 growth loss inputs during months 2–4. The moderate loss halves those inputs. Posting after the quote is an assumption.</p><p>Emergency support assumes one credit of two monthly allocations at the first deficit, a 1.25 budget modifier increase, a 1% relative wealth loss and 50 prestige lost. Actual availability depends on the event queue. Recovery requires two consecutive months at normal controls with nonnegative operating income and nonnegative posted funds. The model has no war declaration, dismissal or technology completion rule in this experiment.</p>
+<h2>Audit the result</h2><p>See the separate stock turns, simulation means and monthly ledger in the companion kit. The source notes describe calibration, the timing archive, class selection, unknown fields and the exact commands for replay. No network, game installation or private saves are needed to reproduce the offline comparisons.</p>
+</section>
+<noscript>Open this local report with JavaScript enabled, or use the CSV files in the companion kit.</noscript>
+</main>
+<footer class="wrap row"><span>Admiral Dreadnoughts &nbsp;/&nbsp; Campaign research</span><span id="runStats"></span></footer>
+<script type="application/json" id="data">__ADMIRAL_REPORT__</script>
+<script>
+'use strict';
+const by = id => document.getElementById(id);
+const data = JSON.parse(by('data').textContent);
+const comma = value => value.toLocaleString('en-US');
+const two = value => value === null ? '—' : value.toFixed(2);
+const pct = fraction => (100*fraction).toFixed(2) + '%';
+const millions = n => (n < 0 ? '−' : '') + (Math.abs(n)/1e6).toFixed(2);
+const escaped = s => String(s).replace(/[&<>"']/g, x => '&#'+x.charCodeAt(0)+';');
+const text = (id,s) => { by(id).textContent = s; };
+const nation = name => name === 'usa' ? 'USA' : name[0].toUpperCase() + name.slice(1);
+const row = (items,current=false) => '<tr'+(current?' class="current"':'')+'>'+
+  items.map((v,i)=>'<td'+(i && String(v).startsWith('−')?' class="negative"':'')+'>'+escaped(v)+'</td>').join('')+'</tr>';
+const figs = (id,items,money=false) => {
+  by(id).innerHTML = items.map(([k,v]) => '<div><span>'+escaped(k)+'</span><b class="'+
+    (money ? 'money ' : '')+(String(v).startsWith('−')?'negative':'')+'">'+escaped(v)+'</b></div>').join('');
+};
+const attempts = n => 'A'+String(n).padStart(2,'0');
+const kinds = {ca:'heavy cruiser',cl:'light cruiser',bb:'battleship'};
+let currentYear = 1940;
+const fromYear = () => data.cases.find(c => c.year === currentYear);
+
+function bookings() {
+  const c = fromYear(), name = by('scenario').value, s = c.arms[name];
+  figs('work',[['Design calls',two(s.generator_calls)],['Eligible hulls',two(s.requested)],['Starts',two(s.modeled_starts)]]);
+  let desc;
+  if (name === 'all_unpriced') desc = 'Unknown fees leave actual starts open. The possible range is 0 to '+
+    c.exact.starts_upper+' ships across all choices.';
+  else if (name === 'all_largest') desc = 'Selecting the largest class in every country gives the upper bound with ample funds. No measured duration is available.';
+  else if (name === 'obsolete_only') desc = 'All 45 design searches run out of matches. There are no generator calls. This scenario leaves the price model off.';
+  else desc = 'The game checks the bill after design generation. With the same draws, moving from zero affordable ships to full funding changes mean starts from 0 to '+
+    two(c.arms.all_funded.modeled_starts)+'. The number of design calls stays the same.';
+  text('bookingNote','Means over '+comma(data.draws)+' trials. '+desc);
+}
+
+function refits(year) {
+  currentYear = year;
+  document.querySelectorAll('[data-year]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.year)===year)));
+  const c = fromYear(), rows = c.stock, exact = c.exact;
+  text('measuredTitle',year+'  ·  Time per turn, in seconds');
+  const maxMs = 13000;
+  by('bars').innerHTML = '<div class="measure axis"><span>Run</span><span><i>0</i><i>13 s</i></span><span>Total s</span><span>Refit s</span><span>Ships</span></div>'+
+    rows.map(r=>'<div class="measure mark"><span class="label">'+attempts(r.attempt)+
+      '<small>'+(r.cold?'cold':'warm')+'</small></span><span class="track" aria-hidden="true"><i class="tint" style="width:'+
+      100*r.phase_ms/maxMs+'%"></i><i class="other" style="width:'+100*(r.total_ms-r.phase_ms)/maxMs+
+      '%"></i></span><b>'+two(r.total_ms/1000)+'</b><b class="hot">'+two(r.phase_ms/1000)+'</b><b>'+r.starts+'</b></div>').join('');
+  const peak = rows.reduce((a,b)=>b.phase_ms>a.phase_ms?b:a);
+  const no = rows.filter(r=>r.starts===0).map(r=>r.phase_ms);
+  text('stockNote',attempts(peak.attempt)+' spent '+pct(peak.phase_ms/peak.total_ms)+' of its logged turn in refits. In the '+
+    no.length+' runs with no new refits, this phase took '+Math.min(...no)+'–'+Math.max(...no)+' ms.');
+  by('starts').innerHTML = rows.map(r=>row([attempts(r.attempt),r.starts ? nation(r.nation)+' · '+r.starts+' '+kinds[r.ship_type]+(r.starts===1?'':'s') : 'None',r.prior_failure_lines])).join('');
+  const cols = [c.arms.rotation_funded,c.arms.force_chance,c.arms.all_unpriced];
+  by('matrix').innerHTML = [['Eligible powers','nations_eligible'],['Design searches','design_trials'],['Design calls','generator_calls'],['Eligible hulls','requested']]
+    .map(([k,id])=>row([k,...cols.map(s=>two(s[id]))])).join('');
+  text('modelNote','Means over '+comma(data.draws)+' simulated turns per column. Funded means two monthly allocations in projected funds. Force draw keeps that funding. All eligible also bypasses rotation and the first funding check.');
+  const eligible = exact.countries.reduce((sum,s)=>sum+s.normal,0);
+  text('mix','Across '+comma(exact.combinations)+' equally weighted first choices, how many of the '+eligible+' active ships could enter refit before the price check?');
+  figs('peaks',[['Median hulls',exact.requested.p50],['95th percentile',exact.requested.p95],['Maximum',exact.requested.max]]);
+  const top = Math.max(...exact.generator_histogram.map(([,n])=>n));
+  const labels = [];
+  by('hist').innerHTML = exact.generator_histogram.map(([k,v])=>{
+    const share = v/exact.combinations;
+    labels.push(k+' calls, '+comma(v)+' choices');
+    return '<div data-max="'+(v===top)+'"><b>'+(share===0?'0%':share<.01?'&lt;1%':Math.round(share*100)+'%')+
+      '</b><i style="height:'+100*v/top+'px"></i><span>'+k+'</span></div>';
+  }).join('');
+  by('hist').setAttribute('aria-label',labels.join('. '));
+  text('histNote',pct(exact.all_nine_share)+' of combinations send all nine powers to the design generator. A design call can end with no ships booked. Labels are rounded.');
+  by('countries').innerHTML = exact.countries.map(s=>row([nation(s.nation),s.normal,(s.choices-s.no_hulls)+' of '+s.choices,s.max_requested])).join('');
+  bookings();
+}
+
+const names = {fixed:'Normal',high:'Full push',keep_research:'Research',keep_training:'Training',stop:'Return to normal'};
+function chart(s,baseline) {
+  const host=by('line'), width=host.clientWidth;
+  if (!width) return;
+  const left=43, right=width-12, top=18, bottom=234, height=275;
+  const m = data.fields.indexOf('month'), close=data.fields.indexOf('closing'), post=data.fields.indexOf('posted');
+  const cash = path => [path.opening_cash,...path.ledger.map(r=>r[close])].map(x=>x/1e6);
+  const selected=cash(s), control=cash(baseline);
+  const values=[0,...selected,...control,...s.ledger.map(r=>r[post]/1e6)];
+  const step = Math.max(...values)-Math.min(...values)>550 ? 150 : 100;
+  const lo=Math.floor(Math.min(...values)/step)*step, hi=Math.ceil(Math.max(...values)/step)*step;
+  const x=i=>left+i*(right-left)/12, y=v=>bottom-(v-lo)*(bottom-top)/(hi-lo);
+  const label=(px,py,anchor,str)=>'<text x="'+px+'" y="'+py+'" text-anchor="'+anchor+'" font-size="12" fill="var(--grey)">'+escaped(str)+'</text>';
+  const line=(x1,y1,x2,y2,ink,w=1)=>'<line x1="'+x1+'" x2="'+x2+'" y1="'+y1+'" y2="'+y2+'" stroke="'+ink+'" stroke-width="'+w+'"/>';
+  const path=(values,ink,dash)=>'<polyline points="'+values.map((v,i)=>x(i)+','+y(v)).join(' ')+'" fill="none" stroke="'+ink+'" stroke-width="2.5" stroke-linejoin="round" '+(dash?'stroke-dasharray="6 4"':'')+'/>';
+  let svg='<svg viewBox="0 0 '+width+' '+height+'" role="img" aria-label="'+escaped(names[s.plan]+' ends at '+millions(s.ledger.at(-1)[close])+' million. Normal ends at '+millions(baseline.ledger.at(-1)[close])+' million. Negative postings shown before any aid.')+'">';
+  if(lo<0) svg+='<rect x="'+left+'" y="'+y(0)+'" width="'+(right-left)+'" height="'+(bottom-y(0))+'" fill="var(--hotbg)" opacity=".64"/>';
+  for (let v=lo;v<=hi;v+=step) {
+    svg+=line(left,y(v),right,y(v),v?'var(--line)':'var(--grey)',v?1:1.4);
+    svg+=label(left-9,y(v)+4,'end',v<0?'−'+Math.abs(v):v);
+  }
+  for(let k=0;k<=12;k+=(width<390?2:1)) svg+=label(x(k),bottom+21,'middle',k);
+  svg+=label((left+right)/2,height-1,'middle','Month');
+  svg+=path(control,'var(--water)',true)+path(selected,'var(--accent)',false);
+  selected.forEach((v,i)=>{
+    svg+='<circle cx="'+x(i)+'" cy="'+y(v)+'" r="3" fill="var(--accent)"/>';
+  });
+  s.ledger.forEach(r=>{
+    if(r[post]>=0) return;
+    const px=x(r[m]),py=y(r[post]/1e6);
+    if(r[post]!==r[close]) svg+=line(px,py,px,y(r[close]/1e6),'var(--hot)',1.4);
+    svg+='<rect x="'+(px-3.7)+'" y="'+(py-3.7)+'" width="7.4" height="7.4" fill="var(--hot)"/>';
+  });
+  host.innerHTML=svg+'</svg>';
+}
+
+function funding() {
+  const plan = by('plan').value, push=Number(by('sprint').value);
+  const group = data.paths.filter(r=>r.decision===by('event').value && r.aid===by('aid').value &&
+    r.loss===by('loss').value && (r.sprint===push || r.plan==='fixed'));
+  const s=group.find(r=>r.plan===plan), fixed=group.find(r=>r.plan==='fixed');
+  const idx = key => data.fields.indexOf(key);
+  const end=s.ledger.at(-1)[idx('closing')];
+  chart(s,fixed);
+  figs('budgetFigures',[['Low before aid',millions(s.minimum_posted)],['Credit received',millions(s.credit)],['Final close',millions(end)]],true);
+  const response = s.voluntary_response ? ' Spending changed in month '+s.voluntary_response+'.' : '';
+  const warn = s.warning ? 'The first warning came in month '+s.warning+'.' : 'No warning appeared in twelve months.';
+  const neg = s.negative_posting ? ' Cash went negative in month '+s.negative_posting+
+    ((s.warning===null||s.warning>s.negative_posting)?', before any warning.':'.') : ' Posted funds stayed nonnegative.';
+  const rescue = s.emergency ? ' Assumed support arrived in month '+s.emergency+'.' : '';
+  const rec = s.negative_posting ? (s.recovery ? ' Recovery was confirmed in month '+s.recovery+'.' :
+    ' The recovery test was still unmet in month 12.') : '';
+  text('cashNote',warn+response+neg+rescue+rec);
+  by('cashNote').classList.toggle('warn',s.negative_posting!==null);
+  text('settingsNote',plan==='fixed' ?
+    'Normal funding keeps research at 50% and training at 25%. The push length only changes the other plans in the comparison.' :
+    'A push begins at 100% research, 100% training and maximum transport growth. After '+push+' months, all controls return to normal.');
+  by('matches').innerHTML = Object.keys(names).map(k=>{
+    const r=group.find(z=>z.plan===k);
+    return row([names[k],millions(r.minimum_posted),millions(r.research),millions(r.training)],r.plan===plan);
+  }).join('');
+  const diff = end-fixed.ledger.at(-1)[idx('closing')];
+  text('difference',plan==='fixed'?'The two lines coincide at normal funding.' :
+    'By month 12 this plan leaves $'+millions(Math.abs(diff))+'m '+(diff<0?'less':'more')+
+    ' than normal spending, including any credits. Spending alone cannot show which upgrades or sailors would be available.');
+  by('months').innerHTML = s.ledger.map(r=>row([r[idx('month')],r[idx('warning')]?'Yes':'No',
+    millions(r[idx('posted')]),millions(r[idx('emergency_credit')]),millions(r[idx('closing')])])).join('');
+}
+
+function navigate(id) {
+  document.querySelectorAll('[data-go]').forEach(b=>{
+    const show=b.dataset.go===id;
+    b.setAttribute('aria-pressed',String(show));
+    by(b.dataset.go).hidden=!show;
+  });
+  if(id==='funding') funding();
+}
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.go)));
+document.querySelectorAll('[data-year]').forEach(b=>b.addEventListener('click',()=>refits(Number(b.dataset.year))));
+by('scenario').addEventListener('change',bookings);
+by('funding').querySelectorAll('select').forEach(el=>el.addEventListener('change',funding));
+window.addEventListener('resize',()=>{if(!by('funding').hidden) funding();});
+by('groups').innerHTML=Object.keys(names).map(k=>{
+  const r=data.summary[k];
+  return row([names[k],r.cases,r.warned,r.responded,r.negative,r.negative_before_warning,r.recovery_censored]);
+}).join('');
+const heads = [...document.querySelectorAll('#allPaths th')].map(h=>h.textContent);
+by('smallGroups').innerHTML = [...by('groups').rows].map(r=>{
+  const [title,...values]=[...r.cells].map(td=>escaped(td.textContent));
+  return '<div><h3>'+title+'</h3><dl>'+values.map((v,i)=>'<dt>'+heads[i+1]+'</dt><dd>'+v+'</dd>').join('')+'</dl></div>';
+}).join('');
+text('methodText','Each of 12 conditions reuses the same '+comma(data.draws)+' draws per opening with seed '+
+  data.seed+'. That gives '+comma(data.turns)+' simulated turns, covering '+comma(data.decisions)+
+  ' national decisions. The first-month schedule uses a proposed player order. Only independent cases can run in parallel. Within a phase, countries share a funding flag.');
+text('shared','At 0.65 monthly allocations the shared flag lets an earlier British check affect France. With the shared flag, the share of draws with an eligible country was '+
+  data.cases.map(c=>pct(c.arms.rotation_shared.nations_eligible)+' in '+c.year).join(' and ')+
+  '. Resetting it for each power gave zero in both. This depends on the proposed order. Verify it before changing the scheduler.');
+text('runStats',comma(data.turns)+' refit trials  ·  '+data.paths.length+' cash paths');
+refits(currentYear);
+navigate('refits');
+</script>
+</body>
+</html>

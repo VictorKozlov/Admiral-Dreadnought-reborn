@@ -1,0 +1,435 @@
+{
+  "against_R003": {
+    "changed_by_power": {
+      "austria": [
+        "classes",
+        "edges",
+        "generator_dispatches",
+        "generator_steps",
+        "refit_steps",
+        "requested",
+        "started",
+        "target_status"
+      ],
+      "britain": [
+        "classes"
+      ],
+      "china": [
+        "classes",
+        "edges",
+        "exhausted",
+        "generator_dispatches",
+        "generator_steps",
+        "refit_steps",
+        "requested",
+        "started",
+        "target_status"
+      ],
+      "france": [
+        "classes",
+        "requested",
+        "started"
+      ],
+      "italy": [
+        "classes",
+        "edges",
+        "generator_steps",
+        "requested",
+        "started"
+      ],
+      "russia": [
+        "edges",
+        "generator_dispatches",
+        "generator_steps",
+        "refit_steps"
+      ],
+      "spain": [
+        "classes",
+        "edges",
+        "exhausted",
+        "generator_steps",
+        "requested",
+        "started"
+      ],
+      "usa": [
+        "classes",
+        "edges",
+        "generator_dispatches",
+        "generator_steps",
+        "refit_steps",
+        "requested",
+        "started",
+        "target_status"
+      ]
+    },
+    "eligible_speed_comparison": false,
+    "outcome_equivalence": null,
+    "reference_strict_eligible": false,
+    "same_observed_work": false,
+    "same_order": true,
+    "same_variant": true,
+    "unverified": [
+      "draws",
+      "generated_geometry",
+      "prefab_cache",
+      "observer_cost",
+      "later_behavior"
+    ]
+  },
+  "assigned": {
+    "assignments": 73,
+    "erased": 0,
+    "ordinary": 73
+  },
+  "attached": 4,
+  "build": 20510515,
+  "calls_by_flag": {
+    "HullRefresh": {
+      "0": 0,
+      "1": 20
+    },
+    "PartLoad": {
+      "0": 0,
+      "1": 87
+    }
+  },
+  "committed": 1,
+  "counts": {
+    "HullRefresh": 20,
+    "MeshReuse": 21,
+    "PartLoad": 87,
+    "Prefab": 87
+  },
+  "eligible_for_timing": false,
+  "gaps": {
+    "frame_advanced": {
+      "count": 84,
+      "dotnet_bytes": 38040,
+      "longest_ms": 116.2356,
+      "median_ms": 9.3005,
+      "ms": 1708.1267,
+      "thread_cpu_ms": 703.125
+    },
+    "same_frame": {
+      "count": 27,
+      "dotnet_bytes": 86024,
+      "longest_ms": 6.2553,
+      "median_ms": 0.0566,
+      "ms": 13.6466,
+      "thread_cpu_ms": 15.625
+    }
+  },
+  "marker_residual_ms": -0.9401999999990949,
+  "observed_entries": 215,
+  "outer_recorded_ms": 10976.1669,
+  "outside_selected_ms": 3067.674,
+  "overhead_ms": null,
+  "recursive": {
+    "HullRefresh": 0,
+    "MeshReuse": 0,
+    "PartLoad": 0,
+    "Prefab": 0
+  },
+  "refit_ms": 12697,
+  "resolution_ms": 0.0001,
+  "schema": 1,
+  "selected": {
+    "exclusive": {
+      "direct_mesh_marker": {
+        "exclusive_dotnet_bytes": 1720,
+        "exclusive_ms": 2.0759,
+        "exclusive_thread_cpu_ms": 0.0,
+        "longest_exclusive_ms": 1.5418,
+        "segments": 21
+      },
+      "other_refresh": {
+        "exclusive_dotnet_bytes": 0,
+        "exclusive_ms": 4590.3326,
+        "exclusive_thread_cpu_ms": 4515.625,
+        "longest_exclusive_ms": 576.0063,
+        "segments": 12
+      },
+      "parent_residual": {
+        "exclusive_dotnet_bytes": 12064,
+        "exclusive_ms": 71.0098,
+        "exclusive_thread_cpu_ms": 140.625,
+        "longest_exclusive_ms": 9.8589,
+        "segments": 12
+      },
+      "part_load": {
+        "exclusive_dotnet_bytes": 80896,
+        "exclusive_ms": 190.581,
+        "exclusive_thread_cpu_ms": 171.875,
+        "longest_exclusive_ms": 32.9518,
+        "segments": 83
+      },
+      "part_refresh": {
+        "exclusive_dotnet_bytes": 0,
+        "exclusive_ms": 1500.9041,
+        "exclusive_thread_cpu_ms": 1500.0,
+        "longest_exclusive_ms": 545.9511,
+        "segments": 4
+      },
+      "post_loop_refresh": {
+        "exclusive_dotnet_bytes": 0,
+        "exclusive_ms": 1541.8725,
+        "exclusive_thread_cpu_ms": 1562.5,
+        "longest_exclusive_ms": 572.4334,
+        "segments": 4
+      },
+      "prefab_processing": {
+        "exclusive_dotnet_bytes": 2352,
+        "exclusive_ms": 11.717,
+        "exclusive_thread_cpu_ms": 0.0,
+        "longest_exclusive_ms": 2.9857,
+        "segments": 83
+      }
+    },
+    "exclusive_dotnet_bytes": 97032,
+    "exclusive_ms": 7908.4929,
+    "exclusive_thread_cpu_ms": 7890.625,
+    "longest_exclusive_ms": 576.0063,
+    "original_parents": 12,
+    "segments": 219
+  },
+  "split": "hull-diagnostic-only",
+  "status": "complete",
+  "stock_speedup": null,
+  "strict_eligible": true,
+  "total_ms": 17952,
+  "totals": {
+    "checks": 9,
+    "exhausted": 1,
+    "generator_dispatches": 4,
+    "generator_steps": 70,
+    "requested": 73,
+    "started": 73,
+    "terminal_without_order": 0,
+    "within_budget": 3,
+    "without_transition": 0
+  },
+  "variant": "nine-trace",
+  "version": "0.9.0",
+  "visits": {
+    "austria": {
+      "exhausted": 0,
+      "ships_started": 0,
+      "start_calls": 0,
+      "windows": {}
+    },
+    "britain": {
+      "exhausted": 0,
+      "ships_started": 1,
+      "start_calls": 1,
+      "windows": {
+        "into18": {
+          "calls": 1,
+          "refresh_ms": 315.0642,
+          "wall_ms": 319.5085
+        },
+        "load": {
+          "calls": 2,
+          "refresh_ms": 626.3188,
+          "wall_ms": 682.4465
+        },
+        "state4_to5": {
+          "calls": 2,
+          "refresh_ms": 604.6522,
+          "wall_ms": 609.5102
+        }
+      }
+    },
+    "china": {
+      "exhausted": 0,
+      "ships_started": 0,
+      "start_calls": 0,
+      "windows": {}
+    },
+    "france": {
+      "exhausted": 0,
+      "ships_started": 42,
+      "start_calls": 1,
+      "windows": {
+        "into18": {
+          "calls": 1,
+          "refresh_ms": 340.3519,
+          "wall_ms": 346.1423
+        },
+        "load": {
+          "calls": 2,
+          "refresh_ms": 720.5146,
+          "wall_ms": 781.1461
+        },
+        "state4_to5": {
+          "calls": 2,
+          "refresh_ms": 735.6255,
+          "wall_ms": 741.3944
+        }
+      }
+    },
+    "italy": {
+      "exhausted": 0,
+      "ships_started": 29,
+      "start_calls": 1,
+      "windows": {
+        "into18": {
+          "calls": 1,
+          "refresh_ms": 311.2414,
+          "wall_ms": 315.5084
+        },
+        "load": {
+          "calls": 2,
+          "refresh_ms": 577.5587,
+          "wall_ms": 601.8862
+        },
+        "state4_to5": {
+          "calls": 2,
+          "refresh_ms": 576.3336,
+          "wall_ms": 580.6412
+        }
+      }
+    },
+    "japan": {
+      "exhausted": 0,
+      "ships_started": 0,
+      "start_calls": 0,
+      "windows": {}
+    },
+    "russia": {
+      "exhausted": 0,
+      "ships_started": 0,
+      "start_calls": 0,
+      "windows": {}
+    },
+    "spain": {
+      "exhausted": 1,
+      "ships_started": 1,
+      "start_calls": 1,
+      "windows": {
+        "into18": {
+          "calls": 1,
+          "refresh_ms": 570.5462,
+          "wall_ms": 580.1782
+        },
+        "load": {
+          "calls": 2,
+          "refresh_ms": 1118.3845,
+          "wall_ms": 1204.0605
+        },
+        "state4_to5": {
+          "calls": 2,
+          "refresh_ms": 1136.5176,
+          "wall_ms": 1146.0704
+        }
+      }
+    },
+    "usa": {
+      "exhausted": 0,
+      "ships_started": 0,
+      "start_calls": 0,
+      "windows": {}
+    }
+  },
+  "windows": {
+    "into18": {
+      "exclusive": {
+        "other_refresh": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 1537.2037,
+          "exclusive_thread_cpu_ms": 1515.625,
+          "longest_exclusive_ms": 570.5462,
+          "segments": 4
+        },
+        "parent_residual": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 24.1337,
+          "exclusive_thread_cpu_ms": 46.875,
+          "longest_exclusive_ms": 9.632,
+          "segments": 4
+        }
+      },
+      "exclusive_dotnet_bytes": 0,
+      "exclusive_ms": 1561.3374,
+      "exclusive_thread_cpu_ms": 1562.5,
+      "longest_exclusive_ms": 570.5462,
+      "original_parents": 4,
+      "segments": 8
+    },
+    "load": {
+      "exclusive": {
+        "direct_mesh_marker": {
+          "exclusive_dotnet_bytes": 1720,
+          "exclusive_ms": 2.0759,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 1.5418,
+          "segments": 21
+        },
+        "parent_residual": {
+          "exclusive_dotnet_bytes": 12064,
+          "exclusive_ms": 22.3888,
+          "exclusive_thread_cpu_ms": 31.25,
+          "longest_exclusive_ms": 9.8589,
+          "segments": 4
+        },
+        "part_load": {
+          "exclusive_dotnet_bytes": 80896,
+          "exclusive_ms": 190.581,
+          "exclusive_thread_cpu_ms": 171.875,
+          "longest_exclusive_ms": 32.9518,
+          "segments": 83
+        },
+        "part_refresh": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 1500.9041,
+          "exclusive_thread_cpu_ms": 1500.0,
+          "longest_exclusive_ms": 545.9511,
+          "segments": 4
+        },
+        "post_loop_refresh": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 1541.8725,
+          "exclusive_thread_cpu_ms": 1562.5,
+          "longest_exclusive_ms": 572.4334,
+          "segments": 4
+        },
+        "prefab_processing": {
+          "exclusive_dotnet_bytes": 2352,
+          "exclusive_ms": 11.717,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 2.9857,
+          "segments": 83
+        }
+      },
+      "exclusive_dotnet_bytes": 97032,
+      "exclusive_ms": 3269.5393,
+      "exclusive_thread_cpu_ms": 3265.625,
+      "longest_exclusive_ms": 572.4334,
+      "original_parents": 4,
+      "segments": 199
+    },
+    "state4_to5": {
+      "exclusive": {
+        "other_refresh": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 3053.1289,
+          "exclusive_thread_cpu_ms": 3000.0,
+          "longest_exclusive_ms": 576.0063,
+          "segments": 8
+        },
+        "parent_residual": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 24.4873,
+          "exclusive_thread_cpu_ms": 62.5,
+          "longest_exclusive_ms": 9.5528,
+          "segments": 4
+        }
+      },
+      "exclusive_dotnet_bytes": 0,
+      "exclusive_ms": 3077.6162,
+      "exclusive_thread_cpu_ms": 3062.5,
+      "longest_exclusive_ms": 576.0063,
+      "original_parents": 4,
+      "segments": 12
+    }
+  }
+}

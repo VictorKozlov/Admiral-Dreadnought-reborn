@@ -292,6 +292,11 @@ class Store:
             validate(doc)
             encoded = compact(doc)
             if original != encoded:
+                # Old snapshots remain readable. Check the aggregate note
+                # length on writes before allocating the new SQL revision.
+                from ridgeline_board import portable_description
+                for task in doc["tasks"]:
+                    portable_description(task)
                 rev += 1
                 db.execute("INSERT INTO revisions(revision,action,document) VALUES(?,?,?)", (rev, action, encoded))
                 db.execute("DELETE FROM revisions WHERE revision<=?", (rev-20,))

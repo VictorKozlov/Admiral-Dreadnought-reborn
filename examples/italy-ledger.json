@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "context": {
+    "build": 20510515, "provenance": "clean-confirmed", "split": "calibration",
+    "boundary": "interactive-map-before-and-after-turn",
+    "nation": "italy", "month": 1, "mode": "Mixed", "difficulty": "normal",
+    "orders": [], "player_events": [], "observed_transfer": null
+  },
+  "prior": {
+    "date": "1890-01",
+    "controls": {"training": 0.25, "transport": 0.0, "research": 0.5},
+    "saved_cash": 56529352, "displayed_cash": 56529350,
+    "gdp_less_army": 15414020000, "state": null, "army": null, "share": 0.05753,
+    "budget": 81916830, "expenses": 63985850, "balance": 17930980,
+    "charges": {
+      "training": 12862480, "shipping": 9100343, "research": 40528060,
+      "upkeep": 1017046, "construction": 477911, "yard": 0, "loss_bill": 0,
+      "repair": 0, "refit": 0, "commissioning": 0, "ammunition": 0, "fuel": 0
+    }
+  },
+  "next": {
+    "date": "1890-02",
+    "controls": {"training": 0.25, "transport": 0.0, "research": 0.5},
+    "saved_cash": 74843352, "displayed_cash": 74843350,
+    "gdp_less_army": 15544550000, "state": null, "army": null, "share": 0.05753,
+    "budget": 82608540, "expenses": 64236630, "balance": 18371920,
+    "charges": {
+      "training": 12869910, "shipping": 9174517, "research": 40866750,
+      "upkeep": 847539, "construction": 477911, "yard": 0, "loss_bill": 0,
+      "repair": 0, "refit": 0, "commissioning": 0, "ammunition": 0, "fuel": 0
+    }
+  },
+  "forecast": {
+    "date": "1890-01", "month": 1, "nation": "italy", "events": "", "actions": "",
+    "requested": 0.5, "decision": 0.5, "next_research": 0.5, "next_training": 0.25, "next_transport": 0.0,
+    "state": 16344519430.13817, "army": 954802361.2690754, "share": 0.057528,
+    "opening": 56529352.0, "budget": 81788127.67068855,
+    "research": 40465044.21164768, "shipping": 9086453.962044017,
+    "training": 0.0, "fleet": 0.0, "orders": 0.0, "loss_bill": 0.0, "yard": 0.0,
+    "expenses": 49551498.1736917, "net": 32236629.496996857,
+    "transfer": 0, "cash": 88765981.49699685
+  }
+}

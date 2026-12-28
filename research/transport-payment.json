@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "build": 20510515,
+  "run": "Q008",
+  "verified_study_files": 12,
+  "reconciled": 10,
+  "version": "0.7.6",
+  "committed": 1,
+  "stopped_for": "pending decisions",
+  "controlled_payment": {
+    "controls": {
+      "germany": {
+        "target_capacity": 0.9900000095367432,
+        "opening_loss": 0.125,
+        "capacity_at_payment": 0.9900000095367432,
+        "loss_at_payment": 0.125,
+        "direct_bill": 442478368,
+        "service_fee": 853918208,
+        "capacity_on_arrival": 0.9900000095367432,
+        "loss_on_arrival": 0.10000000149011612,
+        "projected_loss_from_pricing": 0.10000000149011612,
+        "projected_loss_matches": true,
+        "errors": []
+      },
+      "britain": {
+        "target_capacity": 1,
+        "opening_loss": 0.125,
+        "capacity_at_payment": 1,
+        "loss_at_payment": 0.125,
+        "direct_bill": 0,
+        "service_fee": 5183195136,
+        "capacity_on_arrival": 1.001757264137268,
+        "loss_on_arrival": 0,
+        "projected_loss_from_pricing": 0,
+        "projected_loss_matches": true,
+        "errors": []
+      },
+      "france": {
+        "target_capacity": 1.0099999904632568,
+        "opening_loss": 0.125,
+        "capacity_at_payment": 1.0099999904632568,
+        "loss_at_payment": 0.125,
+        "direct_bill": 0,
+        "service_fee": 3124764416,
+        "capacity_on_arrival": 1.0121358633041382,
+        "loss_on_arrival": 0,
+        "projected_loss_from_pricing": 0,
+        "projected_loss_matches": true,
+        "errors": []
+      }
+    },
+    "all_controls_retained": true,
+    "combat_path_observed": false,
+    "blockade_lift_observed": false,
+    "clean_calibration": false
+  }
+}

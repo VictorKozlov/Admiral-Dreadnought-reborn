@@ -1,0 +1,336 @@
+{
+  "build": 20510515,
+  "cash_delta": 75232256,
+  "click_to_control_ms": null,
+  "eligible_for_calibration": false,
+  "eligible_for_timing": false,
+  "equivalent_work": false,
+  "estimate_delta": 74434000,
+  "overhead_ms": null,
+  "reload": {
+    "capture_ms": 3946.6262,
+    "checked_files": 12,
+    "io_read_bytes": 3961088,
+    "io_write_bytes": 2744036,
+    "manage": {
+      "attributable_fraction": 0.843184496124031,
+      "attributed_ms": 435.0832,
+      "gaps_ms": 81.3805,
+      "generator_starts": 0,
+      "methods": {
+        "Build": {
+          "calls": 9,
+          "dotnet_bytes": 10696,
+          "exclusive_ms": 168.2144,
+          "thread_cpu_ms": 140.625
+        },
+        "BuildSubs": {
+          "calls": 9,
+          "dotnet_bytes": 0,
+          "exclusive_ms": 12.9603,
+          "thread_cpu_ms": 15.625
+        },
+        "Clone": {
+          "calls": 15,
+          "dotnet_bytes": 1680,
+          "exclusive_ms": 104.9388,
+          "thread_cpu_ms": 140.625
+        },
+        "DeleteDesigns": {
+          "calls": 9,
+          "dotnet_bytes": 0,
+          "exclusive_ms": 11.486,
+          "thread_cpu_ms": 0.0
+        },
+        "GenerateDesigns": {
+          "calls": 9,
+          "dotnet_bytes": 2784,
+          "exclusive_ms": 65.9319,
+          "thread_cpu_ms": 93.75
+        },
+        "Manage": {
+          "calls": 18,
+          "dotnet_bytes": 20104,
+          "exclusive_ms": 71.5518,
+          "thread_cpu_ms": 62.5
+        }
+      },
+      "missing_calls": [
+        "Create",
+        "GenerateShip",
+        "Parts",
+        "Predefined",
+        "Shared"
+      ],
+      "observed_dotnet_bytes": 35264,
+      "observed_ms": 435.2557,
+      "observed_retries": 0,
+      "observed_thread_cpu_ms": 453.125,
+      "observed_unattributed_ms": 0.1725,
+      "players": [
+        {
+          "check_ms": 10.9472,
+          "gaps_ms": 4.7663,
+          "nation": "britain",
+          "observed_ms": 33.1834,
+          "orders": 0
+        },
+        {
+          "check_ms": 9.703,
+          "gaps_ms": 4.1444,
+          "nation": "france",
+          "observed_ms": 25.3242,
+          "orders": 0
+        },
+        {
+          "check_ms": 8.0494,
+          "gaps_ms": 3.7499,
+          "nation": "germany",
+          "observed_ms": 130.0494,
+          "orders": 5
+        },
+        {
+          "check_ms": 0.0012,
+          "gaps_ms": 8.8136,
+          "nation": "usa",
+          "observed_ms": 86.9008,
+          "orders": 5
+        },
+        {
+          "check_ms": 0.0016,
+          "gaps_ms": 9.7289,
+          "nation": "russia",
+          "observed_ms": 11.1848,
+          "orders": 0
+        },
+        {
+          "check_ms": 8.2157,
+          "gaps_ms": 5.7839,
+          "nation": "austria",
+          "observed_ms": 13.6451,
+          "orders": 0
+        },
+        {
+          "check_ms": 0.0013,
+          "gaps_ms": 9.6092,
+          "nation": "japan",
+          "observed_ms": 7.1779,
+          "orders": 0
+        },
+        {
+          "check_ms": 12.5075,
+          "gaps_ms": 3.9609,
+          "nation": "spain",
+          "observed_ms": 101.6837,
+          "orders": 5
+        },
+        {
+          "check_ms": 16.505,
+          "gaps_ms": 11.7497,
+          "nation": "china",
+          "observed_ms": 25.9339,
+          "orders": 0
+        }
+      ],
+      "span_ms": 516.6362,
+      "terminal_checks": 9,
+      "timer_ms": 516
+    },
+    "map_ready": false,
+    "maps": [
+      {
+        "active": 95,
+        "building": 18,
+        "capacity": 0.9959357380867004,
+        "commissioning": 3,
+        "funds": 7787338240,
+        "limit": 505290,
+        "monthly": 1380340000,
+        "prestige": -3,
+        "refit": 0,
+        "repair": 0,
+        "stored_loss": 0.10000000149011612,
+        "unrest": 68.5,
+        "work": 389662,
+        "yard": 53429
+      },
+      {
+        "active": 98,
+        "building": 17,
+        "capacity": 1.005288004875183,
+        "commissioning": 1,
+        "funds": 9188812800,
+        "limit": 506780,
+        "monthly": 1900153000,
+        "prestige": -3,
+        "refit": 0,
+        "repair": 0,
+        "stored_loss": 0.10000000149011612,
+        "unrest": 68.5,
+        "work": 381068,
+        "yard": 53429
+      }
+    ],
+    "new_orders": {
+      "germany": {
+        "BB": 1,
+        "CA": 2,
+        "CL": 1,
+        "DD": 1
+      },
+      "spain": {
+        "CA": 1,
+        "CL": 2,
+        "DD": 2
+      },
+      "usa": {
+        "CA": 1,
+        "CL": 2,
+        "DD": 2
+      }
+    },
+    "observed_dotnet_bytes": 125560,
+    "observed_ms": 3087.17,
+    "observed_thread_cpu_ms": 3046.875,
+    "orders": 15,
+    "orders_on_new_designs": 0,
+    "pending_events": 0,
+    "phases_ms": [
+      [
+        "PassableAreas",
+        7
+      ],
+      [
+        "RecalcCost",
+        0
+      ],
+      [
+        "PlayerRoutine",
+        649
+      ],
+      [
+        "Battles",
+        671
+      ],
+      [
+        "Relationships",
+        127
+      ],
+      [
+        "TaskForces",
+        0
+      ],
+      [
+        "Straggle",
+        39
+      ],
+      [
+        "TaskForces",
+        0
+      ],
+      [
+        "Battles",
+        0
+      ],
+      [
+        "SubmarineBattles",
+        0
+      ],
+      [
+        "TransportLoses",
+        17
+      ],
+      [
+        "RefitShips",
+        165
+      ],
+      [
+        "ManageFleet",
+        516
+      ],
+      [
+        "MoveVessels",
+        209
+      ],
+      [
+        "Events",
+        2
+      ],
+      [
+        "PlayerRoutine 2",
+        17
+      ],
+      [
+        "PlayerRoutine 3",
+        910
+      ],
+      [
+        "Save",
+        530
+      ]
+    ],
+    "refit_ms": 165,
+    "scope_count": 243,
+    "split": "instrumented-construction-only",
+    "template_changes": {},
+    "terminal": {
+      "frames_to_sample": 1,
+      "kind": "construction-quiet",
+      "same_frame": true,
+      "steps": 13,
+      "synchronous_notice_ms": null,
+      "timer_to_sample_ms": 58.9939,
+      "wait_to_input_ms": null
+    },
+    "timer_ms": 3859,
+    "turn_span_ms": 3868.7251,
+    "unanswered_notice": "Tension",
+    "version": "0.8.0"
+  },
+  "schema": 1,
+  "speedup": null,
+  "stock": {
+    "active_at_close": 97,
+    "attempts": null,
+    "capacity_at_close": 1.0055509805679321,
+    "closing": 9113580544,
+    "estimate": 1305906000,
+    "generation_calls": null,
+    "generation_exclusive_ms": null,
+    "limit_at_close": 506455,
+    "manage_ms": 39414,
+    "new_orders": {
+      "germany": {
+        "CA": 2,
+        "CL": 2,
+        "DD": 1
+      },
+      "russia": {
+        "CA": 1,
+        "CL": 1,
+        "DD": 3
+      },
+      "spain": {
+        "CA": 2,
+        "CL": 2,
+        "DD": 1
+      },
+      "usa": {
+        "BB": 1,
+        "BC": 1,
+        "CL": 2,
+        "DD": 2
+      }
+    },
+    "opening": 7787338240,
+    "orders": 21,
+    "orders_on_new_designs": 1,
+    "refit_ms": 165,
+    "split": "retrospective-stock-diagnostic",
+    "template_changes": {
+      "appeared": 1,
+      "erased": 2
+    },
+    "timer_ms": 41876
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "build": 20510515,
+  "regions": {
+    "1890": [
+      [3, 1, 220000, 0],
+      [3, 1, 400000, 0],
+      [4, 2, 350000, 1],
+      [5, 1, 1100000, 1],
+      [7, 2, 2300000, 1],
+      [20, 2, 5500000, 1],
+      [21, 2, 6000000, 1],
+      [24, 2, 10500000, 1],
+      [27, 1, 10500000, 1]
+    ],
+    "1920": [
+      [2, 0, 125070, 0],
+      [2, 1, 55000, 0],
+      [3, 1, 220000, 0],
+      [3, 1, 325500, 0],
+      [3, 1, 400000, 0],
+      [3, 2, 560000, 0],
+      [3.5, 2, 425075, 0],
+      [4, 2, 350000, 1],
+      [5, 1, 1100000, 1],
+      [7, 2, 2300000, 1],
+      [20, 2, 5500000, 1],
+      [21, 2, 6000000, 1],
+      [24, 2, 10500000, 1],
+      [27, 1, 10500000, 1]
+    ]
+  },
+  "opening": {
+    "1890-normal": {
+      "start": "1890-01",
+      "difficulty": "normal",
+      "opening": {
+        "cash": 56529352,
+        "capacity": 1,
+        "loss_income": 0.0,
+        "transport": 0,
+        "wealth": 0.012671587988734245,
+        "raw_growth": 0.006443810183554888,
+        "national_stock": 0,
+        "crew_pool": 7250
+      },
+      "controls": {
+        "gov": 1.41,
+        "budget_mod": 2,
+        "tech": 0.5,
+        "training": 0.25,
+        "army_fraction": 1
+      },
+      "external": {
+        "peace_rate": 0.015,
+        "high_tension": false,
+        "crew_required": 8083,
+        "recruits": 0,
+        "upkeep": 1017046,
+        "expiry": true,
+        "construction": 477911,
+        "commissioning": 0,
+        "population_draw": 0.065
+      },
+      "growth": {
+        "base": 4500000000.0,
+        "income_mod": [
+          0.8,
+          0.9,
+          0.9,
+          0.85,
+          0.95,
+          1.0
+        ],
+        "growth_mod": [
+          0.0005,
+          0.0002,
+          0.0001,
+          -0.0022,
+          0.002,
+          0.001
+        ],
+        "growth_gov": 0.95,
+        "difficulty_scale": 1.0,
+        "growth_multiplier": 1.13981032371521
+      }
+    },
+    "1920-normal": {
+      "start": "1920-01",
+      "difficulty": "normal",
+      "opening": {
+        "cash": 2577915648,
+        "capacity": 1.0,
+        "loss_income": 0.0,
+        "transport": 0.0,
+        "wealth": 0.01957680657505989,
+        "raw_growth": 0.0037260851822793484,
+        "national_stock": 0.0,
+        "crew_pool": 9580
+      },
+      "controls": {
+        "gov": 1.41,
+        "budget_mod": -2,
+        "tech": 0.5,
+        "training": 0.25,
+        "army_fraction": 1.0
+      },
+      "external": {
+        "peace_rate": 0.015,
+        "high_tension": false,
+        "crew_required": 45677,
+        "recruits": 47,
+        "upkeep": 62452710,
+        "expiry": true,
+        "construction": 427108700,
+        "commissioning": 0,
+        "population_draw": 0.065
+      },
+      "growth": {
+        "base": 4500000000.0,
+        "income_mod": [
+          0.8,
+          0.9,
+          0.9,
+          0.85,
+          0.95,
+          1.0
+        ],
+        "growth_mod": [
+          0.0005,
+          0.0002,
+          0.0001,
+          -0.0022,
+          0.002,
+          0.001
+        ],
+        "growth_gov": 0.95,
+        "difficulty_scale": 1.0,
+        "growth_multiplier": 1.2396156787872314
+      }
+    },
+    "1920-hard": {
+      "start": "1920-01",
+      "difficulty": "hard",
+      "opening": {
+        "cash": 2423209472,
+        "capacity": 1.0,
+        "loss_income": 0.0,
+        "transport": 0.0,
+        "wealth": 0.018885796889662743,
+        "raw_growth": 0.0037193079479038715,
+        "national_stock": 0.0,
+        "crew_pool": 9580
+      },
+      "controls": {
+        "gov": 1.41,
+        "budget_mod": -2,
+        "tech": 0.5,
+        "training": 0.25,
+        "army_fraction": 1.0
+      },
+      "external": {
+        "peace_rate": 0.015,
+        "high_tension": false,
+        "crew_required": 49237,
+        "recruits": 47,
+        "upkeep": 55989440,
+        "expiry": true,
+        "construction": 387936900,
+        "commissioning": 0,
+        "population_draw": 0.065
+      },
+      "growth": {
+        "base": 4500000000.0,
+        "income_mod": [
+          0.8,
+          0.9,
+          0.9,
+          0.85,
+          0.95,
+          1.0
+        ],
+        "growth_mod": [
+          0.0005,
+          0.0002,
+          0.0001,
+          -0.0022,
+          0.002,
+          0.001
+        ],
+        "growth_gov": 0.95,
+        "difficulty_scale": 1.0,
+        "growth_multiplier": 1.2407033443450928
+      }
+    }
+  }
+}

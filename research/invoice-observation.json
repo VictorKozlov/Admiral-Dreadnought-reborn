@@ -1,0 +1,1997 @@
+{
+  "build": 20510515,
+  "clean_calibration": false,
+  "eligible_for_timing": false,
+  "holdout_eligible": false,
+  "independent_roster": null,
+  "independent_transfer_register": null,
+  "observed": {
+    "attached": 16,
+    "build": 20510515,
+    "calls": 10,
+    "completed": 10,
+    "count": 7032,
+    "dropped": 0,
+    "failures": 0,
+    "groups": 70,
+    "predicates": 5760,
+    "prices": 1112,
+    "quotes": 36,
+    "schema": 1,
+    "split": "instrumented-invoices-only",
+    "wrongThread": 0
+  },
+  "opening_census": {
+    "actors": 10,
+    "designs": 100,
+    "entries": 1212,
+    "matched_by": "actor_type_status_flags_work_multiset",
+    "submarines": 200,
+    "surface": 912
+  },
+  "ordinary": {
+    "austria": {
+      "after": -3229155584.0,
+      "after_payment_change": 0.0,
+      "before": 3805911296.0,
+      "before_payment_change": 0.0,
+      "budget": 4498921984.0,
+      "expenses": 11533988864.0,
+      "groups": {
+        "ammunition": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "commissioning": {
+          "by_status": {
+            "submarine_Building": {
+              "seen": 2,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "submarine_Normal": {
+              "seen": 14,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 22,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 23,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 71,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "construction": {
+          "by_status": {
+            "submarine_Building": {
+              "seen": 2,
+              "selected": 2,
+              "sum_before_group_rounding": 4384342.75,
+              "zero": 0
+            },
+            "submarine_Normal": {
+              "seen": 14,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 22,
+              "selected": 22,
+              "sum_before_group_rounding": 9934016576.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 23,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 24,
+          "rounding": 361.25,
+          "tested": 71,
+          "total": 9938401280.0,
+          "zero_returns": 0
+        },
+        "fuel": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "refit": {
+          "by_status": {
+            "surface_Building": {
+              "seen": 22,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 23,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 45,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "repairs": {
+          "by_status": {
+            "submarine_Building": {
+              "seen": 2,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "submarine_Normal": {
+              "seen": 14,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 22,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 23,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 71,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "upkeep": {
+          "by_status": {
+            "submarine_Building": {
+              "seen": 2,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "submarine_Normal": {
+              "seen": 14,
+              "selected": 14,
+              "sum_before_group_rounding": 2096465.2758789062,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 22,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 23,
+              "selected": 23,
+              "sum_before_group_rounding": 102920481.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 37,
+          "rounding": -2.27587890625,
+          "tested": 71,
+          "total": 105016944.0,
+          "zero_returns": 0
+        }
+      },
+      "income": -7035066880.0,
+      "ordinary_after": -3229155584.0,
+      "other_and_rounding": 1490570640.0,
+      "rounding": 0.0,
+      "vessels": 71
+    },
+    "britain": {
+      "after": 26585878528.0,
+      "after_payment_change": 0.0,
+      "before": 16294529024.0,
+      "before_payment_change": 0.0,
+      "budget": 25370771456.0,
+      "expenses": 15079421952.0,
+      "groups": {
+        "ammunition": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "commissioning": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 25,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 75,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 131,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "construction": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 25,
+              "selected": 25,
+              "sum_before_group_rounding": 4423381352.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 75,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 25,
+          "rounding": 152.0,
+          "tested": 131,
+          "total": 4423381504.0,
+          "zero_returns": 0
+        },
+        "fuel": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "refit": {
+          "by_status": {
+            "surface_Building": {
+              "seen": 25,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 75,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 100,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "repairs": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 25,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 75,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 131,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "upkeep": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 21,
+              "sum_before_group_rounding": 2522750.8696289062,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 25,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 75,
+              "selected": 75,
+              "sum_before_group_rounding": 384958672.25,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 96,
+          "rounding": -15.11962890625,
+          "tested": 131,
+          "total": 387481408.0,
+          "zero_returns": 0
+        }
+      },
+      "income": 10291349504.0,
+      "ordinary_after": 26585878528.0,
+      "other_and_rounding": 10268559040.0,
+      "rounding": 0.0,
+      "vessels": 131
+    },
+    "china": {
+      "after": 7902684160.0,
+      "after_payment_change": 0.0,
+      "before": 7173903360.0,
+      "before_payment_change": 0.0,
+      "budget": 10972454912.0,
+      "expenses": 10243674112.0,
+      "groups": {
+        "ammunition": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "commissioning": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 30,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 54,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 115,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "construction": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 30,
+              "selected": 30,
+              "sum_before_group_rounding": 6032110432.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 54,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 30,
+          "rounding": 160.0,
+          "tested": 115,
+          "total": 6032110592.0,
+          "zero_returns": 0
+        },
+        "fuel": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "refit": {
+          "by_status": {
+            "surface_Building": {
+              "seen": 30,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 54,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 84,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "repairs": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 30,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 54,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 115,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "upkeep": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 21,
+              "sum_before_group_rounding": 2522750.8696289062,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 30,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 54,
+              "selected": 54,
+              "sum_before_group_rounding": 713124642.75,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 75,
+          "rounding": 30.38037109375,
+          "tested": 115,
+          "total": 715647424.0,
+          "zero_returns": 0
+        }
+      },
+      "income": 728780800.0,
+      "ordinary_after": 7902684160.0,
+      "other_and_rounding": 3495916096.0,
+      "rounding": 0.0,
+      "vessels": 115
+    },
+    "france": {
+      "after": 15404457984.0,
+      "after_payment_change": 0.0,
+      "before": 11248252928.0,
+      "before_payment_change": 0.0,
+      "budget": 13357831168.0,
+      "expenses": 9201626112.0,
+      "groups": {
+        "ammunition": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "commissioning": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 31,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 84,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 146,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "construction": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 31,
+              "selected": 31,
+              "sum_before_group_rounding": 3109209540.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 84,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 31,
+          "rounding": 60.0,
+          "tested": 146,
+          "total": 3109209600.0,
+          "zero_returns": 0
+        },
+        "fuel": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "refit": {
+          "by_status": {
+            "surface_Building": {
+              "seen": 31,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 84,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 115,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "repairs": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 31,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 84,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 146,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "upkeep": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 21,
+              "sum_before_group_rounding": 2522750.8696289062,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 31,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 84,
+              "selected": 84,
+              "sum_before_group_rounding": 266030516.71875,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 105,
+          "rounding": 12.41162109375,
+          "tested": 146,
+          "total": 268553280.0,
+          "zero_returns": 0
+        }
+      },
+      "income": 4156205056.0,
+      "ordinary_after": 15404457984.0,
+      "other_and_rounding": 5823863232.0,
+      "rounding": 0.0,
+      "vessels": 146
+    },
+    "germany": {
+      "after": 8129634816.0,
+      "after_payment_change": 0.0,
+      "before": 5057259520.0,
+      "before_payment_change": 0.0,
+      "budget": 7715474944.0,
+      "expenses": 4643099648.0,
+      "groups": {
+        "ammunition": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "commissioning": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 26,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 73,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 130,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "construction": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 26,
+              "selected": 26,
+              "sum_before_group_rounding": 1975907888.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 73,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 26,
+          "rounding": -48.0,
+          "tested": 130,
+          "total": 1975907840.0,
+          "zero_returns": 0
+        },
+        "fuel": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "refit": {
+          "by_status": {
+            "surface_Building": {
+              "seen": 26,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 73,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 99,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "repairs": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 26,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 73,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 130,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "upkeep": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 21,
+              "sum_before_group_rounding": 2522750.8696289062,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 26,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 73,
+              "selected": 73,
+              "sum_before_group_rounding": 178500898.25,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 94,
+          "rounding": -1.11962890625,
+          "tested": 130,
+          "total": 181023648.0,
+          "zero_returns": 0
+        }
+      },
+      "income": 3072375296.0,
+      "ordinary_after": 8129634816.0,
+      "other_and_rounding": 2486168160.0,
+      "rounding": 0.0,
+      "vessels": 130
+    },
+    "italy": {
+      "after": 8774653952.0,
+      "after_payment_change": 0.0,
+      "before": 6087722496.0,
+      "before_payment_change": 0.0,
+      "budget": 8699345920.0,
+      "expenses": 6012414976.0,
+      "groups": {
+        "ammunition": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "commissioning": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 26,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 79,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 136,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "construction": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 26,
+              "selected": 26,
+              "sum_before_group_rounding": 2973697232.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 79,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 26,
+          "rounding": 48.0,
+          "tested": 136,
+          "total": 2973697280.0,
+          "zero_returns": 0
+        },
+        "fuel": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "refit": {
+          "by_status": {
+            "surface_Building": {
+              "seen": 26,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 79,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 105,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "repairs": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 26,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 79,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 136,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "upkeep": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 21,
+              "sum_before_group_rounding": 2522750.8696289062,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 26,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 79,
+              "selected": 79,
+              "sum_before_group_rounding": 271020196.375,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 100,
+          "rounding": -3.24462890625,
+          "tested": 136,
+          "total": 273542944.0,
+          "zero_returns": 0
+        }
+      },
+      "income": 2686930944.0,
+      "ordinary_after": 8774653952.0,
+      "other_and_rounding": 2765174752.0,
+      "rounding": 512.0,
+      "vessels": 136
+    },
+    "japan": {
+      "after": 9362914304.0,
+      "after_payment_change": 0.0,
+      "before": 3738494208.0,
+      "before_payment_change": 0.0,
+      "budget": 9954993152.0,
+      "expenses": 4330573312.0,
+      "groups": {
+        "ammunition": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "commissioning": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 20,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 100,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 151,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "construction": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 20,
+              "selected": 20,
+              "sum_before_group_rounding": 1415236206.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 100,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 20,
+          "rounding": 18.0,
+          "tested": 151,
+          "total": 1415236224.0,
+          "zero_returns": 0
+        },
+        "fuel": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "refit": {
+          "by_status": {
+            "surface_Building": {
+              "seen": 20,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 100,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 120,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "repairs": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 20,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 100,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 151,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "upkeep": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 21,
+              "sum_before_group_rounding": 2522750.8696289062,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 20,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 100,
+              "selected": 100,
+              "sum_before_group_rounding": 314829344.75,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 121,
+          "rounding": 0.38037109375,
+          "tested": 151,
+          "total": 317352096.0,
+          "zero_returns": 0
+        }
+      },
+      "income": 5624419840.0,
+      "ordinary_after": 9362914304.0,
+      "other_and_rounding": 2597984992.0,
+      "rounding": 256.0,
+      "vessels": 151
+    },
+    "russia": {
+      "after": 8840152064.0,
+      "after_payment_change": 0.0,
+      "before": 7011867648.0,
+      "before_payment_change": 0.0,
+      "budget": 5944474112.0,
+      "expenses": 4116189696.0,
+      "groups": {
+        "ammunition": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "commissioning": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 9,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building_paused": {
+              "seen": 20,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 40,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 100,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "construction": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 9,
+              "selected": 9,
+              "sum_before_group_rounding": 1437892800.0,
+              "zero": 0
+            },
+            "surface_Building_paused": {
+              "seen": 20,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 40,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 9,
+          "rounding": 64.0,
+          "tested": 100,
+          "total": 1437892864.0,
+          "zero_returns": 0
+        },
+        "fuel": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "refit": {
+          "by_status": {
+            "surface_Building": {
+              "seen": 9,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building_paused": {
+              "seen": 20,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 40,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 69,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "repairs": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 9,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building_paused": {
+              "seen": 20,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 40,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 100,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "upkeep": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 21,
+              "sum_before_group_rounding": 2522750.8696289062,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 9,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building_paused": {
+              "seen": 20,
+              "selected": 20,
+              "sum_before_group_rounding": 49297892.0625,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 40,
+              "selected": 40,
+              "sum_before_group_rounding": 121839764.46875,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 81,
+          "rounding": -7.40087890625,
+          "tested": 100,
+          "total": 173660400.0,
+          "zero_returns": 0
+        }
+      },
+      "income": 1828284416.0,
+      "ordinary_after": 8840152064.0,
+      "other_and_rounding": 2504636432.0,
+      "rounding": 0.0,
+      "vessels": 100
+    },
+    "spain": {
+      "after": 2218132736.0,
+      "after_payment_change": 0.0,
+      "before": 1866469120.0,
+      "before_payment_change": 0.0,
+      "budget": 2725011712.0,
+      "expenses": 2373348096.0,
+      "groups": {
+        "ammunition": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "commissioning": {
+          "by_status": {
+            "submarine_Building": {
+              "seen": 2,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "submarine_Normal": {
+              "seen": 14,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 16,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 53,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 95,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "construction": {
+          "by_status": {
+            "submarine_Building": {
+              "seen": 2,
+              "selected": 2,
+              "sum_before_group_rounding": 25044191.25,
+              "zero": 0
+            },
+            "submarine_Normal": {
+              "seen": 14,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 16,
+              "selected": 16,
+              "sum_before_group_rounding": 970533752.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 53,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 18,
+          "rounding": -23.25,
+          "tested": 95,
+          "total": 995577920.0,
+          "zero_returns": 0
+        },
+        "fuel": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "refit": {
+          "by_status": {
+            "surface_Building": {
+              "seen": 16,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 53,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 69,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "repairs": {
+          "by_status": {
+            "submarine_Building": {
+              "seen": 2,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "submarine_Normal": {
+              "seen": 14,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 16,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 53,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 95,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "upkeep": {
+          "by_status": {
+            "submarine_Building": {
+              "seen": 2,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "submarine_Normal": {
+              "seen": 14,
+              "selected": 14,
+              "sum_before_group_rounding": 1515646.0776367188,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 16,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 53,
+              "selected": 53,
+              "sum_before_group_rounding": 108178325.6875,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 67,
+          "rounding": -3.76513671875,
+          "tested": 95,
+          "total": 109693968.0,
+          "zero_returns": 0
+        }
+      },
+      "income": 351663616.0,
+      "ordinary_after": 2218132736.0,
+      "other_and_rounding": 1268076208.0,
+      "rounding": 0.0,
+      "vessels": 95
+    },
+    "usa": {
+      "after": 6259762176.0,
+      "after_payment_change": 0.0,
+      "before": 5068030464.0,
+      "before_payment_change": 0.0,
+      "budget": 5995843584.0,
+      "expenses": 4804111872.0,
+      "groups": {
+        "ammunition": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "commissioning": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 85,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 137,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "construction": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 21,
+              "selected": 21,
+              "sum_before_group_rounding": 2337114602.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 85,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 21,
+          "rounding": 22.0,
+          "tested": 137,
+          "total": 2337114624.0,
+          "zero_returns": 0
+        },
+        "fuel": {
+          "by_status": {},
+          "charged": 0,
+          "rounding": null,
+          "tested": 0,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "refit": {
+          "by_status": {
+            "surface_Building": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 85,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 106,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "repairs": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 85,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 0,
+          "rounding": 0.0,
+          "tested": 137,
+          "total": 0.0,
+          "zero_returns": 0
+        },
+        "upkeep": {
+          "by_status": {
+            "submarine_Normal": {
+              "seen": 21,
+              "selected": 21,
+              "sum_before_group_rounding": 2522750.8696289062,
+              "zero": 0
+            },
+            "surface_Building": {
+              "seen": 21,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            },
+            "surface_Normal": {
+              "seen": 85,
+              "selected": 85,
+              "sum_before_group_rounding": 192840971.375,
+              "zero": 0
+            },
+            "surface_design": {
+              "seen": 10,
+              "selected": 0,
+              "sum_before_group_rounding": 0.0,
+              "zero": 0
+            }
+          },
+          "charged": 106,
+          "rounding": 5.75537109375,
+          "tested": 137,
+          "total": 195363728.0,
+          "zero_returns": 0
+        }
+      },
+      "income": 1191731712.0,
+      "ordinary_after": 6259762176.0,
+      "other_and_rounding": 2271633520.0,
+      "rounding": 0.0,
+      "vessels": 137
+    }
+  },
+  "ordinary_group_sums": {
+    "commissioning": {
+      "sum_of_posted_groups": 0.0,
+      "vessel_returns": 0,
+      "zero_returns": 0
+    },
+    "construction": {
+      "sum_of_posted_groups": 34638529728.0,
+      "vessel_returns": 230,
+      "zero_returns": 0
+    },
+    "refit": {
+      "sum_of_posted_groups": 0.0,
+      "vessel_returns": 0,
+      "zero_returns": 0
+    },
+    "repairs": {
+      "sum_of_posted_groups": 0.0,
+      "vessel_returns": 0,
+      "zero_returns": 0
+    },
+    "upkeep": {
+      "sum_of_posted_groups": 2727335840.0,
+      "vessel_returns": 882,
+      "zero_returns": 0
+    }
+  },
+  "ordinary_roster_entries": 1212,
+  "other_expense_quotes": 36,
+  "other_income_quotes": 0,
+  "replacement_evaluations": {},
+  "restoration_proof_in_archive": false,
+  "roster_scope": "observed_selector_callbacks",
+  "schema": 1,
+  "split": "instrumented-invoices-only",
+  "terminal": "pending decisions",
+  "unobserved_expense_lines": [
+    "direct",
+    "research",
+    "training",
+    "yard",
+    "fee"
+  ],
+  "verified_study_files": 12,
+  "version": "0.7.2"
+}

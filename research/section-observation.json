@@ -1,0 +1,1376 @@
+{
+  "against_R003": {
+    "changed_by_power": {
+      "austria": [
+        "classes",
+        "requested",
+        "started"
+      ],
+      "britain": [
+        "classes",
+        "requested",
+        "started"
+      ],
+      "china": [
+        "classes",
+        "edges",
+        "exhausted",
+        "generator_dispatches",
+        "generator_steps",
+        "refit_steps",
+        "requested",
+        "started",
+        "target_status"
+      ],
+      "france": [
+        "classes",
+        "requested",
+        "started"
+      ],
+      "italy": [
+        "classes"
+      ],
+      "japan": [
+        "classes",
+        "edges",
+        "generator_dispatches",
+        "generator_steps",
+        "refit_steps",
+        "requested",
+        "started",
+        "target_status"
+      ],
+      "spain": [
+        "classes",
+        "edges",
+        "generator_steps",
+        "requested",
+        "started"
+      ],
+      "usa": [
+        "classes"
+      ]
+    },
+    "eligible_speed_comparison": false,
+    "outcome_equivalence": null,
+    "reference_strict_eligible": false,
+    "same_observed_work": false,
+    "same_order": true,
+    "same_variant": true,
+    "unverified": [
+      "draws",
+      "generated_geometry",
+      "prefab_cache",
+      "observer_cost",
+      "later_behavior"
+    ]
+  },
+  "against_R006": {
+    "changed_by_power": {
+      "austria": [
+        "start_calls",
+        "ships_started",
+        "refresh_windows"
+      ],
+      "britain": [
+        "ships_started"
+      ],
+      "italy": [
+        "ships_started"
+      ],
+      "japan": [
+        "start_calls",
+        "ships_started",
+        "refresh_windows"
+      ],
+      "russia": [
+        "refresh_windows"
+      ],
+      "spain": [
+        "exhausted"
+      ],
+      "usa": [
+        "start_calls",
+        "ships_started",
+        "refresh_windows"
+      ]
+    },
+    "changed_totals": [
+      "counts",
+      "calls_by_flag",
+      "totals",
+      "assigned"
+    ],
+    "eligible_speed_comparison": false,
+    "matched_input": null,
+    "matched_outcome": null,
+    "same_descriptors": false
+  },
+  "assigned": {
+    "assignments": 65,
+    "erased": 0,
+    "ordinary": 65
+  },
+  "attached": 4,
+  "build": 20510515,
+  "calls_by_flag": {
+    "HullRefresh": {
+      "0": 0,
+      "1": 40
+    },
+    "PartLoad": {
+      "0": 0,
+      "1": 339
+    }
+  },
+  "committed": 1,
+  "counts": {
+    "HullRefresh": 40,
+    "MeshReuse": 52,
+    "PartLoad": 339,
+    "Prefab": 339
+  },
+  "eligible_for_timing": false,
+  "gaps": {
+    "frame_advanced": {
+      "count": 154,
+      "dotnet_bytes": 65080,
+      "longest_ms": 97.5056,
+      "median_ms": 8.64615,
+      "ms": 3431.0206,
+      "thread_cpu_ms": 1687.5
+    },
+    "same_frame": {
+      "count": 35,
+      "dotnet_bytes": 86984,
+      "longest_ms": 6.255,
+      "median_ms": 0.0524,
+      "ms": 14.0574,
+      "thread_cpu_ms": 0.0
+    }
+  },
+  "marker_residual_ms": -0.08030000000144355,
+  "observed_entries": 770,
+  "outer_recorded_ms": 28864.0023,
+  "outside_selected_ms": 8274.912499999999,
+  "overhead_ms": null,
+  "recursive": {
+    "HullRefresh": 0,
+    "MeshReuse": 0,
+    "PartLoad": 0,
+    "Prefab": 0
+  },
+  "refit_ms": 32309,
+  "resolution_ms": 0.0001,
+  "runtime_error": false,
+  "schema": 1,
+  "section_attached": 9,
+  "section_entries": 7152,
+  "sections": {
+    "all_refreshes": {
+      "added_markers_ms": 523.5304,
+      "brackets_ms": 19187.5101,
+      "by_scope": {
+        "DeckSizes": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 23.4073,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 1.434,
+          "segments": 40
+        },
+        "HullStats": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 0.2539,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 0.0132,
+          "segments": 40
+        },
+        "Mounted": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 6.4201,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 0.6467,
+          "segments": 40
+        },
+        "Mounts": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 2.1585,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 0.1187,
+          "segments": 40
+        },
+        "PartRefresh": {
+          "exclusive_dotnet_bytes": 3864,
+          "exclusive_ms": 41.7834,
+          "exclusive_thread_cpu_ms": 15.625,
+          "longest_exclusive_ms": 2.2562,
+          "segments": 40
+        },
+        "RendererChange": {
+          "exclusive_dotnet_bytes": 896,
+          "exclusive_ms": 0.5743,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 0.0219,
+          "segments": 40
+        },
+        "SetupLod": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 29.111,
+          "exclusive_thread_cpu_ms": 15.625,
+          "longest_exclusive_ms": 1.1798,
+          "segments": 40
+        },
+        "SizeLimits": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 0.0689,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 0.0119,
+          "segments": 40
+        },
+        "SizeRatio": {
+          "exclusive_dotnet_bytes": 2152,
+          "exclusive_ms": 419.753,
+          "exclusive_thread_cpu_ms": 296.875,
+          "longest_exclusive_ms": 10.4535,
+          "segments": 6832
+        },
+        "after_ratio_before_stats": {
+          "exclusive_dotnet_bytes": 2200,
+          "exclusive_ms": 19061.0632,
+          "exclusive_thread_cpu_ms": 19156.25,
+          "longest_exclusive_ms": 497.2445,
+          "segments": 6832
+        },
+        "after_render": {
+          "exclusive_dotnet_bytes": 2184,
+          "exclusive_ms": 0.5797,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 0.387,
+          "segments": 40
+        },
+        "before_part": {
+          "exclusive_dotnet_bytes": 32264,
+          "exclusive_ms": 27.4872,
+          "exclusive_thread_cpu_ms": 31.25,
+          "longest_exclusive_ms": 5.7959,
+          "segments": 40
+        },
+        "deck_to_limits": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 0.5506,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 0.0421,
+          "segments": 40
+        },
+        "limits_to_first_ratio": {
+          "exclusive_dotnet_bytes": 3552,
+          "exclusive_ms": 83.4465,
+          "exclusive_thread_cpu_ms": 140.625,
+          "longest_exclusive_ms": 3.5205,
+          "segments": 40
+        },
+        "mounted_to_render": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 0.1355,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 0.0326,
+          "segments": 40
+        },
+        "mounts_to_deck": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 14.0462,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 0.8048,
+          "segments": 40
+        },
+        "part_to_mounts": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 0.1319,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 0.0071,
+          "segments": 40
+        },
+        "stats_to_mounted": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 0.0693,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 0.0036,
+          "segments": 40
+        }
+      },
+      "exclusive_dotnet_bytes": 47112,
+      "exclusive_ms": 19711.0405,
+      "exclusive_thread_cpu_ms": 19656.25,
+      "largest_fraction": 0.9670247088173757,
+      "largest_scopes": [
+        "after_ratio_before_stats"
+      ],
+      "longest_exclusive_ms": 497.2445,
+      "original_children_ms": 0.0,
+      "segments": 14304
+    },
+    "calls": {
+      "DeckSizes": 40,
+      "HullStats": 40,
+      "Mounted": 40,
+      "Mounts": 40,
+      "PartRefresh": 40,
+      "RendererChange": 40,
+      "SetupLod": 40,
+      "SizeLimits": 40,
+      "SizeRatio": 6832
+    },
+    "eligible_for_timing": false,
+    "engine_lod_ms": null,
+    "geometry_only_ms": null,
+    "hook_overhead_ms": null,
+    "original_projection_verified": true,
+    "other_recorded_ms": 9152.961800000001,
+    "positions": {
+      "into18": {
+        "added_markers_ms": 111.9287,
+        "brackets_ms": 3754.8434,
+        "by_scope": {
+          "DeckSizes": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 4.5288,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.9747,
+            "segments": 8
+          },
+          "HullStats": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0449,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0065,
+            "segments": 8
+          },
+          "Mounted": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 1.2217,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.2288,
+            "segments": 8
+          },
+          "Mounts": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.4853,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0943,
+            "segments": 8
+          },
+          "PartRefresh": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 8.8067,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 1.9163,
+            "segments": 8
+          },
+          "RendererChange": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0975,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0129,
+            "segments": 8
+          },
+          "SetupLod": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 5.5739,
+            "exclusive_thread_cpu_ms": 15.625,
+            "longest_exclusive_ms": 0.9855,
+            "segments": 8
+          },
+          "SizeLimits": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0117,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0021,
+            "segments": 8
+          },
+          "SizeRatio": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 91.1582,
+            "exclusive_thread_cpu_ms": 46.875,
+            "longest_exclusive_ms": 8.9538,
+            "segments": 1372
+          },
+          "after_ratio_before_stats": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 3731.4379,
+            "exclusive_thread_cpu_ms": 3765.625,
+            "longest_exclusive_ms": 295.8616,
+            "segments": 1372
+          },
+          "after_render": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0385,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0054,
+            "segments": 8
+          },
+          "before_part": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 2.8175,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.4587,
+            "segments": 8
+          },
+          "deck_to_limits": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.1017,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.017,
+            "segments": 8
+          },
+          "limits_to_first_ratio": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 17.5815,
+            "exclusive_thread_cpu_ms": 31.25,
+            "longest_exclusive_ms": 3.0173,
+            "segments": 8
+          },
+          "mounted_to_render": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0205,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0028,
+            "segments": 8
+          },
+          "mounts_to_deck": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 2.8088,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.6057,
+            "segments": 8
+          },
+          "part_to_mounts": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0245,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0036,
+            "segments": 8
+          },
+          "stats_to_mounted": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0125,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0019,
+            "segments": 8
+          }
+        },
+        "exclusive_dotnet_bytes": 0,
+        "exclusive_ms": 3866.7721,
+        "exclusive_thread_cpu_ms": 3859.375,
+        "largest_fraction": 0.9650007301956068,
+        "largest_scopes": [
+          "after_ratio_before_stats"
+        ],
+        "longest_exclusive_ms": 295.8616,
+        "original_children_ms": 0.0,
+        "refreshes": 8,
+        "segments": 2872
+      },
+      "part_refresh": {
+        "added_markers_ms": 94.8827,
+        "brackets_ms": 3846.9759,
+        "by_scope": {
+          "DeckSizes": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 5.0876,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 1.434,
+            "segments": 8
+          },
+          "HullStats": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0488,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.007,
+            "segments": 8
+          },
+          "Mounted": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.5705,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0874,
+            "segments": 8
+          },
+          "Mounts": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.2228,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0717,
+            "segments": 8
+          },
+          "PartRefresh": {
+            "exclusive_dotnet_bytes": 3864,
+            "exclusive_ms": 6.7961,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 1.3336,
+            "segments": 8
+          },
+          "RendererChange": {
+            "exclusive_dotnet_bytes": 896,
+            "exclusive_ms": 0.1663,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0219,
+            "segments": 8
+          },
+          "SetupLod": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 5.781,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.984,
+            "segments": 8
+          },
+          "SizeLimits": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0126,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0027,
+            "segments": 8
+          },
+          "SizeRatio": {
+            "exclusive_dotnet_bytes": 2152,
+            "exclusive_ms": 76.197,
+            "exclusive_thread_cpu_ms": 46.875,
+            "longest_exclusive_ms": 0.2698,
+            "segments": 1336
+          },
+          "after_ratio_before_stats": {
+            "exclusive_dotnet_bytes": 2200,
+            "exclusive_ms": 3815.8313,
+            "exclusive_thread_cpu_ms": 3828.125,
+            "longest_exclusive_ms": 497.2445,
+            "segments": 1336
+          },
+          "after_render": {
+            "exclusive_dotnet_bytes": 2184,
+            "exclusive_ms": 0.4215,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.387,
+            "segments": 8
+          },
+          "before_part": {
+            "exclusive_dotnet_bytes": 32264,
+            "exclusive_ms": 16.8417,
+            "exclusive_thread_cpu_ms": 31.25,
+            "longest_exclusive_ms": 5.7959,
+            "segments": 8
+          },
+          "deck_to_limits": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.104,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0247,
+            "segments": 8
+          },
+          "limits_to_first_ratio": {
+            "exclusive_dotnet_bytes": 3552,
+            "exclusive_ms": 10.9873,
+            "exclusive_thread_cpu_ms": 31.25,
+            "longest_exclusive_ms": 2.8371,
+            "segments": 8
+          },
+          "mounted_to_render": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0194,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0027,
+            "segments": 8
+          },
+          "mounts_to_deck": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 2.7289,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.4726,
+            "segments": 8
+          },
+          "part_to_mounts": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0285,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0071,
+            "segments": 8
+          },
+          "stats_to_mounted": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0133,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0025,
+            "segments": 8
+          }
+        },
+        "exclusive_dotnet_bytes": 47112,
+        "exclusive_ms": 3941.8586,
+        "exclusive_thread_cpu_ms": 3937.5,
+        "largest_fraction": 0.9680284574388336,
+        "largest_scopes": [
+          "after_ratio_before_stats"
+        ],
+        "longest_exclusive_ms": 497.2445,
+        "original_children_ms": 0.0,
+        "refreshes": 8,
+        "segments": 2800
+      },
+      "post_loop_refresh": {
+        "added_markers_ms": 114.3984,
+        "brackets_ms": 3797.1425,
+        "by_scope": {
+          "DeckSizes": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 4.5345,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.9837,
+            "segments": 8
+          },
+          "HullStats": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0506,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0094,
+            "segments": 8
+          },
+          "Mounted": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 1.2769,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.2556,
+            "segments": 8
+          },
+          "Mounts": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.3604,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0871,
+            "segments": 8
+          },
+          "PartRefresh": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 8.7638,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 2.2562,
+            "segments": 8
+          },
+          "RendererChange": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.1042,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0185,
+            "segments": 8
+          },
+          "SetupLod": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 5.9857,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 1.1798,
+            "segments": 8
+          },
+          "SizeLimits": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0114,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0018,
+            "segments": 8
+          },
+          "SizeRatio": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 93.3109,
+            "exclusive_thread_cpu_ms": 109.375,
+            "longest_exclusive_ms": 10.4535,
+            "segments": 1376
+          },
+          "after_ratio_before_stats": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 3773.2769,
+            "exclusive_thread_cpu_ms": 3750.0,
+            "longest_exclusive_ms": 295.8197,
+            "segments": 1376
+          },
+          "after_render": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0392,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0058,
+            "segments": 8
+          },
+          "before_part": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 2.4199,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.4146,
+            "segments": 8
+          },
+          "deck_to_limits": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0906,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0145,
+            "segments": 8
+          },
+          "limits_to_first_ratio": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 18.2849,
+            "exclusive_thread_cpu_ms": 31.25,
+            "longest_exclusive_ms": 3.1785,
+            "segments": 8
+          },
+          "mounted_to_render": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0215,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0039,
+            "segments": 8
+          },
+          "mounts_to_deck": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 2.9731,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.8048,
+            "segments": 8
+          },
+          "part_to_mounts": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0229,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0037,
+            "segments": 8
+          },
+          "stats_to_mounted": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0135,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.002,
+            "segments": 8
+          }
+        },
+        "exclusive_dotnet_bytes": 0,
+        "exclusive_ms": 3911.5409,
+        "exclusive_thread_cpu_ms": 3890.625,
+        "largest_fraction": 0.9646522934222674,
+        "largest_scopes": [
+          "after_ratio_before_stats"
+        ],
+        "longest_exclusive_ms": 295.8197,
+        "original_children_ms": 0.0,
+        "refreshes": 8,
+        "segments": 2880
+      },
+      "state4_to5": {
+        "added_markers_ms": 202.3206,
+        "brackets_ms": 7788.5483,
+        "by_scope": {
+          "DeckSizes": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 9.2564,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 1.2443,
+            "segments": 16
+          },
+          "HullStats": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.1096,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0132,
+            "segments": 16
+          },
+          "Mounted": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 3.351,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.6467,
+            "segments": 16
+          },
+          "Mounts": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 1.09,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.1187,
+            "segments": 16
+          },
+          "PartRefresh": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 17.4168,
+            "exclusive_thread_cpu_ms": 15.625,
+            "longest_exclusive_ms": 1.6413,
+            "segments": 16
+          },
+          "RendererChange": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.2063,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0178,
+            "segments": 16
+          },
+          "SetupLod": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 11.7704,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 1.1175,
+            "segments": 16
+          },
+          "SizeLimits": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0332,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0119,
+            "segments": 16
+          },
+          "SizeRatio": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 159.0869,
+            "exclusive_thread_cpu_ms": 93.75,
+            "longest_exclusive_ms": 0.3862,
+            "segments": 2748
+          },
+          "after_ratio_before_stats": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 7740.5171,
+            "exclusive_thread_cpu_ms": 7812.5,
+            "longest_exclusive_ms": 487.6096,
+            "segments": 2748
+          },
+          "after_render": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0805,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0059,
+            "segments": 16
+          },
+          "before_part": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 5.4081,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.49,
+            "segments": 16
+          },
+          "deck_to_limits": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.2543,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0421,
+            "segments": 16
+          },
+          "limits_to_first_ratio": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 36.5928,
+            "exclusive_thread_cpu_ms": 46.875,
+            "longest_exclusive_ms": 3.5205,
+            "segments": 16
+          },
+          "mounted_to_render": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.0741,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0326,
+            "segments": 16
+          },
+          "mounts_to_deck": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 5.5354,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.5359,
+            "segments": 16
+          },
+          "part_to_mounts": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.056,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0053,
+            "segments": 16
+          },
+          "stats_to_mounted": {
+            "exclusive_dotnet_bytes": 0,
+            "exclusive_ms": 0.03,
+            "exclusive_thread_cpu_ms": 0.0,
+            "longest_exclusive_ms": 0.0036,
+            "segments": 16
+          }
+        },
+        "exclusive_dotnet_bytes": 0,
+        "exclusive_ms": 7990.8689,
+        "exclusive_thread_cpu_ms": 7968.75,
+        "largest_fraction": 0.968670265632815,
+        "largest_scopes": [
+          "after_ratio_before_stats"
+        ],
+        "longest_exclusive_ms": 487.6096,
+        "original_children_ms": 0.0,
+        "refreshes": 16,
+        "segments": 5752
+      }
+    },
+    "ratio_screen": {
+      "adjacent_leaves": 3396,
+      "all_second_calls": {
+        "exclusive_dotnet_bytes": 0,
+        "exclusive_ms": 188.1334,
+        "exclusive_thread_cpu_ms": 140.625,
+        "longest_exclusive_ms": 8.9538,
+        "segments": 3396
+      },
+      "changed_during_call": 8,
+      "changed_during_refresh": 40,
+      "changed_other_fields": 0,
+      "changed_ratio_cache": 8,
+      "consistent_with_weight": 3396,
+      "constructor_pairs": 3396,
+      "equal_returns": 3396,
+      "equal_returns_but_changed_state": 0,
+      "first_calls": 40,
+      "indirect_calls": 0,
+      "paired_calls": 6792,
+      "pairs": 3396,
+      "safe_reuse": null,
+      "same_address_and_step": 16,
+      "same_previous_address": 32,
+      "same_step_and_fields": 0,
+      "savings_ms": null,
+      "screened_second_calls": {
+        "exclusive_dotnet_bytes": 0,
+        "exclusive_ms": 35.0227,
+        "exclusive_thread_cpu_ms": 15.625,
+        "longest_exclusive_ms": 0.1134,
+        "segments": 674
+      },
+      "stable_states": 3396,
+      "unobserved_mutations": null,
+      "valid_pairs": 674,
+      "weight_mismatch": 0
+    },
+    "refreshes": 40,
+    "safe_to_skip_refresh": null,
+    "schema": 1,
+    "visits": {
+      "austria": {
+        "largest_scopes": [
+          "after_ratio_before_stats"
+        ],
+        "ms": 1769.5717,
+        "ratio_calls": 581,
+        "refreshes": 5
+      },
+      "britain": {
+        "largest_scopes": [
+          "after_ratio_before_stats"
+        ],
+        "ms": 3748.111,
+        "ratio_calls": 1365,
+        "refreshes": 5
+      },
+      "france": {
+        "largest_scopes": [
+          "after_ratio_before_stats"
+        ],
+        "ms": 1658.9675,
+        "ratio_calls": 633,
+        "refreshes": 5
+      },
+      "italy": {
+        "largest_scopes": [
+          "after_ratio_before_stats"
+        ],
+        "ms": 2060.6717,
+        "ratio_calls": 677,
+        "refreshes": 5
+      },
+      "japan": {
+        "largest_scopes": [
+          "after_ratio_before_stats"
+        ],
+        "ms": 1890.9053,
+        "ratio_calls": 583,
+        "refreshes": 5
+      },
+      "russia": {
+        "largest_scopes": [
+          "after_ratio_before_stats"
+        ],
+        "ms": 3754.1561,
+        "ratio_calls": 1379,
+        "refreshes": 5
+      },
+      "spain": {
+        "largest_scopes": [
+          "after_ratio_before_stats"
+        ],
+        "ms": 1509.2836,
+        "ratio_calls": 481,
+        "refreshes": 5
+      },
+      "usa": {
+        "largest_scopes": [
+          "after_ratio_before_stats"
+        ],
+        "ms": 3319.3736,
+        "ratio_calls": 1133,
+        "refreshes": 5
+      }
+    },
+    "weight_only_ms": null
+  },
+  "selected": {
+    "exclusive": {
+      "direct_mesh_marker": {
+        "exclusive_dotnet_bytes": 1720,
+        "exclusive_ms": 2.8255,
+        "exclusive_thread_cpu_ms": 0.0,
+        "longest_exclusive_ms": 1.1902,
+        "segments": 52
+      },
+      "other_refresh": {
+        "exclusive_dotnet_bytes": 0,
+        "exclusive_ms": 11857.641,
+        "exclusive_thread_cpu_ms": 11828.125,
+        "longest_exclusive_ms": 772.0536,
+        "segments": 24
+      },
+      "parent_residual": {
+        "exclusive_dotnet_bytes": 36840,
+        "exclusive_ms": 247.549,
+        "exclusive_thread_cpu_ms": 250.0,
+        "longest_exclusive_ms": 22.9041,
+        "segments": 24
+      },
+      "part_load": {
+        "exclusive_dotnet_bytes": 7728,
+        "exclusive_ms": 598.2149,
+        "exclusive_thread_cpu_ms": 640.625,
+        "longest_exclusive_ms": 50.3549,
+        "segments": 307
+      },
+      "part_refresh": {
+        "exclusive_dotnet_bytes": 47112,
+        "exclusive_ms": 3941.8586,
+        "exclusive_thread_cpu_ms": 3937.5,
+        "longest_exclusive_ms": 767.9112,
+        "segments": 8
+      },
+      "post_loop_refresh": {
+        "exclusive_dotnet_bytes": 0,
+        "exclusive_ms": 3911.5409,
+        "exclusive_thread_cpu_ms": 3890.625,
+        "longest_exclusive_ms": 763.3118,
+        "segments": 8
+      },
+      "prefab_processing": {
+        "exclusive_dotnet_bytes": 7840,
+        "exclusive_ms": 29.4599,
+        "exclusive_thread_cpu_ms": 31.25,
+        "longest_exclusive_ms": 3.6444,
+        "segments": 307
+      }
+    },
+    "exclusive_dotnet_bytes": 101240,
+    "exclusive_ms": 20589.0898,
+    "exclusive_thread_cpu_ms": 20578.125,
+    "longest_exclusive_ms": 772.0536,
+    "original_parents": 24,
+    "segments": 730
+  },
+  "split": "section-diagnostic-only",
+  "status": "complete",
+  "stock_speedup": null,
+  "strict_eligible": true,
+  "total_ms": 37270,
+  "totals": {
+    "checks": 9,
+    "exhausted": 0,
+    "generator_dispatches": 8,
+    "generator_steps": 136,
+    "requested": 65,
+    "started": 65,
+    "terminal_without_order": 1,
+    "within_budget": 8,
+    "without_transition": 0
+  },
+  "usable_turns": 0,
+  "variant": "nine-trace",
+  "version": "0.9.1",
+  "visits": {
+    "austria": {
+      "exhausted": 0,
+      "ships_started": 1,
+      "start_calls": 1,
+      "windows": {
+        "into18": {
+          "calls": 1,
+          "refresh_ms": 361.9744,
+          "wall_ms": 368.0004
+        },
+        "load": {
+          "calls": 2,
+          "refresh_ms": 716.7396,
+          "wall_ms": 799.2249
+        },
+        "state4_to5": {
+          "calls": 2,
+          "refresh_ms": 690.8577,
+          "wall_ms": 696.5281
+        }
+      }
+    },
+    "britain": {
+      "exhausted": 0,
+      "ships_started": 4,
+      "start_calls": 1,
+      "windows": {
+        "into18": {
+          "calls": 1,
+          "refresh_ms": 743.6452,
+          "wall_ms": 758.6852
+        },
+        "load": {
+          "calls": 2,
+          "refresh_ms": 1485.9369,
+          "wall_ms": 1625.3897
+        },
+        "state4_to5": {
+          "calls": 2,
+          "refresh_ms": 1518.5289,
+          "wall_ms": 1533.4395
+        }
+      }
+    },
+    "china": {
+      "exhausted": 0,
+      "ships_started": 0,
+      "start_calls": 0,
+      "windows": {}
+    },
+    "france": {
+      "exhausted": 0,
+      "ships_started": 42,
+      "start_calls": 1,
+      "windows": {
+        "into18": {
+          "calls": 1,
+          "refresh_ms": 309.5745,
+          "wall_ms": 315.2475
+        },
+        "load": {
+          "calls": 2,
+          "refresh_ms": 666.7359,
+          "wall_ms": 725.3811
+        },
+        "state4_to5": {
+          "calls": 2,
+          "refresh_ms": 682.6571,
+          "wall_ms": 688.5256
+        }
+      }
+    },
+    "italy": {
+      "exhausted": 0,
+      "ships_started": 1,
+      "start_calls": 1,
+      "windows": {
+        "into18": {
+          "calls": 1,
+          "refresh_ms": 401.5624,
+          "wall_ms": 410.6143
+        },
+        "load": {
+          "calls": 2,
+          "refresh_ms": 796.8246,
+          "wall_ms": 878.7481
+        },
+        "state4_to5": {
+          "calls": 2,
+          "refresh_ms": 862.2847,
+          "wall_ms": 871.6831
+        }
+      }
+    },
+    "japan": {
+      "exhausted": 0,
+      "ships_started": 15,
+      "start_calls": 1,
+      "windows": {
+        "into18": {
+          "calls": 1,
+          "refresh_ms": 345.3619,
+          "wall_ms": 353.3041
+        },
+        "load": {
+          "calls": 2,
+          "refresh_ms": 720.7016,
+          "wall_ms": 770.7195
+        },
+        "state4_to5": {
+          "calls": 2,
+          "refresh_ms": 824.8418,
+          "wall_ms": 831.5766
+        }
+      }
+    },
+    "russia": {
+      "exhausted": 0,
+      "ships_started": 0,
+      "start_calls": 0,
+      "windows": {
+        "into18": {
+          "calls": 1,
+          "refresh_ms": 745.3051,
+          "wall_ms": 760.1745
+        },
+        "load": {
+          "calls": 2,
+          "refresh_ms": 1531.223,
+          "wall_ms": 1653.521
+        },
+        "state4_to5": {
+          "calls": 2,
+          "refresh_ms": 1477.628,
+          "wall_ms": 1489.9158
+        }
+      }
+    },
+    "spain": {
+      "exhausted": 0,
+      "ships_started": 1,
+      "start_calls": 1,
+      "windows": {
+        "into18": {
+          "calls": 1,
+          "refresh_ms": 300.9572,
+          "wall_ms": 306.635
+        },
+        "load": {
+          "calls": 2,
+          "refresh_ms": 600.7438,
+          "wall_ms": 633.3461
+        },
+        "state4_to5": {
+          "calls": 2,
+          "refresh_ms": 607.5826,
+          "wall_ms": 612.5022
+        }
+      }
+    },
+    "usa": {
+      "exhausted": 0,
+      "ships_started": 1,
+      "start_calls": 1,
+      "windows": {
+        "into18": {
+          "calls": 1,
+          "refresh_ms": 658.3914,
+          "wall_ms": 680.0072
+        },
+        "load": {
+          "calls": 2,
+          "refresh_ms": 1334.4941,
+          "wall_ms": 1478.1835
+        },
+        "state4_to5": {
+          "calls": 2,
+          "refresh_ms": 1326.4881,
+          "wall_ms": 1347.7368
+        }
+      }
+    }
+  },
+  "windows": {
+    "into18": {
+      "exclusive": {
+        "other_refresh": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 3866.7721,
+          "exclusive_thread_cpu_ms": 3859.375,
+          "longest_exclusive_ms": 745.3051,
+          "segments": 8
+        },
+        "parent_residual": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 85.8961,
+          "exclusive_thread_cpu_ms": 78.125,
+          "longest_exclusive_ms": 21.6158,
+          "segments": 8
+        }
+      },
+      "exclusive_dotnet_bytes": 0,
+      "exclusive_ms": 3952.6682,
+      "exclusive_thread_cpu_ms": 3937.5,
+      "longest_exclusive_ms": 745.3051,
+      "original_parents": 8,
+      "segments": 16
+    },
+    "load": {
+      "exclusive": {
+        "direct_mesh_marker": {
+          "exclusive_dotnet_bytes": 1720,
+          "exclusive_ms": 2.8255,
+          "exclusive_thread_cpu_ms": 0.0,
+          "longest_exclusive_ms": 1.1902,
+          "segments": 52
+        },
+        "parent_residual": {
+          "exclusive_dotnet_bytes": 36840,
+          "exclusive_ms": 80.6141,
+          "exclusive_thread_cpu_ms": 93.75,
+          "longest_exclusive_ms": 22.9041,
+          "segments": 8
+        },
+        "part_load": {
+          "exclusive_dotnet_bytes": 7728,
+          "exclusive_ms": 598.2149,
+          "exclusive_thread_cpu_ms": 640.625,
+          "longest_exclusive_ms": 50.3549,
+          "segments": 307
+        },
+        "part_refresh": {
+          "exclusive_dotnet_bytes": 47112,
+          "exclusive_ms": 3941.8586,
+          "exclusive_thread_cpu_ms": 3937.5,
+          "longest_exclusive_ms": 767.9112,
+          "segments": 8
+        },
+        "post_loop_refresh": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 3911.5409,
+          "exclusive_thread_cpu_ms": 3890.625,
+          "longest_exclusive_ms": 763.3118,
+          "segments": 8
+        },
+        "prefab_processing": {
+          "exclusive_dotnet_bytes": 7840,
+          "exclusive_ms": 29.4599,
+          "exclusive_thread_cpu_ms": 31.25,
+          "longest_exclusive_ms": 3.6444,
+          "segments": 307
+        }
+      },
+      "exclusive_dotnet_bytes": 101240,
+      "exclusive_ms": 8564.5139,
+      "exclusive_thread_cpu_ms": 8593.75,
+      "longest_exclusive_ms": 767.9112,
+      "original_parents": 8,
+      "segments": 690
+    },
+    "state4_to5": {
+      "exclusive": {
+        "other_refresh": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 7990.8689,
+          "exclusive_thread_cpu_ms": 7968.75,
+          "longest_exclusive_ms": 772.0536,
+          "segments": 16
+        },
+        "parent_residual": {
+          "exclusive_dotnet_bytes": 0,
+          "exclusive_ms": 81.0388,
+          "exclusive_thread_cpu_ms": 78.125,
+          "longest_exclusive_ms": 21.2487,
+          "segments": 8
+        }
+      },
+      "exclusive_dotnet_bytes": 0,
+      "exclusive_ms": 8071.9077,
+      "exclusive_thread_cpu_ms": 8046.875,
+      "longest_exclusive_ms": 772.0536,
+      "original_parents": 8,
+      "segments": 24
+    }
+  }
+}

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Admiral Dreadnoughts · Three months for the fleet</title>
+<style>
+:root{--bg:#f4f4ef;--sheet:#fffefa;--ink:#112e40;--grey:#49626d;--line:#cdd9d6;--soft:#edf2ee;--deep:#123749;--accent:#006f62;--faint:#e5f3ed;--hot:#a3401d;--hotbg:#ffeddf;--water:#6a8c9d;--gold:#bf7a2a;--white:#fffefa}
+@media(prefers-color-scheme:dark){:root{--bg:#091b24;--sheet:#102833;--ink:#edf6f3;--grey:#adc6cc;--line:#38525b;--soft:#1e3943;--accent:#72dfc8;--faint:#173f3e;--hot:#ffad85;--hotbg:#4d3025;--water:#8fb7c7;--gold:#f2bd77}}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:15px/1.47 "Segoe UI",Arial,sans-serif;margin:0;font-variant-numeric:tabular-nums}h1,h2,h3,p,fieldset{margin:0}fieldset{min-width:0;padding:0;border:0}p,small{color:var(--grey)}small,.small{font-size:13px}button,select{border:1px solid var(--line);background:var(--sheet);color:var(--ink);font:600 14px/1.3 "Segoe UI",Arial,sans-serif;border-radius:7px;padding:10px 14px;min-height:43px;max-width:100%;cursor:pointer}button:hover,select:hover{border-color:var(--accent)}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}button:disabled,select:disabled{opacity:.72;cursor:default}.primary{background:#006d60;color:#fff;border-color:#006d60}.primary:hover{background:#00584d}.link{background:transparent;color:var(--accent);border-color:transparent}.cap{font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}.wrap{width:min(1110px,93%);margin:auto}.row,.brand,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.row{justify-content:space-between}.actions{gap:8px}.top{background:var(--deep);color:var(--white)}.top .wrap{min-height:63px;padding:8px 0}.brand{font-size:15px;font-weight:650;letter-spacing:.02em}.brand svg{color:#8ee0c9;width:88px}.flag{font-size:12px;color:#c9dfe4}.intro{display:grid;grid-template-columns:1fr auto;align-items:end;gap:18px;margin:28px 0 21px}h1{font:500 clamp(31px,4vw,47px)/1.12 Georgia,serif;letter-spacing:-.035em;margin:5px 0 8px}h2{font-size:20px;line-height:1.27;letter-spacing:-.025em}h3{font-size:15px}.intro p{font-size:16px;max-width:650px}.set{display:flex;flex-wrap:wrap;gap:10px}.set label{font-size:12px;font-weight:600;color:var(--grey);display:grid;gap:5px}.set select{padding:9px 7px;font-weight:500}
+.status{display:grid;grid-template-columns:1fr 1.2fr 1.15fr 1.45fr;background:var(--deep);color:var(--white);border-radius:11px;margin:0 0 16px;padding:17px 2px}.status div{min-width:0;border-left:1px solid #416071;padding:0 20px}.status div:first-child{border:0}.status small{display:block;color:#c6dce0;font-size:12px}.status b{display:block;font-size:clamp(16px,1.9vw,22px);font-weight:550;line-height:1.4;letter-spacing:-.015em}.status b.red{color:#ffb992}.status i{display:inline-block;width:20px;height:6px;background:#527180;border-radius:2px;margin-right:4px;vertical-align:middle}.status i.done{background:#8fe5d3}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{min-width:0;padding:21px 23px;border-radius:11px;background:var(--sheet);border:1px solid var(--line)}.panel>p{margin-top:5px}.orders{margin-top:13px}.tabular{display:grid;grid-template-columns:minmax(125px,1.45fr) repeat(3,minmax(50px,.64fr));align-items:center;gap:6px;text-align:right}.labels{padding:0 13px 6px;font-size:11.5px;color:var(--grey)}.tabular span:first-child{text-align:left}.choice{font-size:14px;position:relative;cursor:pointer;padding:14px 12px;border:1px solid var(--line);margin-bottom:7px;border-radius:8px}.choice:has(input:checked){border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);background:var(--faint)}.choice:hover{border-color:var(--accent)}.choice span:first-child{display:flex;align-items:center;gap:8px;font-weight:600}.choice input,.toggle input{margin:0;accent-color:#007768;width:17px;height:17px;flex-shrink:0;cursor:pointer}.toggle{display:flex;align-items:center;gap:7px;color:var(--grey);font-size:13px;cursor:pointer}.big{margin:12px 0 4px;font-size:clamp(30px,3.2vw,41px);font-weight:550;letter-spacing:-.04em;line-height:1.15}.green{color:var(--accent)}.red{color:var(--hot)}.bill{color:var(--grey);font-size:13px;line-height:1.5}.chart{margin:11px 0 10px}.measure{display:grid;grid-template-columns:91px minmax(55px,1fr) 92px;gap:12px;align-items:center;font-size:13px;min-height:27px}.measure b{text-align:right;font-weight:620}.track{height:12px;background:var(--soft);border-radius:2px;position:relative}.track em,.track i{position:absolute;display:block}.track em{width:1px;background:var(--grey);height:18px;top:-3px;z-index:2}.track i{height:100%;border-radius:2px;background:var(--accent)}.track .debt{background:var(--hot)}.notice{font-size:14px;background:var(--faint);padding:11px 13px;border-left:3px solid var(--accent);border-radius:4px;margin:10px 0}.notice.warn{background:var(--hotbg);border-color:var(--hot)}.post{display:flex;flex-direction:column}.post .actions{margin-top:auto;padding-top:13px}.post .primary{flex:auto}.panel small{display:block;margin-top:9px}.receipt{margin:0 0 16px}.receipt strong{font-weight:650}.foot{margin:15px 0 19px}.history{margin:16px 0}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0 5px;text-align:right}th,td{padding:9px 7px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--grey);font-weight:600}td:first-child,th:first-child{text-align:left;padding-left:0}.rule{border-top:1px solid var(--line);margin-top:13px;padding-top:12px}summary{color:var(--accent);font-weight:600;cursor:pointer}details p{margin:8px 0;font-size:14px}details h3{margin:15px 0 5px}.end{padding:25px}.end h2{font:500 31px/1.2 Georgia,serif;margin:6px 0}.end .actions{margin:16px 0 0}dialog{border:1px solid var(--line);background:var(--sheet);color:var(--ink);border-radius:14px;width:min(94vw,480px);padding:24px}dialog::backdrop{background:rgba(5,25,34,.63)}dialog h2{margin:5px 0 12px}dialog .actions{margin:18px 0 0}.pre{white-space:pre-line}.bottom{margin:21px 0 38px}.bottom p{max-width:925px}.bottom .small{margin-top:15px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}
+@media(max-width:930px){.intro{grid-template-columns:1fr}.panel{padding:17px}.tabular{grid-template-columns:minmax(112px,1.6fr) repeat(3,minmax(42px,.7fr));gap:4px}.choice{font-size:13px;padding:13px 8px}.labels{font-size:11px;padding:0 7px 7px}.status div{padding:0 13px}}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.intro{margin-top:21px}.tabular{grid-template-columns:1.8fr 1fr .9fr .94fr}.choice{font-size:14px}.status{grid-template-columns:1fr 1fr;row-gap:13px}.status div:nth-child(odd){border:0}.status b{font-size:19px}.top .wrap{gap:4px}.intro p{font-size:15px}.foot .actions{width:100%}.foot .actions button{flex:auto}.status small{font-size:11px}.set{width:100%}.set label{flex:auto}.measure{gap:7px}.choice span:first-child{gap:5px}.labels{font-size:12px}.top .wrap{padding:12px 0}}
+@media(max-width:460px){.wrap{width:94%}.panel{padding:14px}.top .row{display:grid}.brand svg{width:70px}.choice{font-size:13px;padding:12px 6px}.labels{font-size:10.5px;padding:0 5px 6px}.tabular{grid-template-columns:minmax(101px,1.8fr) repeat(3,minmax(39px,1fr))}.choice input{width:14px;height:14px}.status b{font-size:17px}.measure{grid-template-columns:83px 1fr 82px}.set{gap:6px}.set select{font-size:13px}.post .actions button{width:100%}h2{font-size:18px}.grid{gap:11px}.pre{font-size:14px}.intro{gap:14px}.status{margin-bottom:11px}.status div{padding:0 10px}}
+@media(max-width:680px){
+  .scroll table,.scroll tbody,.scroll tr{display:block}
+  .scroll thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .scroll tr{padding:8px 0;border-top:1px solid var(--line)}
+  .scroll tbody th,.scroll tbody td{display:flex;justify-content:space-between;gap:8px;white-space:normal;padding:3px 0;border:0}
+  .scroll tbody th{color:var(--ink);font-size:14px}
+  .scroll tbody td::before{content:attr(data-label);text-align:left;color:var(--grey)}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap row">
+<div class="brand"><svg viewBox="0 0 116 40" aria-hidden="true"><g stroke="currentColor" stroke-linejoin="round" fill="none" stroke-width="1.6"><path d="M4 24h108L99 34H19L4 24Zm15 0v-4h17v4m34 0v-5h16v5m-7-5v-2h23M9 17h17v3m15 4V13h7V6h5v7h6v11m1-9h7v9M35 24V4m-6 6h12M35 4l-14 16M87 24V7l11 15M13 37h79m6 0h9"/><path d="M13 28h91l-6 4H20z" fill="currentColor"/></g></svg>Admiral Dreadnoughts</div>
+<div class="flag">Italy &nbsp;·&nbsp; 1890 &nbsp; / &nbsp; Offline budget exercise</div></div></header>
+<main class="wrap">
+<section class="intro"><div><div class="cap">Treasury orders</div><h1>Three months for the fleet</h1><p>Fully fund your priority as often as possible. Keep cash at or above zero every month, even if transport losses change the bill.</p></div>
+<div class="set"><label>June budget<select id="branch"><option value="15_a">Retained · what if?</option><option value="15_b">Reduced · recorded</option></select></label><label>Your priority<select id="priority"><option value="0">Research</option><option value="1">Crew training</option></select></label></div></section>
+<section class="status" aria-label="Current campaign position">
+<div><small>Budget month</small><b id="progress"></b></div><div><small>Cash on hand</small><b id="treasury"></b></div><div><small>Current conditions</small><b id="condition"></b></div><div><small id="goal"></small><b id="funded"></b></div>
+</section>
+<div id="receipt" role="status" class="notice receipt" hidden></div>
+<section id="orders" class="grid">
+<div class="panel">
+<h2 id="orderTitle" tabindex="-1">Choose this month’s orders</h2>
+<p class="small">The fleet requests maximum funding. You can revise one month at a time.</p>
+<fieldset class="orders" aria-labelledby="orderTitle">
+<div class="tabular labels" aria-hidden="true"><span>Plan</span><span>Research</span><span>Training</span><span>Transport</span></div>
+<div id="options"></div>
+</fieldset>
+<small>Transport shows the adjustment to investment. A zero keeps the usual transport bill.</small>
+</div>
+<div class="panel post">
+<div class="row"><h2>Cash after posting</h2><label class="toggle"><input id="advice" type="checkbox" checked>Show downside</label></div>
+<div aria-live="polite" aria-atomic="true">
+<div class="big" id="closing"></div><div class="bill" id="math"></div>
+<div class="chart" id="chart"></div>
+<div id="signal" class="notice"></div>
+<div class="bill" id="trade"></div>
+</div>
+<div class="actions"><button id="cancel">Cancel draft</button><button class="primary" id="review">Review orders &nbsp;→</button></div>
+</div></section>
+<section class="panel end" id="end" hidden><div class="cap">Three months settled</div><h2 id="outcome" tabindex="-1"></h2>
+<p id="score"></p><div class="scroll"><table><thead><tr><th>Same conditions</th><th>Final cash</th><th>Research paid</th><th>Training paid</th></tr></thead><tbody id="comparison"></tbody></table></div>
+<small>All amounts track simulated spending. Technology unlocks, crew proficiency and combat readiness are outside this exercise.</small></section>
+<div class="row foot"><div class="actions"><button id="replay">Replay same conditions</button><button class="link" id="deal">Deal new conditions</button></div><p class="small">Each replay starts with the original funds. Nothing is saved.</p></div>
+<section class="panel history" id="ledger" hidden><h2>Posted orders</h2>
+<div class="scroll"><table><thead><tr><th>Month</th><th>Orders</th><th>Loss at posting</th><th>Quote</th><th>Posted cash</th><th>Full request¹</th></tr></thead><tbody id="log"></tbody></table></div>
+<small>¹ The full request runs alongside your choices from the same opening under identical conditions.</small></section>
+<section class="panel bottom">
+<details><summary>What can change between the quote and the bill?</summary>
+<p>One simulated month of maximum spending has already passed. The historical June decision reduced the budget and cost $21.54m. Retaining the earlier allocation is a hypothetical alternative. The next three settlements are simulated in both branches.</p>
+<p>Each quote carries forward current conditions. The optional preview also prices moderate and large losses using the same orders. The lower estimate is a stress test. A severe loss can cost more. Conditions are revealed only after you confirm. The next quote reflects the new conditions.</p>
+<p>Normal spending means 50% research, 25% training and no extra transport investment. Ship upkeep, crew and the economic base stay fixed. Payments have no effect on future losses here. No emergency credits or political consequences are forecast. You can confirm a risky order and replay it.</p>
+</details>
+<details class="rule"><summary>How often did the warnings help in the paired trials?</summary>
+<p id="trialText"></p><div class="scroll"><table><thead><tr><th>Signal and response</th><th>Deficits</th><th>End cash</th><th>Research</th><th>Training</th></tr></thead><tbody id="trials"></tbody></table></div>
+<p>These are 12-month averages and counts of scenarios with a deficit. The scripted player can choose one response for the remainder of a spending push. This separate comparison uses the same losses for every choice. No human playtest results are included.</p>
+</details>
+<p class="small">Italy calibration · Build 20510515 · Modeled cash exercise · No connection to the game</p>
+</section>
+</main>
+<dialog id="confirm" aria-labelledby="reviewTitle">
+<div class="cap">Proposed order</div><h2 id="reviewTitle"></h2><p id="reviewText" class="pre"></p><div class="notice" id="reviewRisk"></div><small>Confirming reveals this month’s conditions and posts the bill.</small>
+<div class="actions"><button id="back" autofocus>Back to edit</button><button id="discard" class="link">Cancel draft</button><button id="submit" class="primary">Confirm &amp; post</button></div>
+</dialog>
+<noscript>This local exercise requires JavaScript.</noscript>
+<script>
+"use strict";
+const data=/*BUDGET_DATA*/;
+const plans=Object.keys(data.controls);
+const names={high:"Full request",keep_research:"Protect research",keep_training:"Protect training",fixed:"Normal budget"};
+const levels={none:"No loss",half:"Moderate loss",full:"Large loss",severe:"Severe loss"};
+function post(branch,cash,plan,level){
+  const line=data.branches[branch].prices[level][plan];
+  return {...line,cash:Math.fround(Math.fround(cash)+Math.fround(line.net))};
+}
+function preview(branch,cash,plan,current){
+  const quote=post(branch,cash,plan,current), half=post(branch,cash,plan,"half"), full=post(branch,cash,plan,"full");
+  return {quote,half,full,low:Math.min(quote.cash,half.cash,full.cash)};
+}
+function compare(branch,actions,history,priority){
+  let cash=data.branches[branch].cash, research=0, training=0, funded=0, safe=true;
+  actions.forEach((p,i)=>{
+    const line=post(branch,cash,p,history[i]);
+    cash=line.cash; research+=line.research; training+=line.training;
+    if(cash<0)safe=false;
+    if(data.controls[p][priority]===1)funded++;
+  });
+  return {cash,research,training,funded,safe};
+}
+function hindsight(branch,history,priority){
+  if(history.length!==3)throw Error("Complete all three postings first");
+  let best=0;
+  for(const a of plans)for(const b of plans)for(const c of plans){
+    const r=compare(branch,[a,b,c],history,priority);
+    if(r.safe)best=Math.max(best,r.funded);
+  }
+  return best;
+}
+// Interface below receives outcomes one at a time, only when a choice is confirmed.
+const el=id=>document.getElementById(id);
+const money=v=>(v<0?"−":"")+"$"+(Math.abs(v)/1e6).toFixed(2)+"m";
+const percent=v=>Math.round(v*100)+"%";
+const transport=v=>v===0?"0":"+1";
+const tone=n=>n<0?"red":"green";
+const tableRow=(cells)=>"<tr>"+cells.map((c,i)=>i?"<td>"+c+"</td>":'<th scope="row">'+c+"</th>").join("")+"</tr>";
+function labelCells(id){
+  const body=el(id),heads=body.closest("table").tHead.rows[0].cells;
+  for(const row of body.rows)for(const cell of row.cells)cell.dataset.label=heads[cell.cellIndex].textContent;
+}
+const hiddenDeal=(()=>{
+  let index=Math.floor(Math.random()*data.sequences.length);
+  return {
+    next(){index=(index+1+Math.floor(Math.random()*(data.sequences.length-1)))%data.sequences.length;},
+    reveal(i){return data.sequences[index][i];}
+  };
+})();
+let state, draft="high";
+el("options").innerHTML=plans.map(k=>{
+  const [r,t,m]=data.controls[k];
+  return '<label class="tabular choice"><span><input type="radio" name="order" value="'+k+'">'+names[k]+'</span><span><span class="sr">Research </span>'+percent(r)+'</span><span><span class="sr">Training </span>'+percent(t)+'</span><span><span class="sr">Transport </span>'+transport(m)+'</span></label>';
+}).join("");
+function reset(){
+  const branch=el("branch").value;
+  state={branch,priority:Number(el("priority").value),cash:data.branches[branch].cash,current:"none",history:[],actions:[],log:[]};
+  draft="high";el("receipt").hidden=true;render();
+}
+function currentPreview(){return preview(state.branch,state.cash,draft,state.current);}
+function risk(view){
+  if(view.quote.cash<0)return "At current rates this order leaves a "+money(-view.quote.cash)+" shortfall. You can still proceed.";
+  if(el("advice").checked&&view.low<0)return "A loss could put you "+money(-view.low)+" below zero. You can revise the order or accept the risk.";
+  if(el("advice").checked)return "The lower estimate leaves "+money(view.low)+". A more severe loss could cost more.";
+  return "The quote uses today’s conditions. A loss can arrive before posting.";
+}
+function drawChart(view){
+  const cases=[["Current",view.quote.cash],["Moderate loss",view.half.cash],["Large loss",view.full.cash]];
+  const min=Math.min(0,...cases.map(r=>r[1])), max=Math.max(0,...cases.map(r=>r[1]));
+  const scale=100/Math.max(1,max-min),zero=-min*scale;
+  el("chart").hidden=!el("advice").checked;
+  el("chart").innerHTML=cases.map(([label,value])=>'<div class="measure"><span>'+label+'</span><span class="track" aria-hidden="true"><em style="left:'+zero+'%"></em><i class="'+(value<0?"debt":"")+'" style="left:'+((Math.min(0,value)-min)*scale)+'%;width:'+(Math.abs(value)*scale)+'%"></i></span><b class="'+tone(value)+'">'+money(value)+'</b></div>').join("");
+}
+function refresh(){
+  const view=currentPreview(), q=view.quote, original=preview(state.branch,state.cash,"high",state.current).quote;
+  el("closing").textContent=money(q.cash);el("closing").className="big "+tone(q.cash);
+  el("math").textContent=money(state.cash)+" cash + "+money(q.budget)+" allocation − "+money(q.expenses)+" bills";
+  drawChart(view);
+  el("signal").textContent=risk(view);
+  el("signal").className="notice"+((el("advice").checked?view.low:q.cash)<0?" warn":"");
+  el("trade").textContent=draft==="high"?"This is the unchanged request. No order will change without your confirmation.":money(q.cash-original.cash)+" more cash than the full request at today’s rates.";
+  el("cancel").disabled=draft==="high";
+}
+function render(){
+  const n=state.history.length, finished=n===3, r=compare(state.branch,state.actions,state.history,state.priority);
+  el("progress").textContent=finished?"Complete":(n+1)+" of 3";
+  el("treasury").textContent=money(state.cash);el("treasury").className=state.cash<0?"red":"";
+  el("condition").textContent=levels[state.current];
+  el("goal").textContent=(state.priority?"Training":"Research")+" at 100%";
+  el("funded").innerHTML=r.funded+" / 3 &nbsp;"+[1,2,3].map(i=>'<i aria-hidden="true" class="'+(i<=r.funded?"done":"")+'"></i>').join("");
+  el("branch").disabled=el("priority").disabled=n>0;
+  el("ledger").hidden=!n;el("orders").hidden=finished;el("end").hidden=!finished;
+  el("log").innerHTML=state.log.map(row=>tableRow(row)).join("");
+labelCells("log");
+  if(finished){
+    const ceiling=hindsight(state.branch,state.history,state.priority);
+    el("outcome").textContent=r.safe?"Treasury stayed solvent":"The treasury ran short";
+    el("score").textContent="You fully funded your priority in "+r.funded+" of 3 months. With all conditions known afterward, the best solvent result was "+ceiling+" of 3 across 64 possible plans.";
+    el("comparison").innerHTML=[["Your orders",r],["Full request",compare(state.branch,Array(3).fill("high"),state.history,state.priority)],["Normal budget",compare(state.branch,Array(3).fill("fixed"),state.history,state.priority)]].map(([name,row])=>tableRow([name,money(row.cash),money(row.research),money(row.training)])).join("");
+labelCells("comparison");
+  }else{
+    for(const input of document.querySelectorAll("input[name=order]"))input.checked=input.value===draft;
+    refresh();
+  }
+}
+function discard(){
+  if(el("confirm").open)el("confirm").close();
+  draft="high";render();el("orderTitle").focus();
+}
+el("branch").onchange=el("priority").onchange=reset;
+el("advice").onchange=refresh;
+el("options").onchange=event=>{draft=event.target.value;refresh();};
+el("review").onclick=()=>{
+  const view=currentPreview(),q=view.quote,[r,t,m]=data.controls[draft];
+  el("reviewTitle").textContent="Month "+(state.history.length+1)+" · "+names[draft];
+  el("reviewText").textContent="Research "+percent(r)+" · "+money(q.research)+"\nTraining "+percent(t)+" · "+money(q.training)+"\nTransport "+transport(m)+" · "+money(q.shipping)+"\n\nCash at current rates "+money(q.cash)+(el("advice").checked?"\nLower estimate "+money(view.low):"");
+  el("reviewRisk").textContent=risk(view);el("reviewRisk").className=el("signal").className;
+  el("confirm").showModal();
+};
+el("back").onclick=()=>el("confirm").close();
+el("cancel").onclick=el("discard").onclick=discard;
+el("submit").onclick=()=>{
+  if(!el("confirm").open||state.history.length>=3)return;
+  const view=currentPreview(), i=state.history.length;
+  state.actions.push(draft);
+  const level=hiddenDeal.reveal(i);
+  const actual=post(state.branch,state.cash,draft,level);
+  state.history.push(level);state.current=level;state.cash=actual.cash;
+  const baseline=compare(state.branch,Array(i+1).fill("high"),state.history,state.priority);
+  state.log.push([i+1,names[draft],levels[level],money(view.quote.cash),money(actual.cash),money(baseline.cash)]);
+  el("receipt").hidden=false;el("receipt").className="notice receipt"+(actual.cash<0?" warn":"");
+  el("receipt").textContent="Month "+(i+1)+" posted · "+names[draft]+" · "+levels[level]+". The quote was "+money(view.quote.cash)+". Cash closed at "+money(actual.cash)+".";
+  el("confirm").close();draft="high";render();
+  el(state.history.length===3?"outcome":"orderTitle").focus();
+};
+el("replay").onclick=()=>{reset();el("orderTitle").focus();};
+el("deal").onclick=()=>{hiddenDeal.next();reset();el("orderTitle").focus();};
+const stats=data.trial, a=stats.alerts;
+el("trialText").textContent="Across "+stats.scenarios+" scenarios, "+stats.opportunities+" requests repeated "+stats.coverage.states+" distinct situations. The alerts differed in just one. With $75.38m in cash and calm conditions, the quote missed "+a.quote.miss+" deficits across repeated orders. The downside caught them but gave "+a.downside.unnecessary+" unnecessary warnings. A separate severe loss defeated both.";
+const labels={unchanged:"Unchanged",quote_keep_research:"Quote · Research",quote_keep_training:"Quote · Training",quote_fixed:"Quote · Normal",downside_keep_research:"Downside · Research",downside_keep_training:"Downside · Training",downside_fixed:"Downside · Normal"};
+el("trials").innerHTML=Object.entries(stats.policies).map(([key,v])=>tableRow([labels[key],v.negative+" / "+stats.scenarios,money(v.mean.closing_cash),money(v.mean.research),money(v.mean.training)])).join("");
+labelCells("trials");
+reset();
+</script>
+</body>
+</html>

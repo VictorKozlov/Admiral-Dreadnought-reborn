@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "transport_orders": [
+    {
+      "nation": "blockaded",
+      "month": 2,
+      "investment": 1
+    },
+    {
+      "nation": "open",
+      "month": 2,
+      "investment": 1
+    },
+    {
+      "nation": "blockaded",
+      "month": 3,
+      "investment": 0
+    },
+    {
+      "nation": "open",
+      "month": 3,
+      "investment": 0
+    }
+  ]
+}

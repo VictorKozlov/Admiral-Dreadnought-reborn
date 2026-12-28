@@ -1,0 +1,4275 @@
+{
+  "schema": 1,
+  "split": "detached-replay",
+  "stock_credit": false,
+  "performance_credit": false,
+  "original": {
+    "additions": [
+      {
+        "nation": "austria",
+        "kind": "tb",
+        "count": 1
+      },
+      {
+        "nation": "france",
+        "kind": "cl",
+        "count": 1
+      },
+      {
+        "nation": "italy",
+        "kind": "cl",
+        "count": 1
+      },
+      {
+        "nation": "japan",
+        "kind": "bb",
+        "count": 1
+      },
+      {
+        "nation": "russia",
+        "kind": "ca",
+        "count": 1
+      },
+      {
+        "nation": "spain",
+        "kind": "bb",
+        "count": 1
+      },
+      {
+        "nation": "usa",
+        "kind": "ca",
+        "count": 1
+      }
+    ],
+    "removed": 0,
+    "orders": [
+      {
+        "nation": "britain",
+        "kind": "ca",
+        "count": 3
+      },
+      {
+        "nation": "britain",
+        "kind": "tb",
+        "count": 2
+      },
+      {
+        "nation": "france",
+        "kind": "ca",
+        "count": 1
+      },
+      {
+        "nation": "france",
+        "kind": "cl",
+        "count": 4
+      },
+      {
+        "nation": "russia",
+        "kind": "tb",
+        "count": 1
+      },
+      {
+        "nation": "usa",
+        "kind": "ca",
+        "count": 2
+      },
+      {
+        "nation": "usa",
+        "kind": "cl",
+        "count": 1
+      },
+      {
+        "nation": "usa",
+        "kind": "tb",
+        "count": 2
+      }
+    ],
+    "builds": 16,
+    "linked_new_hulls": 6,
+    "treasury": 1018902400.0
+  },
+  "runs": [
+    {
+      "key": "C002",
+      "attached": true,
+      "historical": false,
+      "stop": "complete",
+      "opening_answers": 0,
+      "map": {
+        "elapsed_ms": 59886,
+        "answers": 7,
+        "prompt_ms": 169
+      },
+      "work": {
+        "additions": [
+          {
+            "nation": "austria",
+            "kind": "ca",
+            "count": 1
+          },
+          {
+            "nation": "china",
+            "kind": "tb",
+            "count": 1
+          },
+          {
+            "nation": "france",
+            "kind": "bb",
+            "count": 1
+          },
+          {
+            "nation": "japan",
+            "kind": "cl",
+            "count": 1
+          },
+          {
+            "nation": "russia",
+            "kind": "cl",
+            "count": 1
+          },
+          {
+            "nation": "usa",
+            "kind": "ca",
+            "count": 1
+          }
+        ],
+        "removed": 1,
+        "orders": [
+          {
+            "nation": "britain",
+            "kind": "bb",
+            "count": 1
+          },
+          {
+            "nation": "britain",
+            "kind": "ca",
+            "count": 3
+          },
+          {
+            "nation": "britain",
+            "kind": "tb",
+            "count": 2
+          },
+          {
+            "nation": "china",
+            "kind": "tb",
+            "count": 5
+          },
+          {
+            "nation": "france",
+            "kind": "bb",
+            "count": 2
+          },
+          {
+            "nation": "france",
+            "kind": "ca",
+            "count": 2
+          },
+          {
+            "nation": "france",
+            "kind": "tb",
+            "count": 1
+          },
+          {
+            "nation": "spain",
+            "kind": "ca",
+            "count": 1
+          },
+          {
+            "nation": "usa",
+            "kind": "ca",
+            "count": 3
+          },
+          {
+            "nation": "usa",
+            "kind": "tb",
+            "count": 2
+          }
+        ],
+        "builds": 22,
+        "linked_new_hulls": 10,
+        "treasury": 1018327552.0
+      },
+      "profile": {
+        "source": "detached-german-replay",
+        "performance_credit": false,
+        "frequency": 10000000,
+        "timer_ms": 57008,
+        "span_ticks": 570086729,
+        "gap_ticks": 18856406,
+        "other_ticks": 1531,
+        "managed_ticks": {
+          "setup": 6407,
+          "first": 174865472,
+          "repeat": 25335357,
+          "unresolved": 0,
+          "outside": 351021556
+        },
+        "starts": 6,
+        "retry_min": 1,
+        "at_limit": 0,
+        "nations": {
+          "britain": {
+            "starts": 0,
+            "costs": [
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 223549,
+                "cpu_100ns": 312500,
+                "managed_bytes": 9800
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 2957,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Clone",
+                "calls": 5,
+                "ticks": 179489,
+                "cpu_100ns": 0,
+                "managed_bytes": 560
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 17,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 1,
+                "ticks": 4995,
+                "cpu_100ns": 0,
+                "managed_bytes": 2784
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 182067,
+                "cpu_100ns": 156250,
+                "managed_bytes": 21032
+              }
+            ]
+          },
+          "france": {
+            "starts": 1,
+            "costs": [
+              {
+                "stage": "first",
+                "operation": "GenerateShip",
+                "calls": 17,
+                "ticks": 30104543,
+                "cpu_100ns": 29375000,
+                "managed_bytes": 15240
+              },
+              {
+                "stage": "first",
+                "operation": "Reduce",
+                "calls": 1,
+                "ticks": 12700648,
+                "cpu_100ns": 12656250,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "first",
+                "operation": "Tonnage",
+                "calls": 1,
+                "ticks": 76002,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 382237,
+                "cpu_100ns": 312500,
+                "managed_bytes": 224
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 10202,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Clone",
+                "calls": 5,
+                "ticks": 216043,
+                "cpu_100ns": 312500,
+                "managed_bytes": 560
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 25,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 3,
+                "ticks": 531728,
+                "cpu_100ns": 625000,
+                "managed_bytes": 11816
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 67410,
+                "cpu_100ns": 0,
+                "managed_bytes": 120
+              },
+              {
+                "stage": "outside",
+                "operation": "Model",
+                "calls": 2,
+                "ticks": 4752840,
+                "cpu_100ns": 4843750,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Parts",
+                "calls": 31,
+                "ticks": 256628537,
+                "cpu_100ns": 247656250,
+                "managed_bytes": 1224
+              },
+              {
+                "stage": "outside",
+                "operation": "Shared",
+                "calls": 1,
+                "ticks": 1026,
+                "cpu_100ns": 0,
+                "managed_bytes": 1072
+              },
+              {
+                "stage": "setup",
+                "operation": "GenerateShip",
+                "calls": 1,
+                "ticks": 6206,
+                "cpu_100ns": 0,
+                "managed_bytes": 2104
+              }
+            ]
+          },
+          "usa": {
+            "starts": 1,
+            "costs": [
+              {
+                "stage": "first",
+                "operation": "GenerateShip",
+                "calls": 17,
+                "ticks": 17992901,
+                "cpu_100ns": 18281250,
+                "managed_bytes": 656
+              },
+              {
+                "stage": "first",
+                "operation": "Reduce",
+                "calls": 1,
+                "ticks": 8731421,
+                "cpu_100ns": 8750000,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "first",
+                "operation": "Tonnage",
+                "calls": 1,
+                "ticks": 217752,
+                "cpu_100ns": 156250,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 226310,
+                "cpu_100ns": 156250,
+                "managed_bytes": 112
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 1318,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Clone",
+                "calls": 5,
+                "ticks": 168436,
+                "cpu_100ns": 156250,
+                "managed_bytes": 560
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 10,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 3,
+                "ticks": 138723,
+                "cpu_100ns": 0,
+                "managed_bytes": 320
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 32136,
+                "cpu_100ns": 156250,
+                "managed_bytes": 96
+              },
+              {
+                "stage": "outside",
+                "operation": "Model",
+                "calls": 2,
+                "ticks": 3844563,
+                "cpu_100ns": 3906250,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Parts",
+                "calls": 6,
+                "ticks": 5626557,
+                "cpu_100ns": 5468750,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Shared",
+                "calls": 1,
+                "ticks": 9,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "setup",
+                "operation": "GenerateShip",
+                "calls": 1,
+                "ticks": 36,
+                "cpu_100ns": 0,
+                "managed_bytes": 32
+              }
+            ]
+          },
+          "russia": {
+            "starts": 1,
+            "costs": [
+              {
+                "stage": "first",
+                "operation": "GenerateShip",
+                "calls": 17,
+                "ticks": 19459928,
+                "cpu_100ns": 19218750,
+                "managed_bytes": 656
+              },
+              {
+                "stage": "first",
+                "operation": "Reduce",
+                "calls": 1,
+                "ticks": 333,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "first",
+                "operation": "Tonnage",
+                "calls": 1,
+                "ticks": 83966,
+                "cpu_100ns": 156250,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 560,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 474,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 6509,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 3,
+                "ticks": 196855,
+                "cpu_100ns": 156250,
+                "managed_bytes": 328
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 29574,
+                "cpu_100ns": 0,
+                "managed_bytes": 120
+              },
+              {
+                "stage": "outside",
+                "operation": "Model",
+                "calls": 2,
+                "ticks": 3494380,
+                "cpu_100ns": 3593750,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Parts",
+                "calls": 7,
+                "ticks": 24878528,
+                "cpu_100ns": 21562500,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Shared",
+                "calls": 1,
+                "ticks": 8,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "setup",
+                "operation": "GenerateShip",
+                "calls": 1,
+                "ticks": 38,
+                "cpu_100ns": 0,
+                "managed_bytes": 32
+              }
+            ]
+          },
+          "italy": {
+            "starts": 0,
+            "costs": [
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 581,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 322,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 13,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 1,
+                "ticks": 11,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 104711,
+                "cpu_100ns": 156250,
+                "managed_bytes": 96
+              }
+            ]
+          },
+          "austria": {
+            "starts": 1,
+            "costs": [
+              {
+                "stage": "first",
+                "operation": "GenerateShip",
+                "calls": 19,
+                "ticks": 20513894,
+                "cpu_100ns": 20156250,
+                "managed_bytes": 720
+              },
+              {
+                "stage": "first",
+                "operation": "Reduce",
+                "calls": 2,
+                "ticks": 18539007,
+                "cpu_100ns": 18750000,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "first",
+                "operation": "Tonnage",
+                "calls": 2,
+                "ticks": 244353,
+                "cpu_100ns": 312500,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 466,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 430,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 1394,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 3,
+                "ticks": 134866,
+                "cpu_100ns": 0,
+                "managed_bytes": 216
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 18605,
+                "cpu_100ns": 0,
+                "managed_bytes": 120
+              },
+              {
+                "stage": "outside",
+                "operation": "Model",
+                "calls": 2,
+                "ticks": 4030929,
+                "cpu_100ns": 4218750,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Parts",
+                "calls": 5,
+                "ticks": 3432958,
+                "cpu_100ns": 3281250,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Shared",
+                "calls": 1,
+                "ticks": 9,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "setup",
+                "operation": "GenerateShip",
+                "calls": 1,
+                "ticks": 48,
+                "cpu_100ns": 0,
+                "managed_bytes": 32
+              }
+            ]
+          },
+          "japan": {
+            "starts": 1,
+            "costs": [
+              {
+                "stage": "first",
+                "operation": "GenerateShip",
+                "calls": 17,
+                "ticks": 25188611,
+                "cpu_100ns": 24531250,
+                "managed_bytes": 656
+              },
+              {
+                "stage": "first",
+                "operation": "Reduce",
+                "calls": 1,
+                "ticks": 7083258,
+                "cpu_100ns": 7031250,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "first",
+                "operation": "Tonnage",
+                "calls": 1,
+                "ticks": 620040,
+                "cpu_100ns": 625000,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 807,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 596,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 14,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 3,
+                "ticks": 196224,
+                "cpu_100ns": 0,
+                "managed_bytes": 208
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 24634,
+                "cpu_100ns": 0,
+                "managed_bytes": 96
+              },
+              {
+                "stage": "outside",
+                "operation": "Model",
+                "calls": 2,
+                "ticks": 4691012,
+                "cpu_100ns": 4687500,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Parts",
+                "calls": 11,
+                "ticks": 27626388,
+                "cpu_100ns": 25000000,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Shared",
+                "calls": 1,
+                "ticks": 7,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "repeat",
+                "operation": "GenerateShip",
+                "calls": 17,
+                "ticks": 24906363,
+                "cpu_100ns": 24531250,
+                "managed_bytes": 656
+              },
+              {
+                "stage": "repeat",
+                "operation": "Reduce",
+                "calls": 1,
+                "ticks": 107349,
+                "cpu_100ns": 156250,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "repeat",
+                "operation": "Tonnage",
+                "calls": 1,
+                "ticks": 321645,
+                "cpu_100ns": 312500,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "setup",
+                "operation": "GenerateShip",
+                "calls": 1,
+                "ticks": 40,
+                "cpu_100ns": 0,
+                "managed_bytes": 32
+              }
+            ]
+          },
+          "spain": {
+            "starts": 0,
+            "costs": [
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 1087,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 481,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 14,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 1,
+                "ticks": 10,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 27625,
+                "cpu_100ns": 0,
+                "managed_bytes": 96
+              }
+            ]
+          },
+          "china": {
+            "starts": 1,
+            "costs": [
+              {
+                "stage": "first",
+                "operation": "GenerateShip",
+                "calls": 17,
+                "ticks": 13126299,
+                "cpu_100ns": 13281250,
+                "managed_bytes": 656
+              },
+              {
+                "stage": "first",
+                "operation": "Reduce",
+                "calls": 1,
+                "ticks": 193,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "first",
+                "operation": "Tonnage",
+                "calls": 1,
+                "ticks": 182323,
+                "cpu_100ns": 156250,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 229258,
+                "cpu_100ns": 312500,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 7936,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Clone",
+                "calls": 5,
+                "ticks": 389014,
+                "cpu_100ns": 312500,
+                "managed_bytes": 560
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 14,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 3,
+                "ticks": 85528,
+                "cpu_100ns": 156250,
+                "managed_bytes": 320
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 67880,
+                "cpu_100ns": 0,
+                "managed_bytes": 96
+              },
+              {
+                "stage": "outside",
+                "operation": "Model",
+                "calls": 2,
+                "ticks": 2513046,
+                "cpu_100ns": 2500000,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Parts",
+                "calls": 7,
+                "ticks": 5606606,
+                "cpu_100ns": 5468750,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Shared",
+                "calls": 1,
+                "ticks": 8,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "setup",
+                "operation": "GenerateShip",
+                "calls": 1,
+                "ticks": 39,
+                "cpu_100ns": 0,
+                "managed_bytes": 32
+              }
+            ]
+          }
+        },
+        "whole": {
+          "frequency": 10000000,
+          "interactive_ticks": 598852756,
+          "scope_ticks": 563408547,
+          "gap_ticks": 25502982,
+          "outer_ticks": 920639,
+          "after_capture_ticks": 9020588,
+          "by_operation": {
+            "Turn": {
+              "calls": 46,
+              "ticks": 4281179,
+              "cpu_100ns": 3593750,
+              "managed_bytes": 39448
+            },
+            "UpdateCost": {
+              "calls": 1,
+              "ticks": 1657,
+              "cpu_100ns": 0,
+              "managed_bytes": 0
+            },
+            "Cache": {
+              "calls": 10,
+              "ticks": 76537,
+              "cpu_100ns": 0,
+              "managed_bytes": 0
+            },
+            "Advance": {
+              "calls": 10,
+              "ticks": 267445,
+              "cpu_100ns": 468750,
+              "managed_bytes": 0
+            },
+            "CheckTech": {
+              "calls": 10,
+              "ticks": 1684656,
+              "cpu_100ns": 1875000,
+              "managed_bytes": 0
+            },
+            "Tasks": {
+              "calls": 27,
+              "ticks": 1401734,
+              "cpu_100ns": 1406250,
+              "managed_bytes": 1280
+            },
+            "Navmesh": {
+              "calls": 52,
+              "ticks": 2936,
+              "cpu_100ns": 0,
+              "managed_bytes": 0
+            },
+            "Refit": {
+              "calls": 10,
+              "ticks": 212204,
+              "cpu_100ns": 312500,
+              "managed_bytes": 1256
+            },
+            "Manage": {
+              "calls": 18,
+              "ticks": 554642,
+              "cpu_100ns": 468750,
+              "managed_bytes": 21872
+            },
+            "DeleteDesigns": {
+              "calls": 9,
+              "ticks": 8010,
+              "cpu_100ns": 0,
+              "managed_bytes": 0
+            },
+            "GenerateDesigns": {
+              "calls": 21,
+              "ticks": 1288940,
+              "cpu_100ns": 937500,
+              "managed_bytes": 15992
+            },
+            "Build": {
+              "calls": 9,
+              "ticks": 1064855,
+              "cpu_100ns": 1093750,
+              "managed_bytes": 10136
+            },
+            "Clone": {
+              "calls": 28,
+              "ticks": 1394933,
+              "cpu_100ns": 1406250,
+              "managed_bytes": 3136
+            },
+            "BuildSubs": {
+              "calls": 9,
+              "ticks": 24716,
+              "cpu_100ns": 0,
+              "managed_bytes": 0
+            },
+            "Shared": {
+              "calls": 6,
+              "ticks": 1067,
+              "cpu_100ns": 0,
+              "managed_bytes": 1072
+            },
+            "Model": {
+              "calls": 12,
+              "ticks": 23326770,
+              "cpu_100ns": 23750000,
+              "managed_bytes": 0
+            },
+            "GenerateShip": {
+              "calls": 127,
+              "ticks": 151298946,
+              "cpu_100ns": 149375000,
+              "managed_bytes": 21504
+            },
+            "Parts": {
+              "calls": 67,
+              "ticks": 323799574,
+              "cpu_100ns": 308437500,
+              "managed_bytes": 1224
+            },
+            "Reduce": {
+              "calls": 8,
+              "ticks": 47162209,
+              "cpu_100ns": 47343750,
+              "managed_bytes": 0
+            },
+            "Tonnage": {
+              "calls": 8,
+              "ticks": 1746081,
+              "cpu_100ns": 1718750,
+              "managed_bytes": 0
+            },
+            "Move": {
+              "calls": 18,
+              "ticks": 1242498,
+              "cpu_100ns": 1093750,
+              "managed_bytes": 1256
+            },
+            "Save": {
+              "calls": 1,
+              "ticks": 2566958,
+              "cpu_100ns": 2656250,
+              "managed_bytes": 0
+            }
+          },
+          "by_state": [
+            {
+              "kind": "GenerateShip",
+              "state": 0,
+              "calls": 6,
+              "ticks": 6407,
+              "cpu_100ns": 0,
+              "managed_bytes": 2264
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 1,
+              "calls": 7,
+              "ticks": 59775,
+              "cpu_100ns": 0,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 2,
+              "calls": 7,
+              "ticks": 68242482,
+              "cpu_100ns": 67968750,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 3,
+              "calls": 7,
+              "ticks": 14932754,
+              "cpu_100ns": 15000000,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 4,
+              "calls": 7,
+              "ticks": 27974367,
+              "cpu_100ns": 28125000,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 5,
+              "calls": 7,
+              "ticks": 67206,
+              "cpu_100ns": 312500,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 6,
+              "calls": 7,
+              "ticks": 33754,
+              "cpu_100ns": 156250,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 7,
+              "calls": 7,
+              "ticks": 117698,
+              "cpu_100ns": 468750,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 8,
+              "calls": 7,
+              "ticks": 878,
+              "cpu_100ns": 0,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 9,
+              "calls": 7,
+              "ticks": 266,
+              "cpu_100ns": 0,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 10,
+              "calls": 7,
+              "ticks": 1743828,
+              "cpu_100ns": 1562500,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 11,
+              "calls": 7,
+              "ticks": 21936961,
+              "cpu_100ns": 19843750,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 12,
+              "calls": 7,
+              "ticks": 2416,
+              "cpu_100ns": 0,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 13,
+              "calls": 7,
+              "ticks": 549610,
+              "cpu_100ns": 625000,
+              "managed_bytes": 12144
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 14,
+              "calls": 7,
+              "ticks": 5478,
+              "cpu_100ns": 0,
+              "managed_bytes": 3672
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 15,
+              "calls": 7,
+              "ticks": 12025679,
+              "cpu_100ns": 12031250,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 17,
+              "calls": 1,
+              "ticks": 2197512,
+              "cpu_100ns": 2187500,
+              "managed_bytes": 32
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 18,
+              "calls": 7,
+              "ticks": 336786,
+              "cpu_100ns": 468750,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 19,
+              "calls": 1,
+              "ticks": 42704,
+              "cpu_100ns": 0,
+              "managed_bytes": 32
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 20,
+              "calls": 7,
+              "ticks": 1022385,
+              "cpu_100ns": 625000,
+              "managed_bytes": 224
+            },
+            {
+              "kind": "Parts",
+              "state": 0,
+              "calls": 7,
+              "ticks": 6654552,
+              "cpu_100ns": 6718750,
+              "managed_bytes": 1224
+            },
+            {
+              "kind": "Parts",
+              "state": 1,
+              "calls": 9,
+              "ticks": 227787559,
+              "cpu_100ns": 218750000,
+              "managed_bytes": 0
+            },
+            {
+              "kind": "Parts",
+              "state": 2,
+              "calls": 51,
+              "ticks": 89357463,
+              "cpu_100ns": 82968750,
+              "managed_bytes": 0
+            }
+          ]
+        },
+        "operations": {
+          "Build": {
+            "calls": 9,
+            "ticks": 1064855,
+            "cpu_100ns": 1093750,
+            "managed_bytes": 10136
+          },
+          "BuildSubs": {
+            "calls": 9,
+            "ticks": 24716,
+            "cpu_100ns": 0,
+            "managed_bytes": 0
+          },
+          "Clone": {
+            "calls": 20,
+            "ticks": 952982,
+            "cpu_100ns": 781250,
+            "managed_bytes": 2240
+          },
+          "DeleteDesigns": {
+            "calls": 9,
+            "ticks": 8010,
+            "cpu_100ns": 0,
+            "managed_bytes": 0
+          },
+          "GenerateDesigns": {
+            "calls": 21,
+            "ticks": 1288940,
+            "cpu_100ns": 937500,
+            "managed_bytes": 15992
+          },
+          "Manage": {
+            "calls": 18,
+            "ticks": 554642,
+            "cpu_100ns": 468750,
+            "managed_bytes": 21872
+          },
+          "GenerateShip": {
+            "calls": 127,
+            "ticks": 151298946,
+            "cpu_100ns": 149375000,
+            "managed_bytes": 21504
+          },
+          "Reduce": {
+            "calls": 8,
+            "ticks": 47162209,
+            "cpu_100ns": 47343750,
+            "managed_bytes": 0
+          },
+          "Tonnage": {
+            "calls": 8,
+            "ticks": 1746081,
+            "cpu_100ns": 1718750,
+            "managed_bytes": 0
+          },
+          "Model": {
+            "calls": 12,
+            "ticks": 23326770,
+            "cpu_100ns": 23750000,
+            "managed_bytes": 0
+          },
+          "Parts": {
+            "calls": 67,
+            "ticks": 323799574,
+            "cpu_100ns": 308437500,
+            "managed_bytes": 1224
+          },
+          "Shared": {
+            "calls": 6,
+            "ticks": 1067,
+            "cpu_100ns": 0,
+            "managed_bytes": 1072
+          }
+        },
+        "manager_totals": {
+          "britain": {
+            "starts": 0,
+            "ticks": 593074
+          },
+          "france": {
+            "starts": 1,
+            "ticks": 305477447
+          },
+          "usa": {
+            "starts": 1,
+            "ticks": 36980172
+          },
+          "russia": {
+            "starts": 1,
+            "ticks": 48151153
+          },
+          "italy": {
+            "starts": 0,
+            "ticks": 105638
+          },
+          "austria": {
+            "starts": 1,
+            "ticks": 46916959
+          },
+          "japan": {
+            "starts": 1,
+            "ticks": 90766988
+          },
+          "spain": {
+            "starts": 0,
+            "ticks": 29217
+          },
+          "china": {
+            "starts": 1,
+            "ticks": 22208144
+          }
+        },
+        "parts_steps": [
+          {
+            "nation": "france",
+            "state": 0,
+            "resume": 2,
+            "ticks": 876344,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 1224
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1015661,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 1,
+            "ticks": 13551,
+            "root": true,
+            "cpu_100ns": 156250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 1,
+            "resume": 1,
+            "ticks": 3787,
+            "root": true,
+            "cpu_100ns": 0,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 1,
+            "resume": 1,
+            "ticks": 68901,
+            "root": true,
+            "cpu_100ns": 0,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 1,
+            "resume": 2,
+            "ticks": 200478806,
+            "root": true,
+            "cpu_100ns": 194062500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 4798387,
+            "root": true,
+            "cpu_100ns": 4062500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 636677,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1010090,
+            "root": true,
+            "cpu_100ns": 1093750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 941170,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 900441,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 557708,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 609605,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 683607,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 4237754,
+            "root": true,
+            "cpu_100ns": 4062500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 2750056,
+            "root": true,
+            "cpu_100ns": 2500000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 951072,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 907460,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 2820003,
+            "root": true,
+            "cpu_100ns": 2812500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1886027,
+            "root": true,
+            "cpu_100ns": 2031250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 2112587,
+            "root": true,
+            "cpu_100ns": 2031250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1944313,
+            "root": true,
+            "cpu_100ns": 2031250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 2711109,
+            "root": true,
+            "cpu_100ns": 2343750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 5207894,
+            "root": true,
+            "cpu_100ns": 5000000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 3268267,
+            "root": true,
+            "cpu_100ns": 3281250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 2046710,
+            "root": true,
+            "cpu_100ns": 1875000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 3330456,
+            "root": true,
+            "cpu_100ns": 2968750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1225122,
+            "root": true,
+            "cpu_100ns": 1250000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1383227,
+            "root": true,
+            "cpu_100ns": 1250000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 1,
+            "ticks": 13647,
+            "root": true,
+            "cpu_100ns": 0,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 1,
+            "resume": -1,
+            "ticks": 7238098,
+            "root": true,
+            "cpu_100ns": 6718750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "usa",
+            "state": 0,
+            "resume": 2,
+            "ticks": 1074937,
+            "root": true,
+            "cpu_100ns": 1093750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "usa",
+            "state": 2,
+            "resume": 1,
+            "ticks": 197115,
+            "root": true,
+            "cpu_100ns": 312500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "usa",
+            "state": 1,
+            "resume": 2,
+            "ticks": 791501,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "usa",
+            "state": 2,
+            "resume": 2,
+            "ticks": 624732,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "usa",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1702105,
+            "root": true,
+            "cpu_100ns": 1718750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "usa",
+            "state": 2,
+            "resume": -1,
+            "ticks": 1236167,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 0,
+            "resume": 2,
+            "ticks": 877267,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 2,
+            "ticks": 615343,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 1,
+            "ticks": 297241,
+            "root": true,
+            "cpu_100ns": 312500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 1,
+            "resume": 2,
+            "ticks": 8812845,
+            "root": true,
+            "cpu_100ns": 7500000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 2,
+            "ticks": 6023204,
+            "root": true,
+            "cpu_100ns": 4218750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 2,
+            "ticks": 4542725,
+            "root": true,
+            "cpu_100ns": 4218750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": -1,
+            "ticks": 3709903,
+            "root": true,
+            "cpu_100ns": 3750000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "austria",
+            "state": 0,
+            "resume": 2,
+            "ticks": 690750,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "austria",
+            "state": 2,
+            "resume": 1,
+            "ticks": 172483,
+            "root": true,
+            "cpu_100ns": 156250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "austria",
+            "state": 1,
+            "resume": 2,
+            "ticks": 463086,
+            "root": true,
+            "cpu_100ns": 468750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "austria",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1234129,
+            "root": true,
+            "cpu_100ns": 1250000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "austria",
+            "state": 2,
+            "resume": -1,
+            "ticks": 872510,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 0,
+            "resume": 1,
+            "ticks": 346449,
+            "root": true,
+            "cpu_100ns": 312500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 1,
+            "resume": 2,
+            "ticks": 6316850,
+            "root": true,
+            "cpu_100ns": 5937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1869238,
+            "root": true,
+            "cpu_100ns": 1718750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1277524,
+            "root": true,
+            "cpu_100ns": 1250000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": -1,
+            "ticks": 5897177,
+            "root": true,
+            "cpu_100ns": 5156250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 0,
+            "resume": 2,
+            "ticks": 1249502,
+            "root": true,
+            "cpu_100ns": 1250000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": 1,
+            "ticks": 175675,
+            "root": true,
+            "cpu_100ns": 156250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 1,
+            "resume": 2,
+            "ticks": 3613685,
+            "root": true,
+            "cpu_100ns": 3281250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1166828,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": 2,
+            "ticks": 921721,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": -1,
+            "ticks": 4791739,
+            "root": true,
+            "cpu_100ns": 4218750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "china",
+            "state": 0,
+            "resume": 2,
+            "ticks": 1539303,
+            "root": true,
+            "cpu_100ns": 1406250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "china",
+            "state": 2,
+            "resume": 2,
+            "ticks": 507537,
+            "root": true,
+            "cpu_100ns": 468750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "china",
+            "state": 2,
+            "resume": 2,
+            "ticks": 852176,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "china",
+            "state": 2,
+            "resume": 2,
+            "ticks": 512650,
+            "root": true,
+            "cpu_100ns": 468750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "china",
+            "state": 2,
+            "resume": 2,
+            "ticks": 674465,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "china",
+            "state": 2,
+            "resume": 2,
+            "ticks": 573985,
+            "root": true,
+            "cpu_100ns": 468750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "china",
+            "state": 2,
+            "resume": -1,
+            "ticks": 946490,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          }
+        ],
+        "read_bytes": 61446912,
+        "write_bytes": 1503087
+      },
+      "timer_ms": 58884,
+      "manage_ms": 57008,
+      "dispatch_to_capture_ticks": 589832168,
+      "frequency": 10000000,
+      "failure_lines": 1
+    },
+    {
+      "key": "C003",
+      "attached": false,
+      "historical": false,
+      "stop": "unsupported event",
+      "opening_answers": 0,
+      "map": null,
+      "work": {
+        "additions": [
+          {
+            "nation": "austria",
+            "kind": "ca",
+            "count": 1
+          },
+          {
+            "nation": "france",
+            "kind": "cl",
+            "count": 1
+          },
+          {
+            "nation": "japan",
+            "kind": "cl",
+            "count": 1
+          }
+        ],
+        "removed": 0,
+        "orders": [
+          {
+            "nation": "britain",
+            "kind": "ca",
+            "count": 3
+          },
+          {
+            "nation": "britain",
+            "kind": "tb",
+            "count": 2
+          },
+          {
+            "nation": "france",
+            "kind": "ca",
+            "count": 1
+          },
+          {
+            "nation": "france",
+            "kind": "cl",
+            "count": 4
+          },
+          {
+            "nation": "usa",
+            "kind": "cl",
+            "count": 6
+          },
+          {
+            "nation": "usa",
+            "kind": "tb",
+            "count": 2
+          }
+        ],
+        "builds": 18,
+        "linked_new_hulls": 4,
+        "treasury": 1016135232.0
+      },
+      "profile": null,
+      "timer_ms": 67966,
+      "manage_ms": 66124,
+      "dispatch_to_capture_ticks": 680642187,
+      "frequency": 10000000,
+      "failure_lines": 5
+    },
+    {
+      "key": "C004",
+      "attached": false,
+      "historical": false,
+      "stop": "complete",
+      "opening_answers": 0,
+      "map": {
+        "elapsed_ms": 36162,
+        "answers": 5,
+        "prompt_ms": 75
+      },
+      "work": {
+        "additions": [
+          {
+            "nation": "china",
+            "kind": "bb",
+            "count": 1
+          },
+          {
+            "nation": "france",
+            "kind": "cl",
+            "count": 1
+          },
+          {
+            "nation": "italy",
+            "kind": "ca",
+            "count": 1
+          },
+          {
+            "nation": "spain",
+            "kind": "tb",
+            "count": 1
+          },
+          {
+            "nation": "usa",
+            "kind": "bb",
+            "count": 1
+          }
+        ],
+        "removed": 0,
+        "orders": [
+          {
+            "nation": "britain",
+            "kind": "ca",
+            "count": 2
+          },
+          {
+            "nation": "britain",
+            "kind": "tb",
+            "count": 3
+          },
+          {
+            "nation": "china",
+            "kind": "bb",
+            "count": 2
+          },
+          {
+            "nation": "france",
+            "kind": "ca",
+            "count": 1
+          },
+          {
+            "nation": "france",
+            "kind": "cl",
+            "count": 4
+          },
+          {
+            "nation": "usa",
+            "kind": "cl",
+            "count": 3
+          },
+          {
+            "nation": "usa",
+            "kind": "tb",
+            "count": 2
+          }
+        ],
+        "builds": 17,
+        "linked_new_hulls": 6,
+        "treasury": 1017122304.0
+      },
+      "profile": null,
+      "timer_ms": 35539,
+      "manage_ms": 33767,
+      "dispatch_to_capture_ticks": 356389896,
+      "frequency": 10000000,
+      "failure_lines": 0
+    },
+    {
+      "key": "C005",
+      "attached": true,
+      "historical": false,
+      "stop": "complete",
+      "opening_answers": 0,
+      "map": {
+        "elapsed_ms": 46131,
+        "answers": 6,
+        "prompt_ms": 93
+      },
+      "work": {
+        "additions": [
+          {
+            "nation": "austria",
+            "kind": "ca",
+            "count": 1
+          },
+          {
+            "nation": "france",
+            "kind": "cl",
+            "count": 1
+          },
+          {
+            "nation": "japan",
+            "kind": "bb",
+            "count": 1
+          },
+          {
+            "nation": "russia",
+            "kind": "ca",
+            "count": 1
+          },
+          {
+            "nation": "spain",
+            "kind": "bb",
+            "count": 1
+          }
+        ],
+        "removed": 4,
+        "orders": [
+          {
+            "nation": "britain",
+            "kind": "ca",
+            "count": 2
+          },
+          {
+            "nation": "britain",
+            "kind": "tb",
+            "count": 3
+          },
+          {
+            "nation": "france",
+            "kind": "ca",
+            "count": 1
+          },
+          {
+            "nation": "france",
+            "kind": "cl",
+            "count": 4
+          },
+          {
+            "nation": "russia",
+            "kind": "tb",
+            "count": 3
+          },
+          {
+            "nation": "usa",
+            "kind": "cl",
+            "count": 3
+          },
+          {
+            "nation": "usa",
+            "kind": "tb",
+            "count": 1
+          }
+        ],
+        "builds": 17,
+        "linked_new_hulls": 4,
+        "treasury": 1019060736.0
+      },
+      "profile": {
+        "source": "detached-german-replay",
+        "performance_credit": false,
+        "frequency": 10000000,
+        "timer_ms": 43544,
+        "span_ticks": 435443781,
+        "gap_ticks": 24230515,
+        "other_ticks": 1795,
+        "managed_ticks": {
+          "setup": 6272,
+          "first": 128353755,
+          "repeat": 133075256,
+          "unresolved": 0,
+          "outside": 149776188
+        },
+        "starts": 5,
+        "retry_min": 5,
+        "at_limit": 0,
+        "nations": {
+          "britain": {
+            "starts": 0,
+            "costs": [
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 234088,
+                "cpu_100ns": 0,
+                "managed_bytes": 9800
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 3387,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Clone",
+                "calls": 5,
+                "ticks": 205004,
+                "cpu_100ns": 312500,
+                "managed_bytes": 560
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 27,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 1,
+                "ticks": 4335,
+                "cpu_100ns": 0,
+                "managed_bytes": 2784
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 187460,
+                "cpu_100ns": 156250,
+                "managed_bytes": 21032
+              }
+            ]
+          },
+          "france": {
+            "starts": 1,
+            "costs": [
+              {
+                "stage": "first",
+                "operation": "GenerateShip",
+                "calls": 17,
+                "ticks": 25836332,
+                "cpu_100ns": 25781250,
+                "managed_bytes": 15240
+              },
+              {
+                "stage": "first",
+                "operation": "Reduce",
+                "calls": 1,
+                "ticks": 87743,
+                "cpu_100ns": 156250,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "first",
+                "operation": "Tonnage",
+                "calls": 1,
+                "ticks": 302412,
+                "cpu_100ns": 312500,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 204371,
+                "cpu_100ns": 312500,
+                "managed_bytes": 112
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 10228,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Clone",
+                "calls": 5,
+                "ticks": 178730,
+                "cpu_100ns": 0,
+                "managed_bytes": 560
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 1931,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 3,
+                "ticks": 142444,
+                "cpu_100ns": 156250,
+                "managed_bytes": 11816
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 68904,
+                "cpu_100ns": 156250,
+                "managed_bytes": 120
+              },
+              {
+                "stage": "outside",
+                "operation": "Model",
+                "calls": 2,
+                "ticks": 4714940,
+                "cpu_100ns": 4687500,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Parts",
+                "calls": 20,
+                "ticks": 65516387,
+                "cpu_100ns": 61093750,
+                "managed_bytes": 1224
+              },
+              {
+                "stage": "outside",
+                "operation": "Shared",
+                "calls": 1,
+                "ticks": 992,
+                "cpu_100ns": 0,
+                "managed_bytes": 1072
+              },
+              {
+                "stage": "repeat",
+                "operation": "GenerateShip",
+                "calls": 34,
+                "ticks": 50373997,
+                "cpu_100ns": 50000000,
+                "managed_bytes": 1312
+              },
+              {
+                "stage": "repeat",
+                "operation": "Reduce",
+                "calls": 2,
+                "ticks": 9225590,
+                "cpu_100ns": 9062500,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "repeat",
+                "operation": "Tonnage",
+                "calls": 2,
+                "ticks": 537970,
+                "cpu_100ns": 312500,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "setup",
+                "operation": "GenerateShip",
+                "calls": 1,
+                "ticks": 6125,
+                "cpu_100ns": 0,
+                "managed_bytes": 2104
+              }
+            ]
+          },
+          "usa": {
+            "starts": 0,
+            "costs": [
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 155022,
+                "cpu_100ns": 312500,
+                "managed_bytes": 224
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 998,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Clone",
+                "calls": 4,
+                "ticks": 144087,
+                "cpu_100ns": 0,
+                "managed_bytes": 448
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 1657,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 1,
+                "ticks": 30,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 35413,
+                "cpu_100ns": 0,
+                "managed_bytes": 96
+              }
+            ]
+          },
+          "russia": {
+            "starts": 1,
+            "costs": [
+              {
+                "stage": "first",
+                "operation": "GenerateShip",
+                "calls": 17,
+                "ticks": 17270641,
+                "cpu_100ns": 17343750,
+                "managed_bytes": 656
+              },
+              {
+                "stage": "first",
+                "operation": "Reduce",
+                "calls": 1,
+                "ticks": 318,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "first",
+                "operation": "Tonnage",
+                "calls": 1,
+                "ticks": 417706,
+                "cpu_100ns": 468750,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 835,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 799,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 19,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 3,
+                "ticks": 118726,
+                "cpu_100ns": 156250,
+                "managed_bytes": 328
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 31844,
+                "cpu_100ns": 0,
+                "managed_bytes": 120
+              },
+              {
+                "stage": "outside",
+                "operation": "Model",
+                "calls": 2,
+                "ticks": 3679823,
+                "cpu_100ns": 3750000,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Parts",
+                "calls": 23,
+                "ticks": 32198708,
+                "cpu_100ns": 30468750,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Shared",
+                "calls": 1,
+                "ticks": 8,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "repeat",
+                "operation": "GenerateShip",
+                "calls": 52,
+                "ticks": 53067840,
+                "cpu_100ns": 51875000,
+                "managed_bytes": 2000
+              },
+              {
+                "stage": "repeat",
+                "operation": "Reduce",
+                "calls": 4,
+                "ticks": 19487435,
+                "cpu_100ns": 19687500,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "repeat",
+                "operation": "Tonnage",
+                "calls": 3,
+                "ticks": 382424,
+                "cpu_100ns": 312500,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "setup",
+                "operation": "GenerateShip",
+                "calls": 1,
+                "ticks": 37,
+                "cpu_100ns": 0,
+                "managed_bytes": 32
+              }
+            ]
+          },
+          "italy": {
+            "starts": 0,
+            "costs": [
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 505,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 297,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 1802,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 1,
+                "ticks": 11,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 103750,
+                "cpu_100ns": 156250,
+                "managed_bytes": 96
+              }
+            ]
+          },
+          "austria": {
+            "starts": 1,
+            "costs": [
+              {
+                "stage": "first",
+                "operation": "GenerateShip",
+                "calls": 19,
+                "ticks": 20349485,
+                "cpu_100ns": 20312500,
+                "managed_bytes": 720
+              },
+              {
+                "stage": "first",
+                "operation": "Reduce",
+                "calls": 2,
+                "ticks": 21276328,
+                "cpu_100ns": 20937500,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "first",
+                "operation": "Tonnage",
+                "calls": 2,
+                "ticks": 164846,
+                "cpu_100ns": 156250,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 515,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 406,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 16,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 3,
+                "ticks": 159833,
+                "cpu_100ns": 156250,
+                "managed_bytes": 216
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 18826,
+                "cpu_100ns": 0,
+                "managed_bytes": 120
+              },
+              {
+                "stage": "outside",
+                "operation": "Model",
+                "calls": 2,
+                "ticks": 3953415,
+                "cpu_100ns": 3906250,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Parts",
+                "calls": 6,
+                "ticks": 4313708,
+                "cpu_100ns": 3906250,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Shared",
+                "calls": 1,
+                "ticks": 7,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "setup",
+                "operation": "GenerateShip",
+                "calls": 1,
+                "ticks": 39,
+                "cpu_100ns": 0,
+                "managed_bytes": 32
+              }
+            ]
+          },
+          "japan": {
+            "starts": 1,
+            "costs": [
+              {
+                "stage": "first",
+                "operation": "GenerateShip",
+                "calls": 17,
+                "ticks": 26057628,
+                "cpu_100ns": 25781250,
+                "managed_bytes": 656
+              },
+              {
+                "stage": "first",
+                "operation": "Reduce",
+                "calls": 1,
+                "ticks": 142743,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "first",
+                "operation": "Tonnage",
+                "calls": 1,
+                "ticks": 520676,
+                "cpu_100ns": 468750,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 1302,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 830,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 16862,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 3,
+                "ticks": 156144,
+                "cpu_100ns": 156250,
+                "managed_bytes": 320
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 23820,
+                "cpu_100ns": 0,
+                "managed_bytes": 96
+              },
+              {
+                "stage": "outside",
+                "operation": "Model",
+                "calls": 2,
+                "ticks": 5307387,
+                "cpu_100ns": 5312500,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Parts",
+                "calls": 12,
+                "ticks": 6524498,
+                "cpu_100ns": 6718750,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Shared",
+                "calls": 1,
+                "ticks": 7,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "setup",
+                "operation": "GenerateShip",
+                "calls": 1,
+                "ticks": 35,
+                "cpu_100ns": 0,
+                "managed_bytes": 32
+              }
+            ]
+          },
+          "spain": {
+            "starts": 1,
+            "costs": [
+              {
+                "stage": "first",
+                "operation": "GenerateShip",
+                "calls": 17,
+                "ticks": 15815165,
+                "cpu_100ns": 15937500,
+                "managed_bytes": 656
+              },
+              {
+                "stage": "first",
+                "operation": "Reduce",
+                "calls": 1,
+                "ticks": 405,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "first",
+                "operation": "Tonnage",
+                "calls": 1,
+                "ticks": 111327,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 904,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 534,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 1010,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 3,
+                "ticks": 152960,
+                "cpu_100ns": 0,
+                "managed_bytes": 208
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 35229,
+                "cpu_100ns": 156250,
+                "managed_bytes": 96
+              },
+              {
+                "stage": "outside",
+                "operation": "Model",
+                "calls": 2,
+                "ticks": 3264904,
+                "cpu_100ns": 3281250,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Parts",
+                "calls": 18,
+                "ticks": 17826022,
+                "cpu_100ns": 16718750,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Shared",
+                "calls": 1,
+                "ticks": 7,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "setup",
+                "operation": "GenerateShip",
+                "calls": 1,
+                "ticks": 36,
+                "cpu_100ns": 0,
+                "managed_bytes": 32
+              }
+            ]
+          },
+          "china": {
+            "starts": 0,
+            "costs": [
+              {
+                "stage": "outside",
+                "operation": "Build",
+                "calls": 1,
+                "ticks": 3745,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "BuildSubs",
+                "calls": 1,
+                "ticks": 9996,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "DeleteDesigns",
+                "calls": 1,
+                "ticks": 18,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "GenerateDesigns",
+                "calls": 1,
+                "ticks": 15,
+                "cpu_100ns": 0,
+                "managed_bytes": 0
+              },
+              {
+                "stage": "outside",
+                "operation": "Manage",
+                "calls": 2,
+                "ticks": 55706,
+                "cpu_100ns": 0,
+                "managed_bytes": 96
+              }
+            ]
+          }
+        },
+        "whole": {
+          "frequency": 10000000,
+          "interactive_ticks": 461303172,
+          "scope_ticks": 423532965,
+          "gap_ticks": 30843668,
+          "outer_ticks": 989315,
+          "after_capture_ticks": 5937224,
+          "by_operation": {
+            "Turn": {
+              "calls": 46,
+              "ticks": 4027976,
+              "cpu_100ns": 4062500,
+              "managed_bytes": 41296
+            },
+            "UpdateCost": {
+              "calls": 1,
+              "ticks": 1075,
+              "cpu_100ns": 0,
+              "managed_bytes": 0
+            },
+            "Cache": {
+              "calls": 10,
+              "ticks": 79473,
+              "cpu_100ns": 0,
+              "managed_bytes": 0
+            },
+            "Advance": {
+              "calls": 10,
+              "ticks": 273538,
+              "cpu_100ns": 0,
+              "managed_bytes": 0
+            },
+            "CheckTech": {
+              "calls": 10,
+              "ticks": 1692585,
+              "cpu_100ns": 1718750,
+              "managed_bytes": 0
+            },
+            "Tasks": {
+              "calls": 27,
+              "ticks": 1481368,
+              "cpu_100ns": 1562500,
+              "managed_bytes": 1280
+            },
+            "Navmesh": {
+              "calls": 52,
+              "ticks": 4298,
+              "cpu_100ns": 0,
+              "managed_bytes": 0
+            },
+            "Refit": {
+              "calls": 9,
+              "ticks": 348587,
+              "cpu_100ns": 312500,
+              "managed_bytes": 1256
+            },
+            "Manage": {
+              "calls": 18,
+              "ticks": 560952,
+              "cpu_100ns": 625000,
+              "managed_bytes": 21872
+            },
+            "DeleteDesigns": {
+              "calls": 9,
+              "ticks": 23342,
+              "cpu_100ns": 0,
+              "managed_bytes": 0
+            },
+            "GenerateDesigns": {
+              "calls": 19,
+              "ticks": 734498,
+              "cpu_100ns": 625000,
+              "managed_bytes": 15672
+            },
+            "Build": {
+              "calls": 9,
+              "ticks": 601287,
+              "cpu_100ns": 625000,
+              "managed_bytes": 10136
+            },
+            "Clone": {
+              "calls": 17,
+              "ticks": 594720,
+              "cpu_100ns": 312500,
+              "managed_bytes": 1904
+            },
+            "BuildSubs": {
+              "calls": 9,
+              "ticks": 27475,
+              "cpu_100ns": 0,
+              "managed_bytes": 0
+            },
+            "Shared": {
+              "calls": 5,
+              "ticks": 1021,
+              "cpu_100ns": 0,
+              "managed_bytes": 1072
+            },
+            "Model": {
+              "calls": 10,
+              "ticks": 20920469,
+              "cpu_100ns": 20937500,
+              "managed_bytes": 0
+            },
+            "GenerateShip": {
+              "calls": 178,
+              "ticks": 208777360,
+              "cpu_100ns": 207031250,
+              "managed_bytes": 23472
+            },
+            "Parts": {
+              "calls": 79,
+              "ticks": 126379323,
+              "cpu_100ns": 118906250,
+              "managed_bytes": 1224
+            },
+            "Reduce": {
+              "calls": 12,
+              "ticks": 50220562,
+              "cpu_100ns": 49843750,
+              "managed_bytes": 0
+            },
+            "Tonnage": {
+              "calls": 11,
+              "ticks": 2437361,
+              "cpu_100ns": 2031250,
+              "managed_bytes": 0
+            },
+            "Move": {
+              "calls": 18,
+              "ticks": 1370649,
+              "cpu_100ns": 1250000,
+              "managed_bytes": 1256
+            },
+            "Save": {
+              "calls": 1,
+              "ticks": 2975046,
+              "cpu_100ns": 2968750,
+              "managed_bytes": 0
+            }
+          },
+          "by_state": [
+            {
+              "kind": "GenerateShip",
+              "state": 0,
+              "calls": 5,
+              "ticks": 6272,
+              "cpu_100ns": 0,
+              "managed_bytes": 2232
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 1,
+              "calls": 10,
+              "ticks": 112772,
+              "cpu_100ns": 0,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 2,
+              "calls": 10,
+              "ticks": 99780897,
+              "cpu_100ns": 99062500,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 3,
+              "calls": 10,
+              "ticks": 20940597,
+              "cpu_100ns": 20937500,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 4,
+              "calls": 10,
+              "ticks": 42634091,
+              "cpu_100ns": 42812500,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 5,
+              "calls": 10,
+              "ticks": 136554,
+              "cpu_100ns": 312500,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 6,
+              "calls": 10,
+              "ticks": 44267,
+              "cpu_100ns": 0,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 7,
+              "calls": 10,
+              "ticks": 152279,
+              "cpu_100ns": 0,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 8,
+              "calls": 10,
+              "ticks": 961,
+              "cpu_100ns": 0,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 9,
+              "calls": 10,
+              "ticks": 394,
+              "cpu_100ns": 0,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 10,
+              "calls": 10,
+              "ticks": 3444197,
+              "cpu_100ns": 3281250,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 11,
+              "calls": 10,
+              "ticks": 18111967,
+              "cpu_100ns": 16718750,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 12,
+              "calls": 10,
+              "ticks": 3314,
+              "cpu_100ns": 0,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 13,
+              "calls": 10,
+              "ticks": 780923,
+              "cpu_100ns": 781250,
+              "managed_bytes": 12576
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 14,
+              "calls": 10,
+              "ticks": 5953,
+              "cpu_100ns": 0,
+              "managed_bytes": 3768
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 15,
+              "calls": 10,
+              "ticks": 17629297,
+              "cpu_100ns": 17500000,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 17,
+              "calls": 2,
+              "ticks": 4023869,
+              "cpu_100ns": 4062500,
+              "managed_bytes": 64
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 18,
+              "calls": 10,
+              "ticks": 338337,
+              "cpu_100ns": 625000,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 19,
+              "calls": 1,
+              "ticks": 55718,
+              "cpu_100ns": 156250,
+              "managed_bytes": 32
+            },
+            {
+              "kind": "GenerateShip",
+              "state": 20,
+              "calls": 10,
+              "ticks": 574701,
+              "cpu_100ns": 781250,
+              "managed_bytes": 320
+            },
+            {
+              "kind": "Parts",
+              "state": 0,
+              "calls": 10,
+              "ticks": 8083015,
+              "cpu_100ns": 8125000,
+              "managed_bytes": 1224
+            },
+            {
+              "kind": "Parts",
+              "state": 1,
+              "calls": 16,
+              "ticks": 35084346,
+              "cpu_100ns": 33593750,
+              "managed_bytes": 0
+            },
+            {
+              "kind": "Parts",
+              "state": 2,
+              "calls": 53,
+              "ticks": 83211962,
+              "cpu_100ns": 77187500,
+              "managed_bytes": 0
+            }
+          ]
+        },
+        "operations": {
+          "Build": {
+            "calls": 9,
+            "ticks": 601287,
+            "cpu_100ns": 625000,
+            "managed_bytes": 10136
+          },
+          "BuildSubs": {
+            "calls": 9,
+            "ticks": 27475,
+            "cpu_100ns": 0,
+            "managed_bytes": 0
+          },
+          "Clone": {
+            "calls": 14,
+            "ticks": 527821,
+            "cpu_100ns": 312500,
+            "managed_bytes": 1568
+          },
+          "DeleteDesigns": {
+            "calls": 9,
+            "ticks": 23342,
+            "cpu_100ns": 0,
+            "managed_bytes": 0
+          },
+          "GenerateDesigns": {
+            "calls": 19,
+            "ticks": 734498,
+            "cpu_100ns": 625000,
+            "managed_bytes": 15672
+          },
+          "Manage": {
+            "calls": 18,
+            "ticks": 560952,
+            "cpu_100ns": 625000,
+            "managed_bytes": 21872
+          },
+          "GenerateShip": {
+            "calls": 178,
+            "ticks": 208777360,
+            "cpu_100ns": 207031250,
+            "managed_bytes": 23472
+          },
+          "Reduce": {
+            "calls": 12,
+            "ticks": 50220562,
+            "cpu_100ns": 49843750,
+            "managed_bytes": 0
+          },
+          "Tonnage": {
+            "calls": 11,
+            "ticks": 2437361,
+            "cpu_100ns": 2031250,
+            "managed_bytes": 0
+          },
+          "Model": {
+            "calls": 10,
+            "ticks": 20920469,
+            "cpu_100ns": 20937500,
+            "managed_bytes": 0
+          },
+          "Parts": {
+            "calls": 79,
+            "ticks": 126379323,
+            "cpu_100ns": 118906250,
+            "managed_bytes": 1224
+          },
+          "Shared": {
+            "calls": 5,
+            "ticks": 1021,
+            "cpu_100ns": 0,
+            "managed_bytes": 1072
+          }
+        },
+        "manager_totals": {
+          "britain": {
+            "starts": 0,
+            "ticks": 634301
+          },
+          "france": {
+            "starts": 1,
+            "ticks": 157209096
+          },
+          "usa": {
+            "starts": 0,
+            "ticks": 337207
+          },
+          "russia": {
+            "starts": 1,
+            "ticks": 126657163
+          },
+          "italy": {
+            "starts": 0,
+            "ticks": 106365
+          },
+          "austria": {
+            "starts": 1,
+            "ticks": 50237424
+          },
+          "japan": {
+            "starts": 1,
+            "ticks": 38751932
+          },
+          "spain": {
+            "starts": 1,
+            "ticks": 37208503
+          },
+          "china": {
+            "starts": 0,
+            "ticks": 69480
+          }
+        },
+        "parts_steps": [
+          {
+            "nation": "france",
+            "state": 0,
+            "resume": 1,
+            "ticks": 364628,
+            "root": true,
+            "cpu_100ns": 312500,
+            "managed_bytes": 1224
+          },
+          {
+            "nation": "france",
+            "state": 1,
+            "resume": 2,
+            "ticks": 11406973,
+            "root": true,
+            "cpu_100ns": 11406250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 2455312,
+            "root": true,
+            "cpu_100ns": 2343750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1071261,
+            "root": true,
+            "cpu_100ns": 1093750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 4317584,
+            "root": true,
+            "cpu_100ns": 3906250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 718412,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": -1,
+            "ticks": 3765604,
+            "root": true,
+            "cpu_100ns": 3125000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 0,
+            "resume": 1,
+            "ticks": 248488,
+            "root": true,
+            "cpu_100ns": 156250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 1,
+            "resume": 2,
+            "ticks": 3875760,
+            "root": true,
+            "cpu_100ns": 3593750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 796906,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 920173,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 5863893,
+            "root": true,
+            "cpu_100ns": 5156250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": -1,
+            "ticks": 4906785,
+            "root": true,
+            "cpu_100ns": 4843750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 0,
+            "resume": 1,
+            "ticks": 229898,
+            "root": true,
+            "cpu_100ns": 312500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 1,
+            "resume": 2,
+            "ticks": 11134244,
+            "root": true,
+            "cpu_100ns": 10312500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 2303179,
+            "root": true,
+            "cpu_100ns": 2343750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 3137512,
+            "root": true,
+            "cpu_100ns": 2968750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 4670151,
+            "root": true,
+            "cpu_100ns": 4218750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": 2,
+            "ticks": 788357,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "france",
+            "state": 2,
+            "resume": -1,
+            "ticks": 2541267,
+            "root": true,
+            "cpu_100ns": 2031250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 0,
+            "resume": 2,
+            "ticks": 1863266,
+            "root": true,
+            "cpu_100ns": 1875000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 1,
+            "ticks": 866411,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 1,
+            "resume": 2,
+            "ticks": 1143188,
+            "root": true,
+            "cpu_100ns": 1093750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 2,
+            "ticks": 595467,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 2,
+            "ticks": 2188673,
+            "root": true,
+            "cpu_100ns": 2031250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 2,
+            "ticks": 3229735,
+            "root": true,
+            "cpu_100ns": 2812500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": -1,
+            "ticks": 1749725,
+            "root": true,
+            "cpu_100ns": 1562500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 0,
+            "resume": 2,
+            "ticks": 1274951,
+            "root": true,
+            "cpu_100ns": 1406250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 1,
+            "ticks": 407451,
+            "root": true,
+            "cpu_100ns": 312500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 1,
+            "resume": 2,
+            "ticks": 925140,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 2,
+            "ticks": 510549,
+            "root": true,
+            "cpu_100ns": 468750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": -1,
+            "ticks": 3364036,
+            "root": true,
+            "cpu_100ns": 3437500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 0,
+            "resume": 2,
+            "ticks": 819315,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 1,
+            "ticks": 160558,
+            "root": true,
+            "cpu_100ns": 156250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 1,
+            "resume": 2,
+            "ticks": 738840,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 2,
+            "ticks": 521883,
+            "root": true,
+            "cpu_100ns": 468750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 2,
+            "ticks": 2055297,
+            "root": true,
+            "cpu_100ns": 2031250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": -1,
+            "ticks": 1926691,
+            "root": true,
+            "cpu_100ns": 1875000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 0,
+            "resume": 2,
+            "ticks": 2082389,
+            "root": true,
+            "cpu_100ns": 1875000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 1,
+            "ticks": 1415066,
+            "root": true,
+            "cpu_100ns": 1406250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 1,
+            "resume": 2,
+            "ticks": 963504,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": 2,
+            "ticks": 538932,
+            "root": true,
+            "cpu_100ns": 468750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "russia",
+            "state": 2,
+            "resume": -1,
+            "ticks": 2857641,
+            "root": true,
+            "cpu_100ns": 2656250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "austria",
+            "state": 0,
+            "resume": 2,
+            "ticks": 519042,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "austria",
+            "state": 2,
+            "resume": 1,
+            "ticks": 328550,
+            "root": true,
+            "cpu_100ns": 312500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "austria",
+            "state": 1,
+            "resume": 2,
+            "ticks": 652456,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "austria",
+            "state": 2,
+            "resume": 2,
+            "ticks": 390805,
+            "root": true,
+            "cpu_100ns": 312500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "austria",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1312505,
+            "root": true,
+            "cpu_100ns": 1093750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "austria",
+            "state": 2,
+            "resume": -1,
+            "ticks": 1110350,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 0,
+            "resume": 1,
+            "ticks": 35198,
+            "root": true,
+            "cpu_100ns": 0,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 1,
+            "resume": 1,
+            "ticks": 4384,
+            "root": true,
+            "cpu_100ns": 0,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 1,
+            "resume": 1,
+            "ticks": 162216,
+            "root": true,
+            "cpu_100ns": 156250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 1,
+            "resume": 2,
+            "ticks": 826264,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": 2,
+            "ticks": 366271,
+            "root": true,
+            "cpu_100ns": 312500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": 2,
+            "ticks": 797575,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": 2,
+            "ticks": 550717,
+            "root": true,
+            "cpu_100ns": 468750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": 2,
+            "ticks": 537230,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1367842,
+            "root": true,
+            "cpu_100ns": 1406250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": 2,
+            "ticks": 973513,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 2,
+            "resume": 1,
+            "ticks": 212623,
+            "root": true,
+            "cpu_100ns": 156250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "japan",
+            "state": 1,
+            "resume": -1,
+            "ticks": 690665,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 0,
+            "resume": 2,
+            "ticks": 645840,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 2,
+            "resume": 2,
+            "ticks": 414075,
+            "root": true,
+            "cpu_100ns": 312500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 2,
+            "resume": 1,
+            "ticks": 11690,
+            "root": true,
+            "cpu_100ns": 0,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 1,
+            "resume": 1,
+            "ticks": 11738,
+            "root": true,
+            "cpu_100ns": 0,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 1,
+            "resume": 1,
+            "ticks": 161633,
+            "root": true,
+            "cpu_100ns": 156250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 1,
+            "resume": 2,
+            "ticks": 892113,
+            "root": true,
+            "cpu_100ns": 937500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 2,
+            "resume": 2,
+            "ticks": 462845,
+            "root": true,
+            "cpu_100ns": 468750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 2,
+            "resume": 2,
+            "ticks": 613685,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 2,
+            "resume": 2,
+            "ticks": 474631,
+            "root": true,
+            "cpu_100ns": 468750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 2,
+            "resume": 2,
+            "ticks": 2815108,
+            "root": true,
+            "cpu_100ns": 2812500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 2,
+            "resume": 2,
+            "ticks": 1431091,
+            "root": true,
+            "cpu_100ns": 1406250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 2,
+            "resume": 2,
+            "ticks": 692205,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 2,
+            "resume": 2,
+            "ticks": 808013,
+            "root": true,
+            "cpu_100ns": 781250,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 2,
+            "resume": 2,
+            "ticks": 3074407,
+            "root": true,
+            "cpu_100ns": 2812500,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 2,
+            "resume": 2,
+            "ticks": 3119745,
+            "root": true,
+            "cpu_100ns": 2343750,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 2,
+            "resume": 2,
+            "ticks": 681012,
+            "root": true,
+            "cpu_100ns": 625000,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 2,
+            "resume": 1,
+            "ticks": 20963,
+            "root": true,
+            "cpu_100ns": 0,
+            "managed_bytes": 0
+          },
+          {
+            "nation": "spain",
+            "state": 1,
+            "resume": -1,
+            "ticks": 1495228,
+            "root": true,
+            "cpu_100ns": 1406250,
+            "managed_bytes": 0
+          }
+        ],
+        "read_bytes": 52668672,
+        "write_bytes": 1500969
+      },
+      "timer_ms": 45429,
+      "manage_ms": 43544,
+      "dispatch_to_capture_ticks": 455365948,
+      "frequency": 10000000,
+      "failure_lines": 5
+    }
+  ],
+  "pairs": [
+    {
+      "attached": "C002",
+      "plain": "C003",
+      "differences": [
+        "failure_lines",
+        "additions",
+        "removed",
+        "orders",
+        "builds",
+        "linked_new_hulls",
+        "treasury",
+        "arrival_unobserved"
+      ],
+      "overhead_ms": null,
+      "hidden_search_equivalence": null
+    },
+    {
+      "attached": "C005",
+      "plain": "C004",
+      "differences": [
+        "failure_lines",
+        "additions",
+        "removed",
+        "orders",
+        "linked_new_hulls",
+        "treasury",
+        "arrival_answers"
+      ],
+      "overhead_ms": null,
+      "hidden_search_equivalence": null
+    }
+  ]
+}

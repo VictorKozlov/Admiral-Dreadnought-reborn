@@ -1,0 +1,51 @@
+{
+  "version": 1, "start": "1910-01", "months": 15, "seed": 17,
+  "nations": [
+    {"id":"north", "inputs":{"annual":12000000000,"army":1200000000,"cash":200000000,"fleet":0,"orders":0}},
+    {"id":"south", "inputs":{"annual":9000000000,"army":950000000,"cash":150000000,"fleet":0,"orders":0}}
+  ],
+  "events": [],
+  "routes": {
+    "version": 1,
+    "provinces": [
+      {"id":"headland","owner":"north","annual":1200000000,"ports":["haven"]},
+      {"id":"strait","owner":"south","annual":1000000000,"ports":["bay","outer"]}
+    ],
+    "links": [
+      {"id":"sound","from":"haven","to":"bay","annual":240000000},
+      {"id":"ocean","from":"haven","to":"outer","annual":120000000}
+    ],
+    "changes": [
+      {"id":"occupation","month":6,"kind":"capture","province":"strait","nation":"north"},
+      {"id":"restoration","month":7,"kind":"restore","province":"strait"},
+      {"id":"interdict","month":10,"kind":"block","link":"sound"},
+      {"id":"lift_interdiction","month":11,"kind":"lift","link":"sound"}
+    ]
+  },
+  "fleets": {
+    "north": {
+      "home_capacity":10000, "yard_tons":12000, "crew_pool":1500, "oil_per_capita":15000000,
+      "units": {
+        "kite":{"kind":"ship","price":8000000,"weight":1000,"tons":1000,"crew":90},
+        "gull":{"kind":"ship","price":2000000,"weight":500,"tons":500,"crew":45}
+      }
+    }
+  },
+  "movement": {
+    "version": 1,
+    "distances_nm": {"sound":900,"ocean":1200},
+    "forces": [
+      {"id":"screen","nation":"north","port":"haven","nm_per_month":400,
+       "hulls":{"kite":{"range_nm":1000,"fuel_nm":500},"gull":{"range_nm":1400,"fuel_nm":1400,"ready_month":3}}}
+    ],
+    "orders": [
+      {"id":"far_run","month":1,"force":"screen","kind":"sail","link":"ocean"},
+      {"id":"short_run","month":2,"force":"screen","kind":"sail","link":"sound"},
+      {"id":"bunker","month":3,"force":"screen","kind":"refuel"},
+      {"id":"eastbound","month":4,"force":"screen","kind":"sail","link":"sound"},
+      {"id":"foreign_fuel","month":8,"force":"screen","kind":"refuel"},
+      {"id":"westbound","month":9,"force":"screen","kind":"sail","link":"sound"},
+      {"id":"retry","month":11,"force":"screen","kind":"sail","link":"sound"}
+    ]
+  }
+}

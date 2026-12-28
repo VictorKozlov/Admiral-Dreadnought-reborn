@@ -1,0 +1,2879 @@
+{
+  "schema": 1,
+  "model": "province-loss-caps-v1",
+  "build": 20510515,
+  "limits": [
+    "Conditional simulation only. No observation of battle timing, blockade membership or actual receipts.",
+    "Only the listed callbacks, local advances and single directional blockade checks occur.",
+    "The supplied war flag gates the area check only. Fiscal, population and army controls stay peacetime.",
+    "No ownership changes, oil, territorial conquest, automatic orders, political choices or cash transfers.",
+    "Opening commitments, population draw and partner assumptions follow the province simulator.",
+    "Growth-loss release and blockade expiry are named alternatives. No event probabilities or AI choices.",
+    "A reset replaces realized development and clears cached penalties. Earned stocks and front positions survive.",
+    "The joint sensitivity also limits active growth damage. Neither cap changes the raw stock process.",
+    "Spending measures dollars, without an implied discovery, readiness or behavioral outcome."
+  ],
+  "split": "conditional-simulation",
+  "verified_game_replay": false,
+  "holdout_eligible": false,
+  "clean_acceptance_eligible": false,
+  "primary": "s2",
+  "exploratory": "joint2",
+  "settings": 1065,
+  "rules": {
+    "reference": {
+      "counts": {
+        "all": {
+          "cases": 1065,
+          "restored": 102,
+          "rewards": 107,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1323766784.0
+        },
+        "target": {
+          "cases": 3,
+          "restored": 1,
+          "rewards": 1,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1294342144.0
+        },
+        "main": {
+          "cases": 1047,
+          "restored": 102,
+          "rewards": 102,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1323766784.0
+        },
+        "local": {
+          "cases": 405,
+          "restored": 12,
+          "rewards": 12,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1306908672.0
+        },
+        "demand": {
+          "cases": 93,
+          "restored": 2,
+          "rewards": 2,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1150005248.0
+        },
+        "raid": {
+          "cases": 279,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -143632.0
+        },
+        "edge": {
+          "cases": 270,
+          "restored": 88,
+          "rewards": 88,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1323766784.0
+        },
+        "deep": {
+          "cases": 18,
+          "restored": 0,
+          "rewards": 5,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 629377024.0
+        },
+        "1890-normal": {
+          "cases": 355,
+          "restored": 28,
+          "rewards": 29,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 25270560.0
+        },
+        "1920-normal": {
+          "cases": 355,
+          "restored": 37,
+          "rewards": 39,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1323766784.0
+        },
+        "1920-hard": {
+          "cases": 355,
+          "restored": 37,
+          "rewards": 39,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1322337280.0
+        },
+        "edge_hold": {
+          "cases": 162,
+          "restored": 53,
+          "rewards": 53,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1323766784.0
+        },
+        "edge_decay_002": {
+          "cases": 108,
+          "restored": 35,
+          "rewards": 35,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 1322919936.0
+        }
+      },
+      "controls": {
+        "identical": true,
+        "deep_cost": true,
+        "physical_neighbors_ordered": true
+      },
+      "orders": {
+        "groups": 30,
+        "counts": {
+          "none": {
+            "wins": 0,
+            "with_lower_outlay": 0,
+            "erased": 0
+          },
+          "lower": {
+            "wins": 0,
+            "with_lower_outlay": 0,
+            "erased": 0
+          },
+          "higher": {
+            "wins": 0,
+            "with_lower_outlay": 0,
+            "erased": 0
+          }
+        },
+        "demand": [
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 0.9,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -1084772352.0,
+              "research": -294121536.0,
+              "training": -13059704.0,
+              "shipping": -113283392.0,
+              "loss_bill": 462925520.0,
+              "order": 0.0,
+              "capacity": 0.9893946051597595
+            },
+            "lower": {
+              "cash": -1171427328.0,
+              "research": -292843072.0,
+              "training": -13050736.0,
+              "shipping": -22867584.0,
+              "loss_bill": 462960864.0,
+              "order": 0.25,
+              "capacity": 0.9999839067459106
+            },
+            "higher": {
+              "cash": -2857984.0,
+              "research": 309888.0,
+              "training": 13816.0,
+              "shipping": 3631680.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.0008310079574585
+            }
+          },
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 1.0,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -1223586816.0,
+              "research": -298211712.0,
+              "training": -14444464.0,
+              "shipping": -127022464.0,
+              "loss_bill": 512134176.0,
+              "order": 0.0,
+              "capacity": 0.9904147386550903
+            },
+            "lower": {
+              "cash": -1319669760.0,
+              "research": -297070976.0,
+              "training": -14435472.0,
+              "shipping": -27053536.0,
+              "loss_bill": 512169552.0,
+              "order": 0.25,
+              "capacity": 0.9999799132347107
+            },
+            "higher": {
+              "cash": -3222528.0,
+              "research": 282176.0,
+              "training": 13816.0,
+              "shipping": 4015232.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.000745177268982
+            }
+          },
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 1.1,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -1367105536.0,
+              "research": -297216960.0,
+              "training": -15828512.0,
+              "shipping": -140830656.0,
+              "loss_bill": 561321680.0,
+              "order": 0.0,
+              "capacity": 0.9912557601928711
+            },
+            "lower": {
+              "cash": -1472459776.0,
+              "research": -296212160.0,
+              "training": -15819552.0,
+              "shipping": -31463424.0,
+              "loss_bill": 561357072.0,
+              "order": 0.25,
+              "capacity": 0.9999775886535645
+            },
+            "higher": {
+              "cash": -3572736.0,
+              "research": 257792.0,
+              "training": 13776.0,
+              "shipping": 4392896.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.0006753206253052
+            }
+          }
+        ]
+      },
+      "decision": {
+        "result": "reject",
+        "reasons": [
+          "Damage pays in the target bracket",
+          "Damage still pays elsewhere in the main screen",
+          "Damage pays near the deep stored-loss transition"
+        ]
+      }
+    },
+    "s1": {
+      "counts": {
+        "all": {
+          "cases": 1065,
+          "restored": 78,
+          "rewards": 16,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 8,
+          "highest_cash_change": 629377024.0
+        },
+        "target": {
+          "cases": 3,
+          "restored": 1,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -28312576.0
+        },
+        "main": {
+          "cases": 1047,
+          "restored": 78,
+          "rewards": 11,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 8,
+          "highest_cash_change": 450560.0
+        },
+        "local": {
+          "cases": 405,
+          "restored": 12,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -15184.0
+        },
+        "demand": {
+          "cases": 93,
+          "restored": 2,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -243600.0
+        },
+        "raid": {
+          "cases": 279,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -185512.0
+        },
+        "edge": {
+          "cases": 270,
+          "restored": 64,
+          "rewards": 11,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 8,
+          "highest_cash_change": 450560.0
+        },
+        "deep": {
+          "cases": 18,
+          "restored": 0,
+          "rewards": 5,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 629377024.0
+        },
+        "1890-normal": {
+          "cases": 355,
+          "restored": 28,
+          "rewards": 6,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 4,
+          "highest_cash_change": 12290012.0
+        },
+        "1920-normal": {
+          "cases": 355,
+          "restored": 25,
+          "rewards": 5,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 2,
+          "highest_cash_change": 629377024.0
+        },
+        "1920-hard": {
+          "cases": 355,
+          "restored": 25,
+          "rewards": 5,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 2,
+          "highest_cash_change": 628709888.0
+        },
+        "edge_hold": {
+          "cases": 162,
+          "restored": 41,
+          "rewards": 11,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 8,
+          "highest_cash_change": 450560.0
+        },
+        "edge_decay_002": {
+          "cases": 108,
+          "restored": 23,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -288.0
+        }
+      },
+      "controls": {
+        "identical": true,
+        "deep_cost": true,
+        "physical_neighbors_ordered": true
+      },
+      "orders": {
+        "groups": 30,
+        "counts": {
+          "none": {
+            "wins": 0,
+            "with_lower_outlay": 0,
+            "erased": 0
+          },
+          "lower": {
+            "wins": 14,
+            "with_lower_outlay": 14,
+            "erased": 6
+          },
+          "higher": {
+            "wins": 0,
+            "with_lower_outlay": 0,
+            "erased": 0
+          }
+        },
+        "demand": [
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 0.9,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -35416064.0,
+              "research": -32717440.0,
+              "training": -1405736.0,
+              "shipping": -96043712.0,
+              "loss_bill": 49092768.0,
+              "order": 0.0,
+              "capacity": 0.9893946051597595
+            },
+            "lower": {
+              "cash": 2689024.0,
+              "research": -347648.0,
+              "training": -15392.0,
+              "shipping": -3634176.0,
+              "loss_bill": 74501.5390625,
+              "order": 0.25,
+              "capacity": 0.9999839067459106
+            },
+            "higher": {
+              "cash": -2857984.0,
+              "research": 309888.0,
+              "training": 13816.0,
+              "shipping": 3631680.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.0008310079574585
+            }
+          },
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 1.0,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -27902976.0,
+              "research": -29964672.0,
+              "training": -1405288.0,
+              "shipping": -106144256.0,
+              "loss_bill": 49086811.0,
+              "order": 0.0,
+              "capacity": 0.9904147386550903
+            },
+            "lower": {
+              "cash": 2987008.0,
+              "research": -330176.0,
+              "training": -15968.0,
+              "shipping": -4019104.0,
+              "loss_bill": 102872.296875,
+              "order": 0.25,
+              "capacity": 0.9999799132347107
+            },
+            "higher": {
+              "cash": -3222528.0,
+              "research": 282176.0,
+              "training": 13816.0,
+              "shipping": 4015232.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.000745177268982
+            }
+          },
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 1.1,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -20552704.0,
+              "research": -27220288.0,
+              "training": -1404928.0,
+              "shipping": -116074720.0,
+              "loss_bill": 49080451.0,
+              "order": 0.0,
+              "capacity": 0.9912557601928711
+            },
+            "lower": {
+              "cash": 3279872.0,
+              "research": -310912.0,
+              "training": -16488.0,
+              "shipping": -4397632.0,
+              "loss_bill": 125799.6484375,
+              "order": 0.25,
+              "capacity": 0.9999775886535645
+            },
+            "higher": {
+              "cash": -3572736.0,
+              "research": 257792.0,
+              "training": 13776.0,
+              "shipping": 4392896.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.0006753206253052
+            }
+          }
+        ]
+      },
+      "decision": {
+        "result": "reject",
+        "reasons": [
+          "Damage still pays elsewhere in the main screen",
+          "Damage pays near the deep stored-loss transition"
+        ]
+      }
+    },
+    "s2": {
+      "counts": {
+        "all": {
+          "cases": 1065,
+          "restored": 102,
+          "rewards": 22,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 12,
+          "highest_cash_change": 629377024.0
+        },
+        "target": {
+          "cases": 3,
+          "restored": 1,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -28030976.0
+        },
+        "main": {
+          "cases": 1047,
+          "restored": 102,
+          "rewards": 17,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 12,
+          "highest_cash_change": 921600.0
+        },
+        "local": {
+          "cases": 405,
+          "restored": 12,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -15136.0
+        },
+        "demand": {
+          "cases": 93,
+          "restored": 2,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -236912.0
+        },
+        "raid": {
+          "cases": 279,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -174088.0
+        },
+        "edge": {
+          "cases": 270,
+          "restored": 88,
+          "rewards": 17,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 12,
+          "highest_cash_change": 921600.0
+        },
+        "deep": {
+          "cases": 18,
+          "restored": 0,
+          "rewards": 5,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 629377024.0
+        },
+        "1890-normal": {
+          "cases": 355,
+          "restored": 28,
+          "rewards": 6,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 4,
+          "highest_cash_change": 12290012.0
+        },
+        "1920-normal": {
+          "cases": 355,
+          "restored": 37,
+          "rewards": 8,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 4,
+          "highest_cash_change": 629377024.0
+        },
+        "1920-hard": {
+          "cases": 355,
+          "restored": 37,
+          "rewards": 8,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 4,
+          "highest_cash_change": 628709888.0
+        },
+        "edge_hold": {
+          "cases": 162,
+          "restored": 53,
+          "rewards": 17,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 12,
+          "highest_cash_change": 921600.0
+        },
+        "edge_decay_002": {
+          "cases": 108,
+          "restored": 35,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -272.0
+        }
+      },
+      "controls": {
+        "identical": true,
+        "deep_cost": true,
+        "physical_neighbors_ordered": true
+      },
+      "orders": {
+        "groups": 30,
+        "counts": {
+          "none": {
+            "wins": 0,
+            "with_lower_outlay": 0,
+            "erased": 0
+          },
+          "lower": {
+            "wins": 8,
+            "with_lower_outlay": 8,
+            "erased": 2
+          },
+          "higher": {
+            "wins": 0,
+            "with_lower_outlay": 0,
+            "erased": 0
+          }
+        },
+        "demand": [
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 0.9,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -159874048.0,
+              "research": -63718848.0,
+              "training": -2788264.0,
+              "shipping": -98088736.0,
+              "loss_bill": 98186080.0,
+              "order": 0.0,
+              "capacity": 0.9893946051597595
+            },
+            "lower": {
+              "cash": 2500608.0,
+              "research": -394880.0,
+              "training": -17472.0,
+              "shipping": -3637280.0,
+              "loss_bill": 149003.08203125,
+              "order": 0.25,
+              "capacity": 0.9999839067459106
+            },
+            "higher": {
+              "cash": -2857984.0,
+              "research": 309888.0,
+              "training": 13816.0,
+              "shipping": 3631680.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.0008310079574585
+            }
+          },
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 1.0,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -154630144.0,
+              "research": -58393728.0,
+              "training": -2787576.0,
+              "shipping": -108357504.0,
+              "loss_bill": 98174168.0,
+              "order": 0.0,
+              "capacity": 0.9904147386550903
+            },
+            "lower": {
+              "cash": 2721792.0,
+              "research": -389632.0,
+              "training": -18864.0,
+              "shipping": -4023680.0,
+              "loss_bill": 205744.59375,
+              "order": 0.25,
+              "capacity": 0.9999799132347107
+            },
+            "higher": {
+              "cash": -3222528.0,
+              "research": 282176.0,
+              "training": 13816.0,
+              "shipping": 4015232.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.000745177268982
+            }
+          },
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 1.1,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -149537792.0,
+              "research": -53080960.0,
+              "training": -2786928.0,
+              "shipping": -118446624.0,
+              "loss_bill": 98161444.0,
+              "order": 0.0,
+              "capacity": 0.9912557601928711
+            },
+            "lower": {
+              "cash": 2949120.0,
+              "research": -377344.0,
+              "training": -20000.0,
+              "shipping": -4403648.0,
+              "loss_bill": 251599.296875,
+              "order": 0.25,
+              "capacity": 0.9999775886535645
+            },
+            "higher": {
+              "cash": -3572736.0,
+              "research": 257792.0,
+              "training": 13776.0,
+              "shipping": 4392896.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.0006753206253052
+            }
+          }
+        ]
+      },
+      "decision": {
+        "result": "reject",
+        "reasons": [
+          "Damage still pays elsewhere in the main screen",
+          "Damage pays near the deep stored-loss transition"
+        ]
+      }
+    },
+    "s4": {
+      "counts": {
+        "all": {
+          "cases": 1065,
+          "restored": 102,
+          "rewards": 22,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 12,
+          "highest_cash_change": 629377024.0
+        },
+        "target": {
+          "cases": 3,
+          "restored": 1,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -27466752.0
+        },
+        "main": {
+          "cases": 1047,
+          "restored": 102,
+          "rewards": 17,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 12,
+          "highest_cash_change": 923648.0
+        },
+        "local": {
+          "cases": 405,
+          "restored": 12,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -15008.0
+        },
+        "demand": {
+          "cases": 93,
+          "restored": 2,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -223552.0
+        },
+        "raid": {
+          "cases": 279,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -151136.0
+        },
+        "edge": {
+          "cases": 270,
+          "restored": 88,
+          "rewards": 17,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 12,
+          "highest_cash_change": 923648.0
+        },
+        "deep": {
+          "cases": 18,
+          "restored": 0,
+          "rewards": 5,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 629377024.0
+        },
+        "1890-normal": {
+          "cases": 355,
+          "restored": 28,
+          "rewards": 6,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 4,
+          "highest_cash_change": 12290012.0
+        },
+        "1920-normal": {
+          "cases": 355,
+          "restored": 37,
+          "rewards": 8,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 4,
+          "highest_cash_change": 629377024.0
+        },
+        "1920-hard": {
+          "cases": 355,
+          "restored": 37,
+          "rewards": 8,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 4,
+          "highest_cash_change": 628709888.0
+        },
+        "edge_hold": {
+          "cases": 162,
+          "restored": 53,
+          "rewards": 17,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 12,
+          "highest_cash_change": 923648.0
+        },
+        "edge_decay_002": {
+          "cases": 108,
+          "restored": 35,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -240.0
+        }
+      },
+      "controls": {
+        "identical": true,
+        "deep_cost": true,
+        "physical_neighbors_ordered": true
+      },
+      "orders": {
+        "groups": 30,
+        "counts": {
+          "none": {
+            "wins": 0,
+            "with_lower_outlay": 0,
+            "erased": 0
+          },
+          "lower": {
+            "wins": 6,
+            "with_lower_outlay": 6,
+            "erased": 0
+          },
+          "higher": {
+            "wins": 0,
+            "with_lower_outlay": 0,
+            "erased": 0
+          }
+        },
+        "demand": [
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 0.9,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -408815616.0,
+              "research": -125728768.0,
+              "training": -5553336.0,
+              "shipping": -102179072.0,
+              "loss_bill": 196374352.0,
+              "order": 0.0,
+              "capacity": 0.9893946051597595
+            },
+            "lower": {
+              "cash": 2122752.0,
+              "research": -489280.0,
+              "training": -21688.0,
+              "shipping": -3643488.0,
+              "loss_bill": 298006.1640625,
+              "order": 0.25,
+              "capacity": 0.9999839067459106
+            },
+            "higher": {
+              "cash": -2857984.0,
+              "research": 309888.0,
+              "training": 13816.0,
+              "shipping": 3631680.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.0008310079574585
+            }
+          },
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 1.0,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -408096768.0,
+              "research": -115254720.0,
+              "training": -5552160.0,
+              "shipping": -112784096.0,
+              "loss_bill": 196350528.0,
+              "order": 0.0,
+              "capacity": 0.9904147386550903
+            },
+            "lower": {
+              "cash": 2189312.0,
+              "research": -509504.0,
+              "training": -24656.0,
+              "shipping": -4032896.0,
+              "loss_bill": 411489.1875,
+              "order": 0.25,
+              "capacity": 0.9999799132347107
+            },
+            "higher": {
+              "cash": -3222528.0,
+              "research": 282176.0,
+              "training": 13816.0,
+              "shipping": 4015232.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.000745177268982
+            }
+          },
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 1.1,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -407539712.0,
+              "research": -104810880.0,
+              "training": -5551016.0,
+              "shipping": -123190656.0,
+              "loss_bill": 196325084.0,
+              "order": 0.0,
+              "capacity": 0.9912557601928711
+            },
+            "lower": {
+              "cash": 2285568.0,
+              "research": -510528.0,
+              "training": -27080.0,
+              "shipping": -4415744.0,
+              "loss_bill": 503198.609375,
+              "order": 0.25,
+              "capacity": 0.9999775886535645
+            },
+            "higher": {
+              "cash": -3572736.0,
+              "research": 257792.0,
+              "training": 13776.0,
+              "shipping": 4392896.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.0006753206253052
+            }
+          }
+        ]
+      },
+      "decision": {
+        "result": "reject",
+        "reasons": [
+          "Damage still pays elsewhere in the main screen",
+          "Damage pays near the deep stored-loss transition"
+        ]
+      }
+    },
+    "joint2": {
+      "counts": {
+        "all": {
+          "cases": 1065,
+          "restored": 102,
+          "rewards": 5,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 629377024.0
+        },
+        "target": {
+          "cases": 3,
+          "restored": 1,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -28030976.0
+        },
+        "main": {
+          "cases": 1047,
+          "restored": 102,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -272.0
+        },
+        "local": {
+          "cases": 405,
+          "restored": 12,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -15136.0
+        },
+        "demand": {
+          "cases": 93,
+          "restored": 2,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -236912.0
+        },
+        "raid": {
+          "cases": 279,
+          "restored": 0,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -174088.0
+        },
+        "edge": {
+          "cases": 270,
+          "restored": 88,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -272.0
+        },
+        "deep": {
+          "cases": 18,
+          "restored": 0,
+          "rewards": 5,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 629377024.0
+        },
+        "1890-normal": {
+          "cases": 355,
+          "restored": 28,
+          "rewards": 1,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 12290012.0
+        },
+        "1920-normal": {
+          "cases": 355,
+          "restored": 37,
+          "rewards": 2,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 629377024.0
+        },
+        "1920-hard": {
+          "cases": 355,
+          "restored": 37,
+          "rewards": 2,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": 628709888.0
+        },
+        "edge_hold": {
+          "cases": 162,
+          "restored": 53,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -272.0
+        },
+        "edge_decay_002": {
+          "cases": 108,
+          "restored": 35,
+          "rewards": 0,
+          "new_rewards": 0,
+          "temporary": 0,
+          "with_lower_outlay": 0,
+          "highest_cash_change": -272.0
+        }
+      },
+      "controls": {
+        "identical": true,
+        "deep_cost": true,
+        "physical_neighbors_ordered": true
+      },
+      "orders": {
+        "groups": 30,
+        "counts": {
+          "none": {
+            "wins": 0,
+            "with_lower_outlay": 0,
+            "erased": 0
+          },
+          "lower": {
+            "wins": 8,
+            "with_lower_outlay": 8,
+            "erased": 0
+          },
+          "higher": {
+            "wins": 0,
+            "with_lower_outlay": 0,
+            "erased": 0
+          }
+        },
+        "demand": [
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 0.9,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -159874048.0,
+              "research": -63718848.0,
+              "training": -2788264.0,
+              "shipping": -98088736.0,
+              "loss_bill": 98186080.0,
+              "order": 0.0,
+              "capacity": 0.9893946051597595
+            },
+            "lower": {
+              "cash": 2500608.0,
+              "research": -394880.0,
+              "training": -17472.0,
+              "shipping": -3637280.0,
+              "loss_bill": 149003.08203125,
+              "order": 0.25,
+              "capacity": 0.9999839067459106
+            },
+            "higher": {
+              "cash": -2857984.0,
+              "research": 309888.0,
+              "training": 13816.0,
+              "shipping": 3631680.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.0008310079574585
+            }
+          },
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 1.0,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -154630144.0,
+              "research": -58393728.0,
+              "training": -2787576.0,
+              "shipping": -108357504.0,
+              "loss_bill": 98174168.0,
+              "order": 0.0,
+              "capacity": 0.9904147386550903
+            },
+            "lower": {
+              "cash": 2721792.0,
+              "research": -389632.0,
+              "training": -18864.0,
+              "shipping": -4023680.0,
+              "loss_bill": 205744.59375,
+              "order": 0.25,
+              "capacity": 0.9999799132347107
+            },
+            "higher": {
+              "cash": -3222528.0,
+              "research": 282176.0,
+              "training": 13816.0,
+              "shipping": 4015232.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.000745177268982
+            }
+          },
+          {
+            "year": 1920,
+            "mode": "normal",
+            "draw": 1.1,
+            "raid": "quiet",
+            "covered": 0.26,
+            "none": {
+              "cash": -149537792.0,
+              "research": -53080960.0,
+              "training": -2786928.0,
+              "shipping": -118446624.0,
+              "loss_bill": 98161444.0,
+              "order": 0.0,
+              "capacity": 0.9912557601928711
+            },
+            "lower": {
+              "cash": 2949120.0,
+              "research": -377344.0,
+              "training": -20000.0,
+              "shipping": -4403648.0,
+              "loss_bill": 251599.296875,
+              "order": 0.25,
+              "capacity": 0.9999775886535645
+            },
+            "higher": {
+              "cash": -3572736.0,
+              "research": 257792.0,
+              "training": 13776.0,
+              "shipping": 4392896.0,
+              "loss_bill": 0.0,
+              "order": 0.27,
+              "capacity": 1.0006753206253052
+            }
+          }
+        ]
+      },
+      "decision": {
+        "result": "reject",
+        "reasons": [
+          "Damage pays near the deep stored-loss transition"
+        ]
+      }
+    }
+  },
+  "target": [
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.24,
+        "raid": "quiet",
+        "draw": 1.0,
+        "recovery": "hold",
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.9995973110198975,
+          "changed": 0.9996175169944763,
+          "cash": -25139200.0,
+          "research": -622720.0,
+          "training": -389296.0,
+          "loss_bill": -1125616.0
+        },
+        "s1": {
+          "control": 0.9995973110198975,
+          "changed": 0.9996175169944763,
+          "cash": -28312576.0,
+          "research": -604096.0,
+          "training": -417944.0,
+          "loss_bill": -107787.375
+        },
+        "s2": {
+          "control": 0.9995973110198975,
+          "changed": 0.9996175169944763,
+          "cash": -28030976.0,
+          "research": -543360.0,
+          "training": -414904.0,
+          "loss_bill": -215575.25
+        },
+        "s4": {
+          "control": 0.9995973110198975,
+          "changed": 0.9996175169944763,
+          "cash": -27466752.0,
+          "research": -422656.0,
+          "training": -408840.0,
+          "loss_bill": -431150.0
+        },
+        "joint2": {
+          "control": 0.9995973110198975,
+          "changed": 0.9996175169944763,
+          "cash": -28030976.0,
+          "research": -543360.0,
+          "training": -414904.0,
+          "loss_bill": -215575.25
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.25,
+        "raid": "quiet",
+        "draw": 1.0,
+        "recovery": "hold",
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.9999799132347107,
+          "changed": 1.0000009536743164,
+          "cash": 1294342144.0,
+          "research": 296137280.0,
+          "training": 14001472.0,
+          "loss_bill": -512169552.0
+        },
+        "s1": {
+          "control": 0.9999799132347107,
+          "changed": 1.0000009536743164,
+          "cash": -28314624.0,
+          "research": -603520.0,
+          "training": -418032.0,
+          "loss_bill": -102872.296875
+        },
+        "s2": {
+          "control": 0.9999799132347107,
+          "changed": 1.0000009536743164,
+          "cash": -28049408.0,
+          "research": -544064.0,
+          "training": -415136.0,
+          "loss_bill": -205744.59375
+        },
+        "s4": {
+          "control": 0.9999799132347107,
+          "changed": 1.0000009536743164,
+          "cash": -27516928.0,
+          "research": -424192.0,
+          "training": -409344.0,
+          "loss_bill": -411489.1875
+        },
+        "joint2": {
+          "control": 0.9999799132347107,
+          "changed": 1.0000009536743164,
+          "cash": -28049408.0,
+          "research": -544064.0,
+          "training": -415136.0,
+          "loss_bill": -205744.59375
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.26,
+        "raid": "quiet",
+        "draw": 1.0,
+        "recovery": "hold",
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 1.000362515449524,
+          "changed": 1.0003844499588013,
+          "cash": -28542976.0,
+          "research": -651008.0,
+          "training": -420216.0,
+          "loss_bill": 0.0
+        },
+        "s1": {
+          "control": 1.000362515449524,
+          "changed": 1.0003844499588013,
+          "cash": -28542976.0,
+          "research": -651008.0,
+          "training": -420216.0,
+          "loss_bill": 0.0
+        },
+        "s2": {
+          "control": 1.000362515449524,
+          "changed": 1.0003844499588013,
+          "cash": -28542976.0,
+          "research": -651008.0,
+          "training": -420216.0,
+          "loss_bill": 0.0
+        },
+        "s4": {
+          "control": 1.000362515449524,
+          "changed": 1.0003844499588013,
+          "cash": -28542976.0,
+          "research": -651008.0,
+          "training": -420216.0,
+          "loss_bill": 0.0
+        },
+        "joint2": {
+          "control": 1.000362515449524,
+          "changed": 1.0003844499588013,
+          "cash": -28542976.0,
+          "research": -651008.0,
+          "training": -420216.0,
+          "loss_bill": 0.0
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.3765266239643097,
+        "raid": "middle",
+        "draw": 1.0,
+        "recovery": "hold",
+        "target": "r01",
+        "points": 0.01
+      },
+      "neighbor": -1,
+      "rules": {
+        "reference": {
+          "control": 0.9999999403953552,
+          "changed": 1.0,
+          "cash": 1323332608.0,
+          "research": 296935936.0,
+          "training": 14422928.0,
+          "loss_bill": -512159402.0
+        },
+        "s1": {
+          "control": 0.9999999403953552,
+          "changed": 1.0,
+          "cash": 447488.0,
+          "research": 138112.0,
+          "training": 808.0,
+          "loss_bill": -343.2526550292969
+        },
+        "s2": {
+          "control": 0.9999999403953552,
+          "changed": 1.0,
+          "cash": 448512.0,
+          "research": 138496.0,
+          "training": 816.0,
+          "loss_bill": -652.5059509277344
+        },
+        "s4": {
+          "control": 0.9999999403953552,
+          "changed": 1.0,
+          "cash": 450560.0,
+          "research": 138944.0,
+          "training": 856.0,
+          "loss_bill": -1263.0119018554688
+        },
+        "joint2": {
+          "control": 0.9999999403953552,
+          "changed": 1.0,
+          "cash": -17408.0,
+          "research": -384.0,
+          "training": -280.0,
+          "loss_bill": -652.5105895996094
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.3765266239643097,
+        "raid": "middle",
+        "draw": 1.0,
+        "recovery": "decay_002",
+        "target": "r01",
+        "points": 0.01
+      },
+      "neighbor": -1,
+      "rules": {
+        "reference": {
+          "control": 0.9999999403953552,
+          "changed": 1.0,
+          "cash": 1322908672.0,
+          "research": 296808768.0,
+          "training": 14421944.0,
+          "loss_bill": -512163306.0
+        },
+        "s1": {
+          "control": 0.9999999403953552,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": 64.0,
+          "training": -280.0,
+          "loss_bill": -343.2549819946289
+        },
+        "s2": {
+          "control": 0.9999999403953552,
+          "changed": 1.0,
+          "cash": -17408.0,
+          "research": -384.0,
+          "training": -280.0,
+          "loss_bill": -652.5105895996094
+        },
+        "s4": {
+          "control": 0.9999999403953552,
+          "changed": 1.0,
+          "cash": -16384.0,
+          "research": 128.0,
+          "training": -272.0,
+          "loss_bill": -1263.0211791992188
+        },
+        "joint2": {
+          "control": 0.9999999403953552,
+          "changed": 1.0,
+          "cash": -17408.0,
+          "research": -384.0,
+          "training": -280.0,
+          "loss_bill": -652.5105895996094
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.3765266537666321,
+        "raid": "middle",
+        "draw": 1.0,
+        "recovery": "hold",
+        "target": "r01",
+        "points": 0.01
+      },
+      "neighbor": 0,
+      "rules": {
+        "reference": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        },
+        "s1": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -21504.0,
+          "research": -256.0,
+          "training": -304.0,
+          "loss_bill": -38.0
+        },
+        "s2": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        },
+        "s4": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        },
+        "joint2": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.3765266537666321,
+        "raid": "middle",
+        "draw": 1.0,
+        "recovery": "decay_002",
+        "target": "r01",
+        "points": 0.01
+      },
+      "neighbor": 0,
+      "rules": {
+        "reference": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        },
+        "s1": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -21504.0,
+          "research": -256.0,
+          "training": -304.0,
+          "loss_bill": -38.0
+        },
+        "s2": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        },
+        "s4": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        },
+        "joint2": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.37652668356895447,
+        "raid": "middle",
+        "draw": 1.0,
+        "recovery": "hold",
+        "target": "r01",
+        "points": 0.01
+      },
+      "neighbor": 1,
+      "rules": {
+        "reference": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        },
+        "s1": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -21504.0,
+          "research": -256.0,
+          "training": -304.0,
+          "loss_bill": -38.0
+        },
+        "s2": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        },
+        "s4": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        },
+        "joint2": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.37652668356895447,
+        "raid": "middle",
+        "draw": 1.0,
+        "recovery": "decay_002",
+        "target": "r01",
+        "points": 0.01
+      },
+      "neighbor": 1,
+      "rules": {
+        "reference": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        },
+        "s1": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -21504.0,
+          "research": -256.0,
+          "training": -304.0,
+          "loss_bill": -38.0
+        },
+        "s2": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        },
+        "s4": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        },
+        "joint2": {
+          "control": 1.0,
+          "changed": 1.0,
+          "cash": -20480.0,
+          "research": -832.0,
+          "training": -296.0,
+          "loss_bill": -42.0
+        }
+      }
+    }
+  ],
+  "deep": [
+    {
+      "settings": {
+        "year": 1890,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.24,
+        "deep": true,
+        "target": "r09",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.49939170479774475,
+          "changed": 0.49939385056495667,
+          "cash": -57548.0,
+          "research": -232560.0,
+          "training": -1341.0,
+          "loss_bill": -95053.0
+        },
+        "s1": {
+          "control": 0.49939170479774475,
+          "changed": 0.49939385056495667,
+          "cash": -57548.0,
+          "research": -232560.0,
+          "training": -1341.0,
+          "loss_bill": -95053.0
+        },
+        "s2": {
+          "control": 0.49939170479774475,
+          "changed": 0.49939385056495667,
+          "cash": -57548.0,
+          "research": -232560.0,
+          "training": -1341.0,
+          "loss_bill": -95053.0
+        },
+        "s4": {
+          "control": 0.49939170479774475,
+          "changed": 0.49939385056495667,
+          "cash": -57548.0,
+          "research": -232560.0,
+          "training": -1341.0,
+          "loss_bill": -95053.0
+        },
+        "joint2": {
+          "control": 0.49939170479774475,
+          "changed": 0.49939385056495667,
+          "cash": -57548.0,
+          "research": -232560.0,
+          "training": -1341.0,
+          "loss_bill": -95053.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1890,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.25,
+        "deep": true,
+        "target": "r09",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.500169038772583,
+          "changed": 0.5001712441444397,
+          "cash": -82092.0,
+          "research": -244942.0,
+          "training": -1413.0,
+          "loss_bill": -83130.5
+        },
+        "s1": {
+          "control": 0.500169038772583,
+          "changed": 0.5001712441444397,
+          "cash": -82092.0,
+          "research": -244942.0,
+          "training": -1413.0,
+          "loss_bill": -83130.5
+        },
+        "s2": {
+          "control": 0.500169038772583,
+          "changed": 0.5001712441444397,
+          "cash": -82092.0,
+          "research": -244942.0,
+          "training": -1413.0,
+          "loss_bill": -83130.5
+        },
+        "s4": {
+          "control": 0.500169038772583,
+          "changed": 0.5001712441444397,
+          "cash": -82092.0,
+          "research": -244942.0,
+          "training": -1413.0,
+          "loss_bill": -83130.5
+        },
+        "joint2": {
+          "control": 0.500169038772583,
+          "changed": 0.5001712441444397,
+          "cash": -82092.0,
+          "research": -244942.0,
+          "training": -1413.0,
+          "loss_bill": -83130.5
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1890,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.26,
+        "deep": true,
+        "target": "r09",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.5009463429450989,
+          "changed": 0.5009486675262451,
+          "cash": -81888.0,
+          "research": -244952.0,
+          "training": -1413.0,
+          "loss_bill": -83134.0
+        },
+        "s1": {
+          "control": 0.5009463429450989,
+          "changed": 0.5009486675262451,
+          "cash": -81888.0,
+          "research": -244952.0,
+          "training": -1413.0,
+          "loss_bill": -83134.0
+        },
+        "s2": {
+          "control": 0.5009463429450989,
+          "changed": 0.5009486675262451,
+          "cash": -81888.0,
+          "research": -244952.0,
+          "training": -1413.0,
+          "loss_bill": -83134.0
+        },
+        "s4": {
+          "control": 0.5009463429450989,
+          "changed": 0.5009486675262451,
+          "cash": -81888.0,
+          "research": -244952.0,
+          "training": -1413.0,
+          "loss_bill": -83134.0
+        },
+        "joint2": {
+          "control": 0.5009463429450989,
+          "changed": 0.5009486675262451,
+          "cash": -81888.0,
+          "research": -244952.0,
+          "training": -1413.0,
+          "loss_bill": -83134.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.24,
+        "deep": true,
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.49949052929878235,
+          "changed": 0.4995172917842865,
+          "cash": -13807360.0,
+          "research": -551744.0,
+          "training": -293768.0,
+          "loss_bill": -4471552.0
+        },
+        "s1": {
+          "control": 0.49949052929878235,
+          "changed": 0.4995172917842865,
+          "cash": -13807360.0,
+          "research": -551744.0,
+          "training": -293768.0,
+          "loss_bill": -4471552.0
+        },
+        "s2": {
+          "control": 0.49949052929878235,
+          "changed": 0.4995172917842865,
+          "cash": -13807360.0,
+          "research": -551744.0,
+          "training": -293768.0,
+          "loss_bill": -4471552.0
+        },
+        "s4": {
+          "control": 0.49949052929878235,
+          "changed": 0.4995172917842865,
+          "cash": -13807360.0,
+          "research": -551744.0,
+          "training": -293768.0,
+          "loss_bill": -4471552.0
+        },
+        "joint2": {
+          "control": 0.49949052929878235,
+          "changed": 0.4995172917842865,
+          "cash": -13807360.0,
+          "research": -551744.0,
+          "training": -293768.0,
+          "loss_bill": -4471552.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.25,
+        "deep": true,
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.4999946057796478,
+          "changed": 0.5000224709510803,
+          "cash": 629376768.0,
+          "research": 144657792.0,
+          "training": 6842528.0,
+          "loss_bill": -257896896.0
+        },
+        "s1": {
+          "control": 0.4999946057796478,
+          "changed": 0.5000224709510803,
+          "cash": 629376768.0,
+          "research": 144657792.0,
+          "training": 6842528.0,
+          "loss_bill": -257896896.0
+        },
+        "s2": {
+          "control": 0.4999946057796478,
+          "changed": 0.5000224709510803,
+          "cash": 629376768.0,
+          "research": 144657792.0,
+          "training": 6842528.0,
+          "loss_bill": -257896896.0
+        },
+        "s4": {
+          "control": 0.4999946057796478,
+          "changed": 0.5000224709510803,
+          "cash": 629376768.0,
+          "research": 144657792.0,
+          "training": 6842528.0,
+          "loss_bill": -257896896.0
+        },
+        "joint2": {
+          "control": 0.4999946057796478,
+          "changed": 0.5000224709510803,
+          "cash": 629376768.0,
+          "research": 144657792.0,
+          "training": 6842528.0,
+          "loss_bill": -257896896.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "normal",
+        "t": 3,
+        "q": 0.26,
+        "deep": true,
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.5004986524581909,
+          "changed": 0.5005276799201965,
+          "cash": -15474688.0,
+          "research": -576128.0,
+          "training": -309536.0,
+          "loss_bill": -3910816.0
+        },
+        "s1": {
+          "control": 0.5004986524581909,
+          "changed": 0.5005276799201965,
+          "cash": -15474688.0,
+          "research": -576128.0,
+          "training": -309536.0,
+          "loss_bill": -3910816.0
+        },
+        "s2": {
+          "control": 0.5004986524581909,
+          "changed": 0.5005276799201965,
+          "cash": -15474688.0,
+          "research": -576128.0,
+          "training": -309536.0,
+          "loss_bill": -3910816.0
+        },
+        "s4": {
+          "control": 0.5004986524581909,
+          "changed": 0.5005276799201965,
+          "cash": -15474688.0,
+          "research": -576128.0,
+          "training": -309536.0,
+          "loss_bill": -3910816.0
+        },
+        "joint2": {
+          "control": 0.5004986524581909,
+          "changed": 0.5005276799201965,
+          "cash": -15474688.0,
+          "research": -576128.0,
+          "training": -309536.0,
+          "loss_bill": -3910816.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "hard",
+        "t": 3,
+        "q": 0.24,
+        "deep": true,
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.4994904696941376,
+          "changed": 0.4995172321796417,
+          "cash": -13774848.0,
+          "research": -551296.0,
+          "training": -313128.0,
+          "loss_bill": -4471520.0
+        },
+        "s1": {
+          "control": 0.4994904696941376,
+          "changed": 0.4995172321796417,
+          "cash": -13774848.0,
+          "research": -551296.0,
+          "training": -313128.0,
+          "loss_bill": -4471520.0
+        },
+        "s2": {
+          "control": 0.4994904696941376,
+          "changed": 0.4995172321796417,
+          "cash": -13774848.0,
+          "research": -551296.0,
+          "training": -313128.0,
+          "loss_bill": -4471520.0
+        },
+        "s4": {
+          "control": 0.4994904696941376,
+          "changed": 0.4995172321796417,
+          "cash": -13774848.0,
+          "research": -551296.0,
+          "training": -313128.0,
+          "loss_bill": -4471520.0
+        },
+        "joint2": {
+          "control": 0.4994904696941376,
+          "changed": 0.4995172321796417,
+          "cash": -13774848.0,
+          "research": -551296.0,
+          "training": -313128.0,
+          "loss_bill": -4471520.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "hard",
+        "t": 3,
+        "q": 0.25,
+        "deep": true,
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.49999454617500305,
+          "changed": 0.5000224113464355,
+          "cash": 628709632.0,
+          "research": 144569600.0,
+          "training": 7294056.0,
+          "loss_bill": -257900864.0
+        },
+        "s1": {
+          "control": 0.49999454617500305,
+          "changed": 0.5000224113464355,
+          "cash": 628709632.0,
+          "research": 144569600.0,
+          "training": 7294056.0,
+          "loss_bill": -257900864.0
+        },
+        "s2": {
+          "control": 0.49999454617500305,
+          "changed": 0.5000224113464355,
+          "cash": 628709632.0,
+          "research": 144569600.0,
+          "training": 7294056.0,
+          "loss_bill": -257900864.0
+        },
+        "s4": {
+          "control": 0.49999454617500305,
+          "changed": 0.5000224113464355,
+          "cash": 628709632.0,
+          "research": 144569600.0,
+          "training": 7294056.0,
+          "loss_bill": -257900864.0
+        },
+        "joint2": {
+          "control": 0.49999454617500305,
+          "changed": 0.5000224113464355,
+          "cash": 628709632.0,
+          "research": 144569600.0,
+          "training": 7294056.0,
+          "loss_bill": -257900864.0
+        }
+      }
+    },
+    {
+      "settings": {
+        "year": 1920,
+        "mode": "hard",
+        "t": 3,
+        "q": 0.26,
+        "deep": true,
+        "target": "r14",
+        "points": 1.0
+      },
+      "neighbor": null,
+      "rules": {
+        "reference": {
+          "control": 0.5004985928535461,
+          "changed": 0.5005276203155518,
+          "cash": -15439872.0,
+          "research": -575872.0,
+          "training": -329984.0,
+          "loss_bill": -3910720.0
+        },
+        "s1": {
+          "control": 0.5004985928535461,
+          "changed": 0.5005276203155518,
+          "cash": -15439872.0,
+          "research": -575872.0,
+          "training": -329984.0,
+          "loss_bill": -3910720.0
+        },
+        "s2": {
+          "control": 0.5004985928535461,
+          "changed": 0.5005276203155518,
+          "cash": -15439872.0,
+          "research": -575872.0,
+          "training": -329984.0,
+          "loss_bill": -3910720.0
+        },
+        "s4": {
+          "control": 0.5004985928535461,
+          "changed": 0.5005276203155518,
+          "cash": -15439872.0,
+          "research": -575872.0,
+          "training": -329984.0,
+          "loss_bill": -3910720.0
+        },
+        "joint2": {
+          "control": 0.5004985928535461,
+          "changed": 0.5005276203155518,
+          "cash": -15439872.0,
+          "research": -575872.0,
+          "training": -329984.0,
+          "loss_bill": -3910720.0
+        }
+      }
+    }
+  ],
+  "activation": {
+    "reference": [
+      {
+        "capacity": 0.4999999701976776,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.5,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.5000000596046448,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.9499999284744263,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.10000000149011612,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.949999988079071,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.10000000149011612,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.9500000476837158,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.10000000149011612,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.9999999403953552,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.10000000149011612,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 1.0,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.0,
+        "growth_active": 0.0
+      },
+      {
+        "capacity": 1.0000001192092896,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.0,
+        "growth_active": 0.0
+      }
+    ],
+    "s1": [
+      {
+        "capacity": 0.4999999701976776,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.5,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.5000000596046448,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.4999999403953552,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.9499999284744263,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.05000007152557373,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.949999988079071,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.050000011920928955,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.9500000476837158,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.04999995231628418,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.9999999403953552,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 5.960464477539063e-08,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 1.0,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.0,
+        "growth_active": 0.0
+      },
+      {
+        "capacity": 1.0000001192092896,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.0,
+        "growth_active": 0.0
+      }
+    ],
+    "s2": [
+      {
+        "capacity": 0.4999999701976776,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.5,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.5000000596046448,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.9499999284744263,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.10000000149011612,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.949999988079071,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.10000000149011612,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.9500000476837158,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.09999990463256836,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.9999999403953552,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 1.1920928955078125e-07,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 1.0,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.0,
+        "growth_active": 0.0
+      },
+      {
+        "capacity": 1.0000001192092896,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.0,
+        "growth_active": 0.0
+      }
+    ],
+    "s4": [
+      {
+        "capacity": 0.4999999701976776,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.5,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.5000000596046448,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.9499999284744263,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.10000000149011612,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.949999988079071,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.10000000149011612,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.9500000476837158,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.10000000149011612,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.9999999403953552,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 2.384185791015625e-07,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 1.0,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.0,
+        "growth_active": 0.0
+      },
+      {
+        "capacity": 1.0000001192092896,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.0,
+        "growth_active": 0.0
+      }
+    ],
+    "joint2": [
+      {
+        "capacity": 0.4999999701976776,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.5,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 1.0
+      },
+      {
+        "capacity": 0.5000000596046448,
+        "stored": 0.5,
+        "gdp_loss": 1.0,
+        "active": 0.5,
+        "growth_active": 0.9999998807907104
+      },
+      {
+        "capacity": 0.9499999284744263,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.10000000149011612,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.949999988079071,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.10000000149011612,
+        "growth_active": 0.10000000149011612
+      },
+      {
+        "capacity": 0.9500000476837158,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.09999990463256836,
+        "growth_active": 0.09999990463256836
+      },
+      {
+        "capacity": 0.9999999403953552,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 1.1920928955078125e-07,
+        "growth_active": 1.1920928955078125e-07
+      },
+      {
+        "capacity": 1.0,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.0,
+        "growth_active": 0.0
+      },
+      {
+        "capacity": 1.0000001192092896,
+        "stored": 0.10000000149011612,
+        "gdp_loss": 0.10000000149011612,
+        "active": 0.0,
+        "growth_active": 0.0
+      }
+    ]
+  },
+  "deep_trace": [
+    {
+      "month": 1,
+      "control": {
+        "capacity": 0.5,
+        "previous": 0.5,
+        "target": 0.25,
+        "stored": 0.3499999940395355,
+        "active": 0.5,
+        "bill": 825000960.0,
+        "cash": 2061726720.0
+      },
+      "changed": {
+        "capacity": 0.5,
+        "previous": 0.5,
+        "target": 0.25,
+        "stored": 0.3499999940395355,
+        "active": 0.5,
+        "bill": 825000960.0,
+        "cash": 2061726720.0
+      },
+      "cash": 0.0
+    },
+    {
+      "month": 2,
+      "control": {
+        "capacity": 0.4873929023742676,
+        "previous": 0.3499999940395355,
+        "target": 0.25,
+        "stored": 0.29999998211860657,
+        "active": 0.3499999940395355,
+        "bill": 581279744.0,
+        "cash": 2335563264.0
+      },
+      "changed": {
+        "capacity": 0.4873929023742676,
+        "previous": 0.3499999940395355,
+        "target": 0.25,
+        "stored": 0.29999998211860657,
+        "active": 0.3499999940395355,
+        "bill": 581279744.0,
+        "cash": 2335563264.0
+      },
+      "cash": 0.0
+    },
+    {
+      "month": 3,
+      "control": {
+        "capacity": 0.4999946057796478,
+        "previous": 0.29999998211860657,
+        "target": 0.2563035488128662,
+        "stored": 0.2499999701976776,
+        "active": 0.29999998211860657,
+        "bill": 501434336.0,
+        "cash": 2610332672.0
+      },
+      "changed": {
+        "capacity": 0.5000224709510803,
+        "previous": 0.29999998211860657,
+        "target": 0.2563035488128662,
+        "stored": 0.2499999701976776,
+        "active": 0.29999998211860657,
+        "bill": 500327712.0,
+        "cash": 2607092480.0
+      },
+      "cash": -3240192.0
+    },
+    {
+      "month": 4,
+      "control": {
+        "capacity": 0.4999946057796478,
+        "previous": 0.2499999701976776,
+        "target": 0.2500026822090149,
+        "stored": 0.34999996423721313,
+        "active": 0.2499999701976776,
+        "bill": 420546496.0,
+        "cash": 3219728128.0
+      },
+      "changed": {
+        "capacity": 0.5000224709510803,
+        "previous": 0.2499999701976776,
+        "target": 0.24998876452445984,
+        "stored": 0.19999995827674866,
+        "active": 0.2499999701976776,
+        "bill": 419618176.0,
+        "cash": 3212449792.0
+      },
+      "cash": -7278336.0
+    },
+    {
+      "month": 5,
+      "control": {
+        "capacity": 0.4999946057796478,
+        "previous": 0.34999996423721313,
+        "target": 0.2500026822090149,
+        "stored": 0.2999999523162842,
+        "active": 0.34999996423721313,
+        "bill": 592530496.0,
+        "cash": 3408769792.0
+      },
+      "changed": {
+        "capacity": 0.5000224709510803,
+        "previous": 0.19999995827674866,
+        "target": 0.24998876452445984,
+        "stored": 0.2999999523162842,
+        "active": 0.19999995827674866,
+        "bill": 337841344.0,
+        "cash": 4043870208.0
+      },
+      "cash": 635100416.0
+    },
+    {
+      "month": 6,
+      "control": {
+        "capacity": 0.4999946057796478,
+        "previous": 0.2999999523162842,
+        "target": 0.2500026822090149,
+        "stored": 0.24999994039535522,
+        "active": 0.2999999523162842,
+        "bill": 511159744.0,
+        "cash": 3825118464.0
+      },
+      "changed": {
+        "capacity": 0.5000224709510803,
+        "previous": 0.2999999523162842,
+        "target": 0.24998876452445984,
+        "stored": 0.24999994039535522,
+        "active": 0.2999999523162842,
+        "bill": 509986944.0,
+        "cash": 4454495232.0
+      },
+      "cash": 629376768.0
+    },
+    {
+      "month": 7,
+      "control": {
+        "capacity": 0.4999946057796478,
+        "previous": 0.24999994039535522,
+        "target": 0.2500026822090149,
+        "stored": 0.34999993443489075,
+        "active": 0.24999994039535522,
+        "bill": 428701184.0,
+        "cash": 4470189568.0
+      },
+      "changed": {
+        "capacity": 0.5000224709510803,
+        "previous": 0.24999994039535522,
+        "target": 0.24998876452445984,
+        "stored": 0.19999992847442627,
+        "active": 0.24999994039535522,
+        "bill": 427717472.0,
+        "cash": 5095223296.0
+      },
+      "cash": 625033728.0
+    },
+    {
+      "month": 8,
+      "control": {
+        "capacity": 0.4999946057796478,
+        "previous": 0.34999993443489075,
+        "target": 0.2500026822090149,
+        "stored": 0.2999999225139618,
+        "active": 0.34999993443489075,
+        "bill": 604015936.0,
+        "cash": 4685302784.0
+      },
+      "changed": {
+        "capacity": 0.5000224709510803,
+        "previous": 0.19999992847442627,
+        "target": 0.24998876452445984,
+        "stored": 0.2999999225139618,
+        "active": 0.19999992847442627,
+        "bill": 344359808.0,
+        "cash": 5967308288.0
+      },
+      "cash": 1282005504.0
+    },
+    {
+      "month": 9,
+      "control": {
+        "capacity": 0.4999946057796478,
+        "previous": 0.2999999225139618,
+        "target": 0.2500026822090149,
+        "stored": 0.24999991059303284,
+        "active": 0.2999999225139618,
+        "bill": 521064928.0,
+        "cash": 5133123584.0
+      },
+      "changed": {
+        "capacity": 0.5000224709510803,
+        "previous": 0.2999999225139618,
+        "target": 0.24998876452445984,
+        "stored": 0.24999991059303284,
+        "active": 0.2999999225139618,
+        "bill": 519823136.0,
+        "cash": 6409031168.0
+      },
+      "cash": 1275907584.0
+    },
+    {
+      "month": 10,
+      "control": {
+        "capacity": 0.4999946057796478,
+        "previous": 0.24999991059303284,
+        "target": 0.2500026822090149,
+        "stored": 0.34999990463256836,
+        "active": 0.24999991059303284,
+        "bill": 437005600.0,
+        "cash": 5815055360.0
+      },
+      "changed": {
+        "capacity": 0.5000224709510803,
+        "previous": 0.24999991059303284,
+        "target": 0.24998876452445984,
+        "stored": 0.19999989867210388,
+        "active": 0.24999991059303284,
+        "bill": 435964032.0,
+        "cash": 7086297088.0
+      },
+      "cash": 1271241728.0
+    },
+    {
+      "month": 11,
+      "control": {
+        "capacity": 0.4999946057796478,
+        "previous": 0.34999990463256836,
+        "target": 0.2500026822090149,
+        "stored": 0.2999998927116394,
+        "active": 0.34999990463256836,
+        "bill": 615711872.0,
+        "cash": 6057193984.0
+      },
+      "changed": {
+        "capacity": 0.5000224709510803,
+        "previous": 0.19999989867210388,
+        "target": 0.24998876452445984,
+        "stored": 0.2999998927116394,
+        "active": 0.19999989867210388,
+        "bill": 350996640.0,
+        "cash": 8000343040.0
+      },
+      "cash": 1943149056.0
+    }
+  ],
+  "records_digest": "c575580625e5ab4118168b5187f59dc00a29dc4699c261eedc95fba56ccb4540",
+  "max_residual": 0.0
+}

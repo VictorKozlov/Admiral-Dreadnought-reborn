@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Where a refit turn spends its time · Admiral Dreadnoughts</title>
+<style>
+:root{color-scheme:light;--ink:#112f40;--navy:#0d3044;--teal:#08766d;--muted:#485f69;--paper:#fbfaf6;--rule:#cedad9;--minor:#a5bcc5;--track:#edf1f0;--pale:#e4f0ed;--amber:#925318}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}header{background:var(--navy);color:white;border-bottom:5px solid #bd8945}main,.wrap,footer{max-width:1120px;width:92%;margin:auto}.wrap{padding:35px 0 38px}.eyebrow{font-size:.76rem;font-weight:680;letter-spacing:.12em;text-transform:uppercase;color:#a7dace}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.1;letter-spacing:-.02em}h1{font-size:clamp(2.1rem,5.3vw,4rem);max-width:840px;margin:20px 0}h2{font-size:clamp(1.6rem,3.3vw,2.4rem);margin:0 0 18px}header p{color:#e5f2f3;max-width:760px;margin:0;font-size:1.12rem}section{padding:34px 0;border-bottom:1px solid var(--rule)}p{max-width:81ch;margin:14px 0}small,footer,.summary,.legend,.sub{color:var(--muted);font-size:.88rem}small{font-weight:500}strong{font-weight:680}.run,.part{display:grid;align-items:center;column-gap:18px;grid-template-columns:235px 1fr 207px}.run{padding:12px 0;border-top:1px solid var(--rule)}.part{padding:6px 0;grid-template-columns:205px 1fr 159px}.part span:last-child,.time{text-align:right}.track{height:17px;background:var(--track);display:flex}.track i,.track b,.legend i,.legend b{display:block;background:var(--teal)}.track b,.legend b{background:var(--minor)}.part .track{height:12px}.part .track i{background:var(--navy)}.summary{grid-column:2/-1;margin-top:3px}.legend{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:16px 0}.legend span{display:flex;align-items:center;gap:8px}.legend i,.legend b{width:21px;height:10px}.legend b{margin-left:12px}
+aside{padding:16px 20px;background:var(--pale);border-left:4px solid var(--teal);margin-top:20px}aside p{margin:0;max-width:95ch}.warning{color:var(--amber)}details{border-top:1px solid var(--rule)}summary{padding:14px 0;color:var(--navy);font-weight:650;cursor:pointer}.table{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem;white-space:nowrap;text-align:right}th,td{padding:9px 10px;border-bottom:1px solid var(--rule)}th:first-child{text-align:left}thead th{background:var(--track);font-weight:600}tbody th{font-weight:500}details th:last-child,details td:last-child{text-align:left}tbody tr:hover{background:var(--pale)}.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}.cols p{margin:6px 0}footer{padding:24px 0 52px}
+@media(max-width:845px){.run,.part{grid-template-columns:1fr auto;gap:6px 10px}.track{grid-row:2;grid-column:1/-1}.summary{grid-column:1/-1}.cols{grid-template-columns:1fr;gap:8px}}
+@media(max-width:530px){.run,.part{font-size:.93rem}.run{grid-template-columns:1fr}.run .time{text-align:left}.part .track{height:8px}th,td{padding:7px}section{padding:26px 0}.wrap{padding:24px 0}header p{font-size:1rem}}
+@media print{body{font-size:10pt}main,.wrap,footer{width:100%}header{background:white;color:black}header p,.eyebrow{color:black}*{print-color-adjust:exact}details,.run,tr,.part{break-inside:avoid}.table{overflow:visible}th,td{padding:3px;font-size:8pt}section{padding:15px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="eyebrow">Admiral Dreadnoughts &nbsp; / &nbsp; Campaign performance &nbsp; / &nbsp; 01</div>
+<h1>Why a turn with fewer refits can take longer</h1>
+<p>One design for 42 ships took 3.84 seconds in the refit phase. Eight design attempts for 18 ships took 35.82 seconds. The first place to investigate is the work done on each design.</p></div></header>
+<main>
+<section>
+<h2>Four runs from the same opening</h2>
+<p>Germany, January 1940. In two private runs, all nine AI powers could try refitting. The other two kept normal eligibility. Each run used a fresh process and the same opening save. The game made its own choices.</p>
+<div class="legend"><span><i></i>Refit phase</span><span><b></b>Rest of turn</span><span>Game timer, shared scale</span></div>
+__CHART__
+<aside><p><strong class="warning">Both pressure runs failed the original target check.</strong> China assigned seven light cruisers in one run and eleven destroyers in the other to a design marked erased by the next save. Those assignments are observable. Whether the ships could finish the work is unknown.</p></aside>
+<p class="sub">One run per condition. Different designs, outcomes and recording detail prevent a speedup estimate. These private tests do not reproduce a ten-minute wait. The longest of 12 unmodified opening turns took 12.01 seconds on the game timer.</p>
+</section>
+<section>
+<h2>Inside the 35.82-second refit phase</h2>
+<p>In R003, the recorder could name the operation for 90.6% of the phase. Each bar excludes time spent inside another recorded operation. The full width represents the entire phase.</p>
+__BARS__
+<aside><p><strong>Loading dominates the model work.</strong> Eight model loads took 8.02 seconds. Eight unloads took 0.027 seconds. Of the remaining gaps, 3.35 seconds crossed frame boundaries. The main thread used CPU time during some of these gaps.</p></aside>
+<p class="sub">Skipping a model load or moving it to a worker could change a hull or its cost. Check repeated calls, game state and matching final designs before testing a change.</p>
+</section>
+<section>
+<h2>What happened to each fleet</h2>
+<p>The two pressure runs each produced eight design attempts and seven bookings. Russia finished without ordering. Japan made no attempt. China reached its attempt limit and still ordered. Every proposed hull entered refit. The observer did not record failure callbacks.</p>
+<p class="sub">Steps count resumptions of the generator. The two link columns count ships by the status of their target design. Gaps include any untraced activity within that country's interval. Expand a run to inspect it.</p>
+__DETAIL__
+</section>
+<section>
+<h2>How much time did measurement add?</h2>
+<div class="cols"><p><strong>In the game</strong><br>The observer timed its own handling of the experiment. Some of this overlaps work already counted above. Turning on more detail also produced a different outcome in both pairs.</p>
+<p><strong>In the simulator</strong><br>Replaying each call tree with and without the clock isolates its recording cost. Each row shows 40 paired batches after warm-up. The range covers the middle 90% of the measured differences.</p></div>
+<div class="table"><table><thead><tr><th>Run</th><th>Calls</th><th>Live handling, ms</th><th>Replay median, ms</th><th>Replay p05–p95, ms</th></tr></thead><tbody>
+__COST__
+</tbody></table></div>
+<p class="sub">Replay excludes the engine, hooks, file output and recording of proof. Full live overhead remains unknown. Adding these measurements to the game timer would double-count some work.</p>
+</section>
+</main>
+<footer>Build 20510515 · Private diagnostic runs R002–R005 · PERF-11 / PERF-04<br>R001 stopped with an incomplete observer record. All five private attempts were archived. The original campaigns remain excluded.</footer>
+</body>
+</html>

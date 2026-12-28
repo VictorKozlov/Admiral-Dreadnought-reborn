@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "start": "1900-01",
+  "months": 8,
+  "seed": 0,
+  "nations": [
+    {"id": "north", "policy": "fixed", "inputs": {"annual": 12000000000, "cash": 200000000, "army": 1200000000, "raw_growth": -0.0017, "capacity": 1, "transport": 0}},
+    {"id": "south", "policy": "fixed", "inputs": {"annual": 12000000000, "cash": 200000000, "army": 1200000000, "raw_growth": -0.0017, "capacity": 1, "transport": 0}},
+    {"id": "neutral", "policy": "fixed", "inputs": {"annual": 12000000000, "cash": 200000000, "army": 1200000000, "raw_growth": -0.0017, "capacity": 1, "transport": 0}}
+  ],
+  "routes": {
+    "version": 1,
+    "provinces": [
+      {"id": "headland", "owner": "north", "annual": 1200000000, "ports": ["harbor", "roads"]},
+      {"id": "strait", "owner": "south", "annual": 1000000000, "ports": ["haven"]}
+    ],
+    "links": [
+      {"id": "primary", "from": "harbor", "to": "haven", "annual": 240000000},
+      {"id": "coastal", "from": "roads", "to": "haven", "annual": 120000000},
+      {"id": "returning", "from": "haven", "to": "harbor", "annual": 180000000}
+    ],
+    "changes": [
+      {"id": "occupation", "month": 2, "kind": "capture", "province": "headland", "nation": "south"},
+      {"id": "return_home", "month": 3, "kind": "restore", "province": "headland"},
+      {"id": "interdict", "month": 3, "kind": "block", "link": "primary"},
+      {"id": "withdraw", "month": 4, "kind": "lift", "link": "primary"}
+    ],
+    "transfers": {
+      "assistance": "allied",
+      "indemnity": "reparations",
+      "support": "allied",
+      "compensate": "reparations"
+    }
+  },
+  "events": [
+    {"id": "embargo", "month": 3, "kind": "blockade", "nation": "south", "duration": 2},
+    {"id": "assistance", "month": 6, "kind": "transfer", "nation": "north", "to": "south", "amount": 1200000.01},
+    {"id": "indemnity", "month": 6, "kind": "transfer", "nation": "south", "to": "north", "amount": 800000},
+    {"id": "support", "month": 7, "kind": "transfer", "nation": "north", "to": "south", "amount": 300000},
+    {"id": "compensate", "month": 7, "kind": "transfer", "nation": "south", "to": "north", "amount": 300000}
+  ]
+}

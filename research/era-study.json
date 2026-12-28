@@ -1,0 +1,398 @@
+{
+  "build": 20510515,
+  "year": 1920,
+  "split": "calibration",
+  "independent_openings": 2,
+  "arms": {
+    "normal": {
+      "controls": [0.5, 0.25, 0.0, -2.0],
+      "shipping": 391781800,
+      "seats": {
+        "italy": {
+          "gdp": 708799400000,
+          "wealth": 0.01957680657505989,
+          "raw": 0.0037260851822793484,
+          "next_raw": 0.006423830520361662,
+          "national_delta": 31073652.0,
+          "local": [
+            [7757257.0, 220000000.00000003],
+            [8796904.0, 220000000.00000003],
+            [11506202.0, 330000000.0],
+            [11834987.0, 330000000.0],
+            [12001759.0, 330000000.0],
+            [12619670.0, 330000000.0],
+            [15393072.0, 440000000.00000006],
+            [15640889.0, 385000000.00000006],
+            [21209470.0, 550000000.0],
+            [30012742.0, 770000000.0000001],
+            [83767424.0, 2310000000.0],
+            [87918576.0, 2200000000.0],
+            [95065256.0, 2640000000.0],
+            [104600864.0, 2970000000.0000005]
+          ],
+          "policy": 0.0,
+          "capacity": 1.0,
+          "new_allies": false
+        },
+        "spain": {
+          "gdp": 228869100000,
+          "wealth": 0.0,
+          "raw": 0.00321598700247705,
+          "next_raw": 0.0042158751748502254,
+          "national_delta": 17984262.0,
+          "local": [
+            [3514933.25, 110000000.00000001],
+            [9884295.0, 275000000.0],
+            [10643493.0, 319000000.0],
+            [14608041.0, 440000000.00000006],
+            [29613990.0, 880000000.0000001],
+            [37316668.0, 1100000000.0],
+            [40205092.0, 1100000000.0]
+          ],
+          "policy": 0.7455109357833862,
+          "capacity": 1.0414730310440063,
+          "new_allies": true
+        },
+        "austria": {
+          "gdp": 471206000000,
+          "wealth": 0.0,
+          "raw": 0.0034875536803156137,
+          "next_raw": 0.006486471276730299,
+          "national_delta": 16209214.0,
+          "local": [
+            [20050034.0, 562500000.0],
+            [21006860.0, 625000000.0],
+            [51788644.0, 1562500000.0],
+            [120956824.0, 3187500000.0],
+            [125127224.0, 3187500000.0]
+          ],
+          "policy": 0.8227450847625732,
+          "capacity": 1.0456674098968506,
+          "new_allies": false
+        },
+        "japan": {
+          "gdp": 411912200000,
+          "wealth": 0.0,
+          "raw": 0.004684674087911844,
+          "next_raw": 0.004683927167207003,
+          "national_delta": 28089282.0,
+          "local": [
+            [3193652.5, 70000000.0],
+            [4412609.5, 100000000.0],
+            [6482939.5, 150000000.0],
+            [9224784.0, 200000000.0],
+            [9698399.0, 200000000.0],
+            [11053501.0, 250000000.0],
+            [11631908.0, 250000000.0],
+            [12619270.0, 300000000.0],
+            [14129336.0, 300000000.0],
+            [14564433.0, 300000000.0],
+            [19999858.0, 450000000.0],
+            [20515484.0, 450000000.0],
+            [21030254.0, 450000000.0],
+            [23231092.0, 550000000.0],
+            [28970916.0, 650000000.0],
+            [32801978.0, 700000000.0],
+            [45992016.0, 1100000000.0],
+            [58058572.0, 1300000000.0]
+          ],
+          "policy": 0.9189411401748657,
+          "capacity": 1.0510222911834717,
+          "new_allies": false
+        }
+      }
+    },
+    "hard": {
+      "controls": [0.5, 0.25, 0.0, -2.0],
+      "shipping": 400193400,
+      "seats": {
+        "italy": {
+          "gdp": 724195900000,
+          "wealth": 0.018885796889662743,
+          "raw": 0.0037193079479038715,
+          "next_raw": 0.006416988093405962,
+          "national_delta": 31047480.0,
+          "local": [
+            [8358739.0, 220000000.00000003],
+            [8925965.0, 220000000.00000003],
+            [11767946.0, 330000000.0],
+            [12160254.0, 330000000.0],
+            [12919394.0, 330000000.0],
+            [13231672.0, 330000000.0],
+            [13368559.0, 385000000.00000006],
+            [18193928.0, 440000000.00000006],
+            [21537536.0, 550000000.0],
+            [26673654.0, 770000000.0000001],
+            [75512384.0, 2200000000.0],
+            [94387344.0, 2310000000.0],
+            [97274848.0, 2640000000.0],
+            [115229640.0, 2970000000.0000005]
+          ],
+          "policy": 0.0,
+          "capacity": 1.0,
+          "new_allies": true
+        },
+        "spain": {
+          "gdp": 275362300000,
+          "wealth": 0.0,
+          "raw": 0.0022097101900726557,
+          "next_raw": 0.0032096379436552525,
+          "national_delta": 14925300.0,
+          "local": [
+            [2945002.5, 110000000.00000001],
+            [7997554.0, 275000000.0],
+            [8542920.0, 319000000.0],
+            [13136961.0, 440000000.00000006],
+            [26307638.0, 880000000.0000001],
+            [30287526.0, 1100000000.0],
+            [32634356.0, 1100000000.0]
+          ],
+          "policy": 0.846759557723999,
+          "capacity": 1.047071099281311,
+          "new_allies": false
+        },
+        "austria": {
+          "gdp": 560087500000,
+          "wealth": 0.022923225536942482,
+          "raw": 0.002182292053475976,
+          "next_raw": 0.00518159382045269,
+          "national_delta": 13625556.0,
+          "local": [
+            [14116971.0, 562500000.0],
+            [15390021.0, 625000000.0],
+            [38704340.0, 1562500000.0],
+            [93114880.0, 3187500000.0],
+            [95048424.0, 3187500000.0]
+          ],
+          "policy": 0.8509515523910522,
+          "capacity": 1.042957067489624,
+          "new_allies": false
+        },
+        "japan": {
+          "gdp": 478146100000,
+          "wealth": 0.0,
+          "raw": 0.005557758267968893,
+          "next_raw": 0.005556370597332716,
+          "national_delta": 31928032.0,
+          "local": [
+            [3442580.5, 70000000.0],
+            [5374381.0, 100000000.0],
+            [8194708.5, 150000000.0],
+            [10704255.0, 200000000.0],
+            [10854573.0, 200000000.0],
+            [12869030.0, 250000000.0],
+            [13473735.0, 250000000.0],
+            [13957809.0, 300000000.0],
+            [15273494.0, 300000000.0],
+            [15822180.0, 300000000.0],
+            [21734984.0, 450000000.0],
+            [22256908.0, 450000000.0],
+            [24789370.0, 450000000.0],
+            [28066116.0, 550000000.0],
+            [31461436.0, 650000000.0],
+            [35173516.0, 700000000.0],
+            [60356472.0, 1100000000.0],
+            [65349604.0, 1300000000.0]
+          ],
+          "policy": 0.7681715488433838,
+          "capacity": 1.042636752128601,
+          "new_allies": false
+        }
+      }
+    }
+  },
+  "summary": {
+    "year_scale": 7.0,
+    "basis": {
+      "italy": {
+        "government": "ConstitutionalMonarchy",
+        "party": "CentreParty",
+        "regional_factor": 1.1,
+        "base": 4500000000.0,
+        "modifier": 0.85,
+        "development": 127.5,
+        "provinces": 14,
+        "potential_oil": 0.0
+      },
+      "spain": {
+        "government": "ConstitutionalMonarchy",
+        "party": "CentreParty",
+        "regional_factor": 1.1,
+        "base": 3800000000.0,
+        "modifier": 0.8,
+        "development": 38.4,
+        "provinces": 7,
+        "potential_oil": 0.0
+      },
+      "austria": {
+        "government": "Democracy",
+        "party": "CentreParty",
+        "regional_factor": 1.25,
+        "base": 4400000000.0,
+        "modifier": 0.45,
+        "development": 73.0,
+        "provinces": 5,
+        "potential_oil": 0.0
+      },
+      "japan": {
+        "government": "ConstitutionalMonarchy",
+        "party": "NationalistsParty",
+        "regional_factor": 1.0,
+        "base": 4000000000.0,
+        "modifier": 1.1,
+        "development": 77.7,
+        "provinces": 18,
+        "potential_oil": 400.0
+      }
+    },
+    "registered": {
+      "normal": {
+        "italy": {
+          "pre_wealth": [695189671767.3523, 695189935593.4379],
+          "screens_overlap": true,
+          "compatible": ["double.normal"],
+          "target_error_pct": [2.7057446380470696, 2.7057836151142878],
+          "new_ally": false
+        },
+        "spain": {
+          "pre_wealth": [228869022716.67123, 228869177283.32877],
+          "screens_overlap": null,
+          "compatible": ["double.normal"],
+          "target_error_pct": [-0.26791606043554683, -0.26784870638876246],
+          "new_ally": true
+        }
+      },
+      "hard": {
+        "italy": {
+          "pre_wealth": [710772263073.8959, 710772530681.6788],
+          "screens_overlap": true,
+          "compatible": ["double.normal"],
+          "target_error_pct": [0.454079072980762, 0.45411689422785173],
+          "new_ally": true
+        },
+        "spain": {
+          "pre_wealth": [275362217174.2499, 275362382825.7501],
+          "screens_overlap": null,
+          "compatible": ["double.hard_bonus"],
+          "target_error_pct": [-4.6731084666321365, -4.673051120193117],
+          "new_ally": false
+        }
+      }
+    },
+    "opening_ratio": {
+      "italy": {
+        "scope": "Ratio only, assuming double year scale. Inspect the two absolute levels.",
+        "hard_over_normal": [1.0224144894548228, 1.0224152624055978],
+        "independent_draw_ratio_bounds": {"normal": [0.8244013683010263, 1.2130013831258644], "hard_bonus": [0.9480615735461801, 1.394951590594744]},
+        "compatible": ["normal", "hard_bonus"]
+      },
+      "spain": {
+        "scope": "Ratio only, assuming double year scale. Inspect the two absolute levels.",
+        "hard_over_normal": [1.2031424259168155, 1.2031439622418252],
+        "independent_draw_ratio_bounds": {"normal": [0.8337232319596904, 1.1994388085473775], "hard_bonus": [0.958781716753644, 1.3793546298294839]},
+        "compatible": ["hard_bonus"]
+      }
+    },
+    "strict_missing": ["normal.spain.unchanged_allies", "hard.italy.unchanged_allies"],
+    "strict_normalized_interval": null,
+    "supplementary": {
+      "normal": {
+        "austria": {
+          "january": {"pre_wealth": [471205893827.8616, 471206106172.1384], "compatible": ["double.normal"], "potential_oil": 0.0},
+          "local_scale": ["double"],
+          "local_draw_range": [0.9127542631722279, 1.0810380302385112],
+          "national_base_error": 106.52624034881592,
+          "national_also_fits_opening_rate": false,
+          "regional_outside_using_arrival_rate": 5,
+          "regional_outside_with_early_bonus": 3,
+          "national_supports_early_bonus": false,
+          "gdp_factor": [0.999999606974324, 1.000000235248575],
+          "capacity_income": [473395475739.20123, 474142076123.0643],
+          "capacity_factor_outer": [0.9993739078281819, 1.000950214977024],
+          "quotes": {
+            "opening": {"steps": [4, 4], "hits": 0, "values": 3, "inside_one_percent_outer": true},
+            "national": {"steps": [4, 4], "hits": 0, "values": 4, "inside_one_percent_outer": true},
+            "regional": {"steps": [0, 0], "hits": 4, "values": 4, "inside_one_percent_outer": true},
+            "both": {"steps": [0, 0], "hits": 3, "values": 3, "inside_one_percent_outer": true},
+            "other_difficulty": {"steps": [-31506, -31506], "hits": 0, "values": 4, "inside_one_percent_outer": false}
+          }
+        },
+        "japan": {
+          "january": {"pre_wealth": [411912100896.23334, 411912299103.76666], "compatible": ["double.normal"], "potential_oil": 400.0},
+          "local_scale": ["double"],
+          "local_draw_range": [0.9355198101995214, 1.086264418546472],
+          "national_base_error": 386.0146150588989,
+          "national_also_fits_opening_rate": true,
+          "regional_outside_using_arrival_rate": 0,
+          "regional_outside_with_early_bonus": 12,
+          "national_supports_early_bonus": false,
+          "gdp_factor": [0.9999997528721417, 1.0000003968701825],
+          "capacity_income": [414174650982.32446, 414699065334.3703],
+          "capacity_factor_outer": [0.9991135913668635, 1.0003787980482022],
+          "quotes": {
+            "opening": {"steps": [6, 6], "hits": 0, "values": 3, "inside_one_percent_outer": true},
+            "national": {"steps": [6, 6], "hits": 0, "values": 3, "inside_one_percent_outer": true},
+            "regional": {"steps": [0, 0], "hits": 3, "values": 3, "inside_one_percent_outer": true},
+            "both": {"steps": [0, 0], "hits": 3, "values": 3, "inside_one_percent_outer": true},
+            "other_difficulty": {"steps": [-135, -135], "hits": 0, "values": 3, "inside_one_percent_outer": false}
+          }
+        }
+      },
+      "hard": {
+        "austria": {
+          "january": {"pre_wealth": [547536089952.75836, 547536318254.6211], "compatible": ["double.hard"], "potential_oil": 0.0},
+          "local_scale": ["double"],
+          "local_draw_range": [0.906093368881078, 1.097257312397138],
+          "national_base_error": 34.222257137298584,
+          "national_also_fits_opening_rate": false,
+          "regional_outside_using_arrival_rate": 5,
+          "regional_outside_with_early_bonus": 3,
+          "national_supports_early_bonus": false,
+          "gdp_factor": [1.1499995605670663, 1.1500002428072011],
+          "capacity_income": [549708480636.11847, 549710464837.09296],
+          "capacity_factor_outer": [1.1499972383663961, 1.1500015912728643],
+          "quotes": {
+            "opening": {"steps": [1430, 1430], "hits": 0, "values": 4, "inside_one_percent_outer": true},
+            "national": {"steps": [1358, 1358], "hits": 0, "values": 4, "inside_one_percent_outer": true},
+            "regional": {"steps": [72, 72], "hits": 0, "values": 3, "inside_one_percent_outer": true},
+            "both": {"steps": [0, 0], "hits": 4, "values": 4, "inside_one_percent_outer": true},
+            "other_difficulty": {"steps": [35862, 35862], "hits": 0, "values": 3, "inside_one_percent_outer": false},
+            "opening_bonus_only": {"steps": [186, 186], "hits": 0, "values": 4, "inside_one_percent_outer": true},
+            "increments_bonus_only": {"steps": [35862, 35862], "hits": 0, "values": 3, "inside_one_percent_outer": false}
+          }
+        },
+        "japan": {
+          "january": {"pre_wealth": [478145993000.5372, 478146206999.4628], "compatible": ["double.hard"], "potential_oil": 400.0},
+          "local_scale": ["double"],
+          "local_draw_range": [0.9157890727250385, 1.0843074375420902],
+          "national_base_error": 189.03886318206787,
+          "national_also_fits_opening_rate": true,
+          "regional_outside_using_arrival_rate": 0,
+          "regional_outside_with_early_bonus": 10,
+          "national_supports_early_bonus": false,
+          "gdp_factor": [1.1499996811094806, 1.150000365204969],
+          "capacity_income": [481342788353.8888, 482157794199.69214],
+          "capacity_factor_outer": [1.1493468029087583, 1.1512930362994391],
+          "quotes": {
+            "opening": {"steps": [6, 6], "hits": 0, "values": 3, "inside_one_percent_outer": true},
+            "national": {"steps": [5, 5], "hits": 0, "values": 3, "inside_one_percent_outer": true},
+            "regional": {"steps": [1, 1], "hits": 0, "values": 3, "inside_one_percent_outer": true},
+            "both": {"steps": [0, 0], "hits": 3, "values": 3, "inside_one_percent_outer": true},
+            "other_difficulty": {"steps": [112, 112], "hits": 0, "values": 3, "inside_one_percent_outer": false},
+            "opening_bonus_only": {"steps": [1, 1], "hits": 0, "values": 3, "inside_one_percent_outer": true},
+            "increments_bonus_only": {"steps": [111, 111], "hits": 0, "values": 3, "inside_one_percent_outer": false}
+          }
+        }
+      }
+    },
+    "italy_1890": {
+      "finance_shipping": 9100343,
+      "politics_gdp": null,
+      "shipping_annual_interval": [16164647432.548733, 16164653058.104935],
+      "retrospective_annual": 16164651182.149002,
+      "table_midpoint": 16140000000.000002
+    },
+    "verified_game_replay": false,
+    "holdout_eligible": false
+  }
+}

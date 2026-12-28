@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "build": 20510515,
+  "split": "synthetic",
+  "campaign": "coast_spring",
+  "family": "coast",
+  "nation": "coast",
+  "mode": "synthetic",
+  "difficulty": "synthetic",
+  "start": "1920-01",
+  "months": 4,
+  "origin": {
+    "family": "coast",
+    "date": "1920-01",
+    "stage": "opening",
+    "source": "constructed",
+    "opening_hash": "50aedd19357c8f541b1924bdc3fa123e03203cae3847680e3101786b86917547"
+  },
+  "opening": {
+    "cash": 1500000000,
+    "capacity": 1.0,
+    "loss_income": 0.0,
+    "transport": 0.0,
+    "wealth": 0.02,
+    "raw_growth": 0.0038,
+    "regional_base": 95000000000,
+    "regional_stock": 0.0,
+    "national_base": 4000000000,
+    "national_stock": 0.0,
+    "home_population": 47000000,
+    "population": 50000000,
+    "crew_pool": 9500
+  },
+  "controls": {
+    "gov": 1.4, "budget_mod": -2, "tech": 0.5, "training": 0.25, "army_fraction": 1.0
+  },
+  "external": {
+    "peace_rate": 0.015, "high_tension": false, "crew_required": 45000,
+    "recruits": 50, "upkeep": 60000000, "expiry": true,
+    "construction": 400000000, "commissioning": 0,
+    "population_draw": 0.06, "national_growth_factor": 0.85
+  },
+  "timeline": [
+    {"turn": 1, "date": "1920-01", "records": [
+      {"sequence": 1, "id": "slow_growth", "kind": "shock", "source": "controlled", "field": "national_growth_factor", "value": 0.85, "through_turn": 4},
+      {"sequence": 2, "id": "keep", "kind": "transport", "source": "unchanged_opening", "value": 0}
+    ]},
+    {"turn": 2, "date": "1920-02", "records": [
+      {"sequence": 1, "id": "decline", "kind": "response", "source": "declared", "event": "offer", "answer": "decline", "effect": "context_only"},
+      {"sequence": 2, "id": "dip", "kind": "transport", "source": "declared", "value": -0.11}
+    ]},
+    {"turn": 3, "date": "1920-03", "records": [
+      {"sequence": 1, "id": "news", "kind": "response", "source": "declared", "event": "dispatch", "answer": "read", "effect": "context_only"},
+      {"sequence": 2, "id": "notice", "kind": "response", "source": "declared", "event": "update", "answer": "acknowledge", "effect": "context_only"},
+      {"sequence": 3, "id": "steady", "kind": "transport", "source": "declared", "value": 0.004}
+    ]},
+    {"turn": 4, "date": "1920-04", "records": [
+      {"sequence": 1, "id": "recovery", "kind": "transport", "source": "declared", "value": 0.255}
+    ]}
+  ]
+}

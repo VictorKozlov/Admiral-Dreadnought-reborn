@@ -1,0 +1,981 @@
+{
+  "build": 20510515,
+  "clock_resolution_s": 1e-07,
+  "eligible_for_timing": false,
+  "game_speedup": null,
+  "runtime": "CPython 3.14.6",
+  "schema": 1,
+  "shape_summary": {
+    "active_box_slots": {
+      "high": 140,
+      "low": 14,
+      "median": 51.0,
+      "total": 9667
+    },
+    "active_nodes": {
+      "high": 675,
+      "low": 64,
+      "median": 258.0,
+      "total": 51088
+    },
+    "all_nodes": 58906,
+    "empty_renderer_slots": 150,
+    "serialized_level_slots": {
+      "high": 58,
+      "low": 3,
+      "median": 7.0,
+      "total": 4779
+    }
+  },
+  "split": "offline-hull-shapes",
+  "trial": {
+    "batches": 4,
+    "controls": {
+      "baseline_node_visits": 153264,
+      "baseline_queries": 558,
+      "candidate_node_visits": 102176,
+      "candidate_queries": 372,
+      "equal_ordered_outputs": true,
+      "game_equality": null,
+      "game_saving_ms": null,
+      "guarded_hits": 186,
+      "renderer_membership": {
+        "adds": 4629,
+        "contains": 4629,
+        "fresh_indexes": 558,
+        "indexed_adds": 4629,
+        "indexed_tests": 4629,
+        "list_comparisons": 26874
+      },
+      "shapes": 186
+    },
+    "domain": "python-only",
+    "game_saving_ms": null,
+    "pairs": 32,
+    "per": "complete panel",
+    "results": {
+      "adjacent_query": {
+        "candidate_first_ms": 3.5570625,
+        "candidate_ms": 9.336425,
+        "collections": 0,
+        "control_first_ms": 3.5501625,
+        "control_ms": 12.764325,
+        "p05_ms": 3.12978875,
+        "p95_ms": 3.8985225,
+        "paired_process_ms": 3.90625,
+        "paired_saving_ms": 3.5517624999999997,
+        "rows": [
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 50264500
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 38098500
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 50834500
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 36458100
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 50581600
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 37564600
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51010200
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 37192500
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50787800
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 36845400
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51104400
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 36837600
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50922900
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 36746000
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 54028200
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 36681700
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 54659700
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 40297300
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 54951800
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 39555700
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 55101700
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 39726100
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 54478500
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 38722600
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 54686900
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 40462500
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 55346400
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 44725600
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 54839700
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 40433600
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 54573100
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 40625000
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 55784600
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 40322900
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 54684500
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 40563500
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 53289800
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 38410200
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50879700
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 36717000
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50965500
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 37645100
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50565500
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 36375800
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 51790900
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 36992600
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 50394200
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 36908800
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50849000
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 38040900
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50338700
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 37326400
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51340200
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 36946300
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50872600
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 36516100
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50589900
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 36666300
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51136100
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 36631000
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 50505900
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 37365000
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 50642100
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 31250000,
+              "wall_ns": 36303500
+            }
+          ]
+        ]
+      },
+      "membership": {
+        "candidate_first_ms": 0.0413,
+        "candidate_ms": 12.65815,
+        "collections": 0,
+        "control_first_ms": 0.00675,
+        "control_ms": 12.7234375,
+        "p05_ms": -0.2373475,
+        "p95_ms": 0.25584125,
+        "paired_process_ms": 0.0,
+        "paired_saving_ms": 0.013775,
+        "rows": [
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50798300
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50366000
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 50382000
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50347600
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50592600
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50848500
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50522100
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50260700
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 50622600
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50595000
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50801200
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50609800
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 50923000
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50597900
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50573800
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50289700
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 50641500
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50601300
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 51136800
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51501100
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50524800
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50837200
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51709100
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50612400
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 51419400
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50652800
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 51067300
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51155200
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50808500
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51552600
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 51104500
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50965500
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50842400
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50450100
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 51216800
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50838000
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50491200
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 52292800
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51193700
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 51934900
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50864500
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51128500
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50986000
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 50544600
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50850200
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50212900
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51479800
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 50469800
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50554400
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50528000
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51458400
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 51776100
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51626600
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 51779300
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51773500
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51703500
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 51557700
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51883200
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 51656800
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 52857100
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 51573800
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50534100
+            }
+          ],
+          [
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 62500000,
+              "wall_ns": 50668600
+            },
+            {
+              "checksum": 59980,
+              "collections": 0,
+              "process_ns": 46875000,
+              "wall_ns": 50209200
+            }
+          ]
+        ]
+      }
+    }
+  }
+}

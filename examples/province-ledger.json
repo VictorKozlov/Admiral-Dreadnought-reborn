@@ -1,0 +1,426 @@
+{
+  "schema": 1,
+  "build": 20510515,
+  "split": "conditional-calibration",
+  "holdout_eligible": false,
+  "verified_game_replay": false,
+  "placement": "enabled-geocoded-proxy",
+  "arms": {
+    "1890-normal": {
+      "totals": {
+        "ineligible": 665,
+        "ineligible_unchanged": 665,
+        "eligible": 995,
+        "changed": 995,
+        "no_port": 165,
+        "no_port_changed": 165,
+        "many_ports": 250,
+        "many_ports_changed": 250,
+        "supported": 995,
+        "port_repetition_tested": 250,
+        "port_repetition_rejected": 250,
+        "power_months": 50,
+        "previous_rate_match": 50,
+        "alternative_tested": 994,
+        "reloaded": 597,
+        "stale_rejected": 597,
+        "allied_regions": 52,
+        "allied_unchanged": 52,
+        "alternative_first_conflict": 19,
+        "point": 112,
+        "point_match": 112,
+        "continuing": 199,
+        "narrowed": 199,
+        "continuing_supported": 199,
+        "one_round_rejected": 8,
+        "raw_rate_rejected": 199,
+        "oil": 16,
+        "no_oil_rejected": 16,
+        "front": 1,
+        "no_damage_rejected": 1,
+        "no_advance_rejected": 1,
+        "reloaded_front": 1,
+        "fresh_with_advance_rejected": 1
+      },
+      "italy": [
+        {
+          "departure": 1,
+          "reload": false,
+          "point": 0,
+          "count": 9,
+          "allies": 0,
+          "aggregate": 102324133.37684914,
+          "table": 102123387.75,
+          "table_rounding": 1.3012351989746094,
+          "low": 91911043.75,
+          "high": 112335730.25,
+          "stock_rounding_bound": 9.75,
+          "domestic_narrowing_bound": 4.169631004333496,
+          "observed": 102324134.25
+        },
+        {
+          "departure": 2,
+          "reload": true,
+          "point": 0,
+          "count": 9,
+          "allies": 0,
+          "aggregate": 99551678.8394575,
+          "table": 102963625.75,
+          "table_rounding": 5.742335736751556,
+          "low": 92750589.25,
+          "high": 113176649.75,
+          "stock_rounding_bound": 14.625,
+          "domestic_narrowing_bound": 4.1699113845825195,
+          "observed": 99551658.25
+        },
+        {
+          "departure": 3,
+          "reload": true,
+          "point": 0,
+          "count": 9,
+          "allies": 0,
+          "aggregate": 98456452.38829298,
+          "table": 103785135.5,
+          "table_rounding": 7.018198192119598,
+          "low": 93571050.0,
+          "high": 113999213.5,
+          "stock_rounding_bound": 19.625,
+          "domestic_narrowing_bound": 4.170342445373535,
+          "observed": 98456456.5
+        },
+        {
+          "departure": 4,
+          "reload": false,
+          "point": 112,
+          "count": 9,
+          "allies": 0,
+          "aggregate": 99266690.09427868,
+          "table": 104595782.0,
+          "table_rounding": -2.3391641974449158,
+          "low": 99266665.0,
+          "high": 99266675.0,
+          "stock_rounding_bound": 24.375,
+          "domestic_narrowing_bound": 4.170689582824707,
+          "observed": 99266667.0
+        },
+        {
+          "departure": 5,
+          "reload": true,
+          "point": 0,
+          "count": 9,
+          "allies": 0,
+          "aggregate": 106868428.32949376,
+          "table": 105410724.0,
+          "table_rounding": 11.41083312034607,
+          "low": 95195176.0,
+          "high": 115626265.0,
+          "stock_rounding_bound": 24.875,
+          "domestic_narrowing_bound": 4.1709394454956055,
+          "observed": 106868388.0
+        }
+      ],
+      "ai_openings": {},
+      "continuity": [
+        {
+          "departure": 2,
+          "reload": true,
+          "observed_minus_retained": [
+            -3612724.5,
+            -3612724.5
+          ],
+          "below": 104,
+          "above": 95,
+          "inside": 0,
+          "prior_gdp": [
+            16502794240,
+            16502794240
+          ],
+          "prior_increment": [
+            103164382.75,
+            103164382.75
+          ],
+          "first_gdp": null,
+          "selected_gdp": 16053590000,
+          "monthly_gap": -927190,
+          "constant_quote_12x": -11126280
+        },
+        {
+          "departure": 3,
+          "reload": true,
+          "observed_minus_retained": [
+            -1916367.5,
+            -1916352.0
+          ],
+          "below": 99,
+          "above": 100,
+          "inside": 0,
+          "prior_gdp": [
+            16184335360,
+            16184337408
+          ],
+          "prior_increment": [
+            100372808.5,
+            100372824.0
+          ],
+          "first_gdp": 16184340000,
+          "selected_gdp": 15946080000,
+          "monthly_gap": -493090,
+          "constant_quote_12x": -5917080
+        },
+        {
+          "departure": 4,
+          "reload": false,
+          "observed_minus_retained": [
+            -8.0,
+            2.0
+          ],
+          "below": 0,
+          "above": 0,
+          "inside": 199,
+          "prior_gdp": [
+            16075965440,
+            16075968512
+          ],
+          "prior_increment": [
+            99266665.0,
+            99266675.0
+          ],
+          "first_gdp": 16075970000,
+          "selected_gdp": 16075970000,
+          "monthly_gap": 0,
+          "constant_quote_12x": 0
+        },
+        {
+          "departure": 5,
+          "reload": true,
+          "observed_minus_retained": [
+            6787097.0,
+            6787123.0
+          ],
+          "below": 90,
+          "above": 109,
+          "inside": 0,
+          "prior_gdp": [
+            16206920704,
+            16206922752
+          ],
+          "prior_increment": [
+            100081265.0,
+            100081291.0
+          ],
+          "first_gdp": 16206920000,
+          "selected_gdp": 17050630000,
+          "monthly_gap": 1712410,
+          "constant_quote_12x": 20548920
+        }
+      ]
+    },
+    "1920-normal": {
+      "totals": {
+        "ineligible": 126,
+        "ineligible_unchanged": 126,
+        "eligible": 206,
+        "changed": 206,
+        "no_port": 33,
+        "no_port_changed": 33,
+        "many_ports": 51,
+        "many_ports_changed": 51,
+        "port_repetition_tested": 51,
+        "port_repetition_rejected": 51,
+        "supported": 206,
+        "power_months": 10,
+        "previous_rate_match": 10,
+        "alternative_tested": 206
+      },
+      "italy": [
+        {
+          "departure": 1,
+          "reload": false,
+          "point": 0,
+          "count": 14,
+          "allies": 0,
+          "aggregate": 518125130.4004497,
+          "table": 532705963.0,
+          "table_rounding": -3.2863707542419434,
+          "low": 479435334.0,
+          "high": 585976566.0,
+          "stock_rounding_bound": 45.0,
+          "domestic_narrowing_bound": 22.22524642944336,
+          "observed": 518125072.0
+        }
+      ],
+      "ai_openings": {
+        "austria": {
+          "count": 5,
+          "allies": 0,
+          "aggregate": 338929569.86105335,
+          "table": 331355016.0,
+          "table_rounding": 6.166096448898315,
+          "low": 298219488.0,
+          "high": 364490520.0,
+          "stock_rounding_bound": 24.0,
+          "domestic_narrowing_bound": 21.248220443725586,
+          "observed": 338929586.0
+        },
+        "japan": {
+          "count": 18,
+          "allies": 0,
+          "aggregate": 347611047.08835477,
+          "table": 347262446.5,
+          "table_rounding": 1.819906234741211,
+          "low": 312536180.0,
+          "high": 381988695.5,
+          "stock_rounding_bound": 30.25,
+          "domestic_narrowing_bound": 13.075813293457031,
+          "observed": 347611002.5
+        },
+        "spain": {
+          "count": 7,
+          "allies": 0,
+          "aggregate": 145786478.04301497,
+          "table": 145355904.0,
+          "table_rounding": -0.6515816450119019,
+          "low": 130820319.0,
+          "high": 159891499.0,
+          "stock_rounding_bound": 13.25,
+          "domestic_narrowing_bound": 5.033970832824707,
+          "observed": 145786512.25
+        }
+      },
+      "continuity": []
+    },
+    "1920-hard": {
+      "totals": {
+        "ineligible": 504,
+        "ineligible_unchanged": 504,
+        "eligible": 824,
+        "changed": 824,
+        "no_port": 132,
+        "no_port_changed": 132,
+        "many_ports": 204,
+        "many_ports_changed": 204,
+        "port_repetition_tested": 204,
+        "port_repetition_rejected": 204,
+        "supported": 824,
+        "power_months": 40,
+        "previous_rate_match": 40,
+        "alternative_tested": 703,
+        "point": 605,
+        "point_match": 605,
+        "continuing": 618,
+        "narrowed": 618,
+        "continuing_supported": 618,
+        "one_round_rejected": 108,
+        "raw_rate_rejected": 618,
+        "hard_ai": 576,
+        "scaled_rate_rejected": 576,
+        "oil": 51,
+        "no_oil_rejected": 51,
+        "allied_regions": 4,
+        "allied_unchanged": 4,
+        "alternative_first_conflict": 89
+      },
+      "italy": [
+        {
+          "departure": 1,
+          "reload": false,
+          "point": 0,
+          "count": 14,
+          "allies": 0,
+          "aggregate": 529541826.5674958,
+          "table": 532040612.0,
+          "table_rounding": 0.7196950912475586,
+          "low": 478836508.0,
+          "high": 585244681.0,
+          "stock_rounding_bound": 45.0,
+          "domestic_narrowing_bound": 22.197486877441406,
+          "observed": 529541863.0
+        },
+        {
+          "departure": 2,
+          "reload": false,
+          "point": 197,
+          "count": 14,
+          "allies": 1,
+          "aggregate": 797440997.2385708,
+          "table": 801183635.0,
+          "table_rounding": -4.914959669113159,
+          "low": 797441037.0,
+          "high": 797441059.0,
+          "stock_rounding_bound": 91.0,
+          "domestic_narrowing_bound": 33.24718475341797,
+          "observed": 797441055.0
+        },
+        {
+          "departure": 3,
+          "reload": false,
+          "point": 203,
+          "count": 14,
+          "allies": 1,
+          "aggregate": 801562275.4307977,
+          "table": 805293990.0,
+          "table_rounding": 9.450577735900879,
+          "low": 801562366.0,
+          "high": 801562366.0,
+          "stock_rounding_bound": 128.0,
+          "domestic_narrowing_bound": 33.149932861328125,
+          "observed": 801562366.0
+        },
+        {
+          "departure": 4,
+          "reload": false,
+          "point": 205,
+          "count": 14,
+          "allies": 1,
+          "aggregate": 807702494.283206,
+          "table": 811432592.0,
+          "table_rounding": -17.23932123184204,
+          "low": 807702548.0,
+          "high": 807702548.0,
+          "stock_rounding_bound": 172.0,
+          "domestic_narrowing_bound": 33.13569641113281,
+          "observed": 807702548.0
+        }
+      ],
+      "ai_openings": {
+        "austria": {
+          "count": 5,
+          "allies": 0,
+          "aggregate": 256374618.01354066,
+          "table": 247981416.0,
+          "table_rounding": -4.99695611000061,
+          "low": 223183252.0,
+          "high": 272779570.0,
+          "stock_rounding_bound": 24.0,
+          "domestic_narrowing_bound": 15.90186882019043,
+          "observed": 256374636.0
+        },
+        "japan": {
+          "count": 18,
+          "allies": 0,
+          "aggregate": 399155177.3067194,
+          "table": 394749490.25,
+          "table_rounding": -3.095151424407959,
+          "low": 355274526.5,
+          "high": 434224456.5,
+          "stock_rounding_bound": 36.25,
+          "domestic_narrowing_bound": 14.863889694213867,
+          "observed": 399155152.0
+        },
+        "spain": {
+          "count": 7,
+          "allies": 0,
+          "aggregate": 121851974.8276308,
+          "table": 115602312.0,
+          "table_rounding": -0.506425678730011,
+          "low": 104042082.75,
+          "high": 127162547.25,
+          "stock_rounding_bound": 8.75,
+          "domestic_narrowing_bound": 4.003543376922607,
+          "observed": 121851957.5
+        }
+      },
+      "continuity": []
+    }
+  }
+}

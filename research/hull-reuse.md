@@ -1,0 +1,72 @@
+# PERF-15 · Can the refit generator reuse hull work?
+
+**[The nested measurement](hull-measure.md) found five refreshes per design in a separate four-design turn.** In one heavy instrumented run, the three places most likely to contain them accounted for **19.047 s of a 35.821 s refit interval**. Their hidden work also includes prefab handling, dimensions, statistics and more. The current evidence cannot price a refresh or justify deleting one.
+
+The smaller opportunity is a third traversal of the hull's colliders. Sharing the adjacent left and right border query results worked on immutable inputs. The game lacks the proof of stability used by that experiment. The renderer membership alternative showed little benefit even under favorable assumptions. Keep both disabled in the game.
+
+## Where to look
+
+The [released traces](refit-comparison.json) and [generator edges](generator-edges.json) contain one dispatch at most per country per arm. The [reducer](../tools/hull_reuse.py) checks the joint evidence digest, identity, dispatch and yield coverage, parent totals and clock conservation. It follows each state chain from 0 to termination. The comparison pairs state 4 with the **entry ending in 18** for the same dispatch. Six heavy dispatches go there directly from 15. One comes from 16 after addition and one from 17 after reduction. Looking only at the start state 15 would omit those last two intervals.
+
+| Released arm | Dispatches / steps | Refit ms | Load only ms | 4 → 5 ms | Into 18 ms | Within-dispatch ratio 4 → 5 / into 18, median [range] |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| R002 control, light | 1 / 17 | 3,842 | unobserved | 684.160 | 349.409 | 1.958, one |
+| R003 nine, trace | 8 / 139 | 35,821 | 8,022.455 | 7,294.603 | 3,730.371 | 1.965 [1.814–2.126] |
+| R004 nine, light | 8 / 139 | 32,392 | unobserved | 8,217.725 | 4,140.347 | 1.987 [1.913–2.177] |
+| R005 control, trace | 0 / 0 | 312 | no calls | — | — | — |
+
+The heavy runs failed the strict [refit target check](refit-targets.md). They are supplemental observations of induced pressure, with different ships, attempts and assignments. Light and trace scopes differ. Pooling them or subtracting across runs would confound workload, outcomes and overhead. The quiet trace supplies no opportunity to speed up this generator. None of these samples quantifies the cost of ordinary fleet construction.
+
+R003 recorded 8 loads taking 8,022.455 ms wall and 7,984.375 ms main-thread CPU and 8 unloads costing 27.383 ms wall. Only their sum is available per dispatch. That sum divided by the matching interval into 18 has median 2.122 [1.942–2.386]. The ratios motivate looking for multiple refreshes. They cannot determine their number. The three disjoint load, state 4 and into-18 parent windows total 19,047.4285 ms, or 53.17% of the timer. This gross ceiling applies only to work within those windows. The avoidable fraction remains unknown.
+
+The full R003 generator had 131 yields and 8 terminal steps. Its exclusive 12,804.293 ms wall and 12,796.875 ms CPU already include the two generator windows above. Separate scopes captured 9 reductions (8,880.821 ms wall, 8,812.500 ms CPU) and 10 additions (2,280.651 ms wall, 2,296.875 ms CPU). Exclusive means after subtracting recorded children. Main-thread CPU has coarse ticks and can exceed short wall observations. There is no allocation measure for Unity's native objects. Total recorded operations took 32,454.2843 ms plus 0.2221 ms of other recorded work, with 32,296.875 ms main-thread CPU. The remaining 3,366.7815 ms of gaps included 3,351.978 ms across advancing frames and 1,531.250 ms of thread CPU across all gaps. These intervals may include unobserved work or waits. Adding the timer residual of −0.2879 ms reconciles the interval.
+
+## Static evidence on build 20510515
+
+Offsets are decimal bytes from each named method on this build. The verifier extends [generator-sites](generator-sites.md) and checks 383 selected instructions, 106 direct targets, 57 branches, 8 delegates, 34 generic references, 25 field offsets and eight potential observer signatures. This is a selected-site audit. It cannot resolve every virtual dispatch, runtime hook or lifetime.
+
+* **Model setup.** `Ship.LoadUnloadModel` +513 attaches the collision object. The hull-and-parts loop at +755 calls `Part.LoadModel(ship,true)`. An existing instance can reach `Part.ModelLoadedOrReused` at +1561. A fresh path can load resources, call `Part.ProcessPartModelPrefab` at +2480, attach at +2540 and reach the same tail at +9962. The processor already looks up a GameObject dictionary. Its hit branch +222 bypasses instantiation and `MeshReuser.ReuseAkin` +672. A cache miss can populate the dictionary. A second global prefab cache would duplicate this policy and risk extending lifetime.
+* **Repeated setup.** The part tail checks the ship, refreshes mounts and, for hull parts, can call `Ship.RefreshHull(true)` at +137 before trying the mount. After the loop, `Ship.LoadUnloadModel` calls the same refresh at +768, then decoration and instability work. State 4 can refresh inside `SetTonnage`, at an explicit site, and conditionally after a technology check. The path into 18 also requests a refresh and updates statistics. The intervening calls change inputs.
+* **Sections.** The middle-section count test around +2108 governs resizing. Even at unchanged count, the continuing path can refresh the part, mounts, deck measurements, hull limits, decks and borders, destroy props, consume random values at +9456/+9509, update hull stats, refresh mounted parts and call `Part.OnRenderersWasChanged` at +10956. A cached outline, equal tonnage or matching count cannot authorize a skipped refresh.
+* **Three traversals.** `RefreshHull` +5931, +6794 and +7417 use the same zero-argument `GetComponentsInChildren<BoxCollider>()` on the ship's hull. Keep the deck path separate because intervening work includes `Util.FindCustomChildren` +6755. The adjacent passes test exact object names for left and right borders and read size and transform scale. A possible local change would keep one temporary array only until the second filter. It must retain each original predicate, selector and ordered dictionary write. No whole-frame or cross-ship cache is justified.
+* **Renderer membership.** The tail can reach `AutomaticLOD.SetupLODGroup` in UnityLODGroup mode. Each level uses a fresh renderer list. Recursive calls can linearly search it at +599 and add at +661. Renderer enablement, optional setup callbacks, `SetLODs` and bounds recalculation remain observable. A separate membership index would need engine-equivalent equality, including destroyed objects, and first-seen ordering.
+* **Weight.** Loaded constructor mode can enter `CWeight` even on unforced reads. The inner direct cache return requires battle. Other outer paths can already return stored weight. The fallback can read or populate per-part materials, accumulate cost and weight, write caches and run stats. Both hull-stat update routes remove the hull from that material cache. Reductions contain nearby weight reads around +726/+770 and +1506/+1578 with limiter writes in between. Armor updates invalidate hull stats. A reduction helper also compares raw weight before a later ratio calculation. Replacing that arithmetic would alter the rule.
+
+Seven R003 dispatches bypassed addition at the first state-15 test and could take the adjacent second check without yielding. The one 15 → 17 entry had just 0.1582 ms exclusive after subtracting reduction. That bounds the second read there alone. Six 15 → 18 entries bundle both reads with later work. Extending the 0.1582 ms observation to them or to repeated reads inside reduction would be speculative.
+
+## What the offline test actually measures
+
+The [replay](../campaign/hull_reuse.py) compares ordered outputs across unchanged, adjacent-query, renderer-index and combined implementations. It uses immutable snapshots with trusted owner, frame, generation and sequence identity. Any failed condition takes a fresh traversal. The guard is part of every measured candidate call. Obtaining an equivalent mutation witness in Unity is an open problem.
+
+The projection reads only structural metadata from the pinned install. 509 enabled hull table rows map to 186 distinct exact-name model roots. Each has one AutomaticLOD controller and three serialized LOD levels. An active hierarchy is inferred from stored parent and child flags. There are 58,906 total nodes, 51,088 inferred active nodes (median 258 per root), and 9,667 active box slots (median 51). Renderer lists contain 4,779 serialized slots, including 150 empty, median 7 per level, range 3–58. The 4,629 nonempty keys have no within-level repeats. Serialized output omits attempted duplicates. Runtime visibility, attachment, added sections, generated props and actual insertion order may differ.
+
+One replay uses every shape once with no campaign weighting. Guarded reuse changes 558 queries to 372 and 153,264 node visits to 102,176 on those frozen inputs. The index substitutes 4,629 membership tests, 4,629 adds and 558 new indexes for 26,874 synthetic linear comparisons. The release check separately exercises the observed 1/8/8/0 dispatch counts and destinations with supplied illustrative weights, a tiny synthetic hierarchy and a supplied ordered draw tape. It preserves all terminal edges, rejects ambiguous joins and leaves actual child calls, random draws, scene equality and game savings unknown.
+
+Three adversarial controls illustrate the risk. Equal node and collider counts with moved slots give stale right-side results. Dropping one of two synthetic refreshes loses a callback and three supplied draws. At 13,000 t, summing the binary32 upper threshold and two contributions of 0.0004 in different orders yields 13,013.0009765625 or 13,013.001953125. The strict comparison changes the fresh path to 17 while stale reuse takes 18. This constructs a sensitivity example, without asserting historical weight variation.
+
+| Change in Python | Control ms | Candidate ms | Paired saving ms, median [p05–p95] | Positive pairs |
+| --- | ---: | ---: | ---: | ---: |
+| Adjacent query | 12.764 | 9.336 | 3.552 [3.130–3.899] | 32/32 |
+| Membership index | 12.723 | 12.658 | 0.014 [−0.237–0.256] | 20/32 |
+
+The [frozen batches](hull-replay.json) were recorded offline on the Windows study host under CPython 3.14.6 with the game closed. The host's processor model, affinity, clock scaling and background load were uncontrolled. Each alternative had four warm-up pairs then 32 alternating pairs, 16 in each order. Each timed batch contains four complete panels, including guard, allocation, traversal, filtering, ordered writes, synthetic draw and callback tokens and checksum. Preparation, metadata decoding and full parity validation happen outside the clocks. There were no observed Python cyclic collections. Wall time used `perf_counter_ns` with reported 100 ns resolution. Coarse process time yielded paired medians of 3.906 and 0 ms per panel. The report independently recomputes medians and inclusive interpolated percentiles from the integer clocks.
+
+The control-first and candidate-first medians were 3.550 and 3.557 ms for query sharing, 0.007 and 0.041 ms for membership. First-half and second-half query deltas were 3.561 and 3.544 ms. The ranges describe repeated runs of the same synthetic panel. They are neither independent campaign samples nor confidence limits on an engine effect. The traversal result averages about 19 microseconds per synthetic root. Short renderer lists leave little room for an extra index. Python loops and stable integer keys do not measure native queries, real scale reads, Unity equality, callbacks, rendering, object creation, garbage costs in the engine or the cost of proving freshness. No conversion of those microseconds to game seconds is supported.
+
+## Smallest discriminating observer
+
+1. Keep existing Model load/unload, generator entry and reduction/addition scopes. Add passive entry/exit counters for instance `void Ship.RefreshHull(bool)` and static `GameObject Part.ProcessPartModelPrefab(GameObject)`. Record parent, nesting, update flag, elapsed and thread CPU. Keep original calls, draws and results untouched. Store fixed-size numeric rows on the owner thread. Drop the trial on overflow, off-thread entry, an unbalanced stack or errors.
+2. For the cleanest split, track instance `void Part.LoadModel(Ship,bool)` beneath Model to distinguish nested refresh from the outer refresh. A lighter alternative is the narrower instance `void Part.ModelLoadedOrReused()` marker, which covers the known nested tail only. Count static `void MeshReuser.ReuseAkin(GameObject,Dictionary<string,Mesh>,bool,bool)` only under the prefab processor as evidence of reaching the miss path. Require verified signatures and attachment. A missing marker alone cannot prove a hit. Processor time excludes resource lookup and later attachment. Keep the remaining parent residual unnamed.
+3. First compare inclusive and child-subtracted costs without changing behavior. If refresh dominates, bracket instance `void Part.OnRenderersWasChanged()` and `void AutomaticLOD.SetupLODGroup()` conditionally. Avoid global hooks on Unity traversal, LINQ or list methods. Distinguish load, generator 4 → 5, the entry into 18 and calls under reduction. Do not sum enclosing clocks with their children.
+4. Require a matched disabled control and observer overhead check before any speed claim. Match the build, opening, controls, policy, generated designs, ordered attempts and draws, model state, dimensions, mounts, materials, cost, final stats, orders, assignment status, later availability and decisions. Preserve all strict rejection rules. If draws, side effects, freshness or output equality cannot be verified, stop at diagnosis. No hooks or game changes are included here.
+
+## Reproduction
+
+Run from the checkout with the existing analysis environment. The default reads only public aggregate files. The optional installation check verifies the pinned sites and independently regenerates the structural projection without measuring it. Only the last command starts a new Python timing run. Keep that command away from live measurements and preserve the original batches.
+
+```text
+python -B -m tools.hull_reuse
+python -B -m unittest tests.test_hull_reuse
+python -B -m tools.hull_reuse --game GAME
+python -B -m tools.hull_reuse --game GAME --measure
+```

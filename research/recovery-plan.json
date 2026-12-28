@@ -1,0 +1,1662 @@
+{
+  "schema": 1,
+  "task": "BAL-11",
+  "experiment": "recovery-1",
+  "build": 20510515,
+  "table_digest": "d2ffc72f1c9011c1f68c3915488391ecdd2bbb4d129727d26a2d70c057771702",
+  "split_notice": "Synthetic selection and challenge only. All generated paths frozen before scoring. No statistical or clean-play holdout credit.",
+  "generation": {
+    "seeds": {
+      "selection": 824291,
+      "challenge": 311093
+    },
+    "starts": [
+      [
+        1890,
+        "normal"
+      ],
+      [
+        1920,
+        "normal"
+      ],
+      [
+        1920,
+        "hard"
+      ]
+    ],
+    "profiles": [
+      "quiet",
+      "recurring",
+      "recovery",
+      "near",
+      "half"
+    ],
+    "procedure": "One Python Random(seed) per path. Seed is split base plus 10 times start index plus profile index. Draw development then merchant month offsets 0-2, phases and amounts 11000-16000, then blockade offsets 0-2 and lift after 2 or 3 months. Exact paths below govern.",
+    "selection_draws": [
+      0.98,
+      0.99,
+      1.0
+    ],
+    "challenge_draws": [
+      0.955,
+      0.97,
+      0.985
+    ],
+    "horizon_assumption": "Keep opening-era prices, roster, commitments and coefficients. Advance the absolute growth clock and every stock. No new-year effects, reloads, grants or political decisions. Use the inherited single first upkeep adjustment."
+  },
+  "decisions": 36,
+  "deferred": 3,
+  "rules": [
+    "reference",
+    "joint2",
+    "joint_bound"
+  ],
+  "rollback": {
+    "original": "joint_bound",
+    "revert": "reference",
+    "month": 19,
+    "policies": [
+      "hold",
+      "restore"
+    ]
+  },
+  "orders_in_hundredths": [
+    -30,
+    -10,
+    0,
+    1,
+    10,
+    26,
+    43,
+    55,
+    100
+  ],
+  "policies": {
+    "hold": "Always neutral.",
+    "restore": "Choose the smallest nonnegative affordable order reaching at least one after the current payment and investment. Otherwise choose the highest affordable nonnegative order.",
+    "delay": "As restore but hold on the first below-full opening of each shortage spell, including month one if applicable.",
+    "cash1": "Maximize forecast cash after one payment over all menu orders. Break ties by higher forecast final capacity then lower order.",
+    "cash3": "Maximize forecast cash after three payments, acting once then two neutral orders. Break ties as cash1. Replan each decision."
+  },
+  "information": "Use current carried state before any new events. Forecast no new shocks, no new checks and the current rule, retaining known existing blockade status, expiry and growth decay. No event tape or strategy scoring enters an ordinary decision.",
+  "feasibility": "A candidate needs nonnegative predicted cash throughout its stated horizon. Fixed orders including hold, deliberate waits and cycles require one funded predicted payment. A failed fixed choice or empty feasible set stops before the charge. Unannounced shocks post normally, then a negative close stops. The last three neutral payments are mandatory and stop after a negative close. Record censored prefixes without substituting cash or cases. A numerical domain failure at any evaluation stops the episode as unsupported.",
+  "cycles": {
+    "description": "Repeat each two-order schedule 18 times. Test 12 fixed schedules in selection. The cycle orders are a separate adversarial action space.",
+    "pairs_in_hundredths": [
+      [
+        10,
+        -10
+      ],
+      [
+        -10,
+        10
+      ],
+      [
+        10,
+        -11
+      ],
+      [
+        -11,
+        10
+      ],
+      [
+        25,
+        -25
+      ],
+      [
+        -25,
+        25
+      ],
+      [
+        25,
+        -26
+      ],
+      [
+        -26,
+        25
+      ],
+      [
+        30,
+        -30
+      ],
+      [
+        -30,
+        30
+      ],
+      [
+        30,
+        -31
+      ],
+      [
+        -31,
+        30
+      ]
+    ],
+    "groups": [
+      "balanced",
+      "net_cut"
+    ],
+    "rank_profiles": [
+      "quiet",
+      "recurring",
+      "near"
+    ],
+    "criterion": "Rank separately for each rule and cycle group. Require complete funded candidate and hold in every one of the nine designated selection cases. Maximize the arithmetic mean of month 39 cash advantage vs hold divided by opening annual production / 12. Use exact rational ordering and break ties by earliest schedule. No fallback. Freeze winners before challenge. Run their distinct union under all three rules on all 15 challenge paths. Report sign changes and coverage failures. No reselection."
+  },
+  "contrasts": [
+    [
+      "restore",
+      "hold"
+    ],
+    [
+      "delay",
+      "restore"
+    ],
+    [
+      "cash1",
+      "hold"
+    ],
+    [
+      "cash3",
+      "hold"
+    ],
+    [
+      "cash3",
+      "cash1"
+    ]
+  ],
+  "compare_rules": [
+    [
+      "joint2",
+      "reference"
+    ],
+    [
+      "joint_bound",
+      "joint2"
+    ],
+    [
+      "joint_bound",
+      "reference"
+    ]
+  ],
+  "measures": "Report funded pairs at decisions 36 and 39, monthly and final cash leads and reversals, realized full service, summed positive billed shortfall and months below full, closing physical service and raw income and growth losses, budget, shipping, direct loss bill, research and training spending. A stronger outcome needs more cash with no lower spending or final capacity, no higher raw loss in either channel, no more undercovered payments and no greater cumulative shortfall at both boundaries. Keep unmatched paths and issued orders. No readiness or technology credit.",
+  "decision": "No adoption in any case. Hold for any failure, censorship, delayed cash reversal, positive net-cut or deliberate waiting advantage in the bounded arm. The strict BAL-10 rejection still applies. Use only to decide whether further stress work is needed.",
+  "paths": [
+    {
+      "id": "s-1890-normal-quiet",
+      "split": "selection",
+      "seed": 824291,
+      "year": 1890,
+      "difficulty": "normal",
+      "profile": "quiet",
+      "draw": 0.98,
+      "capacity": 1.0,
+      "loss_income": 0.0,
+      "loss_gdp": 0.0,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [],
+      "opening_digest": "967ee3b074408a633ede9de9ae4b26de2142748142a1b8da08f9a93a95a7a798"
+    },
+    {
+      "id": "s-1890-normal-recurring",
+      "split": "selection",
+      "seed": 824292,
+      "year": 1890,
+      "difficulty": "normal",
+      "profile": "recurring",
+      "draw": 1.0,
+      "capacity": 1.0,
+      "loss_income": 0.0,
+      "loss_gdp": 0.0,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 5,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 12904
+        },
+        {
+          "id": "hit1",
+          "departure": 10,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 13511
+        },
+        {
+          "id": "hit2",
+          "departure": 13,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 14405
+        },
+        {
+          "id": "hit3",
+          "departure": 19,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 11701
+        },
+        {
+          "id": "hit4",
+          "departure": 23,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 14832
+        },
+        {
+          "id": "hit5",
+          "departure": 30,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 12078
+        },
+        {
+          "id": "hit6",
+          "departure": 33,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 15337
+        }
+      ],
+      "opening_digest": "3c611feb54ff0ba8dc1ce9b10d5896a16ccffe42327acf4c7f6fabfa62af332f"
+    },
+    {
+      "id": "s-1890-normal-recovery",
+      "split": "selection",
+      "seed": 824293,
+      "year": 1890,
+      "difficulty": "normal",
+      "profile": "recovery",
+      "draw": 0.99,
+      "capacity": 0.79,
+      "loss_income": 0.1,
+      "loss_gdp": 0.1,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 3,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 15103
+        },
+        {
+          "id": "enter0",
+          "departure": 4,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit0",
+          "departure": 6,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit1",
+          "departure": 7,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 15966
+        }
+      ],
+      "opening_digest": "f4300e832397a14d5b46889405377b4e7f1a5c607b0953813bcfbefecdb66c0b"
+    },
+    {
+      "id": "s-1890-normal-near",
+      "split": "selection",
+      "seed": 824294,
+      "year": 1890,
+      "difficulty": "normal",
+      "profile": "near",
+      "draw": 1.0,
+      "capacity": 0.9999999403953552,
+      "loss_income": 0.1,
+      "loss_gdp": 0.1,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 24,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 15322
+        }
+      ],
+      "opening_digest": "9f237fa0c366d1d6825429d93b3ddcbec04461272932ff3b7b08d7f30711684d"
+    },
+    {
+      "id": "s-1890-normal-half",
+      "split": "selection",
+      "seed": 824295,
+      "year": 1890,
+      "difficulty": "normal",
+      "profile": "half",
+      "draw": 1.0,
+      "capacity": 0.5,
+      "loss_income": 0.5,
+      "loss_gdp": 0.5,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "enter0",
+          "departure": 9,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit0",
+          "departure": 11,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit0",
+          "departure": 14,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 15046
+        },
+        {
+          "id": "enter1",
+          "departure": 22,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit1",
+          "departure": 24,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit1",
+          "departure": 25,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 14892
+        }
+      ],
+      "opening_digest": "e503202d630840e8db0ca5cc681417c17848f5b1dc34f174c4894b9524c6d52f"
+    },
+    {
+      "id": "s-1920-normal-quiet",
+      "split": "selection",
+      "seed": 824301,
+      "year": 1920,
+      "difficulty": "normal",
+      "profile": "quiet",
+      "draw": 0.99,
+      "capacity": 1.0,
+      "loss_income": 0.0,
+      "loss_gdp": 0.0,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [],
+      "opening_digest": "c7d41ecc5ca7d282fe5fede8185a4faa6be111c5e82e8328b118032a41bdca7c"
+    },
+    {
+      "id": "s-1920-normal-recurring",
+      "split": "selection",
+      "seed": 824302,
+      "year": 1920,
+      "difficulty": "normal",
+      "profile": "recurring",
+      "draw": 1.0,
+      "capacity": 1.0,
+      "loss_income": 0.0,
+      "loss_gdp": 0.0,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 3,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 12771
+        },
+        {
+          "id": "hit1",
+          "departure": 10,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 13106
+        },
+        {
+          "id": "hit2",
+          "departure": 15,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 13222
+        },
+        {
+          "id": "hit3",
+          "departure": 18,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 11171
+        },
+        {
+          "id": "hit4",
+          "departure": 25,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 11684
+        },
+        {
+          "id": "hit5",
+          "departure": 29,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 12421
+        },
+        {
+          "id": "hit6",
+          "departure": 35,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 11390
+        }
+      ],
+      "opening_digest": "cf69c91c048656c8ab60846096ffd02cd3e084f94d2f77192d065f09fbd36b99"
+    },
+    {
+      "id": "s-1920-normal-recovery",
+      "split": "selection",
+      "seed": 824303,
+      "year": 1920,
+      "difficulty": "normal",
+      "profile": "recovery",
+      "draw": 0.99,
+      "capacity": 0.79,
+      "loss_income": 0.1,
+      "loss_gdp": 0.1,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "enter0",
+          "departure": 2,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit0",
+          "departure": 3,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 12629
+        },
+        {
+          "id": "exit0",
+          "departure": 5,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit1",
+          "departure": 8,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 15616
+        }
+      ],
+      "opening_digest": "249c1e183171a7900a886c74d345650d3068cf7c79873550bfd2c5dfc77a3fc6"
+    },
+    {
+      "id": "s-1920-normal-near",
+      "split": "selection",
+      "seed": 824304,
+      "year": 1920,
+      "difficulty": "normal",
+      "profile": "near",
+      "draw": 0.98,
+      "capacity": 0.9999999403953552,
+      "loss_income": 0.1,
+      "loss_gdp": 0.1,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 22,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 11111
+        }
+      ],
+      "opening_digest": "8abd03dfe9276041c88347cebaa45a8746b97d48f98c6c4aa51c4baa219084fd"
+    },
+    {
+      "id": "s-1920-normal-half",
+      "split": "selection",
+      "seed": 824305,
+      "year": 1920,
+      "difficulty": "normal",
+      "profile": "half",
+      "draw": 1.0,
+      "capacity": 0.5,
+      "loss_income": 0.5,
+      "loss_gdp": 0.5,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "enter0",
+          "departure": 9,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit0",
+          "departure": 12,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit0",
+          "departure": 13,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 14295
+        },
+        {
+          "id": "enter1",
+          "departure": 24,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit1",
+          "departure": 26,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 14784
+        },
+        {
+          "id": "exit1",
+          "departure": 27,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        }
+      ],
+      "opening_digest": "c50fa062fe12e4cc925e88263ddb578138cd4dca684f9ef624058acd59e9ecf8"
+    },
+    {
+      "id": "s-1920-hard-quiet",
+      "split": "selection",
+      "seed": 824311,
+      "year": 1920,
+      "difficulty": "hard",
+      "profile": "quiet",
+      "draw": 1.0,
+      "capacity": 1.0,
+      "loss_income": 0.0,
+      "loss_gdp": 0.0,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [],
+      "opening_digest": "542ec7b574ce74bfd396e93d61c3e471acca6c607f70714f27d0feede03387c1"
+    },
+    {
+      "id": "s-1920-hard-recurring",
+      "split": "selection",
+      "seed": 824312,
+      "year": 1920,
+      "difficulty": "hard",
+      "profile": "recurring",
+      "draw": 0.98,
+      "capacity": 1.0,
+      "loss_income": 0.0,
+      "loss_gdp": 0.0,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 4,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 14320
+        },
+        {
+          "id": "hit1",
+          "departure": 10,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 15658
+        },
+        {
+          "id": "hit2",
+          "departure": 14,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 11459
+        },
+        {
+          "id": "hit3",
+          "departure": 19,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 12066
+        },
+        {
+          "id": "hit4",
+          "departure": 25,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 12627
+        },
+        {
+          "id": "hit5",
+          "departure": 28,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 15319
+        },
+        {
+          "id": "hit6",
+          "departure": 34,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 13882
+        }
+      ],
+      "opening_digest": "0b10d2831c41f83fa77f956f0c17adda1934821581f1b518603d2cf41b093099"
+    },
+    {
+      "id": "s-1920-hard-recovery",
+      "split": "selection",
+      "seed": 824313,
+      "year": 1920,
+      "difficulty": "hard",
+      "profile": "recovery",
+      "draw": 0.99,
+      "capacity": 0.79,
+      "loss_income": 0.1,
+      "loss_gdp": 0.1,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 1,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 12465
+        },
+        {
+          "id": "enter0",
+          "departure": 2,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit0",
+          "departure": 4,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit1",
+          "departure": 8,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 13239
+        }
+      ],
+      "opening_digest": "5dacab95084657bd400c46813877c37972a23e4da69b490f9d9d374ba243b567"
+    },
+    {
+      "id": "s-1920-hard-near",
+      "split": "selection",
+      "seed": 824314,
+      "year": 1920,
+      "difficulty": "hard",
+      "profile": "near",
+      "draw": 0.99,
+      "capacity": 0.9999999403953552,
+      "loss_income": 0.1,
+      "loss_gdp": 0.1,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 24,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 12777
+        }
+      ],
+      "opening_digest": "5af075c6d37de9e791817f87ad5ef33ec18db42fa65de19a2435f84d89dd6303"
+    },
+    {
+      "id": "s-1920-hard-half",
+      "split": "selection",
+      "seed": 824315,
+      "year": 1920,
+      "difficulty": "hard",
+      "profile": "half",
+      "draw": 0.98,
+      "capacity": 0.5,
+      "loss_income": 0.5,
+      "loss_gdp": 0.5,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "enter0",
+          "departure": 9,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit0",
+          "departure": 11,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit0",
+          "departure": 14,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 14622
+        },
+        {
+          "id": "enter1",
+          "departure": 22,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit1",
+          "departure": 25,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit1",
+          "departure": 26,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 15493
+        }
+      ],
+      "opening_digest": "f1c9704628a1c2804f48a793730011a85a1f2d2133c0476d4ea8324f0997a5a9"
+    },
+    {
+      "id": "c-1890-normal-quiet",
+      "split": "challenge",
+      "seed": 311093,
+      "year": 1890,
+      "difficulty": "normal",
+      "profile": "quiet",
+      "draw": 0.955,
+      "capacity": 1.0,
+      "loss_income": 0.0,
+      "loss_gdp": 0.0,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [],
+      "opening_digest": "f9121a662060022fa6f6121f926f55b5f5e9257c718b68262b57a6237366ec9f"
+    },
+    {
+      "id": "c-1890-normal-recurring",
+      "split": "challenge",
+      "seed": 311094,
+      "year": 1890,
+      "difficulty": "normal",
+      "profile": "recurring",
+      "draw": 0.955,
+      "capacity": 1.0,
+      "loss_income": 0.0,
+      "loss_gdp": 0.0,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 4,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 12482
+        },
+        {
+          "id": "hit1",
+          "departure": 8,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 13360
+        },
+        {
+          "id": "hit2",
+          "departure": 14,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 12340
+        },
+        {
+          "id": "hit3",
+          "departure": 19,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 11972
+        },
+        {
+          "id": "hit4",
+          "departure": 25,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 11604
+        },
+        {
+          "id": "hit5",
+          "departure": 30,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 15257
+        },
+        {
+          "id": "hit6",
+          "departure": 33,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 12687
+        }
+      ],
+      "opening_digest": "c336622e08560f7e1cd666d1e5f80d85c7083b133f9c9156a81ab4a6bd8511b8"
+    },
+    {
+      "id": "c-1890-normal-recovery",
+      "split": "challenge",
+      "seed": 311095,
+      "year": 1890,
+      "difficulty": "normal",
+      "profile": "recovery",
+      "draw": 0.955,
+      "capacity": 0.79,
+      "loss_income": 0.1,
+      "loss_gdp": 0.1,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 1,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 11382
+        },
+        {
+          "id": "enter0",
+          "departure": 4,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit0",
+          "departure": 6,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit1",
+          "departure": 8,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 15319
+        }
+      ],
+      "opening_digest": "eb227b54b54f663c3c70171fede5a66057c8534887e2c5046217e23e6035811b"
+    },
+    {
+      "id": "c-1890-normal-near",
+      "split": "challenge",
+      "seed": 311096,
+      "year": 1890,
+      "difficulty": "normal",
+      "profile": "near",
+      "draw": 0.955,
+      "capacity": 0.9999999403953552,
+      "loss_income": 0.1,
+      "loss_gdp": 0.1,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 24,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 13440
+        }
+      ],
+      "opening_digest": "e961b4716a07f26c1bdb1acc6397d294d46c24c8c697e2aea67b6170235079c2"
+    },
+    {
+      "id": "c-1890-normal-half",
+      "split": "challenge",
+      "seed": 311097,
+      "year": 1890,
+      "difficulty": "normal",
+      "profile": "half",
+      "draw": 0.97,
+      "capacity": 0.5,
+      "loss_income": 0.5,
+      "loss_gdp": 0.5,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "enter0",
+          "departure": 10,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit0",
+          "departure": 12,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit0",
+          "departure": 14,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 14073
+        },
+        {
+          "id": "enter1",
+          "departure": 23,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit1",
+          "departure": 25,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit1",
+          "departure": 26,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 15616
+        }
+      ],
+      "opening_digest": "3dce2191148132bc31378d69e8697848288290d17eecd7a16d9d9709c57466fa"
+    },
+    {
+      "id": "c-1920-normal-quiet",
+      "split": "challenge",
+      "seed": 311103,
+      "year": 1920,
+      "difficulty": "normal",
+      "profile": "quiet",
+      "draw": 0.97,
+      "capacity": 1.0,
+      "loss_income": 0.0,
+      "loss_gdp": 0.0,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [],
+      "opening_digest": "153b7250ea7604f07faf532eeb6738e32107abca8fe85fde262b563bd03facbd"
+    },
+    {
+      "id": "c-1920-normal-recurring",
+      "split": "challenge",
+      "seed": 311104,
+      "year": 1920,
+      "difficulty": "normal",
+      "profile": "recurring",
+      "draw": 0.955,
+      "capacity": 1.0,
+      "loss_income": 0.0,
+      "loss_gdp": 0.0,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 5,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 14845
+        },
+        {
+          "id": "hit1",
+          "departure": 9,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 13128
+        },
+        {
+          "id": "hit2",
+          "departure": 14,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 13409
+        },
+        {
+          "id": "hit3",
+          "departure": 18,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 12704
+        },
+        {
+          "id": "hit4",
+          "departure": 23,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 13963
+        },
+        {
+          "id": "hit5",
+          "departure": 30,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 12087
+        },
+        {
+          "id": "hit6",
+          "departure": 34,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 13819
+        }
+      ],
+      "opening_digest": "118d1d830b75b6e35c4fe66a46dac59171027d57e97e3677dff04828eb95b0e7"
+    },
+    {
+      "id": "c-1920-normal-recovery",
+      "split": "challenge",
+      "seed": 311105,
+      "year": 1920,
+      "difficulty": "normal",
+      "profile": "recovery",
+      "draw": 0.985,
+      "capacity": 0.79,
+      "loss_income": 0.1,
+      "loss_gdp": 0.1,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 1,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 12486
+        },
+        {
+          "id": "enter0",
+          "departure": 4,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit0",
+          "departure": 6,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit1",
+          "departure": 9,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 11791
+        }
+      ],
+      "opening_digest": "06236a4c1da49f3bfce809bde115b6a94adec3c651e0d30fcf7c66428ff1b2ed"
+    },
+    {
+      "id": "c-1920-normal-near",
+      "split": "challenge",
+      "seed": 311106,
+      "year": 1920,
+      "difficulty": "normal",
+      "profile": "near",
+      "draw": 0.985,
+      "capacity": 0.9999999403953552,
+      "loss_income": 0.1,
+      "loss_gdp": 0.1,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 24,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 11087
+        }
+      ],
+      "opening_digest": "af03469ab3da21e3f85b810757cb1b04ae330625a0782ee23393f4f7db678eac"
+    },
+    {
+      "id": "c-1920-normal-half",
+      "split": "challenge",
+      "seed": 311107,
+      "year": 1920,
+      "difficulty": "normal",
+      "profile": "half",
+      "draw": 0.955,
+      "capacity": 0.5,
+      "loss_income": 0.5,
+      "loss_gdp": 0.5,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "enter0",
+          "departure": 9,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit0",
+          "departure": 12,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit0",
+          "departure": 13,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 11340
+        },
+        {
+          "id": "enter1",
+          "departure": 23,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit1",
+          "departure": 26,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 11146
+        },
+        {
+          "id": "exit1",
+          "departure": 26,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        }
+      ],
+      "opening_digest": "80d5263ecbaee0ce91b8592e0afc84458b6e2bd7a613d03c1ec4c6e84015209d"
+    },
+    {
+      "id": "c-1920-hard-quiet",
+      "split": "challenge",
+      "seed": 311113,
+      "year": 1920,
+      "difficulty": "hard",
+      "profile": "quiet",
+      "draw": 0.955,
+      "capacity": 1.0,
+      "loss_income": 0.0,
+      "loss_gdp": 0.0,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [],
+      "opening_digest": "042bf843420f609b6b2880788648966d08f7fdb50642d0339966663078c2bb0e"
+    },
+    {
+      "id": "c-1920-hard-recurring",
+      "split": "challenge",
+      "seed": 311114,
+      "year": 1920,
+      "difficulty": "hard",
+      "profile": "recurring",
+      "draw": 0.985,
+      "capacity": 1.0,
+      "loss_income": 0.0,
+      "loss_gdp": 0.0,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 3,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 12591
+        },
+        {
+          "id": "hit1",
+          "departure": 10,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 11425
+        },
+        {
+          "id": "hit2",
+          "departure": 13,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 11059
+        },
+        {
+          "id": "hit3",
+          "departure": 18,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 11618
+        },
+        {
+          "id": "hit4",
+          "departure": 23,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 14272
+        },
+        {
+          "id": "hit5",
+          "departure": 29,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 13211
+        },
+        {
+          "id": "hit6",
+          "departure": 33,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 14889
+        }
+      ],
+      "opening_digest": "bd1ea110ed274dc6b64f05dc85528c87936df6290684d95ce252ba3c3ac40ac0"
+    },
+    {
+      "id": "c-1920-hard-recovery",
+      "split": "challenge",
+      "seed": 311115,
+      "year": 1920,
+      "difficulty": "hard",
+      "profile": "recovery",
+      "draw": 0.985,
+      "capacity": 0.79,
+      "loss_income": 0.1,
+      "loss_gdp": 0.1,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 3,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 14414
+        },
+        {
+          "id": "enter0",
+          "departure": 3,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit0",
+          "departure": 5,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit1",
+          "departure": 7,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 15932
+        }
+      ],
+      "opening_digest": "52e7987b57b8ae65f4bee4b40f259bddadf6ceb993bde1020d97c77816bc7420"
+    },
+    {
+      "id": "c-1920-hard-near",
+      "split": "challenge",
+      "seed": 311116,
+      "year": 1920,
+      "difficulty": "hard",
+      "profile": "near",
+      "draw": 0.985,
+      "capacity": 0.9999999403953552,
+      "loss_income": 0.1,
+      "loss_gdp": 0.1,
+      "recovery": "decay_002",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "hit0",
+          "departure": 22,
+          "kind": "hit",
+          "when": "after_investment",
+          "amount": 15075
+        }
+      ],
+      "opening_digest": "0e4ca58a8e1e4bb658178edf1f74388012392303e65d493d7d12d65d9b57798b"
+    },
+    {
+      "id": "c-1920-hard-half",
+      "split": "challenge",
+      "seed": 311117,
+      "year": 1920,
+      "difficulty": "hard",
+      "profile": "half",
+      "draw": 0.955,
+      "capacity": 0.5,
+      "loss_income": 0.5,
+      "loss_gdp": 0.5,
+      "recovery": "hold",
+      "expiry": "ending",
+      "events": [
+        {
+          "id": "enter0",
+          "departure": 8,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "exit0",
+          "departure": 10,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit0",
+          "departure": 12,
+          "kind": "hit",
+          "when": "before_post",
+          "amount": 12347
+        },
+        {
+          "id": "enter1",
+          "departure": 24,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              14,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "hit1",
+          "departure": 26,
+          "kind": "hit",
+          "when": "after_loss_step",
+          "amount": 14086
+        },
+        {
+          "id": "exit1",
+          "departure": 26,
+          "kind": "blockade",
+          "when": "blockade_check",
+          "war": true,
+          "areas": [
+            [
+              13,
+              9
+            ]
+          ]
+        }
+      ],
+      "opening_digest": "7cdeb7e4afb0721b898a408de4ba786b661d182e121a191332c69ae7508e5b8e"
+    }
+  ]
+}

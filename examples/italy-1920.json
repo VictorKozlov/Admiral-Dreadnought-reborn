@@ -1,0 +1,780 @@
+{
+  "arms": {
+    "hard": [
+      {
+        "active": 95,
+        "annual": 6.7,
+        "army": 1993904000,
+        "balances": {
+          "austria": [
+            2052150000,
+            2052149888
+          ],
+          "britain": [
+            8115130000,
+            8115130368
+          ],
+          "china": [
+            3428649000,
+            3428649216
+          ],
+          "france": [
+            5765094000,
+            5765094400
+          ],
+          "germany": [
+            2764589000,
+            2764588800
+          ],
+          "italy": [
+            2423209000,
+            2423209472
+          ],
+          "japan": [
+            1588705000,
+            1588705152
+          ],
+          "russia": [
+            1735121000,
+            1735120512
+          ],
+          "spain": [
+            925723800,
+            925723776
+          ],
+          "usa": [
+            2593591000,
+            2593590528
+          ]
+        },
+        "budget": 3549967000,
+        "building": 21,
+        "capacity": 100,
+        "commissioning": 0,
+        "crew": 9580,
+        "crewChange": 47,
+        "expenses": {
+          "ammunition": 0,
+          "commissioning": 0,
+          "construction": 387936900,
+          "direct": 0,
+          "fee": 400193400,
+          "fuel": 0,
+          "refit": 0,
+          "repairs": 0,
+          "research": 954937500,
+          "total": 1907835000,
+          "training": 108777400,
+          "upkeep": 55989440,
+          "yard": 0
+        },
+        "funds": 2423209472,
+        "gdp": 724195900000,
+        "growth": 0.542,
+        "growth_loss": 0.0,
+        "home": 47901785.71428571,
+        "limit": 501419,
+        "loss": 0.0,
+        "maxYard": 53429,
+        "naval": 5.527,
+        "netState": 722202000000,
+        "normal_crew": null,
+        "pages": [
+          {
+            "cash": 2423209000,
+            "direct": 0,
+            "fee": 400193400,
+            "kind": "opening",
+            "monthly": 1642132000,
+            "orders": [],
+            "pp": 0,
+            "total": 1907835000
+          }
+        ],
+        "partners": [],
+        "policy": 0.0,
+        "population": 50690852.32142857,
+        "prestige": -1,
+        "previews": [],
+        "queue": [],
+        "ratio": 1.0,
+        "raw": 0.0037193079479038715,
+        "refit": 0,
+        "regional": 0.0,
+        "repair": 0,
+        "stock": 0.0,
+        "turn": 0,
+        "unrest": 65,
+        "wealth": 0.018885796889662743,
+        "work": 452516
+      },
+      {
+        "active": 95,
+        "annual": 10.187,
+        "army": 1993933000,
+        "balances": {
+          "austria": [
+            3112356000,
+            3112355584
+          ],
+          "italy": [
+            4090277000,
+            4090277376
+          ],
+          "russia": [
+            146192500,
+            146192512
+          ],
+          "spain": [
+            1292793000,
+            1292793344
+          ]
+        },
+        "budget": 3713760000,
+        "building": 20,
+        "capacity": 100,
+        "commissioning": 1,
+        "crew": 7802,
+        "crewChange": 47,
+        "expenses": {
+          "ammunition": 0,
+          "commissioning": 32785830,
+          "construction": 341100000,
+          "direct": 0,
+          "fee": 360524400,
+          "fuel": 0,
+          "refit": 0,
+          "repairs": 0,
+          "research": 987913300,
+          "total": 1879084000,
+          "training": 110102500,
+          "upkeep": 46657860,
+          "yard": 0
+        },
+        "funds": 4090277376,
+        "gdp": 733553100000,
+        "growth": 0.812,
+        "growth_loss": 0.0,
+        "home": 47908244.95911298,
+        "limit": 502598,
+        "loss": 0.0,
+        "maxYard": 53429,
+        "naval": 5.527,
+        "netState": 731559200000,
+        "normal_crew": null,
+        "pages": [
+          {
+            "cash": 4090277000,
+            "kind": "arrival",
+            "monthly": 1790036000,
+            "orders": []
+          },
+          {
+            "cash": 4090277000,
+            "direct": 0,
+            "fee": 405164600,
+            "kind": "neutral",
+            "monthly": 1790036000,
+            "orders": [
+              "decline trade"
+            ],
+            "pp": 0,
+            "total": 1923724000
+          },
+          {
+            "cash": 4090277000,
+            "direct": 0,
+            "fee": 360524400,
+            "kind": "dip",
+            "monthly": 1834676000,
+            "orders": [
+              "decline trade",
+              "transport dip"
+            ],
+            "pp": -0.42,
+            "total": 1879084000
+          }
+        ],
+        "partners": [
+          "argentina"
+        ],
+        "policy": 0.0,
+        "population": 50697820.62852314,
+        "prestige": -1,
+        "previews": [
+          {
+            "monthly": 1790036000,
+            "pp": 0
+          },
+          {
+            "fee": 338954100,
+            "monthly": 1856247000,
+            "pp": -0.63,
+            "total": 1857514000
+          },
+          {
+            "fee": 409827800,
+            "monthly": 1785373000,
+            "pp": 0.04,
+            "total": 1928387000
+          }
+        ],
+        "queue": [],
+        "ratio": 1.0,
+        "raw": 0.006416988093405962,
+        "refit": 0,
+        "regional": 529541863.0,
+        "repair": 0,
+        "stock": 31047480.0,
+        "turn": 1,
+        "unrest": 65,
+        "wealth": 0.018885796889662743,
+        "work": 400732
+      },
+      {
+        "active": 95,
+        "annual": 10.156,
+        "army": 1994235000,
+        "balances": {
+          "austria": [
+            1405405000,
+            1405405440
+          ],
+          "italy": [
+            5949858000,
+            5949857792
+          ],
+          "spain": [
+            697856600,
+            697856640
+          ]
+        },
+        "budget": 3742697000,
+        "building": 20,
+        "capacity": 100,
+        "commissioning": 1,
+        "crew": 7849,
+        "crewChange": 47,
+        "expenses": {
+          "ammunition": 0,
+          "commissioning": 32785830,
+          "construction": 341100000,
+          "direct": 0,
+          "fee": 410325100,
+          "fuel": 0,
+          "refit": 0,
+          "repairs": 0,
+          "research": 988554500,
+          "total": 1930004000,
+          "training": 110581300,
+          "upkeep": 46657860,
+          "yard": 0
+        },
+        "funds": 5949857792,
+        "gdp": 739463700000,
+        "growth": 0.809,
+        "growth_loss": 0.0,
+        "home": 47919055.30126081,
+        "limit": 503799,
+        "loss": 0.0,
+        "maxYard": 53429,
+        "naval": 5.527,
+        "netState": 737469400000,
+        "normal_crew": null,
+        "pages": [
+          {
+            "cash": 5949858000,
+            "direct": 0,
+            "fee": 363696400,
+            "kind": "postchoice",
+            "monthly": 1859321000,
+            "orders": [
+              "13b",
+              "5b"
+            ],
+            "pp": -0.42,
+            "total": 1883376000
+          },
+          {
+            "cash": 5949858000,
+            "direct": 0,
+            "fee": 410325100,
+            "kind": "hold",
+            "monthly": 1812692000,
+            "orders": [
+              "13b",
+              "5b",
+              "transport near-neutral"
+            ],
+            "pp": 0.01,
+            "total": 1930004000
+          }
+        ],
+        "partners": [
+          "argentina"
+        ],
+        "policy": -0.11017811298370361,
+        "population": 50709387.79014233,
+        "prestige": -3,
+        "previews": [
+          {
+            "fee": 363696400,
+            "monthly": 1859321000,
+            "pp": -0.42,
+            "total": 1883376000
+          }
+        ],
+        "queue": [
+          [
+            "13",
+            "italy"
+          ],
+          [
+            "5",
+            "italy"
+          ],
+          [
+            "83",
+            "russia"
+          ]
+        ],
+        "ratio": 0.9957872629165649,
+        "raw": 0.006408832501620054,
+        "refit": 0,
+        "regional": 1326982918.0,
+        "repair": 0,
+        "stock": 62315524.0,
+        "turn": 2,
+        "unrest": 68.5,
+        "wealth": 0.018885796889662743,
+        "work": 400732
+      },
+      {
+        "active": 95,
+        "annual": 10.152,
+        "army": 1994719000,
+        "balances": {
+          "austria": [
+            1565075000,
+            1565075200
+          ],
+          "italy": [
+            7787338000,
+            7787338240
+          ],
+          "russia": [
+            12682430000,
+            12682430464
+          ],
+          "spain": [
+            922953300,
+            922953344
+          ]
+        },
+        "budget": 3394495000,
+        "building": 18,
+        "capacity": 100,
+        "commissioning": 3,
+        "crew": 6996,
+        "crewChange": 47,
+        "expenses": {
+          "ammunition": 0,
+          "commissioning": 42596200,
+          "construction": 327085200,
+          "direct": 168484800,
+          "fee": 507396500,
+          "fuel": 0,
+          "refit": 0,
+          "repairs": 0,
+          "research": 890151600,
+          "total": 2088590000,
+          "training": 106217400,
+          "upkeep": 46657860,
+          "yard": 0
+        },
+        "funds": 7787338240,
+        "gdp": 670864200000,
+        "growth": 0.809,
+        "growth_loss": 0.0,
+        "home": 47932551.04717145,
+        "limit": 505290,
+        "loss": 0.10000000149011612,
+        "maxYard": 53429,
+        "naval": 5.527,
+        "netState": 668869500000,
+        "normal_crew": null,
+        "pages": [
+          {
+            "cash": 7787338000,
+            "direct": 168484800,
+            "fee": 405915700,
+            "kind": "arrival",
+            "monthly": 1407386000,
+            "orders": [],
+            "pp": 0.01,
+            "total": 1987109000
+          },
+          {
+            "cash": 7787338000,
+            "direct": 168484800,
+            "fee": 507396500,
+            "kind": "recover",
+            "monthly": 1305906000,
+            "orders": [
+              "transport recovery"
+            ],
+            "pp": 0.97,
+            "total": 2088590000
+          }
+        ],
+        "partners": [
+          "argentina"
+        ],
+        "policy": 0.0039037466049194336,
+        "population": 50723615.25204685,
+        "prestige": -3,
+        "previews": [
+          {
+            "direct": 168484800,
+            "fee": 0,
+            "monthly": 1813302000,
+            "pp": -3.8,
+            "total": 1581193000
+          },
+          {
+            "direct": 168484800,
+            "fee": 405915700,
+            "monthly": 1407386000,
+            "pp": 0.01,
+            "total": 1987109000
+          }
+        ],
+        "queue": [],
+        "ratio": 0.9959357380867004,
+        "raw": 0.006404807325452566,
+        "refit": 0,
+        "regional": 2128545284.0,
+        "repair": 0,
+        "stock": 93760872.0,
+        "turn": 3,
+        "unrest": 68.5,
+        "wealth": 0.018885796889662743,
+        "work": 389662
+      },
+      {
+        "active": 97,
+        "annual": 10.243,
+        "army": 1995309000,
+        "balances": {
+          "austria": [
+            1545114000,
+            1545114112
+          ],
+          "italy": [
+            9113581000,
+            9113580544
+          ],
+          "russia": [
+            10221990000,
+            10221991936
+          ],
+          "spain": [
+            523812900,
+            523812864
+          ]
+        },
+        "budget": 3811507000,
+        "building": 17,
+        "capacity": 101,
+        "commissioning": 2,
+        "crew": 6412,
+        "crewChange": 47,
+        "expenses": {
+          "ammunition": 0,
+          "commissioning": 9599071,
+          "construction": 321596500,
+          "direct": 0,
+          "fee": 519702700,
+          "fuel": 0,
+          "refit": 0,
+          "repairs": 0,
+          "research": 992225700,
+          "total": 2006448000,
+          "training": 112030900,
+          "upkeep": 51292950,
+          "yard": 0
+        },
+        "funds": 9113580544,
+        "gdp": 752435900000,
+        "growth": 0.816,
+        "growth_loss": 0.0,
+        "home": 47945905.77550397,
+        "limit": 506455,
+        "loss": 0.10000000149011612,
+        "maxYard": 53429,
+        "naval": 5.527,
+        "netState": 750440600000,
+        "normal_crew": null,
+        "pages": [
+          {
+            "cash": 9113581000,
+            "direct": 0,
+            "fee": 519702700,
+            "kind": "arrival",
+            "monthly": 1805060000,
+            "orders": [],
+            "pp": 0.96,
+            "total": 2006448000
+          }
+        ],
+        "partners": [
+          "argentina"
+        ],
+        "policy": 0.2548842430114746,
+        "population": 50737678.029886514,
+        "prestige": -3,
+        "previews": [],
+        "queue": [],
+        "ratio": 1.0055509805679321,
+        "raw": 0.006459185387939215,
+        "refit": 0,
+        "regional": 2936247832.0,
+        "repair": 0,
+        "stock": 125675840.0,
+        "turn": 4,
+        "unrest": 68.5,
+        "wealth": 0.018885796889662743,
+        "work": 381068
+      }
+    ],
+    "normal": [
+      {
+        "active": 100,
+        "annual": 6.709,
+        "army": 1993904000,
+        "balances": {
+          "austria": [
+            1676707000,
+            1676707200
+          ],
+          "britain": [
+            7249079000,
+            7249079296
+          ],
+          "china": [
+            2779063000,
+            2779062784
+          ],
+          "france": [
+            4925834000,
+            4925833728
+          ],
+          "germany": [
+            2064380000,
+            2064379776
+          ],
+          "italy": [
+            2577916000,
+            2577915648
+          ],
+          "japan": [
+            1463989000,
+            1463989376
+          ],
+          "russia": [
+            1455462000,
+            1455461760
+          ],
+          "spain": [
+            742221200,
+            742221248
+          ],
+          "usa": [
+            2147616000,
+            2147616000
+          ]
+        },
+        "budget": 3474581000,
+        "building": 21,
+        "capacity": 100,
+        "commissioning": 0,
+        "crew": 9580,
+        "crewChange": 47,
+        "expenses": {
+          "ammunition": 0,
+          "commissioning": 0,
+          "construction": 427108700,
+          "direct": 0,
+          "fee": 391781800,
+          "fuel": 0,
+          "refit": 0,
+          "repairs": 0,
+          "research": 952255300,
+          "total": 1934585000,
+          "training": 100986200,
+          "upkeep": 62452710,
+          "yard": 0
+        },
+        "funds": 2577915648,
+        "gdp": 708799400000,
+        "growth": 0.543,
+        "growth_loss": 0.0,
+        "home": 47901785.71428571,
+        "limit": 501419,
+        "loss": 0.0,
+        "maxYard": 53429,
+        "naval": 5.527,
+        "netState": 706805400000,
+        "normal_crew": {
+          "commissioning": 0,
+          "ready": 45677
+        },
+        "pages": [
+          {
+            "cash": 2577916000,
+            "direct": 0,
+            "fee": 391781800,
+            "kind": "opening",
+            "monthly": 1539996000,
+            "orders": [],
+            "pp": 0,
+            "total": 1934585000
+          }
+        ],
+        "partners": [],
+        "policy": 0.0,
+        "population": 50690852.32142857,
+        "prestige": 2,
+        "previews": [],
+        "queue": [],
+        "ratio": 1.0,
+        "raw": 0.0037260851822793484,
+        "refit": 0,
+        "regional": 0.0,
+        "repair": 0,
+        "stock": 0.0,
+        "turn": 0,
+        "unrest": 65,
+        "wealth": 0.01957680657505989,
+        "work": 245240
+      },
+      {
+        "active": 100,
+        "annual": 10.196,
+        "army": 1993929000,
+        "balances": {
+          "austria": [
+            2505399000,
+            2505398528
+          ],
+          "britain": [
+            14081620000,
+            14081622016
+          ],
+          "china": [
+            3258998000,
+            3258998016
+          ],
+          "france": [
+            7127113000,
+            7127112704
+          ],
+          "germany": [
+            3255465000,
+            3255465472
+          ],
+          "italy": [
+            4143426000,
+            4143425536
+          ],
+          "japan": [
+            263961600,
+            263961600
+          ],
+          "russia": [
+            1870105000,
+            1870105088
+          ],
+          "spain": [
+            963384500,
+            963384512
+          ],
+          "usa": [
+            3520520000,
+            3520520192
+          ]
+        },
+        "budget": 3608320000,
+        "building": 18,
+        "capacity": 100,
+        "commissioning": 3,
+        "crew": 7371,
+        "crewChange": 47,
+        "expenses": {
+          "ammunition": 0,
+          "commissioning": 52022230,
+          "construction": 352791200,
+          "direct": 0,
+          "fee": 393871600,
+          "fuel": 0,
+          "refit": 0,
+          "repairs": 0,
+          "research": 984400100,
+          "total": 1937227000,
+          "training": 102098100,
+          "upkeep": 52043920,
+          "yard": 0
+        },
+        "funds": 4143425536,
+        "gdp": 712718900000,
+        "growth": 0.812,
+        "growth_loss": 0.0,
+        "home": 47907627.36405835,
+        "limit": 503200,
+        "loss": 0.0,
+        "maxYard": 53429,
+        "naval": 5.527,
+        "netState": 710725000000,
+        "normal_crew": {
+          "commissioning": 2256,
+          "ready": 45677
+        },
+        "pages": [
+          {
+            "cash": 4143426000,
+            "direct": 0,
+            "fee": 393871600,
+            "kind": "arrival",
+            "monthly": 1671093000,
+            "orders": [],
+            "pp": 0,
+            "total": 1937227000
+          }
+        ],
+        "partners": [],
+        "policy": 0.0,
+        "population": 50697025.28904989,
+        "prestige": 2,
+        "previews": [],
+        "queue": [],
+        "ratio": 1.0,
+        "raw": 0.006423830520361662,
+        "refit": 0,
+        "regional": 518125072.0,
+        "repair": 0,
+        "stock": 31073652.0,
+        "turn": 1,
+        "unrest": 65,
+        "wealth": 0.01957680657505989,
+        "work": 212633
+      }
+    ]
+  },
+  "build": 20510515,
+  "mode": "Mixed",
+  "nation": "italy",
+  "original_path_complete": false,
+  "schema": 1,
+  "scope": "calibration",
+  "year": 1920
+}

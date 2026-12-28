@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "build": 20510515,
+  "split": "synthetic",
+  "campaign": "coast_spring",
+  "family": "coast",
+  "nation": "coast",
+  "mode": "synthetic",
+  "difficulty": "synthetic",
+  "start": "1920-01",
+  "months": 4,
+  "source": "constructed_boundaries",
+  "opening_hash": "50aedd19357c8f541b1924bdc3fa123e03203cae3847680e3101786b86917547",
+  "fixed_hash": "fed204ddde05d1b8b8b4165e27422ce68aa18214a32d617b248536892b2888fb",
+  "timeline": [
+    {"turn": 1, "date": "1920-01", "records": [
+      {"sequence": 1, "id": "slow_growth", "kind": "shock", "source": "controlled", "field": "national_growth_factor", "value": 0.85, "through_turn": 4},
+      {"sequence": 2, "id": "keep", "kind": "transport", "source": "unchanged_opening", "value": 0}
+    ]},
+    {"turn": 2, "date": "1920-02", "records": [
+      {"sequence": 1, "id": "decline", "kind": "response", "source": "declared", "event": "offer", "answer": "decline", "effect": "context_only"},
+      {"sequence": 2, "id": "dip", "kind": "transport", "source": "declared", "value": -0.11}
+    ]},
+    {"turn": 3, "date": "1920-03", "records": [
+      {"sequence": 1, "id": "news", "kind": "response", "source": "declared", "event": "dispatch", "answer": "read", "effect": "context_only"},
+      {"sequence": 2, "id": "notice", "kind": "response", "source": "declared", "event": "update", "answer": "acknowledge", "effect": "context_only"},
+      {"sequence": 3, "id": "steady", "kind": "transport", "source": "declared", "value": 0.004}
+    ]},
+    {"turn": 4, "date": "1920-04", "records": [
+      {"sequence": 1, "id": "recovery", "kind": "transport", "source": "declared", "value": 0.255}
+    ]}
+  ],
+  "observations": [
+    {"turn": 1, "family": "coast", "departure": "1920-01", "arrival": "1920-02", "policy_echo": 0.0,
+     "observed": {
+       "posting.shipping": 392608497.65617126, "posting.loss_bill": 0.0,
+       "posting.expenses": 1889435645.4416513, "posting.credit": 1572482048,
+       "closing.cash": 3072482048, "closing.capacity": 1.0, "closing.loss_income": 0.0,
+       "closing.regional_stock": 522500006.08712435, "closing.national_stock": 19720000
+     }},
+    {"turn": 2, "family": "coast", "departure": "1920-02", "arrival": "1920-03", "policy_echo": -0.10999999940395355,
+     "observed": {
+       "posting.shipping": 339082999.5418757, "posting.loss_bill": 0.0,
+       "posting.expenses": 1830556811.36815, "posting.credit": 1624817536,
+       "closing.cash": 4697299712, "closing.capacity": 0.9956406950950623, "closing.loss_income": 0.0,
+       "closing.regional_stock": 993425945.215873, "closing.national_stock": 39537220
+     }},
+    {"turn": 3, "family": "coast", "departure": "1920-03", "arrival": "1920-04", "policy_echo": 0.004000000189989805,
+     "observed": {
+       "posting.shipping": 410363031.9828966, "posting.loss_bill": 0.0,
+       "posting.expenses": 1902705106.8252, "posting.credit": 1569023232,
+       "closing.cash": 6266322944, "closing.capacity": 0.9957988858222961,
+       "closing.loss_income": 0.10000000149011612, "closing.regional_stock": 1465125230.2275434,
+       "closing.national_stock": 59386984
+     }},
+    {"turn": 4, "family": "coast", "departure": "1920-04", "arrival": "1920-05", "policy_echo": 0.2549999952316284,
+     "observed": {
+       "posting.shipping": 491393296.4076064, "posting.loss_bill": null,
+       "posting.expenses": 2047379968.1126761, "posting.credit": 1091696768,
+       "closing.cash": 7358019584, "closing.capacity": 1.0058320760726929,
+       "closing.loss_income": 0.10000000149011612, "closing.regional_stock": 1939198846.1309748,
+       "closing.national_stock": 79336664
+     }}
+  ]
+}

@@ -1,0 +1,634 @@
+{
+  "build": 20510515,
+  "calibration": {
+    "april": {
+      "arrival_direct": 0,
+      "capacity": 0.9959357380867004,
+      "chosen_direct": 168484800,
+      "chosen_fee": 507396500,
+      "closing_capacity": 1.0055509805679321,
+      "closing_loss": 0.10000000149011612,
+      "growth_loss": 0.0,
+      "loss": 0.10000000149011612,
+      "no_bill_signed_gap": -169782751.445863,
+      "zero_fee_direct": 168484800
+    },
+    "campaigns": 2,
+    "closing_capacity_step_errors": [
+      {
+        "both": 0,
+        "opening": -570,
+        "regional": -22
+      },
+      {
+        "both": 0,
+        "opening": 20,
+        "regional": 1
+      },
+      {
+        "both": 0,
+        "opening": 648,
+        "regional": 24
+      }
+    ],
+    "confirmed_blockade_lifts": 0,
+    "confirmed_isolated_hits": 0,
+    "gross_observed_bill": null,
+    "inherited_loss_matches": 5,
+    "intervals": 5,
+    "invested_loss_matches": 3,
+    "nonzero_orders": 3,
+    "recovered_orders_from_successor": true,
+    "split": "retrospective-calibration"
+  },
+  "gross_payments_verified": false,
+  "holdout_eligible": false,
+  "schema": 1,
+  "simulation": {
+    "annual": 12000000000.0,
+    "army": 1200000000.0,
+    "blockade": [
+      {
+        "action": "start",
+        "closing": "active",
+        "membership": "none",
+        "terms": {
+          "after_shipping": 32842220.0,
+          "allocation": 39596196.0,
+          "direct": 0.0,
+          "growth": 0.007199999876320362,
+          "renewal": 6753977.0,
+          "state_income": 12000000000.0
+        }
+      },
+      {
+        "action": "lift",
+        "closing": "ending",
+        "membership": "active",
+        "terms": {
+          "after_shipping": 13234831.0,
+          "allocation": 19977906.0,
+          "direct": 0.0,
+          "growth": 0.007199999876320362,
+          "renewal": 6743075.0,
+          "state_income": 6600000000.0
+        }
+      },
+      {
+        "action": "unchanged",
+        "closing": "none",
+        "membership": "ending",
+        "terms": {
+          "after_shipping": 13234831.0,
+          "allocation": 19977906.0,
+          "direct": 0.0,
+          "growth": 0.007199999876320362,
+          "renewal": 6743075.0,
+          "state_income": 6600000000.0
+        }
+      },
+      {
+        "action": "unchanged",
+        "closing": "none",
+        "membership": "none",
+        "terms": {
+          "after_shipping": 32842220.0,
+          "allocation": 39596196.0,
+          "direct": 0.0,
+          "growth": 0.007199999876320362,
+          "renewal": 6753977.0,
+          "state_income": 12000000000.0
+        }
+      }
+    ],
+    "impact_examples": [
+      {
+        "after": {
+          "blockade": "none",
+          "capacity": 0.9889333248138428,
+          "growth_loss": 0.005399999674409628,
+          "loss": 0.014400000683963299
+        },
+        "before": {
+          "blockade": "none",
+          "capacity": 1.0,
+          "growth_loss": 0.0,
+          "loss": 0.0
+        },
+        "conditional_inverse": {
+          "compatible": true,
+          "count": 1,
+          "draw_used": true,
+          "high": 12000.0,
+          "low": 12000.0
+        }
+      },
+      {
+        "after": {
+          "blockade": "none",
+          "capacity": 0.9889333248138428,
+          "growth_loss": 0.10540000349283218,
+          "loss": 0.1143999993801117
+        },
+        "before": {
+          "blockade": "none",
+          "capacity": 1.0,
+          "growth_loss": 0.10000000149011612,
+          "loss": 0.10000000149011612
+        },
+        "conditional_inverse": {
+          "compatible": true,
+          "count": 5,
+          "draw_used": true,
+          "high": 12000.0009765625,
+          "low": 11999.9970703125
+        }
+      },
+      {
+        "after": {
+          "blockade": "none",
+          "capacity": 1.0089333057403564,
+          "growth_loss": 0.0,
+          "loss": 0.0
+        },
+        "before": {
+          "blockade": "none",
+          "capacity": 1.0199999809265137,
+          "growth_loss": 0.0,
+          "loss": 0.0
+        },
+        "conditional_inverse": {
+          "compatible": true,
+          "count": null,
+          "draw_used": false,
+          "high": null,
+          "low": null
+        }
+      }
+    ],
+    "matched": {
+      "differing_counts": {
+        "after_investment": {
+          "capacity": 6,
+          "closing_differs": 6,
+          "current_after_shipping": 0,
+          "current_direct": 0,
+          "growth_loss": 4,
+          "loss": 4,
+          "next_direct": 0,
+          "pairs": 12
+        },
+        "before_post": {
+          "capacity": 0,
+          "closing_differs": 12,
+          "current_after_shipping": 12,
+          "current_direct": 12,
+          "growth_loss": 0,
+          "loss": 12,
+          "next_direct": 8,
+          "pairs": 12
+        },
+        "no_hit": {
+          "capacity": 12,
+          "closing_differs": 12,
+          "current_after_shipping": 0,
+          "current_direct": 0,
+          "growth_loss": 12,
+          "loss": 12,
+          "next_direct": 8,
+          "pairs": 12
+        }
+      },
+      "displacement": 12000.0,
+      "groups": 12,
+      "reference": "late",
+      "selected_examples": [
+        {
+          "opening": 0.9900000095367432,
+          "order": 0.25,
+          "scenarios": {
+            "after_investment": {
+              "capacity": 0.9940301179885864,
+              "current_after_shipping": 31113430.0,
+              "current_direct": 0.0,
+              "growth_loss": 0.005399999674409628,
+              "loss": 0.1143999993801117,
+              "next_direct": 2288000.0
+            },
+            "before_post": {
+              "capacity": 0.9941332936286926,
+              "current_after_shipping": 30152496.0,
+              "current_direct": 288000.0,
+              "growth_loss": 0.005399999674409628,
+              "loss": 0.10000000149011612,
+              "next_direct": 2000000.0
+            },
+            "late": {
+              "capacity": 0.9941332936286926,
+              "current_after_shipping": 31113430.0,
+              "current_direct": 0.0,
+              "growth_loss": 0.005399999674409628,
+              "loss": 0.1143999993801117,
+              "next_direct": 2288000.0
+            },
+            "no_hit": {
+              "capacity": 1.0050967931747437,
+              "current_after_shipping": 31113430.0,
+              "current_direct": 0.0,
+              "growth_loss": 0.0,
+              "loss": 0.10000000149011612,
+              "next_direct": 0.0
+            }
+          }
+        },
+        {
+          "opening": 1.0,
+          "order": 0.25,
+          "scenarios": {
+            "after_investment": {
+              "capacity": 1.003936767578125,
+              "current_after_shipping": 31153724.0,
+              "current_direct": 0.0,
+              "growth_loss": 0.0,
+              "loss": 0.0,
+              "next_direct": 0.0
+            },
+            "before_post": {
+              "capacity": 1.004040002822876,
+              "current_after_shipping": 30192566.0,
+              "current_direct": 288000.0,
+              "growth_loss": 0.005399999674409628,
+              "loss": 0.10000000149011612,
+              "next_direct": 0.0
+            },
+            "late": {
+              "capacity": 1.004040002822876,
+              "current_after_shipping": 31153724.0,
+              "current_direct": 0.0,
+              "growth_loss": 0.005399999674409628,
+              "loss": 0.014400000683963299,
+              "next_direct": 0.0
+            },
+            "no_hit": {
+              "capacity": 1.0150034427642822,
+              "current_after_shipping": 31153724.0,
+              "current_direct": 0.0,
+              "growth_loss": 0.0,
+              "loss": 0.0,
+              "next_direct": 0.0
+            }
+          }
+        },
+        {
+          "opening": 1.0099999904632568,
+          "order": 0.25,
+          "scenarios": {
+            "after_investment": {
+              "capacity": 1.0138435363769531,
+              "current_after_shipping": 31283748.0,
+              "current_direct": 0.0,
+              "growth_loss": 0.0,
+              "loss": 0.0,
+              "next_direct": 0.0
+            },
+            "before_post": {
+              "capacity": 1.013946771621704,
+              "current_after_shipping": 30232586.0,
+              "current_direct": 288000.0,
+              "growth_loss": 0.005399999674409628,
+              "loss": 0.10000000149011612,
+              "next_direct": 0.0
+            },
+            "late": {
+              "capacity": 1.013946771621704,
+              "current_after_shipping": 31283748.0,
+              "current_direct": 0.0,
+              "growth_loss": 0.005399999674409628,
+              "loss": 0.014400000683963299,
+              "next_direct": 0.0
+            },
+            "no_hit": {
+              "capacity": 1.0249102115631104,
+              "current_after_shipping": 31283748.0,
+              "current_direct": 0.0,
+              "growth_loss": 0.0,
+              "loss": 0.0,
+              "next_direct": 0.0
+            }
+          }
+        }
+      ],
+      "unique_scenarios": 48
+    },
+    "naval_percent": 4.0,
+    "raw_growth": 0.005499999970197678,
+    "second_dip": [
+      {
+        "closing": {
+          "blockade": "none",
+          "capacity": 1.004040002822876,
+          "growth_loss": 0.005399999674409628,
+          "loss": 0.014400000683963299
+        },
+        "growth_if_cleared": 0.007199999876320362,
+        "opening": {
+          "blockade": "none",
+          "capacity": 1.0,
+          "growth_loss": 0.0,
+          "loss": 0.0
+        },
+        "order": 0.25,
+        "posting": {
+          "after_shipping": 31153724.0,
+          "allocation": 39596196.0,
+          "direct": 0.0,
+          "growth": 0.007199999876320362,
+          "renewal": 8442471.0,
+          "state_income": 12000000000.0
+        }
+      },
+      {
+        "closing": {
+          "blockade": "none",
+          "capacity": 0.989074170589447,
+          "growth_loss": 0.005399999674409628,
+          "loss": 0.0
+        },
+        "growth_if_cleared": 0.007199999876320362,
+        "opening": {
+          "blockade": "none",
+          "capacity": 1.004040002822876,
+          "growth_loss": 0.005399999674409628,
+          "loss": 0.014400000683963299
+        },
+        "order": -0.25,
+        "posting": {
+          "after_shipping": 34579840.0,
+          "allocation": 39640224.0,
+          "direct": 0.0,
+          "growth": 0.007199999876320362,
+          "renewal": 5060384.5,
+          "state_income": 12012119040.0
+        }
+      },
+      {
+        "closing": {
+          "blockade": "none",
+          "capacity": 0.989074170589447,
+          "growth_loss": 0.005399999674409628,
+          "loss": 0.10000000149011612
+        },
+        "growth_if_cleared": 0.007159574422985315,
+        "opening": {
+          "blockade": "none",
+          "capacity": 0.989074170589447,
+          "growth_loss": 0.005399999674409628,
+          "loss": 0.0
+        },
+        "order": 0.0,
+        "posting": {
+          "after_shipping": 32801240.0,
+          "allocation": 39573664.0,
+          "direct": 0.0,
+          "growth": 0.0071566044352948666,
+          "renewal": 6772425.0,
+          "state_income": 12000000000.0
+        }
+      },
+      {
+        "closing": {
+          "blockade": "none",
+          "capacity": 0.989074170589447,
+          "growth_loss": 0.005399999674409628,
+          "loss": 0.10000000149011612
+        },
+        "growth_if_cleared": 0.007159574422985315,
+        "opening": {
+          "blockade": "none",
+          "capacity": 0.989074170589447,
+          "growth_loss": 0.005399999674409628,
+          "loss": 0.10000000149011612
+        },
+        "order": 0.0,
+        "posting": {
+          "after_shipping": 26446304.0,
+          "allocation": 35216300.0,
+          "direct": 2000000.0,
+          "growth": 0.0071566044352948666,
+          "renewal": 6769996.0,
+          "state_income": 10800000000.0
+        }
+      }
+    ],
+    "split": "synthetic-conditional",
+    "threshold_examples": [
+      {
+        "capacity": 0.9900000095367432,
+        "charged": {
+          "after_shipping": 26449478.0,
+          "allocation": 35217912.0,
+          "direct": 2000000.0,
+          "growth": 0.00716003030538559,
+          "renewal": 6768434.0,
+          "state_income": 10800000000.0
+        },
+        "no_loss": {
+          "after_shipping": 32806146.0,
+          "allocation": 39577008.0,
+          "direct": 0.0,
+          "growth": 0.007163000293076038,
+          "renewal": 6770862.0,
+          "state_income": 12000000000.0
+        },
+        "zero_fee": {
+          "after_shipping": 33217912.0,
+          "allocation": 35217912.0,
+          "direct": 2000000.0,
+          "growth": 0.00716003030538559,
+          "renewal": 0.0,
+          "state_income": 10800000000.0
+        }
+      },
+      {
+        "capacity": 1.0,
+        "charged": {
+          "after_shipping": 32842220.0,
+          "allocation": 39596196.0,
+          "direct": 0.0,
+          "growth": 0.007199999876320362,
+          "renewal": 6753977.0,
+          "state_income": 12000000000.0
+        },
+        "no_loss": {
+          "after_shipping": 32842220.0,
+          "allocation": 39596196.0,
+          "direct": 0.0,
+          "growth": 0.007199999876320362,
+          "renewal": 6753977.0,
+          "state_income": 12000000000.0
+        },
+        "zero_fee": {
+          "after_shipping": 39596196.0,
+          "allocation": 39596196.0,
+          "direct": 0.0,
+          "growth": 0.007199999876320362,
+          "renewal": 0.0,
+          "state_income": 12000000000.0
+        }
+      },
+      {
+        "capacity": 1.0099999904632568,
+        "charged": {
+          "after_shipping": 32968036.0,
+          "allocation": 39705188.0,
+          "direct": 0.0,
+          "growth": 0.007199999876320362,
+          "renewal": 6737152.5,
+          "state_income": 12030001152.0
+        },
+        "no_loss": {
+          "after_shipping": 32968036.0,
+          "allocation": 39705188.0,
+          "direct": 0.0,
+          "growth": 0.007199999876320362,
+          "renewal": 6737152.5,
+          "state_income": 12030001152.0
+        },
+        "zero_fee": {
+          "after_shipping": 39705188.0,
+          "allocation": 39705188.0,
+          "direct": 0.0,
+          "growth": 0.007199999876320362,
+          "renewal": 0.0,
+          "state_income": 12030001152.0
+        }
+      }
+    ]
+  },
+  "simulation_checks": {
+    "alternatives": {
+      "decay_002": {
+        "closing_cash_delta": 148992.0,
+        "first_different_month": {
+          "allocation": 4,
+          "blockade": null,
+          "cash": 4,
+          "growth": 4,
+          "growth_stock": 2
+        }
+      },
+      "immediate": {
+        "closing_cash_delta": 1199917056.0,
+        "first_different_month": {
+          "allocation": 3,
+          "blockade": 3,
+          "cash": 3,
+          "growth": 4,
+          "growth_stock": null
+        }
+      }
+    },
+    "province_events": {
+      "blocked": 36,
+      "cases": 18,
+      "example_1920": {
+        "after_investment": {
+          "hit_annual": 717946093568.0,
+          "investment_annual": 717946093568.0,
+          "opening_annual": 714000039936.0,
+          "posting_annual": 717728972800.0
+        },
+        "before_post": {
+          "hit_annual": 714000039936.0,
+          "investment_annual": 717931675648.0,
+          "opening_annual": 714000039936.0,
+          "posting_annual": 717714948096.0
+        },
+        "late": {
+          "hit_annual": 717946093568.0,
+          "investment_annual": 717946093568.0,
+          "opening_annual": 714000039936.0,
+          "posting_annual": 717728972800.0
+        }
+      },
+      "matched_prices": 72,
+      "matched_stock_snapshots": 432,
+      "positive_and_blocked": 24,
+      "positive_bills": 42,
+      "rows": 72
+    },
+    "shipping_events": {
+      "active_bills": 84,
+      "matched_binary32_bills": 216,
+      "matched_stock_paths": 216,
+      "over_half_hit_rejected": true,
+      "quote_differences": {
+        "allocation": {
+          "max_abs_delta": 1999.2454495429993,
+          "max_float_steps": 13,
+          "unequal_after_rounding": 216
+        },
+        "fee": {
+          "max_abs_delta": 80.96885466575623,
+          "max_float_steps": 3,
+          "unequal_after_rounding": 104
+        },
+        "growth": {
+          "max_abs_delta": 4.694331433990895e-10,
+          "max_float_steps": 1,
+          "unequal_after_rounding": 156
+        },
+        "loss_bill": {
+          "max_abs_delta": 4.044371739029884,
+          "max_float_steps": 1,
+          "unequal_after_rounding": 24
+        },
+        "net": {
+          "max_abs_delta": 2033.1595706939697,
+          "max_float_steps": 31,
+          "unequal_after_rounding": 216
+        },
+        "state": {
+          "max_abs_delta": 39722.8359375,
+          "max_float_steps": 1,
+          "unequal_after_rounding": 78
+        }
+      },
+      "rows": 216
+    }
+  },
+  "static": {
+    "branches": 42,
+    "build": 20510515,
+    "calls": 76,
+    "checked_ending_paths": 4,
+    "checked_loss_calls": 12,
+    "dispatch_entries": 25,
+    "fields": 28,
+    "generics": 9,
+    "observed_execution": null,
+    "parameters": 8,
+    "reachable_states": {
+      "blockade": [
+        15
+      ],
+      "investment": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "late_candidates": [
+        8
+      ],
+      "post": [
+        3
+      ],
+      "skip_candidates": [
+        5
+      ]
+    }
+  },
+  "verified_actual_combat_order": false,
+  "verified_actual_lift_order": false
+}

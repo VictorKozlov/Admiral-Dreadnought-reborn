@@ -1,0 +1,233 @@
+{
+  "split": "instrumented-expense-operands",
+  "build": 20510515,
+  "reconciled": 10,
+  "bills": [
+    {
+      "country": "usa",
+      "computed_expenses": 4714782720.0,
+      "observed_expenses": 4714782720.0,
+      "computed_income": 1063717888.0,
+      "observed_income": 1063717888.0,
+      "inlined": {
+        "direct": 0.0,
+        "research": 1011237696.0,
+        "training": 253273600.0,
+        "yard": 0.0,
+        "fee": 917793408.0
+      },
+      "group_total": 2532478352.0,
+      "accumulation_rounding": -336.0,
+      "shortage_path": false,
+      "yard_path": false,
+      "different_annual_reads": false,
+      "different_state_reads": false,
+      "errors": [],
+      "ordinary": true
+    },
+    {
+      "country": "japan",
+      "computed_expenses": 4256736256.0,
+      "observed_expenses": 4256736256.0,
+      "computed_income": 5422560256.0,
+      "observed_income": 5422560256.0,
+      "inlined": {
+        "direct": 0.0,
+        "research": 1693876992.0,
+        "training": 201706848.0,
+        "yard": 0.0,
+        "fee": 628563904.0
+      },
+      "group_total": 1732588320.0,
+      "accumulation_rounding": 192.0,
+      "shortage_path": false,
+      "yard_path": false,
+      "different_annual_reads": false,
+      "different_state_reads": false,
+      "errors": [],
+      "ordinary": true
+    },
+    {
+      "country": "italy",
+      "computed_expenses": 6059790336.0,
+      "observed_expenses": 6059790336.0,
+      "computed_income": 2774944768.0,
+      "observed_income": 2774944768.0,
+      "inlined": {
+        "direct": 0.0,
+        "research": 1546078720.0,
+        "training": 202449904.0,
+        "yard": 0.0,
+        "fee": 1064021760.0
+      },
+      "group_total": 3247240224.0,
+      "accumulation_rounding": -272.0,
+      "shortage_path": false,
+      "yard_path": false,
+      "different_annual_reads": false,
+      "different_state_reads": false,
+      "errors": [],
+      "ordinary": true
+    },
+    {
+      "country": "britain",
+      "computed_expenses": 15008245760.0,
+      "observed_expenses": 15008245760.0,
+      "computed_income": 10226319360.0,
+      "observed_income": 10226319360.0,
+      "inlined": {
+        "direct": 0.0,
+        "research": 4416049152.0,
+        "training": 613368768.0,
+        "yard": 0.0,
+        "fee": 5167964160.0
+      },
+      "group_total": 4810862912.0,
+      "accumulation_rounding": 768.0,
+      "shortage_path": false,
+      "yard_path": false,
+      "different_annual_reads": false,
+      "different_state_reads": false,
+      "errors": [],
+      "ordinary": true
+    },
+    {
+      "country": "russia",
+      "computed_expenses": 4152642560.0,
+      "observed_expenses": 4152642560.0,
+      "computed_income": 1865167872.0,
+      "observed_income": 1865167872.0,
+      "inlined": {
+        "direct": 0.0,
+        "research": 1053116928.0,
+        "training": 141233536.0,
+        "yard": 0.0,
+        "fee": 1346738560.0
+      },
+      "group_total": 1611553264.0,
+      "accumulation_rounding": 272.0,
+      "shortage_path": false,
+      "yard_path": false,
+      "different_annual_reads": false,
+      "different_state_reads": false,
+      "errors": [],
+      "ordinary": true
+    },
+    {
+      "country": "austria",
+      "computed_expenses": 11457485824.0,
+      "observed_expenses": 11457485824.0,
+      "computed_income": -7171556352.0,
+      "observed_income": -7171556352.0,
+      "inlined": {
+        "direct": 0.0,
+        "research": 750037632.0,
+        "training": 60505096.0,
+        "yard": 0.0,
+        "fee": 603525376.0
+      },
+      "group_total": 10043418224.0,
+      "accumulation_rounding": -504.0,
+      "shortage_path": false,
+      "yard_path": false,
+      "different_annual_reads": false,
+      "different_state_reads": false,
+      "errors": [],
+      "ordinary": true
+    },
+    {
+      "country": "china",
+      "computed_expenses": 10241760256.0,
+      "observed_expenses": 10241760256.0,
+      "computed_income": 725374976.0,
+      "observed_income": 725374976.0,
+      "inlined": {
+        "direct": 0.0,
+        "research": 1919248768.0,
+        "training": 174338528.0,
+        "yard": 0.0,
+        "fee": 1400414976.0
+      },
+      "group_total": 6747758016.0,
+      "accumulation_rounding": -32.0,
+      "shortage_path": false,
+      "yard_path": false,
+      "different_annual_reads": false,
+      "different_state_reads": false,
+      "errors": [],
+      "ordinary": true
+    },
+    {
+      "country": "spain",
+      "computed_expenses": 2384551936.0,
+      "observed_expenses": 2384551936.0,
+      "computed_income": 381067008.0,
+      "observed_income": 381067008.0,
+      "inlined": {
+        "direct": 0.0,
+        "research": 908879296.0,
+        "training": 72172392.0,
+        "yard": 0.0,
+        "fee": 298228160.0
+      },
+      "group_total": 1105271888.0,
+      "accumulation_rounding": 200.0,
+      "shortage_path": false,
+      "yard_path": false,
+      "different_annual_reads": false,
+      "different_state_reads": false,
+      "errors": [],
+      "ordinary": true
+    },
+    {
+      "country": "germany",
+      "computed_expenses": 4545163264.0,
+      "observed_expenses": 4545163264.0,
+      "computed_income": 2886700544.0,
+      "observed_income": 2886700544.0,
+      "inlined": {
+        "direct": 0.0,
+        "research": 1300576256.0,
+        "training": 225229200.0,
+        "yard": 0.0,
+        "fee": 862426240.0
+      },
+      "group_total": 2156931488.0,
+      "accumulation_rounding": 80.0,
+      "shortage_path": false,
+      "yard_path": false,
+      "different_annual_reads": false,
+      "different_state_reads": false,
+      "errors": [],
+      "ordinary": true
+    },
+    {
+      "country": "france",
+      "computed_expenses": 9321973760.0,
+      "observed_expenses": 9321973760.0,
+      "computed_income": 4256728064.0,
+      "observed_income": 4256728064.0,
+      "inlined": {
+        "direct": 0.0,
+        "research": 2376272896.0,
+        "training": 488763232.0,
+        "yard": 0.0,
+        "fee": 3079175168.0
+      },
+      "group_total": 3377762880.0,
+      "accumulation_rounding": -416.0,
+      "shortage_path": false,
+      "yard_path": false,
+      "different_annual_reads": false,
+      "different_state_reads": false,
+      "errors": [],
+      "ordinary": true
+    }
+  ],
+  "other_expense_quotes": 36,
+  "independently_observed_inline_store": false,
+  "independent_transfer_register": null,
+  "clean_calibration": false,
+  "eligible_for_timing": false,
+  "verified_study_files": 12
+}

@@ -42,7 +42,9 @@ class ScoringTests(unittest.TestCase):
             entries.append(dict(campaign="evaluation",opening_hash=evidence.fingerprint(self.opening),
                split="holdout",build=evidence.BUILD,provenance="clean-confirmed",start=1890,
                nation=row["nation"],difficulty="Hard",mode="Fast",seed=None,turn=row["month"],
-               actions=[],boundary=fixtures.BOUNDARY,observations={"monthly":m}))
+               actions=self.raw["events"][:1] if row["month"]==1 and row["nation"]=="north" else [],
+               external_inputs=self.raw["events"][1:] if row["month"]==2 and row["nation"]=="north" else [],
+               boundary=fixtures.BOUNDARY,observations={"monthly":m}))
         self.manifest=dict(version=1,captures=[dict(deepcopy(entries[0]),campaign="training",
                             opening_hash="a"*64,split="calibration"),*entries])
 
@@ -56,15 +58,70 @@ class ScoringTests(unittest.TestCase):
         self.assertEqual(r["observed_game_ms"],dict(count=2,median=150,p95=200,total=300))
         self.assertIsNone(r["speedup"])
         self.assertFalse(r["verified_game_replay"])
+        self.assertEqual(r["complete_boundaries"],2)
+        self.assertEqual(r["coverage"]["event_ids"]["scored"],0)
+        self.assertEqual(r["coverage"]["transfers"]["scored"],0)
 
     def test_discrepancy_diagnostics(self):
         m=self.manifest["captures"][1]["observations"]["monthly"]
         m["shipping"]+=1_000_000
-        m["order_actions"].append("started ship")
-        m["event_ids"]=[]
+        m["order_actions"].remove("delivered ship")
         r=self.run_check()
         self.assertEqual(r["failed_nation_months"],1)
-        self.assertEqual(r["first_discrepancy"]["fields"],["shipping","event_ids","order_actions"])
+        self.assertEqual(r["first_discrepancy"]["fields"],["shipping","order_actions"])
+        money,events=r["first_discrepancy"]["errors"]
+        self.assertAlmostEqual(money["signed"],-1_000_000)
+        self.assertEqual(events["skipped"],["delivered ship"])
+
+    def test_malformed_or_mismatched_inputs_are_not_credit(self):
+        original=deepcopy(self.manifest)
+        for bad in ([None],[],["order"],[dict(self.raw["events"][0],cost=499)]):
+            self.manifest=deepcopy(original)
+            self.manifest["captures"][1]["actions"]=bad
+            with self.assertRaises(ValueError):
+                self.run_check()
+        self.manifest=deepcopy(original)
+        self.manifest["captures"][1]["observations"]["monthly"]["event_ids"]=[]
+        with self.assertRaisesRegex(ValueError,"event IDs"):
+            self.run_check()
+        self.manifest=deepcopy(original)
+        self.manifest["captures"][3]["external_inputs"]=[]
+        with self.assertRaisesRegex(ValueError,"external_inputs"):
+            self.run_check()
+        self.manifest=deepcopy(original)
+        self.manifest["captures"][0]["family"]="evaluation"
+        with self.assertRaises(ValueError):
+            self.run_check()
+
+    def test_one_use_then_explicit_permanent_calibration(self):
+        first=self.run_check()
+        self.assertEqual(self.run_check()["evidence_id"],first["evidence_id"])
+        old=deepcopy(self.manifest["captures"][1:])
+        used=self.manifest["captures"][1]["observations"]["monthly"]
+        used["closing_cash"]+=1
+        with self.assertRaisesRegex(ValueError,"Already compared"):
+            self.run_check()
+        folder=self.study/"fresh"
+        folder.mkdir()
+        opening=folder/"opening.bin"
+        opening.write_bytes(b"a distinct generated identity")
+        scenario=self.root/"scenario.json"
+        for family in ("training","evaluation"):
+            with self.assertRaisesRegex(ValueError,"calibration|reserved"):
+                score.freeze(self.study,"fresh","Fast",scenario,self.game,self.registry,family=family)
+        score.freeze(self.study,"fresh","Fast",scenario,self.game,self.registry)
+        fresh=[dict(deepcopy(x),campaign="fresh",opening_hash=evidence.fingerprint(opening)) for x in old]
+        training=self.manifest["captures"][0]
+        self.manifest["captures"]=[training,*fresh]
+        with self.assertRaisesRegex(ValueError,"calibration"):
+            self.run_check()
+        self.manifest["captures"]=[training,*(dict(x,split="calibration") for x in old),*fresh]
+        result=self.run_check()
+        self.assertEqual((result["campaign_families"],result["scoreable_nation_months"]),(1,4))
+        self.assertEqual(result["evidence_id"],self.run_check()["evidence_id"])
+        self.manifest["captures"]=[training,*old]
+        with self.assertRaisesRegex(ValueError,"retired"):
+            self.run_check()
 
     def test_missing_tampered_or_excluded(self):
         copy=deepcopy(self.manifest)

@@ -1,0 +1,735 @@
+{
+  "build": 20510515,
+  "campaigns": 1,
+  "observed_ai_quote": null,
+  "panels": {
+    "austria": {
+      "april_to_may": {
+        "paused": 20
+      },
+      "compatible": {
+        "arrival": 0,
+        "double": 15,
+        "flat": 15,
+        "gradual": 20,
+        "opening": 20,
+        "opening_work_next_limit": 20,
+        "uncapped": 0
+      },
+      "crossing": 0,
+      "crossing_compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 0,
+        "opening_work_next_limit": 0,
+        "uncapped": 0
+      },
+      "crossing_designs": 0,
+      "crossing_gradual_one_percent": 0,
+      "crossing_months": [],
+      "designs": 5,
+      "eligible": 20,
+      "exclusions": {
+        "under_two_gains": 20
+      },
+      "january": 40,
+      "work_limit_tons": [
+        [
+          0,
+          187950
+        ],
+        [
+          755962,
+          188577
+        ],
+        [
+          376160,
+          189067
+        ],
+        [
+          78548,
+          189421
+        ],
+        [
+          834510,
+          189696
+        ]
+      ]
+    },
+    "britain": {
+      "april_to_may": {
+        "paused": 16,
+        "range_match": 3,
+        "singleton_match": 16
+      },
+      "compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 35,
+        "opening_work_next_limit": 35,
+        "uncapped": 35
+      },
+      "crossing": 15,
+      "crossing_compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 15,
+        "opening_work_next_limit": 15,
+        "uncapped": 15
+      },
+      "crossing_designs": 5,
+      "crossing_gradual_one_percent": 0,
+      "crossing_months": [
+        [
+          17,
+          8,
+          18,
+          3
+        ],
+        [
+          28,
+          12,
+          30,
+          3
+        ],
+        [
+          39,
+          17,
+          41,
+          4
+        ],
+        [
+          56,
+          24,
+          59,
+          1
+        ],
+        [
+          62,
+          27,
+          66,
+          4
+        ]
+      ],
+      "designs": 5,
+      "eligible": 35,
+      "exclusions": {},
+      "january": 35,
+      "work_limit_tons": [
+        [
+          739860,
+          579590
+        ],
+        [
+          421827,
+          581225
+        ],
+        [
+          822719,
+          582296
+        ],
+        [
+          507640,
+          583646
+        ],
+        [
+          851143,
+          585604
+        ]
+      ]
+    },
+    "china": {
+      "april_to_may": {
+        "finished": 5,
+        "paused": 16,
+        "singleton_match": 15
+      },
+      "compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 36,
+        "opening_work_next_limit": 36,
+        "uncapped": 36
+      },
+      "crossing": 16,
+      "crossing_compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 16,
+        "opening_work_next_limit": 16,
+        "uncapped": 16
+      },
+      "crossing_designs": 5,
+      "crossing_gradual_one_percent": 0,
+      "crossing_months": [
+        [
+          15,
+          7,
+          17,
+          3
+        ],
+        [
+          25,
+          12,
+          27,
+          6
+        ],
+        [
+          28,
+          14,
+          32,
+          5
+        ],
+        [
+          44,
+          21,
+          49,
+          1
+        ],
+        [
+          45,
+          22,
+          51,
+          1
+        ]
+      ],
+      "designs": 5,
+      "eligible": 36,
+      "exclusions": {},
+      "january": 36,
+      "work_limit_tons": [
+        [
+          330709,
+          306940
+        ],
+        [
+          234025,
+          307363
+        ],
+        [
+          407781,
+          307997
+        ],
+        [
+          213713,
+          308682
+        ],
+        [
+          410817,
+          309110
+        ]
+      ]
+    },
+    "france": {
+      "april_to_may": {
+        "finished": 3,
+        "paused": 24,
+        "singleton_match": 12
+      },
+      "compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 39,
+        "opening_work_next_limit": 39,
+        "uncapped": 39
+      },
+      "crossing": 14,
+      "crossing_compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 14,
+        "opening_work_next_limit": 14,
+        "uncapped": 14
+      },
+      "crossing_designs": 4,
+      "crossing_gradual_one_percent": 0,
+      "crossing_months": [
+        [
+          14,
+          36,
+          29,
+          7
+        ],
+        [
+          14,
+          36,
+          null,
+          3
+        ],
+        [
+          16,
+          41,
+          33,
+          1
+        ],
+        [
+          16,
+          41,
+          null,
+          1
+        ],
+        [
+          22,
+          58,
+          null,
+          1
+        ],
+        [
+          8,
+          20,
+          16,
+          1
+        ]
+      ],
+      "designs": 5,
+      "eligible": 39,
+      "exclusions": {
+        "finished": 2,
+        "under_two_gains": 15
+      },
+      "january": 56,
+      "work_limit_tons": [
+        [
+          190911,
+          430972
+        ],
+        [
+          683984,
+          432208
+        ],
+        [
+          462204,
+          433834
+        ],
+        [
+          263391,
+          434846
+        ],
+        [
+          774503,
+          436503
+        ]
+      ]
+    },
+    "germany": {
+      "april_to_may": {
+        "range_match": 14,
+        "singleton_match": 5
+      },
+      "compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 19,
+        "opening_work_next_limit": 19,
+        "uncapped": 19
+      },
+      "crossing": 19,
+      "crossing_compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 19,
+        "opening_work_next_limit": 19,
+        "uncapped": 19
+      },
+      "crossing_designs": 5,
+      "crossing_gradual_one_percent": 0,
+      "crossing_months": [
+        [
+          13,
+          32,
+          13,
+          2
+        ],
+        [
+          13,
+          32,
+          null,
+          4
+        ],
+        [
+          16,
+          39,
+          16,
+          1
+        ],
+        [
+          16,
+          39,
+          null,
+          1
+        ],
+        [
+          27,
+          66,
+          27,
+          2
+        ],
+        [
+          7,
+          18,
+          null,
+          3
+        ],
+        [
+          null,
+          32,
+          13,
+          2
+        ],
+        [
+          null,
+          39,
+          16,
+          3
+        ],
+        [
+          null,
+          56,
+          23,
+          1
+        ]
+      ],
+      "designs": 5,
+      "eligible": 19,
+      "exclusions": {
+        "finished": 4,
+        "under_two_gains": 12
+      },
+      "january": 35,
+      "work_limit_tons": [
+        [
+          203481,
+          430666
+        ],
+        [
+          604072,
+          431725
+        ],
+        [
+          278592,
+          432900
+        ],
+        [
+          614417,
+          433764
+        ],
+        [
+          311572,
+          434688
+        ]
+      ]
+    },
+    "italy": {
+      "april_to_may": {
+        "finished": 1,
+        "singleton_match": 17
+      },
+      "compatible": {
+        "arrival": 18,
+        "double": 18,
+        "flat": 18,
+        "gradual": 18,
+        "opening": 18,
+        "opening_work_next_limit": 18,
+        "uncapped": 18
+      },
+      "crossing": 0,
+      "crossing_compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 0,
+        "opening_work_next_limit": 0,
+        "uncapped": 0
+      },
+      "crossing_designs": 0,
+      "crossing_gradual_one_percent": 0,
+      "crossing_months": [],
+      "designs": 5,
+      "eligible": 18,
+      "exclusions": {
+        "finished": 3
+      },
+      "january": 21,
+      "work_limit_tons": [
+        [
+          452516,
+          501419
+        ],
+        [
+          400732,
+          502598
+        ],
+        [
+          400732,
+          503799
+        ],
+        [
+          389662,
+          505290
+        ],
+        [
+          381068,
+          506455
+        ]
+      ]
+    },
+    "japan": {
+      "april_to_may": {
+        "paused": 14,
+        "range_match": 4,
+        "singleton_match": 4
+      },
+      "compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 22,
+        "opening_work_next_limit": 22,
+        "uncapped": 22
+      },
+      "crossing": 2,
+      "crossing_compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 2,
+        "opening_work_next_limit": 2,
+        "uncapped": 2
+      },
+      "crossing_designs": 2,
+      "crossing_gradual_one_percent": 0,
+      "crossing_months": [
+        [
+          34,
+          16,
+          37,
+          1
+        ],
+        [
+          57,
+          27,
+          61,
+          1
+        ]
+      ],
+      "designs": 5,
+      "eligible": 22,
+      "exclusions": {},
+      "january": 22,
+      "work_limit_tons": [
+        [
+          456317,
+          409090
+        ],
+        [
+          96015,
+          410215
+        ],
+        [
+          511705,
+          411336
+        ],
+        [
+          243814,
+          412314
+        ],
+        [
+          581386,
+          413274
+        ]
+      ]
+    },
+    "russia": {
+      "april_to_may": {
+        "finished": 1,
+        "singleton_match": 15
+      },
+      "compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 16,
+        "opening_work_next_limit": 16,
+        "uncapped": 0
+      },
+      "crossing": 0,
+      "crossing_compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 0,
+        "opening_work_next_limit": 0,
+        "uncapped": 0
+      },
+      "crossing_designs": 0,
+      "crossing_gradual_one_percent": 0,
+      "crossing_months": [],
+      "designs": 5,
+      "eligible": 16,
+      "exclusions": {
+        "under_two_gains": 20
+      },
+      "january": 36,
+      "work_limit_tons": [
+        [
+          615516,
+          230324
+        ],
+        [
+          273046,
+          230614
+        ],
+        [
+          0,
+          231103
+        ],
+        [
+          615516,
+          231317
+        ],
+        [
+          237979,
+          231674
+        ]
+      ]
+    },
+    "spain": {
+      "april_to_may": {
+        "finished": 1,
+        "singleton_match": 13
+      },
+      "compatible": {
+        "arrival": 14,
+        "double": 14,
+        "flat": 14,
+        "gradual": 14,
+        "opening": 14,
+        "opening_work_next_limit": 14,
+        "uncapped": 14
+      },
+      "crossing": 0,
+      "crossing_compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 0,
+        "opening_work_next_limit": 0,
+        "uncapped": 0
+      },
+      "crossing_designs": 0,
+      "crossing_gradual_one_percent": 0,
+      "crossing_months": [],
+      "designs": 5,
+      "eligible": 14,
+      "exclusions": {
+        "finished": 3
+      },
+      "january": 17,
+      "work_limit_tons": [
+        [
+          217288,
+          353705
+        ],
+        [
+          229504,
+          354136
+        ],
+        [
+          243632,
+          354739
+        ],
+        [
+          243632,
+          355107
+        ],
+        [
+          270341,
+          355599
+        ]
+      ]
+    },
+    "usa": {
+      "april_to_may": {
+        "finished": 2,
+        "singleton_match": 12
+      },
+      "compatible": {
+        "arrival": 14,
+        "double": 14,
+        "flat": 14,
+        "gradual": 14,
+        "opening": 14,
+        "opening_work_next_limit": 14,
+        "uncapped": 14
+      },
+      "crossing": 0,
+      "crossing_compatible": {
+        "arrival": 0,
+        "double": 0,
+        "flat": 0,
+        "gradual": 0,
+        "opening": 0,
+        "opening_work_next_limit": 0,
+        "uncapped": 0
+      },
+      "crossing_designs": 0,
+      "crossing_gradual_one_percent": 0,
+      "crossing_months": [],
+      "designs": 4,
+      "eligible": 14,
+      "exclusions": {
+        "finished": 7
+      },
+      "january": 21,
+      "work_limit_tons": [
+        [
+          288378,
+          630017
+        ],
+        [
+          277410,
+          631939
+        ],
+        [
+          318200,
+          633848
+        ],
+        [
+          296630,
+          636006
+        ],
+        [
+          363039,
+          637739
+        ]
+      ]
+    }
+  },
+  "posted_invoice": null,
+  "split": "calibration"
+}

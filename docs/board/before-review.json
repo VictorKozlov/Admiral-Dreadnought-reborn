@@ -1,0 +1,302 @@
+{
+  "epics": {
+    "SIM": {
+      "goal": "Replay financial decisions in seconds and measure error against campaign saves.",
+      "gate": "Predictions agree on held-out turns within agreed bounds."
+    },
+    "BAL": {
+      "goal": "Keep naval choices meaningful through peace, conflict and recovery.",
+      "gate": "Test solvency alongside readiness, growth and research progress."
+    },
+    "PERF": {
+      "goal": "Find and remove the largest sources of waiting at end of turn.",
+      "gate": "Demonstrate faster late turns without changing campaign decisions."
+    }
+  },
+  "tasks": {
+    "ECO-02": {
+      "criteria": [
+        "Start a new campaign and record the build, nation, year, difficulty and design mode",
+        "Confirm the setup has no cheats or balance changes and preserve the original opening save",
+        "Record cash, allocation, research, fleet readiness and affordable orders before the first turn"
+      ],
+      "note": "Prior campaign excluded by player confirmation. No wealth correction is justified by that save.",
+      "requires": [
+        "ECO-01"
+      ]
+    },
+    "ECO-03": {
+      "criteria": [
+        "Log build, turn, mode, difficulty and all sliders",
+        "Record annual base, state, army, allocation, expenses, opening and closing cash",
+        "Split event transfers from recurring income"
+      ]
+    },
+    "ECO-04": {
+      "description": "Resolve province ownership, oil, development, government, allied contributions, year factors and AI difficulty. A common income value currently isolates policy effects.",
+      "deliverable": "An annual income adapter and residual report across majors.",
+      "criteria": [
+        "Match two nations and two starting years",
+        "Verify alliance and difficulty effects enter once",
+        "Flag unexplained differences over 1%"
+      ]
+    },
+    "SIM-02": {
+      "title": "Validate the simulator against real turns",
+      "criteria": [
+        "Match at least 12 withheld months across two nations",
+        "Compare both peace and war, including one loss event",
+        "Meet the proposed error bounds or document failure and block rollout"
+      ],
+      "gate": "Allocation and recurring expenses each within 1%, with the residual cash movement explained.",
+      "requires": [
+        "ECO-04",
+        "ECO-05",
+        "ECO-06",
+        "SIM-01"
+      ]
+    },
+    "SIM-03": {
+      "title": "Model AI orders and fleet commitments",
+      "description": "Add a queue for recurring orders, completion, repairs and cancellation. Decisions use opening cash and expected losses. Preserve a fixed-policy control.",
+      "deliverable": "Optional order queue and replay fixture.",
+      "criteria": [
+        "No order billed twice",
+        "Release capacity on cancellation and completion",
+        "Match observed order counts and compare ending tonnage"
+      ],
+      "requires": [
+        "SIM-02"
+      ]
+    },
+    "SIM-05": {
+      "criteria": [
+        "Reconcile annual income and reserves at yearly boundaries",
+        "Show drift for both smaller and larger nations",
+        "Document the safe forecast horizon"
+      ],
+      "requires": [
+        "SIM-03"
+      ]
+    },
+    "BAL-01": {
+      "deliverable": "Decision on which research policy to take into validation.",
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "note": "Synthetic blockade sample of 81. A three-month reserve gives 8 cases with negative cash, 35 solvent cases with interrupted research funding and 38 with both continuous funding and nonnegative cash. No live rule selected.",
+      "related": []
+    },
+    "BAL-02": {
+      "description": "Vary reserve duration and the order of spending cuts. Preserve player slider control. Test both AI and advisory-only use.",
+      "criteria": [
+        "Include starting years, difficulty and both war states",
+        "Report negative months, research, fleet readiness and recovery time",
+        "Check exchange of cash for research and order volume"
+      ],
+      "requires": [
+        "BAL-01",
+        "SIM-02",
+        "SIM-04"
+      ]
+    },
+    "BAL-03": {
+      "description": "Compare research-first, shipbuilding-first and balanced openings on matched clean starts. Check which decisions remain viable and where progression stalls. Avoid treating idle cash as the goal.",
+      "criteria": [
+        "Compare three openings on matched starts across at least two nations",
+        "Log actual milestones, commitments, cash, forced cuts and research downtime",
+        "Check that multiple openings allow progress and identify the trade-off in each"
+      ],
+      "requires": [
+        "ECO-02",
+        "SIM-02"
+      ]
+    },
+    "BAL-04": {
+      "description": "Run the candidate in isolation with rollback enabled. Replay the same campaign boundary without the change.",
+      "criteria": [
+        "Measure actual technology progress and orders",
+        "Compare recovery after war without eliminating pressure",
+        "Do not introduce a dominant economy or infinite funding"
+      ],
+      "requires": [
+        "BAL-02",
+        "BAL-03",
+        "REL-01"
+      ]
+    },
+    "PERF-02": {
+      "title": "Capture a 10–15 minute campaign turn",
+      "description": "Use a fresh campaign with cheats and mods disabled. Record build, hardware, designs, fleet counts, active conflicts and phase timings. Measure warm repeats from the same disposable save.",
+      "deliverable": "A reproducible baseline or explicit non-reproduction at the tested scale.",
+      "criteria": [
+        "Separate loading and player prompts from settlement",
+        "Retain wall-clock and phase totals for five or more repeats",
+        "Report median, range and failures"
+      ],
+      "note": "",
+      "related": []
+    },
+    "PERF-03": {
+      "criteria": [
+        "Match years, nations and fleet scale",
+        "Record retries and failed builds",
+        "Compare design diversity and ship availability"
+      ],
+      "requires": [
+        "PERF-02"
+      ]
+    },
+    "PERF-04": {
+      "title": "Time AI work by nation and operation",
+      "description": "Distinguish design retries, refit candidates, repeated fleet scans, naval finance totals, allocations and main-thread waiting.",
+      "criteria": [
+        "Measure time and count per nation and subsystem",
+        "Quantify overhead with tracing off",
+        "Explain at least 90% of the captured slow phase or list gaps"
+      ],
+      "gate": "",
+      "requires": [
+        "PERF-02"
+      ]
+    },
+    "PERF-05": {
+      "title": "Eliminate repeated fleet evaluations",
+      "description": "Use the profile to select redundant work. Reuse immutable totals within a phase and invalidate on each order or ship state change.",
+      "deliverable": "A removable single-thread candidate and equivalence checks.",
+      "criteria": [
+        "Demonstrate fewer calls on the same input",
+        "Preserve decisions and random draw order",
+        "Compare median and tail costs"
+      ]
+    },
+    "PERF-06": {
+      "title": "Benchmark parallel AI calculations safely",
+      "description": "Estimate the fraction suitable for workers. Use immutable snapshots and pure scoring. Keep Unity calls, shared mutations and deterministic application on the main thread.",
+      "deliverable": "Serial vs 2 and 4 workers including snapshot and merge costs.",
+      "criteria": [
+        "Prove stable order, RNG and output hashes over repeated trials",
+        "Measure overhead, memory and speed on short and long turns",
+        "Retain serial fallback and reject slower variants"
+      ],
+      "requires": [
+        "PERF-04"
+      ]
+    },
+    "PERF-07": {
+      "criteria": [
+        "Use at least 30 comparable samples for p95",
+        "Check designs, order totals, finances and save reload",
+        "Publish median, p95, worst case and variance"
+      ],
+      "gate": "Proposed target of 2× median improvement on slow turns with no unexplained outcome drift."
+    },
+    "REL-01": {
+      "description": "Separate the game install, original saves and opt-in test copies. Detect unsupported builds and keep both experiment flags off by default.",
+      "priority": "P1",
+      "status": "Backlog",
+      "criteria": [
+        "Verify copies before launch",
+        "Test disable and reload on a disposable campaign",
+        "Exclude proprietary files, saves and logs from Git"
+      ],
+      "requires": [
+        "ECO-03",
+        "PERF-02"
+      ]
+    },
+    "REL-02": {
+      "description": "Compare stock, economy only, performance only and combined changes. Verify interaction between faster fleet decisions and available cash.",
+      "criteria": [
+        "Complete a multi-year campaign segment with conflict and reload",
+        "Compare p95, solvency, research and ship count for all four arms",
+        "Document incompatible builds and verify clean removal"
+      ],
+      "requires": [
+        "BAL-04",
+        "PERF-07",
+        "SIM-05"
+      ]
+    },
+    "RULE-05": {
+      "criteria": [
+        "Trace a ship across at least three states",
+        "Sum category charges to the reported national total",
+        "Exclude sunk and scrapped hulls and prevent a transition month from being billed twice"
+      ],
+      "note": "campaign.industry adds the inferred shipyard installment and crew training ceiling. Tests cover 15 charges, completion, partial cancellation and crew weighting. Ship-specific maintenance, fuel, construction, refit and loss reconciliation are still open.\nFleet costs.cmd now itemizes eight vessel charges. In the 60-month test each vessel bill reconciles to fleet plus orders. The tests cover commissioning boundaries, pauses, simultaneous work, sunk and scrapped hulls. See research/fleet.md. Installed formula inference and supplied design quotes await clean validation.",
+      "requires": [
+        "RULE-02",
+        "ECO-06",
+        "NAVY-01"
+      ]
+    },
+    "WORLD-04": {
+      "priority": "P1",
+      "criteria": [
+        "Match an observed technology unlock and one yard expansion",
+        "Test zero funding, resumed funding and caps",
+        "A completed project affects eligibility only from its supported date"
+      ]
+    },
+    "PROOF-02": {
+      "description": "Use only opening state and known decisions as inputs. Score the expected next month separately. Record absolute and relative errors at the first differing phase.\n\nRequirements R02, R03, R11.",
+      "criteria": [
+        "No expected result becomes an input to the calculation being scored",
+        "Detect a misplaced fee, a skipped event and a duplicated order",
+        "Fail a report with no observations, unsupported build or an unexplained material residual"
+      ]
+    },
+    "PROOF-03": {
+      "criteria": [
+        "Cover at least 12 withheld months spanning two nations and a wartime loss",
+        "Check discrete replay events exactly and monetary terms against the declared tolerances",
+        "Compare year 1, 5 and 10 trajectories and label unsupported horizons"
+      ],
+      "requires": [
+        "SIM-02",
+        "SIM-05",
+        "PROOF-02",
+        "RULE-03",
+        "RULE-04",
+        "RULE-05",
+        "CORE-05",
+        "WORLD-04"
+      ]
+    },
+    "PROOF-05": {
+      "criteria": [
+        "Include 30 or more comparable turn boundaries with identical scope",
+        "Verify serial and any worker outputs agree for every seed",
+        "Report total elapsed time, median, p95, peak memory and cold startup"
+      ],
+      "note": "research/ai-benchmark.json records three fresh and three warm runs for each horizon. The ten-power 1,200-month AI spending benchmark took a median 3.730 s fresh. All state and ledger hashes matched. No equivalent gameplay speedup, memory gate or release sign-off.\nresearch/fleet-benchmark.json records three fresh and three warm repeats per horizon. Ten powers, nine AI budgets, four British hulls and 1,200 months took 4.10 s median fresh, 2.91 ms p95 step and at most 105.3 MiB resident. All output hashes agreed. No equivalent live speedup claim."
+    },
+    "PROOF-06": {
+      "criteria": [
+        "Predeclare metrics, thresholds and seed sets before the holdout run",
+        "Report at least two nations, contrasting fleet sizes and three development strategies",
+        "Flag savings achieved by stopping progress, abandoning orders or removing decisions"
+      ],
+      "requires": [
+        "PROOF-03",
+        "EXP-05",
+        "BAL-03",
+        "EXP-11"
+      ]
+    },
+    "PROOF-07": {
+      "requires": [
+        "PROOF-05",
+        "PROOF-06",
+        "EXP-04",
+        "EXP-12"
+      ]
+    },
+    "EXP-11": {
+      "related": []
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "build": 20510515,
+  "limits": [
+    "A live list can contain rows absent from the archive.",
+    "Content and component activity cannot prove every row was seen.",
+    "A report, hull state change and callback can agree in count without sharing an identity.",
+    "No gross payments or clean validation results can be inferred."
+  ],
+  "mode": "fast",
+  "pilot": true,
+  "rows": [
+    {
+      "booking": {
+        "ai_calls": 1,
+        "direct_refits": 1,
+        "requested_hulls": 2
+      },
+      "comparison": {
+        "active": 45,
+        "additional_ordered_rows": 13,
+        "additional_with_dollar_sign": 0,
+        "available": true,
+        "configured_limit": 32,
+        "content_complete": true,
+        "inspected": 45,
+        "live_count": 45,
+        "marker": true,
+        "month": 1,
+        "ordered_prefix": true,
+        "ordered_suffix": false,
+        "pending_refresh": false,
+        "same_author_and_text": 32,
+        "scrollbar_active": true,
+        "scrollbar_interactable": true,
+        "stored": 32
+      },
+      "distribution": {
+        "extra": {
+          "answer_terms_with_money": 0,
+          "kinds": {
+            "calendar": 1,
+            "completed": 2,
+            "ignored_provocation": 1,
+            "laid_down": 3,
+            "refit_start": 1,
+            "technology": 5
+          },
+          "refit_hulls_reported": 2,
+          "rows": 13
+        },
+        "saved": {
+          "answer_terms_with_money": 2,
+          "kinds": {
+            "answer": 4,
+            "laid_down": 27,
+            "unresolved_answer": 1
+          },
+          "refit_hulls_reported": 0,
+          "rows": 32
+        }
+      },
+      "free_map": true,
+      "refits": {
+        "common": 524,
+        "entered": 2,
+        "left": 0,
+        "left_after_previous_entry": null
+      }
+    },
+    {
+      "booking": null,
+      "comparison": {
+        "active": 40,
+        "additional_ordered_rows": 8,
+        "additional_with_dollar_sign": 0,
+        "available": true,
+        "configured_limit": 32,
+        "content_complete": true,
+        "inspected": 40,
+        "live_count": 40,
+        "marker": true,
+        "month": 2,
+        "ordered_prefix": true,
+        "ordered_suffix": false,
+        "pending_refresh": false,
+        "same_author_and_text": 32,
+        "scrollbar_active": true,
+        "scrollbar_interactable": true,
+        "stored": 32
+      },
+      "distribution": {
+        "extra": {
+          "answer_terms_with_money": 0,
+          "kinds": {
+            "calendar": 1,
+            "commissioned": 1,
+            "completed": 1,
+            "ignored_provocation": 1,
+            "provocation": 1,
+            "technology": 3
+          },
+          "refit_hulls_reported": 0,
+          "rows": 8
+        },
+        "saved": {
+          "answer_terms_with_money": 2,
+          "kinds": {
+            "answer": 4,
+            "commissioned": 1,
+            "completed": 3,
+            "diplomacy": 2,
+            "failed_diplomacy": 3,
+            "laid_down": 10,
+            "provocation": 1,
+            "refit_complete": 2,
+            "technology": 6
+          },
+          "refit_hulls_reported": 0,
+          "rows": 32
+        }
+      },
+      "free_map": false,
+      "refits": {
+        "common": 554,
+        "entered": 0,
+        "left": 2,
+        "left_after_previous_entry": 2
+      }
+    }
+  ],
+  "schema": 1,
+  "split": "instrumented-report-diagnostic",
+  "stock": false
+}

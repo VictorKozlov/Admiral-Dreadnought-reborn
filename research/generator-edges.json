@@ -1,0 +1,1963 @@
+{
+  "arms": [
+    {
+      "children_recorded": false,
+      "states": {
+        "0": [
+          {
+            "children": null,
+            "exclusive_ms": 0.8299,
+            "next": 1,
+            "power": "france"
+          }
+        ],
+        "1": [
+          {
+            "children": null,
+            "exclusive_ms": 0.0246,
+            "next": 2,
+            "power": "france"
+          }
+        ],
+        "10": [
+          {
+            "children": null,
+            "exclusive_ms": 106.2657,
+            "next": 11,
+            "power": "france"
+          }
+        ],
+        "11": [
+          {
+            "children": null,
+            "exclusive_ms": 0.0017,
+            "next": 12,
+            "power": "france"
+          }
+        ],
+        "12": [
+          {
+            "children": null,
+            "exclusive_ms": 0.1712,
+            "next": 13,
+            "power": "france"
+          }
+        ],
+        "13": [
+          {
+            "children": null,
+            "exclusive_ms": 592.7422,
+            "next": 14,
+            "power": "france"
+          }
+        ],
+        "14": [
+          {
+            "children": null,
+            "exclusive_ms": 263.8565,
+            "next": 15,
+            "power": "france"
+          }
+        ],
+        "15": [
+          {
+            "children": null,
+            "exclusive_ms": 349.4088,
+            "next": 18,
+            "power": "france"
+          }
+        ],
+        "18": [
+          {
+            "children": null,
+            "exclusive_ms": 7.2049,
+            "next": 20,
+            "power": "france"
+          }
+        ],
+        "2": [
+          {
+            "children": null,
+            "exclusive_ms": 0.0055,
+            "next": 3,
+            "power": "france"
+          }
+        ],
+        "20": [
+          {
+            "children": null,
+            "exclusive_ms": 16.1643,
+            "next": -1,
+            "power": "france"
+          }
+        ],
+        "3": [
+          {
+            "children": null,
+            "exclusive_ms": 0.0019,
+            "next": 4,
+            "power": "france"
+          }
+        ],
+        "4": [
+          {
+            "children": null,
+            "exclusive_ms": 684.1602,
+            "next": 5,
+            "power": "france"
+          }
+        ],
+        "5": [
+          {
+            "children": null,
+            "exclusive_ms": 15.9443,
+            "next": 6,
+            "power": "france"
+          }
+        ],
+        "6": [
+          {
+            "children": null,
+            "exclusive_ms": 11.3861,
+            "next": 7,
+            "power": "france"
+          }
+        ],
+        "7": [
+          {
+            "children": null,
+            "exclusive_ms": 19.2251,
+            "next": 8,
+            "power": "france"
+          }
+        ],
+        "8": [
+          {
+            "children": null,
+            "exclusive_ms": 0.0015,
+            "next": 10,
+            "power": "france"
+          }
+        ]
+      },
+      "steps": 17,
+      "strict": true,
+      "variant": "control-light"
+    },
+    {
+      "children_recorded": true,
+      "states": {
+        "0": [
+          {
+            "children": [],
+            "exclusive_ms": 0.804,
+            "next": 1,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0034,
+            "next": 1,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0027,
+            "next": 1,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0029,
+            "next": 1,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0031,
+            "next": 1,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0028,
+            "next": 1,
+            "power": "austria"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.003,
+            "next": 1,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0029,
+            "next": 1,
+            "power": "china"
+          }
+        ],
+        "1": [
+          {
+            "children": [],
+            "exclusive_ms": 0.0251,
+            "next": 2,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0291,
+            "next": 2,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0283,
+            "next": 2,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0218,
+            "next": 2,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0254,
+            "next": 2,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0239,
+            "next": 2,
+            "power": "austria"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.024,
+            "next": 2,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0223,
+            "next": 2,
+            "power": "china"
+          }
+        ],
+        "10": [
+          {
+            "children": [],
+            "exclusive_ms": 109.5447,
+            "next": 11,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 91.4966,
+            "next": 11,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 205.0424,
+            "next": 11,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 53.6161,
+            "next": 11,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 337.2997,
+            "next": 11,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 111.2802,
+            "next": 11,
+            "power": "austria"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 103.3236,
+            "next": 11,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 51.7484,
+            "next": 11,
+            "power": "china"
+          }
+        ],
+        "11": [
+          {
+            "children": [],
+            "exclusive_ms": 0.0019,
+            "next": 12,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.002,
+            "next": 12,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0017,
+            "next": 12,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0018,
+            "next": 12,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0023,
+            "next": 12,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0021,
+            "next": 12,
+            "power": "austria"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0016,
+            "next": 12,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0017,
+            "next": 12,
+            "power": "china"
+          }
+        ],
+        "12": [
+          {
+            "children": [],
+            "exclusive_ms": 0.1674,
+            "next": 13,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.1639,
+            "next": 13,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.1575,
+            "next": 13,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.1616,
+            "next": 13,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.1677,
+            "next": 13,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.1654,
+            "next": 13,
+            "power": "austria"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.1894,
+            "next": 13,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.1425,
+            "next": 13,
+            "power": "china"
+          }
+        ],
+        "13": [
+          {
+            "children": [
+              "Reduce"
+            ],
+            "exclusive_ms": 26.9279,
+            "next": 14,
+            "power": "britain"
+          },
+          {
+            "children": [
+              "Reduce"
+            ],
+            "exclusive_ms": 16.965,
+            "next": 14,
+            "power": "france"
+          },
+          {
+            "children": [
+              "Reduce"
+            ],
+            "exclusive_ms": 15.3628,
+            "next": 14,
+            "power": "usa"
+          },
+          {
+            "children": [
+              "Reduce"
+            ],
+            "exclusive_ms": 9.6812,
+            "next": 14,
+            "power": "russia"
+          },
+          {
+            "children": [
+              "Reduce"
+            ],
+            "exclusive_ms": 21.2172,
+            "next": 14,
+            "power": "italy"
+          },
+          {
+            "children": [
+              "Reduce"
+            ],
+            "exclusive_ms": 13.6243,
+            "next": 14,
+            "power": "austria"
+          },
+          {
+            "children": [
+              "Reduce"
+            ],
+            "exclusive_ms": 13.8766,
+            "next": 14,
+            "power": "spain"
+          },
+          {
+            "children": [
+              "Reduce"
+            ],
+            "exclusive_ms": 9.9096,
+            "next": 14,
+            "power": "china"
+          }
+        ],
+        "14": [
+          {
+            "children": [
+              "Tonnage"
+            ],
+            "exclusive_ms": 0.5054,
+            "next": 15,
+            "power": "britain"
+          },
+          {
+            "children": [
+              "Tonnage"
+            ],
+            "exclusive_ms": 0.0144,
+            "next": 15,
+            "power": "france"
+          },
+          {
+            "children": [
+              "Tonnage"
+            ],
+            "exclusive_ms": 0.0126,
+            "next": 15,
+            "power": "usa"
+          },
+          {
+            "children": [
+              "Tonnage"
+            ],
+            "exclusive_ms": 0.0124,
+            "next": 15,
+            "power": "russia"
+          },
+          {
+            "children": [
+              "Tonnage"
+            ],
+            "exclusive_ms": 0.0143,
+            "next": 15,
+            "power": "italy"
+          },
+          {
+            "children": [
+              "Tonnage"
+            ],
+            "exclusive_ms": 0.014,
+            "next": 15,
+            "power": "austria"
+          },
+          {
+            "children": [
+              "Tonnage"
+            ],
+            "exclusive_ms": 0.014,
+            "next": 15,
+            "power": "spain"
+          },
+          {
+            "children": [
+              "Tonnage"
+            ],
+            "exclusive_ms": 0.0046,
+            "next": 15,
+            "power": "china"
+          }
+        ],
+        "15": [
+          {
+            "children": [],
+            "exclusive_ms": 974.9343,
+            "next": 18,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 560.2235,
+            "next": 18,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 563.6974,
+            "next": 18,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 295.0368,
+            "next": 18,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 336.7941,
+            "next": 18,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 310.8387,
+            "next": 18,
+            "power": "austria"
+          },
+          {
+            "children": [
+              "Tonnage"
+            ],
+            "exclusive_ms": 0.1247,
+            "next": 16,
+            "power": "spain"
+          },
+          {
+            "children": [
+              "Reduce"
+            ],
+            "exclusive_ms": 0.1582,
+            "next": 17,
+            "power": "china"
+          }
+        ],
+        "16": [
+          {
+            "children": [],
+            "exclusive_ms": 308.4441,
+            "next": 18,
+            "power": "spain"
+          }
+        ],
+        "17": [
+          {
+            "children": [],
+            "exclusive_ms": 380.4023,
+            "next": 18,
+            "power": "china"
+          }
+        ],
+        "18": [
+          {
+            "children": [],
+            "exclusive_ms": 9.1222,
+            "next": 20,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 6.9728,
+            "next": 20,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 5.7742,
+            "next": 20,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 4.369,
+            "next": 20,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 8.5565,
+            "next": 20,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 8.1417,
+            "next": 20,
+            "power": "austria"
+          },
+          {
+            "children": [
+              "Tonnage"
+            ],
+            "exclusive_ms": 0.1404,
+            "next": 19,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 4.7668,
+            "next": 20,
+            "power": "china"
+          }
+        ],
+        "19": [
+          {
+            "children": [],
+            "exclusive_ms": 5.9804,
+            "next": 20,
+            "power": "spain"
+          }
+        ],
+        "2": [
+          {
+            "children": [],
+            "exclusive_ms": 0.0051,
+            "next": 3,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0071,
+            "next": 3,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0073,
+            "next": 3,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0069,
+            "next": 3,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0069,
+            "next": 3,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.009,
+            "next": 3,
+            "power": "austria"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.008,
+            "next": 3,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0064,
+            "next": 3,
+            "power": "china"
+          }
+        ],
+        "20": [
+          {
+            "children": [],
+            "exclusive_ms": 109.2157,
+            "next": -1,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 33.6554,
+            "next": -1,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 18.3091,
+            "next": -1,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 8.0623,
+            "next": -1,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 28.0456,
+            "next": -1,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 15.9741,
+            "next": -1,
+            "power": "austria"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 18.7065,
+            "next": -1,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 7.7939,
+            "next": -1,
+            "power": "china"
+          }
+        ],
+        "3": [
+          {
+            "children": [],
+            "exclusive_ms": 0.0019,
+            "next": 4,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0021,
+            "next": 4,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0024,
+            "next": 4,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.002,
+            "next": 4,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0021,
+            "next": 4,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0018,
+            "next": 4,
+            "power": "austria"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0022,
+            "next": 4,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.002,
+            "next": 4,
+            "power": "china"
+          }
+        ],
+        "4": [
+          {
+            "children": [],
+            "exclusive_ms": 1902.8735,
+            "next": 5,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 1107.9486,
+            "next": 5,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 1115.5907,
+            "next": 5,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 535.2381,
+            "next": 5,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 667.5379,
+            "next": 5,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 660.7708,
+            "next": 5,
+            "power": "austria"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 568.2108,
+            "next": 5,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 736.4324,
+            "next": 5,
+            "power": "china"
+          }
+        ],
+        "5": [
+          {
+            "children": [],
+            "exclusive_ms": 9.3727,
+            "next": 6,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 7.4647,
+            "next": 6,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 6.2539,
+            "next": 6,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 4.8601,
+            "next": 6,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 12.0132,
+            "next": 6,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 8.4721,
+            "next": 6,
+            "power": "austria"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 5.7993,
+            "next": 6,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 5.084,
+            "next": 6,
+            "power": "china"
+          }
+        ],
+        "6": [
+          {
+            "children": [],
+            "exclusive_ms": 17.2623,
+            "next": 7,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 10.766,
+            "next": 7,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 11.3798,
+            "next": 7,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 7.0199,
+            "next": 7,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 13.3891,
+            "next": 7,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 9.349,
+            "next": 7,
+            "power": "austria"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 9.5068,
+            "next": 7,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 6.4082,
+            "next": 7,
+            "power": "china"
+          }
+        ],
+        "7": [
+          {
+            "children": [],
+            "exclusive_ms": 12.0153,
+            "next": 8,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 24.0749,
+            "next": 8,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 17.5211,
+            "next": 8,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 6.4317,
+            "next": 8,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 47.3266,
+            "next": 8,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 16.9147,
+            "next": 8,
+            "power": "austria"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 16.1278,
+            "next": 8,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 6.681,
+            "next": 8,
+            "power": "china"
+          }
+        ],
+        "8": [
+          {
+            "children": [],
+            "exclusive_ms": 0.0018,
+            "next": 10,
+            "power": "britain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0019,
+            "next": 10,
+            "power": "france"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0016,
+            "next": 10,
+            "power": "usa"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0019,
+            "next": 10,
+            "power": "russia"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0061,
+            "next": 10,
+            "power": "italy"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0018,
+            "next": 10,
+            "power": "austria"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.002,
+            "next": 10,
+            "power": "spain"
+          },
+          {
+            "children": [],
+            "exclusive_ms": 0.0017,
+            "next": 10,
+            "power": "china"
+          }
+        ]
+      },
+      "steps": 139,
+      "strict": false,
+      "variant": "nine-trace"
+    },
+    {
+      "children_recorded": false,
+      "states": {
+        "0": [
+          {
+            "children": null,
+            "exclusive_ms": 0.8389,
+            "next": 1,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0031,
+            "next": 1,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0037,
+            "next": 1,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0027,
+            "next": 1,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.003,
+            "next": 1,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0037,
+            "next": 1,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0038,
+            "next": 1,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0028,
+            "next": 1,
+            "power": "china"
+          }
+        ],
+        "1": [
+          {
+            "children": null,
+            "exclusive_ms": 0.0285,
+            "next": 2,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0242,
+            "next": 2,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0232,
+            "next": 2,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0228,
+            "next": 2,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0225,
+            "next": 2,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0234,
+            "next": 2,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0227,
+            "next": 2,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0289,
+            "next": 2,
+            "power": "china"
+          }
+        ],
+        "10": [
+          {
+            "children": null,
+            "exclusive_ms": 382.5838,
+            "next": 11,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 11.6272,
+            "next": 11,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 680.1097,
+            "next": 11,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 39.9694,
+            "next": 11,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 31.558,
+            "next": 11,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 495.5401,
+            "next": 11,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 233.8995,
+            "next": 11,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 92.4456,
+            "next": 11,
+            "power": "china"
+          }
+        ],
+        "11": [
+          {
+            "children": null,
+            "exclusive_ms": 0.0016,
+            "next": 12,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0015,
+            "next": 12,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0017,
+            "next": 12,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0018,
+            "next": 12,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0021,
+            "next": 12,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0021,
+            "next": 12,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0017,
+            "next": 12,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0021,
+            "next": 12,
+            "power": "china"
+          }
+        ],
+        "12": [
+          {
+            "children": null,
+            "exclusive_ms": 0.158,
+            "next": 13,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.1487,
+            "next": 13,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.1644,
+            "next": 13,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.1512,
+            "next": 13,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.1553,
+            "next": 13,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.1374,
+            "next": 13,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.1746,
+            "next": 13,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.1691,
+            "next": 13,
+            "power": "china"
+          }
+        ],
+        "13": [
+          {
+            "children": null,
+            "exclusive_ms": 72.5552,
+            "next": 14,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 45.8808,
+            "next": 14,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 54.9315,
+            "next": 14,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 393.3674,
+            "next": 14,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 360.7143,
+            "next": 14,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 55.4483,
+            "next": 14,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 130.4509,
+            "next": 14,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 666.9759,
+            "next": 14,
+            "power": "china"
+          }
+        ],
+        "14": [
+          {
+            "children": null,
+            "exclusive_ms": 145.1769,
+            "next": 15,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 185.2004,
+            "next": 15,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 139.7155,
+            "next": 15,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 293.2153,
+            "next": 15,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 331.2527,
+            "next": 15,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 161.3177,
+            "next": 15,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 302.8739,
+            "next": 15,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.1097,
+            "next": 15,
+            "power": "china"
+          }
+        ],
+        "15": [
+          {
+            "children": null,
+            "exclusive_ms": 777.9877,
+            "next": 18,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 444.4563,
+            "next": 18,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 703.216,
+            "next": 18,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 297.4304,
+            "next": 18,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 171.5875,
+            "next": 16,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 762.1942,
+            "next": 18,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 572.3991,
+            "next": 18,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 639.9866,
+            "next": 17,
+            "power": "china"
+          }
+        ],
+        "16": [
+          {
+            "children": null,
+            "exclusive_ms": 284.0127,
+            "next": 18,
+            "power": "italy"
+          }
+        ],
+        "17": [
+          {
+            "children": null,
+            "exclusive_ms": 298.6504,
+            "next": 18,
+            "power": "china"
+          }
+        ],
+        "18": [
+          {
+            "children": null,
+            "exclusive_ms": 11.6016,
+            "next": 20,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 4.9365,
+            "next": 20,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 32.115,
+            "next": 20,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 4.676,
+            "next": 20,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 161.89,
+            "next": 19,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 11.4135,
+            "next": 20,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 9.415,
+            "next": 20,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 6.871,
+            "next": 20,
+            "power": "china"
+          }
+        ],
+        "19": [
+          {
+            "children": null,
+            "exclusive_ms": 4.002,
+            "next": 20,
+            "power": "italy"
+          }
+        ],
+        "2": [
+          {
+            "children": null,
+            "exclusive_ms": 0.0053,
+            "next": 3,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0059,
+            "next": 3,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0087,
+            "next": 3,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0053,
+            "next": 3,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0061,
+            "next": 3,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0075,
+            "next": 3,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0075,
+            "next": 3,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0052,
+            "next": 3,
+            "power": "china"
+          }
+        ],
+        "20": [
+          {
+            "children": null,
+            "exclusive_ms": 65.5991,
+            "next": -1,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 10.6937,
+            "next": -1,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 81.5362,
+            "next": -1,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 8.1374,
+            "next": -1,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 5.7242,
+            "next": -1,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 99.5442,
+            "next": -1,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 105.1791,
+            "next": -1,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 32.2864,
+            "next": -1,
+            "power": "china"
+          }
+        ],
+        "3": [
+          {
+            "children": null,
+            "exclusive_ms": 0.0019,
+            "next": 4,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0019,
+            "next": 4,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0017,
+            "next": 4,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0018,
+            "next": 4,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0016,
+            "next": 4,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.002,
+            "next": 4,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0019,
+            "next": 4,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0023,
+            "next": 4,
+            "power": "china"
+          }
+        ],
+        "4": [
+          {
+            "children": null,
+            "exclusive_ms": 1554.0002,
+            "next": 5,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 896.3986,
+            "next": 5,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 1348.1278,
+            "next": 5,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 582.5786,
+            "next": 5,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 597.1612,
+            "next": 5,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 1458.2178,
+            "next": 5,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 1130.9941,
+            "next": 5,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 650.2469,
+            "next": 5,
+            "power": "china"
+          }
+        ],
+        "5": [
+          {
+            "children": null,
+            "exclusive_ms": 40.677,
+            "next": 6,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 5.3862,
+            "next": 6,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 35.6345,
+            "next": 6,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 7.3395,
+            "next": 6,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 4.799,
+            "next": 6,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 12.0562,
+            "next": 6,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 11.2193,
+            "next": 6,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 7.3358,
+            "next": 6,
+            "power": "china"
+          }
+        ],
+        "6": [
+          {
+            "children": null,
+            "exclusive_ms": 16.8952,
+            "next": 7,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 7.9889,
+            "next": 7,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 33.6009,
+            "next": 7,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 9.8166,
+            "next": 7,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 5.5718,
+            "next": 7,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 18.8674,
+            "next": 7,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 19.8632,
+            "next": 7,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 13.1779,
+            "next": 7,
+            "power": "china"
+          }
+        ],
+        "7": [
+          {
+            "children": null,
+            "exclusive_ms": 37.4154,
+            "next": 8,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 14.8594,
+            "next": 8,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 22.9882,
+            "next": 8,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 12.4766,
+            "next": 8,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 12.7831,
+            "next": 8,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 31.5222,
+            "next": 8,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 11.5724,
+            "next": 8,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 23.9219,
+            "next": 8,
+            "power": "china"
+          }
+        ],
+        "8": [
+          {
+            "children": null,
+            "exclusive_ms": 0.0016,
+            "next": 10,
+            "power": "britain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0017,
+            "next": 10,
+            "power": "france"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0019,
+            "next": 10,
+            "power": "usa"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0015,
+            "next": 10,
+            "power": "russia"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0055,
+            "next": 10,
+            "power": "italy"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0015,
+            "next": 10,
+            "power": "austria"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0019,
+            "next": 10,
+            "power": "spain"
+          },
+          {
+            "children": null,
+            "exclusive_ms": 0.0016,
+            "next": 10,
+            "power": "china"
+          }
+        ]
+      },
+      "steps": 139,
+      "strict": false,
+      "variant": "nine-light"
+    },
+    {
+      "children_recorded": true,
+      "states": {},
+      "steps": 0,
+      "strict": true,
+      "variant": "control-trace"
+    }
+  ],
+  "build": 20510515,
+  "hull_refresh_ms": null,
+  "schema": 1,
+  "split": "instrumented-refit-only",
+  "stock_speedup": null,
+  "weight_read_ms": null
+}

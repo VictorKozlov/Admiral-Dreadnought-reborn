@@ -1,0 +1,363 @@
+{
+  "schema": 1,
+  "build": 20510515,
+  "split": "calibration",
+  "year": 1920,
+  "mode": "Mixed",
+  "difficulty": "hard",
+  "observer": "italy",
+  "ai": "russia",
+  "independent_campaigns": 1,
+  "march_deficit_warning": true,
+  "italian_answers": [
+    "13b",
+    "5b"
+  ],
+  "separately_reported_march_prestige": -30,
+  "observations": [
+    {
+      "month": 2,
+      "save_stage": "arrival",
+      "saved": {
+        "cash": 146192512.0,
+        "modifier": 2.0,
+        "prestige": -1.0,
+        "unrest": 35.5,
+        "wealth": 0.0,
+        "tech_percent": 75.21306610107422,
+        "training": 1.0,
+        "transport": -0.7639172077178955,
+        "system": 2,
+        "party": 4,
+        "raw_growth": 0.0035514053888618946,
+        "loss_income": 0.0,
+        "loss_gdp": 0.0,
+        "capacity": 0.9576022624969482,
+        "yard": {
+          "size": 64428.5703125,
+          "remaining": 15,
+          "duration": 15,
+          "amount": 9000.0
+        }
+      },
+      "pending_83": false,
+      "politics_stage": "neutral",
+      "politics": {
+        "cash": 146192500,
+        "gdp": 498136700000,
+        "army": 2660423000,
+        "navy": 16120000000
+      }
+    },
+    {
+      "month": 3,
+      "save_stage": "before_answers",
+      "saved": {
+        "cash": -196142080.0,
+        "modifier": 2.0,
+        "prestige": -5.0,
+        "unrest": 35.29999923706055,
+        "wealth": 0.0,
+        "tech_percent": 0.30000001192092896,
+        "training": 0.10000000149011612,
+        "transport": 0.20000000298023224,
+        "system": 2,
+        "party": 4,
+        "raw_growth": 0.0035508419387042522,
+        "loss_income": 0.10000000149011612,
+        "loss_gdp": 0.0,
+        "capacity": 0.9689794778823853,
+        "yard": {
+          "size": 64766.0703125,
+          "remaining": 0,
+          "duration": 0,
+          "amount": 0.0
+        }
+      },
+      "pending_83": true,
+      "politics_stage": "postchoice",
+      "politics": {
+        "cash": 11955000000,
+        "gdp": 450607000000,
+        "army": 2661571000,
+        "navy": 14760070000
+      }
+    },
+    {
+      "month": 4,
+      "save_stage": "arrival",
+      "saved": {
+        "cash": 12682430464.0,
+        "modifier": 3.25,
+        "prestige": -30.0,
+        "unrest": 35.39999771118164,
+        "wealth": 0.0,
+        "tech_percent": 99.99042510986328,
+        "training": 1.0,
+        "transport": 1.0,
+        "system": 2,
+        "party": 4,
+        "raw_growth": 0.003566424362361431,
+        "loss_income": 0.10000000149011612,
+        "loss_gdp": 0.0,
+        "capacity": 1.0251847505569458,
+        "yard": {
+          "size": 64766.0703125,
+          "remaining": 15,
+          "duration": 15,
+          "amount": 9000.0
+        }
+      },
+      "pending_83": false,
+      "politics_stage": "arrival",
+      "politics": {
+        "cash": 12682430000,
+        "gdp": 506415100000,
+        "army": 2661949000,
+        "navy": 16624300000
+      }
+    }
+  ],
+  "summary": {
+    "net": {
+      "post_answer_cash": [
+        11954995200.0,
+        11955004416.0
+      ],
+      "compatible_cash_levels": 10,
+      "feb_to_mar_arrival": -342334592.0,
+      "mar_arrival_to_apr": 12878572544.0,
+      "mar_response_window": [
+        12151137280.0,
+        12151146496.0
+      ],
+      "feb_to_mar_postchoice": [
+        11808802688.0,
+        11808811904.0
+      ],
+      "mar_postchoice_to_apr": [
+        727426048.0,
+        727435264.0
+      ],
+      "feb_to_apr": 12536237952.0
+    },
+    "stock_terms": {
+      "83_a": {
+        "money": 1000.0,
+        "budget": 1.25,
+        "wealth": -2.5,
+        "reputation": -25.0,
+        "respect": 1.0
+      },
+      "81_a_money": 200.0
+    },
+    "conditional_price_tests": {
+      "annual": {
+        "pre_83": {
+          "allocations": 8,
+          "tested_range": [
+            1215114240.0,
+            1215115136.0
+          ],
+          "hits": [
+            1215114240.0,
+            1215114368.0,
+            1215114496.0,
+            1215114624.0
+          ],
+          "cash_minus_label": [
+            320.0,
+            9536.0
+          ]
+        },
+        "post_83": {
+          "allocations": 8,
+          "tested_range": [
+            1230005376.0,
+            1230006272.0
+          ],
+          "hits": [],
+          "cash_minus_label": [
+            148911424.0,
+            148920640.0
+          ]
+        },
+        "player_money_only": {
+          "allocations": 8,
+          "tested_range": [
+            1215114240.0,
+            1215115136.0
+          ],
+          "hits": [],
+          "cash_minus_label": [
+            -9720913600.0,
+            -9720911808.0
+          ]
+        },
+        "no_transfer": {
+          "allocations": 8,
+          "tested_range": [
+            1215114240.0,
+            1215115136.0
+          ],
+          "hits": [],
+          "cash_minus_label": [
+            -12151142080.0,
+            -12151142080.0
+          ]
+        }
+      },
+      "monthly_first": {
+        "pre_83": {
+          "allocations": 8,
+          "tested_range": [
+            1215114240.0,
+            1215115136.0
+          ],
+          "hits": [
+            1215114240.0,
+            1215114368.0,
+            1215114496.0,
+            1215114624.0
+          ],
+          "cash_minus_label": [
+            320.0,
+            9536.0
+          ]
+        },
+        "post_83": {
+          "allocations": 7,
+          "tested_range": [
+            1230005376.0,
+            1230006144.0
+          ],
+          "hits": [],
+          "cash_minus_label": [
+            148911424.0,
+            148919616.0
+          ]
+        },
+        "player_money_only": {
+          "allocations": 8,
+          "tested_range": [
+            1215114240.0,
+            1215115136.0
+          ],
+          "hits": [],
+          "cash_minus_label": [
+            -9720913600.0,
+            -9720911808.0
+          ]
+        },
+        "no_transfer": {
+          "allocations": 8,
+          "tested_range": [
+            1215114240.0,
+            1215115136.0
+          ],
+          "hits": [],
+          "cash_minus_label": [
+            -12151142080.0,
+            -12151142080.0
+          ]
+        }
+      }
+    },
+    "gdp_checks": [
+      {
+        "model": {
+          "navy_minus_label": [
+            3584.0,
+            5632.0
+          ],
+          "navy_overlap": true
+        },
+        "rounded_power": {
+          "navy_minus_label": [
+            1536.0,
+            3584.0
+          ],
+          "navy_overlap": true
+        }
+      },
+      {
+        "model": {
+          "navy_minus_label": [
+            2192.0,
+            4240.0
+          ],
+          "navy_overlap": true,
+          "cash_minus_label": [
+            6464.0,
+            9536.0
+          ],
+          "joint_overlap": false
+        },
+        "rounded_power": {
+          "navy_minus_label": [
+            -8048.0,
+            -4976.0
+          ],
+          "navy_overlap": true,
+          "cash_minus_label": [
+            -704.0,
+            320.0
+          ],
+          "joint_overlap": true
+        }
+      },
+      {
+        "model": {
+          "navy_minus_label": [
+            -992.0,
+            1056.0
+          ],
+          "navy_overlap": true
+        },
+        "rounded_power": {
+          "navy_minus_label": [
+            -992.0,
+            1056.0
+          ],
+          "navy_overlap": true
+        }
+      }
+    ],
+    "expected_modifier": 3.25,
+    "ai_emergency_settings": [
+      false,
+      true,
+      false
+    ],
+    "transitions": [
+      {
+        "yard": {
+          "state": "cancelled",
+          "started": false,
+          "tons_added": 337.5,
+          "installment_quote": 80955917.27678569
+        },
+        "stored_loss_matches": true,
+        "capacity_match_arriving_order": true,
+        "capacity_match_old_order": false
+      },
+      {
+        "yard": {
+          "state": "idle",
+          "started": true,
+          "tons_added": 0.0,
+          "installment_quote": 0.0
+        },
+        "stored_loss_matches": true,
+        "capacity_match_arriving_order": true,
+        "capacity_match_old_order": false
+      }
+    ]
+  },
+  "observed_gross_grant": null,
+  "itemized_payments": null,
+  "same_turn_post_answer_save": null,
+  "player_forced_cut": null,
+  "verified_game_replay": false,
+  "holdout_eligible": false
+}

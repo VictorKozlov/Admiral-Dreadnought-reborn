@@ -1,0 +1,211 @@
+{
+  "build": 20510515,
+  "split": "calibration",
+  "year": 1890,
+  "month": 6,
+  "terms": {
+    "15_b": {
+      "money": -25.0,
+      "budget": -1.5,
+      "wealth": 0.0,
+      "reputation": 1.0,
+      "respect": -1.0
+    },
+    "81_a": {
+      "money": 200.0,
+      "budget": 1.25,
+      "wealth": -1.0,
+      "reputation": -50.0,
+      "respect": 1.0
+    },
+    "83_a": {
+      "money": 1000.0,
+      "budget": 1.25,
+      "wealth": -2.5,
+      "reputation": -25.0,
+      "respect": 1.0
+    }
+  },
+  "records": [
+    {
+      "nation": "italy",
+      "answer": "15_b",
+      "pending": "15",
+      "before": {
+        "cash": 147149072.0,
+        "modifier": 2.0,
+        "prestige": 7.0,
+        "unrest": 0.0,
+        "wealth": 0.012671587988734245,
+        "tech_percent": 50.0,
+        "training": 0.25,
+        "transport": 0.0
+      },
+      "after": {
+        "cash": 125611904.0,
+        "modifier": 0.5,
+        "prestige": 8.0,
+        "unrest": 0.0,
+        "wealth": 0.012671587988734245,
+        "tech_percent": 50.0,
+        "training": 0.25,
+        "transport": 0.0
+      },
+      "inputs": {
+        "national_base": 3600000000.0,
+        "regional_change": 106868388.0,
+        "opening_growth": 0.008146365732699633,
+        "allied": 0.0,
+        "prior_stock": 118735400.0,
+        "current_stock": 149029024.0,
+        "raw_growth": 0.0064462171867489815,
+        "prior_capacity": 1.0,
+        "new_capacity": 1.0,
+        "wealth": 0.012671587988734245,
+        "naval_gov": 1.4100000000000001,
+        "military_gov": 1.2,
+        "modifier": 2.0,
+        "home": 36291483.557006836,
+        "total": 36920686.85525513,
+        "fraction_before": 1.0,
+        "fraction_after": 1.0,
+        "rate": 0.015
+      }
+    },
+    {
+      "nation": "russia",
+      "answer": "83_a",
+      "pending": "83",
+      "before": {
+        "cash": -9510192.0,
+        "modifier": 0.0,
+        "prestige": 9.0,
+        "unrest": 32.0,
+        "wealth": 0.004864212591201067,
+        "tech_percent": 0.30000001192092896,
+        "training": 0.10000000149011612,
+        "transport": 0.20000000298023224
+      },
+      "after": {
+        "cash": 847732352.0,
+        "modifier": 1.25,
+        "prestige": -16.0,
+        "unrest": 33.75,
+        "wealth": 0.004742607474327087,
+        "tech_percent": 0.30000001192092896,
+        "training": 0.10000000149011612,
+        "transport": 0.20000000298023224
+      },
+      "inputs": {
+        "national_base": 5000000000.0,
+        "regional_change": 53985805.375,
+        "opening_growth": 0.005398343876749277,
+        "allied": 0.0,
+        "prior_stock": 108837912.0,
+        "current_stock": 136418128.0,
+        "raw_growth": 0.0036985301412642,
+        "prior_capacity": 1.1072243452072144,
+        "new_capacity": 1.1182457208633423,
+        "wealth": 0.004864212591201067,
+        "naval_gov": 2.0,
+        "military_gov": 1.65,
+        "modifier": 0.0,
+        "home": 94391205.12342262,
+        "total": 122823580.94347,
+        "fraction_before": 1.0,
+        "fraction_after": 1.0,
+        "rate": 0.03
+      }
+    },
+    {
+      "nation": "spain",
+      "answer": "83_a",
+      "pending": "83",
+      "before": {
+        "cash": -9064764.0,
+        "modifier": -3.0,
+        "prestige": -9.0,
+        "unrest": 26.149999618530273,
+        "wealth": 0.007926512509584427,
+        "tech_percent": 0.30000001192092896,
+        "training": 0.10000000149011612,
+        "transport": 0.20000000298023224
+      },
+      "after": {
+        "cash": 550876352.0,
+        "modifier": -1.75,
+        "prestige": -34.0,
+        "unrest": 27.299999237060547,
+        "wealth": 0.007728349883109331,
+        "tech_percent": 0.30000001192092896,
+        "training": 0.10000000149011612,
+        "transport": 0.20000000298023224
+      },
+      "inputs": {
+        "national_base": 3800000000.0,
+        "regional_change": 55810769.46875,
+        "opening_growth": 0.0073440094485878946,
+        "allied": 0.0,
+        "prior_stock": 112724544.0,
+        "current_stock": 141461792.0,
+        "raw_growth": 0.005644560791552067,
+        "prior_capacity": 1.0380568504333496,
+        "new_capacity": 1.049807071685791,
+        "wealth": 0.007926512509584427,
+        "naval_gov": 1.4100000000000001,
+        "military_gov": 1.2,
+        "modifier": -3.0,
+        "home": 19675204.906036377,
+        "total": 44925851.24651337,
+        "fraction_before": 1.0,
+        "fraction_after": 1.0,
+        "rate": 0.015
+      }
+    },
+    {
+      "nation": "china",
+      "answer": "83_a",
+      "pending": "83",
+      "before": {
+        "cash": -22099636.0,
+        "modifier": -1.0,
+        "prestige": -2.0,
+        "unrest": 20.0,
+        "wealth": 0.013914601877331734,
+        "tech_percent": 0.30000001192092896,
+        "training": 0.10000000149011612,
+        "transport": 0.20000000298023224
+      },
+      "after": {
+        "cash": 748250880.0,
+        "modifier": 0.25,
+        "prestige": -27.0,
+        "unrest": 21.75,
+        "wealth": 0.013566737063229084,
+        "tech_percent": 0.30000001192092896,
+        "training": 0.10000000149011612,
+        "transport": 0.20000000298023224
+      },
+      "inputs": {
+        "national_base": 4560000000.0,
+        "regional_change": 60195452.25,
+        "opening_growth": 0.006064689346402884,
+        "allied": 334125000.0,
+        "prior_stock": 111622944.0,
+        "current_stock": 139955424.0,
+        "raw_growth": 0.0043648057617247105,
+        "prior_capacity": 1.0661793947219849,
+        "new_capacity": 1.077509880065918,
+        "wealth": 0.013914601877331734,
+        "naval_gov": 2.0,
+        "military_gov": 1.65,
+        "modifier": -1.0,
+        "home": 368730792.3086777,
+        "total": 372728145.4336777,
+        "fraction_before": 0.8,
+        "fraction_after": 0.9,
+        "rate": 0.03
+      }
+    }
+  ]
+}

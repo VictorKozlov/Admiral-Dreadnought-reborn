@@ -1,0 +1,178 @@
+{
+  "build": 20510515,
+  "clean_calibration": false,
+  "eligible_for_timing": false,
+  "matched_pairs": 0,
+  "outcome": {
+    "changed_count": 18,
+    "changed_fields": [
+      "Players",
+      "Areas",
+      "Provinces",
+      "ProvincesAlreadyDiscoveredOil",
+      "ProvincesNotYetDiscoveredOil",
+      "Ports",
+      "Ships",
+      "Submarines",
+      "Relations",
+      "MinorAlliances",
+      "AllianceRelations",
+      "Events",
+      "ColonialConquestEvents",
+      "MovingGroups",
+      "CampaignReports",
+      "Mines",
+      "Actions",
+      "ProvinceBattles"
+    ],
+    "compared_fields": 33,
+    "equivalent_except_timestamp": false,
+    "events": {
+      "counts": [
+        2,
+        2
+      ],
+      "different_seed_positions": 2,
+      "ordered_equal": false,
+      "ordered_equal_excluding_seeds": true
+    },
+    "players": {
+      "all_players": {
+        "changed": {
+          "capacity": 9,
+          "cash": 10,
+          "research": 7,
+          "training": 0,
+          "transport": 6,
+          "wealth_growth": 10
+        },
+        "changed_rows": 10,
+        "rows": 224
+      },
+      "human": {
+        "changed": {
+          "capacity": 0,
+          "cash": 1,
+          "research": 0,
+          "training": 0,
+          "transport": 0,
+          "wealth_growth": 1
+        },
+        "changed_rows": 1,
+        "rows": 1
+      },
+      "major_powers": {
+        "changed": {
+          "capacity": 9,
+          "cash": 10,
+          "research": 7,
+          "training": 0,
+          "transport": 6,
+          "wealth_growth": 10
+        },
+        "changed_rows": 10,
+        "rows": 10
+      }
+    },
+    "ports": {
+      "changed": {
+        "capacity_growth": 365
+      },
+      "changed_rows": 365,
+      "rows": 365
+    },
+    "provinces": {
+      "changed": {
+        "controller": 0,
+        "income_growth": 217,
+        "oil": 11,
+        "population": 0,
+        "population_growth": 332
+      },
+      "changed_rows": 332,
+      "rows": 332
+    },
+    "submarines": {
+      "common": {
+        "changed": {
+          "status": 1
+        },
+        "changed_rows": 96,
+        "rows": 200
+      },
+      "new_keys": [
+        0,
+        0
+      ],
+      "opening_keys_missing_at_exit": [
+        0,
+        0
+      ],
+      "opening_rows": 200,
+      "rows": [
+        200,
+        200
+      ],
+      "shared_new_keys": 0
+    },
+    "surface": {
+      "common": {
+        "changed": {
+          "design_key": 0,
+          "refit_progress": 0,
+          "ship_type": 0,
+          "status": 31
+        },
+        "changed_rows": 861,
+        "rows": 961
+      },
+      "new_keys": [
+        30,
+        46
+      ],
+      "opening_keys_missing_at_exit": [
+        30,
+        26
+      ],
+      "opening_rows": 1012,
+      "rows": [
+        1012,
+        1032
+      ],
+      "shared_new_keys": 0
+    }
+  },
+  "schema": 1,
+  "split": "diagnostic-quiet-comparison",
+  "static_sites": {
+    "development_spread": 0.1,
+    "fresh_identity_sites_checked": 2,
+    "identity_seeded_hull_path": true,
+    "observed_draws": null,
+    "parallel_delegate_sites": 2,
+    "thread_local_range_sites": 4,
+    "tick_seeded_thread_factory": true,
+    "unity_refit_selection_sites": 3,
+    "unity_seeded_generator": true
+  },
+  "stock_speedup": null,
+  "studies": [
+    {
+      "mode": "trace",
+      "refit_generator_starts": 0,
+      "refit_ms": 230,
+      "study": "P001",
+      "total_ms": 5490,
+      "version": "0.1.0"
+    },
+    {
+      "mode": "notice",
+      "refit_generator_starts": 0,
+      "refit_ms": 251,
+      "study": "P006",
+      "total_ms": 5744,
+      "version": "0.5.2"
+    }
+  ],
+  "trace_overhead_ms": null
+}

@@ -1,0 +1,198 @@
+{
+  "build": 20510515,
+  "split": "stock-timing-aggregate",
+  "observations": [
+    {
+      "attempt": 1,
+      "year": 1890,
+      "standard": "assignment-audit-1",
+      "assignments": 1,
+      "ordinary": 1,
+      "erased": 0,
+      "targets": [
+        {
+          "nation": "france",
+          "ship_type": "battleship",
+          "status": "None",
+          "fresh": true,
+          "assignments": 1
+        }
+      ],
+      "completion": null,
+      "usability": null,
+      "callback_failures": null
+    },
+    {
+      "attempt": 2,
+      "year": 1890,
+      "standard": "assignment-audit-1",
+      "assignments": 9,
+      "ordinary": 0,
+      "erased": 9,
+      "targets": [
+        {
+          "nation": "france",
+          "ship_type": "heavy_cruiser",
+          "status": "Erased",
+          "fresh": true,
+          "assignments": 9
+        }
+      ],
+      "completion": null,
+      "usability": null,
+      "callback_failures": null
+    },
+    {
+      "attempt": 3,
+      "year": 1890,
+      "standard": "assignment-audit-1",
+      "assignments": 1,
+      "ordinary": 1,
+      "erased": 0,
+      "targets": [
+        {
+          "nation": "france",
+          "ship_type": "battleship",
+          "status": "None",
+          "fresh": true,
+          "assignments": 1
+        }
+      ],
+      "completion": null,
+      "usability": null,
+      "callback_failures": null
+    },
+    {
+      "attempt": 4,
+      "year": 1890,
+      "standard": "assignment-audit-1",
+      "assignments": 0,
+      "ordinary": 0,
+      "erased": 0,
+      "targets": [],
+      "completion": null,
+      "usability": null,
+      "callback_failures": null
+    },
+    {
+      "attempt": 5,
+      "year": 1890,
+      "standard": "assignment-audit-1",
+      "assignments": 0,
+      "ordinary": 0,
+      "erased": 0,
+      "targets": [],
+      "completion": null,
+      "usability": null,
+      "callback_failures": null
+    },
+    {
+      "attempt": 6,
+      "year": 1890,
+      "standard": "assignment-audit-1",
+      "assignments": 1,
+      "ordinary": 1,
+      "erased": 0,
+      "targets": [
+        {
+          "nation": "france",
+          "ship_type": "battleship",
+          "status": "None",
+          "fresh": true,
+          "assignments": 1
+        }
+      ],
+      "completion": null,
+      "usability": null,
+      "callback_failures": null
+    },
+    {
+      "attempt": 7,
+      "year": 1940,
+      "standard": "assignment-audit-1",
+      "assignments": 0,
+      "ordinary": 0,
+      "erased": 0,
+      "targets": [],
+      "completion": null,
+      "usability": null,
+      "callback_failures": null
+    },
+    {
+      "attempt": 8,
+      "year": 1940,
+      "standard": "assignment-audit-1",
+      "assignments": 1,
+      "ordinary": 1,
+      "erased": 0,
+      "targets": [
+        {
+          "nation": "france",
+          "ship_type": "light_cruiser",
+          "status": "None",
+          "fresh": true,
+          "assignments": 1
+        }
+      ],
+      "completion": null,
+      "usability": null,
+      "callback_failures": null
+    },
+    {
+      "attempt": 9,
+      "year": 1940,
+      "standard": "assignment-audit-1",
+      "assignments": 0,
+      "ordinary": 0,
+      "erased": 0,
+      "targets": [],
+      "completion": null,
+      "usability": null,
+      "callback_failures": null
+    },
+    {
+      "attempt": 10,
+      "year": 1940,
+      "standard": "assignment-audit-1",
+      "assignments": 0,
+      "ordinary": 0,
+      "erased": 0,
+      "targets": [],
+      "completion": null,
+      "usability": null,
+      "callback_failures": null
+    },
+    {
+      "attempt": 11,
+      "year": 1940,
+      "standard": "assignment-audit-1",
+      "assignments": 1,
+      "ordinary": 1,
+      "erased": 0,
+      "targets": [
+        {
+          "nation": "france",
+          "ship_type": "battleship",
+          "status": "None",
+          "fresh": true,
+          "assignments": 1
+        }
+      ],
+      "completion": null,
+      "usability": null,
+      "callback_failures": null
+    },
+    {
+      "attempt": 12,
+      "year": 1940,
+      "standard": "assignment-audit-1",
+      "assignments": 0,
+      "ordinary": 0,
+      "erased": 0,
+      "targets": [],
+      "completion": null,
+      "usability": null,
+      "callback_failures": null
+    }
+  ]
+}

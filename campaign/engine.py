@@ -6,7 +6,7 @@ from math import isclose, isfinite
 from random import Random
 from time import perf_counter
 from economy.model import Inputs, Shock, Parameters, COSTS, settle, advance, carry, state_budget, next_capacity
-from . import national, industry, fleet
+from . import national, industry, fleet, lifecycle, world_routes, movement
 from .policies import Decision, choose
 from .calculations import charge
 
@@ -47,7 +47,8 @@ def schedule(config):
     return plan
 
 
-def step(name, country, cfg, turn, events, params, fixed, shipping, year, next_year, vessels=None):
+def step(name, country, cfg, turn, events, params, fixed, shipping, year, next_year, vessels=None,
+         transport_spec=None, transport_receipts=None):
     x=Inputs(**country["inputs"])
     queue=dict(sorted(country["queue"].items()))
     delivered=list(country["delivered"])
@@ -55,6 +56,10 @@ def step(name, country, cfg, turn, events, params, fixed, shipping, year, next_y
     impacts={k:sum(e[k] for e in damage) for k in ("capacity_hit","income_hit","growth_hit","repairs")}
     shock=Shock(war=any(e["kind"]=="war" for e in events),
                 blockade=any(e["kind"]=="blockade" for e in events), **impacts)
+    if transport_spec is not None:
+        from . import transport_rule
+        inherited=x
+        x,shock=transport_rule.prepare(x,shock)
     basis=cfg.get("basis")
     if basis:
         war_turns=country["war_turns"]+1 if shock.war else 0
@@ -124,6 +129,11 @@ def step(name, country, cfg, turn, events, params, fixed, shipping, year, next_y
             raise ArithmeticError(f"Invalid national production for {name} month {turn}")
     else:
         future=advance(x,row,shock,fixed,params)
+        if transport_spec is not None:
+            future,receipt=transport_rule.close(transport_spec,turn,name,inherited,impacts,billed,
+                                                shock,params,row,future)
+            if transport_receipts is not None:
+                transport_receipts.append(receipt)
     for key,order in list(queue.items()):
         if order["due"]==turn:
             delivered.append(key)
@@ -158,6 +168,8 @@ def step(name, country, cfg, turn, events, params, fixed, shipping, year, next_y
                         if spec else len(queue),
                 delivered=navy["commissioned"] if spec else len(delivered),order_payments=due,
                 **row,next_capacity=future.capacity,next_annual=future.annual)
+    if "convoy_exposure_nm" in cfg:
+        record["convoy_exposure_nm"]=cfg["convoy_exposure_nm"]
     return result,record
 
 
@@ -166,11 +178,41 @@ def run(config, checkpoint=None, until=None):
     started=perf_counter()
     signature=digest(config)
     world=opening(config)
+    extra={}
+    audits={}
+    if "lifecycle" in config:
+        extra["lifecycle"]=lifecycle.opening(config["lifecycle"])
+        audits["lifecycle"]=[]
+    if "routes" in config:
+        extra["routes"]=world_routes.initial(config["routes"])
+        audits["routes"]=[]
+    if "transport_rule" in config:
+        audits["transport"]=[]
+    if "movement" in config:
+        extra["movement"]=movement.initial(config["movement"])
+        audits["movement"]=[]
     start=1
     if checkpoint is not None:
-        if checkpoint.get("version")!=1 or checkpoint.get("experiment")!=signature or checkpoint.get("checksum")!=digest(
-                {k:v for k,v in checkpoint.items() if k!="checksum"}):
+        if (type(checkpoint) is not dict or set(checkpoint)!={"version","experiment","checksum","month","world",*extra}
+                or type(checkpoint["version"]) is not int or checkpoint["version"]!=1
+                or type(checkpoint["month"]) is not int or not 1<=checkpoint["month"]<config["months"]
+                or checkpoint["experiment"]!=signature or checkpoint["checksum"]!=digest(
+                    {k:v for k,v in checkpoint.items() if k!="checksum"})):
             raise ValueError("Incompatible or altered checkpoint")
+        if audits:
+            # A checksum only detects accidents. Replay the supplied boundary
+            # once so a resealed edit cannot revive a power or grant free trade.
+            expected=run(config,until=checkpoint["month"])["state"]
+            if expected["checksum"]!=checkpoint["checksum"]:
+                raise ValueError("Checkpoint does not reproduce the strategic boundary")
+            extra={k:checkpoint[k] for k in extra}
+            if "lifecycle" in extra:
+                lifecycle.validate_state(config["lifecycle"],extra["lifecycle"],checkpoint["month"])
+                if extra["lifecycle"]["ended"]:
+                    raise ValueError("Campaign has already ended")
+            if "routes" in extra:
+                roster=extra["lifecycle"]["settled"] if "lifecycle" in extra else sorted(world)
+                world_routes.validate_state(config["routes"],extra["routes"],checkpoint["month"],roster)
         world=checkpoint["world"]
         start=checkpoint["month"]+1
     end=config["months"] if until is None else until
@@ -185,26 +227,55 @@ def run(config, checkpoint=None, until=None):
     latencies=[]
     for turn in range(start,end+1):
         tick=perf_counter()
-        later={}
+        later=dict(world) if "lifecycle" in extra else {}
         records=[]
         events=plan.get(turn,{})
         date=calendar(config["start"],turn)
         year=int(date[:4])
-        for name,unit in config["nations"].items():
+        active=config["nations"]
+        if "lifecycle" in extra:
+            active=extra["lifecycle"]["active"]
+            events,skipped=lifecycle.before_month(config["lifecycle"],extra["lifecycle"],turn,events)
+        if "routes" in extra:
+            extra["routes"],world,events,receipt=world_routes.prepare(
+                config["routes"],extra["routes"],turn,world,events,active)
+        units=config["nations"]
+        if "movement" in extra:
+            vessel_start=len(vessels)
+            units,voyages=movement.prepare(config["movement"],extra["movement"],turn,
+                                          extra["routes"],world,units)
+        for name in active:
+            unit=units[name]
             later[name],record=step(name,world[name],unit,turn,events.get(name,()),params,fixed[name],
-                                    config["shipping"],year,year+int(date.endswith("-12")),vessels)
+                                    config["shipping"],year,year+int(date.endswith("-12")),vessels,
+                                    config.get("transport_rule"),audits.get("transport"))
             record["date"]=date
             records.append(record)
         if abs(sum(row["transfer"] for row in records))>.01:
             raise ArithmeticError("Unbalanced international transfer")
+        if "routes" in extra:
+            later,settled=world_routes.finish(config["routes"],extra["routes"],receipt,later,records)
+            audits["routes"].extend(settled)
+        if "lifecycle" in extra:
+            extra["lifecycle"],closed=lifecycle.after_month(
+                config["lifecycle"],extra["lifecycle"],turn,date,records,skipped)
+            audits["lifecycle"].append(closed)
+        if "movement" in extra:
+            extra["movement"],journeys=movement.finish(config["movement"],extra["movement"],turn,date,
+                extra["routes"],voyages,later,records,vessels[vessel_start:],extra.get("lifecycle"))
+            audits["movement"].extend(journeys)
         world=later
         rows.extend(records)
-        trace.append(digest(world))
+        trace.append(digest(dict(world=world,**extra) if extra else world))
         latencies.append((perf_counter()-tick)*1000)
-    state=dict(version=1,experiment=signature,month=end,world=world)
+        if "lifecycle" in extra and extra["lifecycle"]["ended"]:
+            break
+    state=dict(version=1,experiment=signature,month=turn,world=world,**extra)
     state["checksum"]=digest(state)
+    reason=extra["lifecycle"]["reason"] if "lifecycle" in extra else (
+        "horizon" if turn==config["months"] else None)
     return dict(rows=rows, vessels=vessels, state=state, trace=trace, latency_ms=latencies,
-                seconds=perf_counter()-started, reason="horizon" if end==config["months"] else "checkpoint")
+                seconds=perf_counter()-started, reason=reason or "checkpoint",**audits)
 
 
 def outcomes(rows):
@@ -239,12 +310,83 @@ def outcomes(rows):
     return result
 
 
+def _paired_index(run):
+    history=run["lifecycle"]
+    end=run["state"]["lifecycle"]
+    if (not history or history[-1]["month"]!=run["state"]["month"]
+            or [r["month"] for r in history]!=list(range(history[0]["month"],run["state"]["month"]+1))
+            or any(history[-1][k]!=v for k,v in end.items())
+            or run["reason"]!=(end["reason"] or "checkpoint")
+            or any(r["ended"] for r in history[:-1])):
+        raise ValueError("Incomplete or inconsistent campaign timeline")
+    records={(r["month"],r["nation"]):r for r in run["rows"]}
+    expected=[(r["month"],k) for r in history for k in r["settled"]]
+    if len(records)!=len(run["rows"]) or list(records)!=expected:
+        raise ValueError("Missing or repeated settlement")
+    schedule={}
+    for entry in history:
+        month=entry["month"]
+        occurrences=set()
+        for name in entry["settled"]:
+            row=records[month,name]
+            events=row["events"].split("|") if row["events"] else []
+            if row["date"]!=entry["date"] or len(events)!=len(set(events)) or "" in events:
+                raise ValueError("Invalid date or repeated event stream")
+            occurrences.update((name,k) for k in events)
+        # Put suppressed legs back into the input stream before comparing.
+        # Both arms must still account for every original participant.
+        for e in entry["skipped_events"]:
+            names={e["nation"]} if e["to"] is None else {e["nation"],e["to"]}
+            if sorted(names-set(entry["settled"]))!=e["inactive"] or not e["inactive"]:
+                raise ValueError("Mismatched inactive event stream")
+            for name in names:
+                if (name,e["id"]) in occurrences:
+                    raise ValueError("Repeated event stream")
+                occurrences.add((name,e["id"]))
+        schedule[month]=occurrences
+    return records,schedule
+
+
+def _common_settlements(a,b,first):
+    """Align by power and month when a policy changes participation or duration."""
+    if "lifecycle" not in a and "lifecycle" not in b:
+        if len(a["rows"])!=len(b["rows"]):
+            raise ValueError("Mismatched run lengths")
+        for x,y in zip(a["rows"],b["rows"]):
+            if (x["month"],x["nation"],x["events"])!=(y["month"],y["nation"],y["events"]):
+                raise ValueError("Mismatched start or event stream")
+            yield x,y
+        return
+    if "lifecycle" not in a or "lifecycle" not in b:
+        raise ValueError("Mismatched ending rules")
+    left,lplan=_paired_index(a)
+    right,rplan=_paired_index(b)
+    for x,y in zip(a["lifecycle"],b["lifecycle"]):
+        if x["month"]!=y["month"] or x["date"]!=y["date"]:
+            raise ValueError("Mismatched calendar")
+        if lplan[x["month"]]!=rplan[y["month"]]:
+            raise ValueError("Mismatched event stream")
+        for key in ("active","winners","reason","cause"):
+            if x[key]!=y[key] and "boundary" not in first:
+                first["boundary"]=dict(month=x["month"],field=key,reference=x[key],variant=y[key])
+        skipped={event["id"] for audit in (x,y) for event in audit["skipped_events"]}
+        for name in x["settled"]:
+            pair=(x["month"],name)
+            if pair not in right:
+                continue
+            old,new=left[pair],right[pair]
+            if [k for k in old["events"].split("|") if k and k not in skipped]!=[
+                    k for k in new["events"].split("|") if k and k not in skipped]:
+                raise ValueError("Mismatched event stream")
+            yield old,new
+    if len(left)!=len(right) and "boundary" not in first:
+        raise ValueError("Mismatched run lengths without an ending or elimination")
+
+
 def compare(a,b):
-    if len(a["rows"])!=len(b["rows"]):
-        raise ValueError("Mismatched run lengths")
     first={}
-    for x,y in zip(a["rows"],b["rows"]):
-        if (x["month"],x["nation"],x["events"])!=(y["month"],y["nation"],y["events"]):
+    for x,y in _common_settlements(a,b,first):
+        if x.keys()!=y.keys():
             raise ValueError("Mismatched start or event stream")
         for k,v in x.items():
             if k.startswith("headroom_"):

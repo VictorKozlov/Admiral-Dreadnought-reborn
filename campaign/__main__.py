@@ -9,9 +9,19 @@ from statistics import median
 from time import perf_counter
 from . import calculations, config, engine, evidence, policies, installed, national, industry
 from economy import model
-from . import fleet, fleet_input
+from . import fleet, fleet_input, lifecycle, world_routes, movement
 
 ROOT=Path(__file__).resolve().parents[1]
+STRATEGIC={"routes":world_routes,"lifecycle":lifecycle,"movement":movement}
+AUDITS=(*STRATEGIC,"transport")
+
+
+def run_mode(tables):
+    if tables is None:
+        return "synthetic strategic finance experiment"
+    if tables.captured is not None:
+        return "declared clean opening, modeled finance"
+    return "installed opening, modeled finance"
 
 
 def source_id():
@@ -39,12 +49,24 @@ def write_arm(folder,name,result):
             writer.writerows(result["vessels"])
     write_json(folder/(name+"-checkpoint.json"),result["state"])
     write_json(folder/(name+"-digests.json"),result["trace"])
+    for key in AUDITS:
+        if key in result:
+            write_json(folder/(name+"-"+key+".json"),result[key])
 
 
 def experiment(raw, params, variant=None, checkpoint=None, until=None, tables=None):
     results={}
     info={}
     code=source_id()
+    for key,module in STRATEGIC.items():
+        if isinstance(raw,dict) and key in raw:
+            path=Path(module.__file__).resolve()
+            code[path.relative_to(ROOT).as_posix()]=evidence.fingerprint(path)
+    if isinstance(raw,dict) and "transport_rule" in raw:
+        from . import transport_rule, transport_timing, shipping_study
+        for module in (transport_rule,transport_timing,shipping_study):
+            path=Path(module.__file__).resolve()
+            code[path.relative_to(ROOT).as_posix()]=evidence.fingerprint(path)
     if tables and tables.captured:
         from . import snapshot
         for module in (snapshot,snapshot.save_summary):
@@ -65,6 +87,15 @@ def experiment(raw, params, variant=None, checkpoint=None, until=None, tables=No
                         monthly_median_ms=median(lat), monthly_p95_ms=lat[ceil(.95*len(lat))-1])
         if r["vessels"]:
             info[name].update(vessel_months=len(r["vessels"]),vessel_sha256=engine.digest(r["vessels"]))
+        for key in AUDITS:
+            if key in r:
+                if key in STRATEGIC:
+                    info[name][key]=r["state"][key]
+                info[name][key+"_sha256"]=engine.digest(r[key])
+        if "transport" in r:
+            rec=r["transport"]
+            info[name]["transport"]=dict(postings=len(rec),shortages=sum(t["below_full"] for t in rec),
+                invoices=sum(t["direct_bill"]>0 for t in rec),billed=sum(t["direct_bill"] for t in rec))
     first=engine.compare(results["reference"],results["variant"]) if variant is not None else None
     return results,info,first
 
@@ -94,9 +125,7 @@ def main():
                 a.resume and not isinstance(snapshot,dict)):
             raise ValueError("Inputs must be JSON objects")
         runs,arms,first=experiment(raw,params,overlay,snapshot,a.until,tables)
-        mode="installed opening, modeled finance" if tables else "synthetic strategic finance experiment"
-        if a.capture:
-            mode="declared clean opening, modeled finance"
+        mode=run_mode(tables)
         report=dict(format=1,mode=mode, verified_game_replay=False,
                     build=evidence.BUILD, parameter_source=source,
                     coverage=arms["reference"]["config"]["opening"]["coverage"] if tables else evidence.COVERAGE,
@@ -124,6 +153,23 @@ def main():
         for name,r in arms.items():
             print(f"{name}: {r['nation_months']:,} nation-months, {r['reason']}, "
                   f"median {r['monthly_median_ms']:.3f} ms, p95 {r['monthly_p95_ms']:.3f} ms")
+            if "lifecycle" in r:
+                end=r["lifecycle"]
+                print("  Boundary",end["date"],end["cause"] or "checkpoint",
+                      "| settled",", ".join(end["settled"]),"| active",", ".join(end["active"]) or "none",
+                      "| winners",", ".join(end["winners"]) or "none")
+                print("  Unsupported"," / ".join(r["config"]["lifecycle"]["unsupported"]))
+            if "routes" in r:
+                print("  Synthetic port values, trade links and scheduled events. No autonomous diplomacy.")
+            if "movement" in r:
+                trips=runs[name]["movement"]
+                print("  Task forces:",sum(t["convoy_exposure_nm"] for t in trips),"planned nm,",
+                      sum(t["convoy_sailed_nm"] for t in trips),"sailed nm,",
+                      sum(t["arrival_date"] is not None for t in trips),"arrivals. No attack probability modeled.")
+            if "transport" in r:
+                t=r["transport"]
+                print(f"  Transport trial: {t['shortages']} shortages, {t['invoices']} modeled loss bills, "
+                      f"{t['billed']:,.2f} total. Fee and shock timing remain provisional.")
             for nation,v in r["outcomes"].items():
                 extra=""
                 if r["config"]["nations"][nation].get("ai_budget"):

@@ -1,0 +1,1453 @@
+{
+  "build": 20510515,
+  "split": "calibration",
+  "year": 1890,
+  "mode": "Mixed",
+  "records": [
+    {
+      "turn": 1,
+      "nation": "austria",
+      "reload": false,
+      "opening": {
+        "cash": 54903660.0,
+        "raw": 0.004993687383830547,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 0.0
+      },
+      "closing": {
+        "cash": 63380100.0,
+        "raw": 0.004994068294763565,
+        "loss": 0.0,
+        "policy": 0.7291189432144165,
+        "capacity": 1.0429973602294922,
+        "national": 27981206.0
+      },
+      "saved_rate": 0.006693687289953232,
+      "base": 4180000000.0,
+      "delta": 75023138.0,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 1,
+      "nation": "britain",
+      "reload": false,
+      "opening": {
+        "cash": 143061376.0,
+        "raw": 0.005023926962167025,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 0.0
+      },
+      "closing": {
+        "cash": 196725552.0,
+        "raw": 0.0050242203287780285,
+        "loss": 0.0,
+        "policy": 0.8522433042526245,
+        "capacity": 1.048329472541809,
+        "national": 42026380.0
+      },
+      "saved_rate": 0.006723927333950996,
+      "base": 6250000000.0,
+      "delta": 238902058.89453125,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1943729.25
+        ]
+      ]
+    },
+    {
+      "turn": 1,
+      "nation": "china",
+      "reload": false,
+      "opening": {
+        "cash": 48829244.0,
+        "raw": 0.00436365744099021,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 0.0
+      },
+      "closing": {
+        "cash": 66568024.0,
+        "raw": 0.004363961052149534,
+        "loss": 0.0,
+        "policy": 0.8504084348678589,
+        "capacity": 1.0504084825515747,
+        "national": 27651664.0
+      },
+      "saved_rate": 0.006063657812774181,
+      "base": 4560000000.0,
+      "delta": 58416719.9375,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 1327500000.0,
+      "advance": null
+    },
+    {
+      "turn": 1,
+      "nation": "france",
+      "reload": false,
+      "opening": {
+        "cash": 99409400.0,
+        "raw": 0.006193169392645359,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 0.0
+      },
+      "closing": {
+        "cash": 123196496.0,
+        "raw": 0.006193581502884626,
+        "loss": 0.0,
+        "policy": 0.747187614440918,
+        "capacity": 1.0427896976470947,
+        "national": 43414704.0
+      },
+      "saved_rate": 0.007893169298768044,
+      "base": 5500000000.0,
+      "delta": 187949516.1640625,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 1,
+      "nation": "germany",
+      "reload": false,
+      "opening": {
+        "cash": 90048248.0,
+        "raw": 0.0047951629385352135,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 0.0
+      },
+      "closing": {
+        "cash": 115542768.0,
+        "raw": 0.004795480985194445,
+        "loss": 0.0,
+        "policy": 0.8696178197860718,
+        "capacity": 1.0501595735549927,
+        "national": 40921532.0
+      },
+      "saved_rate": 0.006495162844657898,
+      "base": 6300000000.0,
+      "delta": 115410926.8125,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 1,
+      "nation": "italy",
+      "reload": false,
+      "opening": {
+        "cash": 56529352.0,
+        "raw": 0.006443810183554888,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 0.0
+      },
+      "closing": {
+        "cash": 74843352.0,
+        "raw": 0.006444357801228762,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 29319688.0
+      },
+      "saved_rate": 0.00814381055533886,
+      "base": 3600000000.0,
+      "delta": 102324134.25,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 1,
+      "nation": "japan",
+      "reload": false,
+      "opening": {
+        "cash": 26540888.0,
+        "raw": 0.00511931674554944,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 0.0
+      },
+      "closing": {
+        "cash": 34530224.0,
+        "raw": 0.005119734443724155,
+        "loss": 0.0,
+        "policy": 0.8184317350387573,
+        "capacity": 1.0511715412139893,
+        "national": 27278938.0
+      },
+      "saved_rate": 0.006819317117333412,
+      "base": 4000000000.0,
+      "delta": 25408280.625,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 1575000000.0,
+      "advance": null
+    },
+    {
+      "turn": 1,
+      "nation": "russia",
+      "reload": false,
+      "opening": {
+        "cash": 49980308.0,
+        "raw": 0.0036974805407226086,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 0.0
+      },
+      "closing": {
+        "cash": 69538704.0,
+        "raw": 0.003697735723108053,
+        "loss": 0.0,
+        "policy": 0.8537900447845459,
+        "capacity": 1.050479531288147,
+        "national": 26988680.0
+      },
+      "saved_rate": 0.00539748091250658,
+      "base": 5000000000.0,
+      "delta": 52785483.953125,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 1,
+      "nation": "spain",
+      "reload": false,
+      "opening": {
+        "cash": 38596692.0,
+        "raw": 0.005641730967909098,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 0.0
+      },
+      "closing": {
+        "cash": 50335384.0,
+        "raw": 0.005642381962388754,
+        "loss": 0.0,
+        "policy": 0.8222218751907349,
+        "capacity": 1.0496349334716797,
+        "national": 27901052.0
+      },
+      "saved_rate": 0.0073417313396930695,
+      "base": 3800000000.0,
+      "delta": 53361962.7265625,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 1,
+      "nation": "usa",
+      "reload": false,
+      "opening": {
+        "cash": 51286872.0,
+        "raw": 0.008703796193003654,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 0.0
+      },
+      "closing": {
+        "cash": 62976056.0,
+        "raw": 0.008704372681677341,
+        "loss": 0.0,
+        "policy": 0.8101286888122559,
+        "capacity": 1.04805326461792,
+        "national": 47860112.0
+      },
+      "saved_rate": 0.010403796099126339,
+      "base": 4600000000.0,
+      "delta": 97681518.5625,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 1469650000.0,
+      "advance": null
+    },
+    {
+      "turn": 2,
+      "nation": "austria",
+      "reload": true,
+      "opening": {
+        "cash": 63380100.0,
+        "raw": 0.004994068294763565,
+        "loss": 0.0,
+        "policy": 0.7291189432144165,
+        "capacity": 1.0429973602294922,
+        "national": 27981206.0
+      },
+      "closing": {
+        "cash": 53365908.0,
+        "raw": 0.00499449297785759,
+        "loss": 0.0,
+        "policy": -0.7285304069519043,
+        "capacity": 1.0011518001556396,
+        "national": 56151504.0
+      },
+      "saved_rate": 0.0066940682008862495,
+      "base": 4180000000.0,
+      "delta": 73591439.5,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 2,
+      "nation": "britain",
+      "reload": true,
+      "opening": {
+        "cash": 196725552.0,
+        "raw": 0.0050242203287780285,
+        "loss": 0.0,
+        "policy": 0.8522433042526245,
+        "capacity": 1.048329472541809,
+        "national": 42026380.0
+      },
+      "closing": {
+        "cash": 157767488.0,
+        "raw": 0.005024118814617395,
+        "loss": 0.0,
+        "policy": -0.9194028377532959,
+        "capacity": 0.9977725744247437,
+        "national": 84334720.0
+      },
+      "saved_rate": 0.006724220700562,
+      "base": 6250000000.0,
+      "delta": 242180061.08984375,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": [
+        [
+          0.0,
+          1943729.25
+        ],
+        [
+          0.0,
+          3984706.25
+        ]
+      ]
+    },
+    {
+      "turn": 2,
+      "nation": "china",
+      "reload": true,
+      "opening": {
+        "cash": 66568024.0,
+        "raw": 0.004363961052149534,
+        "loss": 0.0,
+        "policy": 0.8504084348678589,
+        "capacity": 1.0504084825515747,
+        "national": 27651664.0
+      },
+      "closing": {
+        "cash": 64976856.0,
+        "raw": 0.004364080261439085,
+        "loss": 0.0,
+        "policy": -0.4837912917137146,
+        "capacity": 1.0226707458496094,
+        "national": 55471552.0
+      },
+      "saved_rate": 0.006063961423933506,
+      "base": 4560000000.0,
+      "delta": 58988236.0625,
+      "minor_regions": 1327500000.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 1327500000.0,
+      "advance": null
+    },
+    {
+      "turn": 2,
+      "nation": "france",
+      "reload": true,
+      "opening": {
+        "cash": 123196496.0,
+        "raw": 0.006193581502884626,
+        "loss": 0.0,
+        "policy": 0.747187614440918,
+        "capacity": 1.0427896976470947,
+        "national": 43414704.0
+      },
+      "closing": {
+        "cash": 106243792.0,
+        "raw": 0.0061945123597979546,
+        "loss": 0.0,
+        "policy": -0.523902416229248,
+        "capacity": 1.0135530233383179,
+        "national": 87177264.0
+      },
+      "saved_rate": 0.007893581874668598,
+      "base": 5500000000.0,
+      "delta": 180112011.3203125,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 2,
+      "nation": "germany",
+      "reload": true,
+      "opening": {
+        "cash": 115542768.0,
+        "raw": 0.004795480985194445,
+        "loss": 0.0,
+        "policy": 0.8696178197860718,
+        "capacity": 1.0501595735549927,
+        "national": 40921532.0
+      },
+      "closing": {
+        "cash": 104044936.0,
+        "raw": 0.004795495420694351,
+        "loss": 0.0,
+        "policy": -0.2781255841255188,
+        "capacity": 1.034628987312317,
+        "national": 82108960.0
+      },
+      "saved_rate": 0.0064954813569784164,
+      "base": 6300000000.0,
+      "delta": 118119742.8125,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 2,
+      "nation": "italy",
+      "reload": true,
+      "opening": {
+        "cash": 74843352.0,
+        "raw": 0.006444357801228762,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 29319688.0
+      },
+      "closing": {
+        "cash": 92495680.0,
+        "raw": 0.006445199716836214,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 58881220.0
+      },
+      "saved_rate": 0.008144358173012733,
+      "base": 3600000000.0,
+      "delta": 99551658.25,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 2,
+      "nation": "japan",
+      "reload": true,
+      "opening": {
+        "cash": 34530224.0,
+        "raw": 0.005119734443724155,
+        "loss": 0.0,
+        "policy": 0.8184317350387573,
+        "capacity": 1.0511715412139893,
+        "national": 27278938.0
+      },
+      "closing": {
+        "cash": 29955032.0,
+        "raw": 0.0051199886947870255,
+        "loss": 0.0,
+        "policy": -0.5785033106803894,
+        "capacity": 1.0162729024887085,
+        "national": 54744936.0
+      },
+      "saved_rate": 0.00681973434984684,
+      "base": 4000000000.0,
+      "delta": 25230796.875,
+      "minor_regions": 1575000000.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 1575000000.0,
+      "advance": null
+    },
+    {
+      "turn": 2,
+      "nation": "russia",
+      "reload": true,
+      "opening": {
+        "cash": 69538704.0,
+        "raw": 0.003697735723108053,
+        "loss": 0.0,
+        "policy": 0.8537900447845459,
+        "capacity": 1.050479531288147,
+        "national": 26988680.0
+      },
+      "closing": {
+        "cash": 52080112.0,
+        "raw": 0.0036979098804295063,
+        "loss": 0.0,
+        "policy": -0.036727845668792725,
+        "capacity": 1.0483771562576294,
+        "national": 54123912.0
+      },
+      "saved_rate": 0.005397736094892025,
+      "base": 5000000000.0,
+      "delta": 53236914.140625,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 2,
+      "nation": "spain",
+      "reload": true,
+      "opening": {
+        "cash": 50335384.0,
+        "raw": 0.005642381962388754,
+        "loss": 0.0,
+        "policy": 0.8222218751907349,
+        "capacity": 1.0496349334716797,
+        "national": 27901052.0
+      },
+      "closing": {
+        "cash": 38765436.0,
+        "raw": 0.005642969626933336,
+        "loss": 0.0,
+        "policy": -1.0,
+        "capacity": 0.9911249279975891,
+        "national": 56009216.0
+      },
+      "saved_rate": 0.007342382334172726,
+      "base": 3800000000.0,
+      "delta": 53063910.6796875,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 2,
+      "nation": "usa",
+      "reload": true,
+      "opening": {
+        "cash": 62976056.0,
+        "raw": 0.008704372681677341,
+        "loss": 0.0,
+        "policy": 0.8101286888122559,
+        "capacity": 1.04805326461792,
+        "national": 47860112.0
+      },
+      "closing": {
+        "cash": 45609580.0,
+        "raw": 0.009005947038531303,
+        "loss": 0.0,
+        "policy": -1.0,
+        "capacity": 0.9905644655227661,
+        "national": 97619856.0
+      },
+      "saved_rate": 0.010404372587800026,
+      "base": 4600000000.0,
+      "delta": 97000502.1875,
+      "minor_regions": 1462500000.0,
+      "minor_oil": 7150000.0,
+      "arrival_minor": 1469650000.0,
+      "advance": null
+    },
+    {
+      "turn": 3,
+      "nation": "austria",
+      "reload": true,
+      "opening": {
+        "cash": 53365908.0,
+        "raw": 0.00499449297785759,
+        "loss": 0.0,
+        "policy": -0.7285304069519043,
+        "capacity": 1.0011518001556396,
+        "national": 56151504.0
+      },
+      "closing": {
+        "cash": 10109392.0,
+        "raw": 0.0049948845990002155,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.0129377841949463,
+        "national": 84512048.0
+      },
+      "saved_rate": 0.006694492883980274,
+      "base": 4180000000.0,
+      "delta": 74640093.5,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 3,
+      "nation": "britain",
+      "reload": true,
+      "opening": {
+        "cash": 157767488.0,
+        "raw": 0.005024118814617395,
+        "loss": 0.0,
+        "policy": -0.9194028377532959,
+        "capacity": 0.9977725744247437,
+        "national": 84334720.0
+      },
+      "closing": {
+        "cash": 243859776.0,
+        "raw": 0.005024838726967573,
+        "loss": 0.10000000149011612,
+        "policy": 1.0,
+        "capacity": 1.0545481443405151,
+        "national": 126879896.0
+      },
+      "saved_rate": 0.0067158774472773075,
+      "base": 6250000000.0,
+      "delta": 240618285.234375,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": [
+        [
+          0.0,
+          3984706.25
+        ],
+        [
+          28.3681640625,
+          6184030.0
+        ]
+      ]
+    },
+    {
+      "turn": 3,
+      "nation": "china",
+      "reload": true,
+      "opening": {
+        "cash": 64976856.0,
+        "raw": 0.004364080261439085,
+        "loss": 0.0,
+        "policy": -0.4837912917137146,
+        "capacity": 1.0226707458496094,
+        "national": 55471552.0
+      },
+      "closing": {
+        "cash": 20161484.0,
+        "raw": 0.004364437889307737,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.034341812133789,
+        "national": 83461792.0
+      },
+      "saved_rate": 0.006064080633223057,
+      "base": 4560000000.0,
+      "delta": 58812619.0,
+      "minor_regions": 1327500000.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 1327500000.0,
+      "advance": null
+    },
+    {
+      "turn": 3,
+      "nation": "france",
+      "reload": true,
+      "opening": {
+        "cash": 106243792.0,
+        "raw": 0.0061945123597979546,
+        "loss": 0.0,
+        "policy": -0.523902416229248,
+        "capacity": 1.0135530233383179,
+        "national": 87177264.0
+      },
+      "closing": {
+        "cash": 75867240.0,
+        "raw": 0.006195083726197481,
+        "loss": 0.0,
+        "policy": 0.5119938850402832,
+        "capacity": 1.0426549911499023,
+        "national": 131288496.0
+      },
+      "saved_rate": 0.007894512265920639,
+      "base": 5500000000.0,
+      "delta": 180626954.390625,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 3,
+      "nation": "germany",
+      "reload": true,
+      "opening": {
+        "cash": 104044936.0,
+        "raw": 0.004795495420694351,
+        "loss": 0.0,
+        "policy": -0.2781255841255188,
+        "capacity": 1.034628987312317,
+        "national": 82108960.0
+      },
+      "closing": {
+        "cash": 58831848.0,
+        "raw": 0.004795809276401997,
+        "loss": 0.0,
+        "policy": -1.0,
+        "capacity": 0.9782495498657227,
+        "national": 123565920.0
+      },
+      "saved_rate": 0.006495495326817036,
+      "base": 6300000000.0,
+      "delta": 119104505.875,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 3,
+      "nation": "italy",
+      "reload": true,
+      "opening": {
+        "cash": 92495680.0,
+        "raw": 0.006445199716836214,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 58881220.0
+      },
+      "closing": {
+        "cash": 109918896.0,
+        "raw": 0.0064458781853318214,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 88686016.0
+      },
+      "saved_rate": 0.008145200088620186,
+      "base": 3600000000.0,
+      "delta": 98456456.5,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 3,
+      "nation": "japan",
+      "reload": true,
+      "opening": {
+        "cash": 29955032.0,
+        "raw": 0.0051199886947870255,
+        "loss": 0.0,
+        "policy": -0.5785033106803894,
+        "capacity": 1.0162729024887085,
+        "national": 54744936.0
+      },
+      "closing": {
+        "cash": 14031196.0,
+        "raw": 0.005120472516864538,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.028619647026062,
+        "national": 82400216.0
+      },
+      "saved_rate": 0.00681998860090971,
+      "base": 4000000000.0,
+      "delta": 24610524.0,
+      "minor_regions": 1575000000.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 1575000000.0,
+      "advance": null
+    },
+    {
+      "turn": 3,
+      "nation": "russia",
+      "reload": true,
+      "opening": {
+        "cash": 52080112.0,
+        "raw": 0.0036979098804295063,
+        "loss": 0.0,
+        "policy": -0.036727845668792725,
+        "capacity": 1.0483771562576294,
+        "national": 54123912.0
+      },
+      "closing": {
+        "cash": 14726728.0,
+        "raw": 0.003698130138218403,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.059834361076355,
+        "national": 81406728.0
+      },
+      "saved_rate": 0.005397910252213478,
+      "base": 5000000000.0,
+      "delta": 53840683.90625,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 3,
+      "nation": "spain",
+      "reload": true,
+      "opening": {
+        "cash": 38765436.0,
+        "raw": 0.005642969626933336,
+        "loss": 0.0,
+        "policy": -1.0,
+        "capacity": 0.9911249279975891,
+        "national": 56009216.0
+      },
+      "closing": {
+        "cash": 17718096.0,
+        "raw": 0.005643435753881931,
+        "loss": 0.10000000149011612,
+        "policy": 0.20000000298023224,
+        "capacity": 1.0032320022583008,
+        "national": 84198952.0
+      },
+      "saved_rate": 0.007310132030397654,
+      "base": 3800000000.0,
+      "delta": 55475834.84375,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 3,
+      "nation": "usa",
+      "reload": true,
+      "opening": {
+        "cash": 45609580.0,
+        "raw": 0.009005947038531303,
+        "loss": 0.0,
+        "policy": -1.0,
+        "capacity": 0.9905644655227661,
+        "national": 97619856.0
+      },
+      "closing": {
+        "cash": 65545552.0,
+        "raw": 0.009006538428366184,
+        "loss": 0.10000000149011612,
+        "policy": 1.0,
+        "capacity": 1.0501102209091187,
+        "national": 147751104.0
+      },
+      "saved_rate": 0.010671035386621952,
+      "base": 4600000000.0,
+      "delta": 101399127.75,
+      "minor_regions": 1462500000.0,
+      "minor_oil": 7150000.0,
+      "arrival_minor": 1469650000.0,
+      "advance": null
+    },
+    {
+      "turn": 4,
+      "nation": "austria",
+      "reload": false,
+      "opening": {
+        "cash": 10109392.0,
+        "raw": 0.0049948845990002155,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.0129377841949463,
+        "national": 84512048.0
+      },
+      "closing": {
+        "cash": 829387648.0,
+        "raw": 0.004995203111320734,
+        "loss": 0.0,
+        "policy": 1.0,
+        "capacity": 1.0714120864868164,
+        "national": 113063824.0
+      },
+      "saved_rate": 0.006694884970784187,
+      "base": 4180000000.0,
+      "delta": 75144166.0,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 4,
+      "nation": "britain",
+      "reload": false,
+      "opening": {
+        "cash": 243859776.0,
+        "raw": 0.005024838726967573,
+        "loss": 0.10000000149011612,
+        "policy": 1.0,
+        "capacity": 1.0545481443405151,
+        "national": 126879896.0
+      },
+      "closing": {
+        "cash": 124665664.0,
+        "raw": 0.005024805665016174,
+        "loss": 0.0,
+        "policy": -1.0,
+        "capacity": 0.9997815489768982,
+        "national": 169763168.0
+      },
+      "saved_rate": 0.006724839098751545,
+      "base": 6250000000.0,
+      "delta": 242452306.453125,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": [
+        [
+          28.3681640625,
+          6184030.0
+        ],
+        [
+          61.89492416381836,
+          8295910.0
+        ]
+      ]
+    },
+    {
+      "turn": 4,
+      "nation": "china",
+      "reload": false,
+      "opening": {
+        "cash": 20161484.0,
+        "raw": 0.004364437889307737,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.034341812133789,
+        "national": 83461792.0
+      },
+      "closing": {
+        "cash": 61256380.0,
+        "raw": 0.0043646893464028835,
+        "loss": 0.0,
+        "policy": 0.5498354434967041,
+        "capacity": 1.0661793947219849,
+        "national": 111622944.0
+      },
+      "saved_rate": 0.006064438261091709,
+      "base": 4560000000.0,
+      "delta": 59172751.25,
+      "minor_regions": 1327500000.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 2227500000.0,
+      "advance": null
+    },
+    {
+      "turn": 4,
+      "nation": "france",
+      "reload": false,
+      "opening": {
+        "cash": 75867240.0,
+        "raw": 0.006195083726197481,
+        "loss": 0.0,
+        "policy": 0.5119938850402832,
+        "capacity": 1.0426549911499023,
+        "national": 131288496.0
+      },
+      "closing": {
+        "cash": 96531128.0,
+        "raw": 0.0061953067779541016,
+        "loss": 0.0,
+        "policy": -0.0986166000366211,
+        "capacity": 1.0371533632278442,
+        "national": 175749248.0
+      },
+      "saved_rate": 0.007895084097981453,
+      "base": 5500000000.0,
+      "delta": 182066108.125,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 4,
+      "nation": "germany",
+      "reload": false,
+      "opening": {
+        "cash": 58831848.0,
+        "raw": 0.004795809276401997,
+        "loss": 0.0,
+        "policy": -1.0,
+        "capacity": 0.9782495498657227,
+        "national": 123565920.0
+      },
+      "closing": {
+        "cash": 109759112.0,
+        "raw": 0.0047961873933672905,
+        "loss": 0.10000000149011612,
+        "policy": 1.0,
+        "capacity": 1.0366339683532715,
+        "national": 164777664.0
+      },
+      "saved_rate": 0.006415332667529583,
+      "base": 6300000000.0,
+      "delta": 118398701.0,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 900000000.0,
+      "advance": null
+    },
+    {
+      "turn": 4,
+      "nation": "italy",
+      "reload": false,
+      "opening": {
+        "cash": 109918896.0,
+        "raw": 0.0064458781853318214,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 88686016.0
+      },
+      "closing": {
+        "cash": 127606112.0,
+        "raw": 0.006446365732699633,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 118735400.0
+      },
+      "saved_rate": 0.008145878091454506,
+      "base": 3600000000.0,
+      "delta": 99266667.0,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 4,
+      "nation": "japan",
+      "reload": false,
+      "opening": {
+        "cash": 14031196.0,
+        "raw": 0.005120472516864538,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.028619647026062,
+        "national": 82400216.0
+      },
+      "closing": {
+        "cash": 32124524.0,
+        "raw": 0.0051208371296525,
+        "loss": 0.0,
+        "policy": 0.5160839557647705,
+        "capacity": 1.0602092742919922,
+        "national": 110245600.0
+      },
+      "saved_rate": 0.00682047288864851,
+      "base": 4000000000.0,
+      "delta": 24780125.5,
+      "minor_regions": 1575000000.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 1575000000.0,
+      "advance": null
+    },
+    {
+      "turn": 4,
+      "nation": "russia",
+      "reload": false,
+      "opening": {
+        "cash": 14726728.0,
+        "raw": 0.003698130138218403,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.059834361076355,
+        "national": 81406728.0
+      },
+      "closing": {
+        "cash": 82132344.0,
+        "raw": 0.003698343876749277,
+        "loss": 0.0,
+        "policy": 0.8336507081985474,
+        "capacity": 1.1072243452072144,
+        "national": 108837912.0
+      },
+      "saved_rate": 0.005398130044341087,
+      "base": 5000000000.0,
+      "delta": 54133516.125,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 4,
+      "nation": "spain",
+      "reload": false,
+      "opening": {
+        "cash": 17718096.0,
+        "raw": 0.005643435753881931,
+        "loss": 0.10000000149011612,
+        "policy": 0.20000000298023224,
+        "capacity": 1.0032320022583008,
+        "national": 84198952.0
+      },
+      "closing": {
+        "cash": 49513936.0,
+        "raw": 0.0056440094485878944,
+        "loss": 0.0,
+        "policy": 0.5799593925476074,
+        "capacity": 1.0380568504333496,
+        "national": 112724544.0
+      },
+      "saved_rate": 0.007343435660004616,
+      "base": 3800000000.0,
+      "delta": 56135955.53125,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 4,
+      "nation": "usa",
+      "reload": false,
+      "opening": {
+        "cash": 65545552.0,
+        "raw": 0.009006538428366184,
+        "loss": 0.10000000149011612,
+        "policy": 1.0,
+        "capacity": 1.0501102209091187,
+        "national": 147751104.0
+      },
+      "closing": {
+        "cash": 25043230.0,
+        "raw": 0.009006849490106106,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.0615733861923218,
+        "national": 198584560.0
+      },
+      "saved_rate": 0.010706538334488869,
+      "base": 4600000000.0,
+      "delta": 102822118.0,
+      "minor_regions": 1462500000.0,
+      "minor_oil": 7150000.0,
+      "arrival_minor": 1469650000.0,
+      "advance": null
+    },
+    {
+      "turn": 5,
+      "nation": "austria",
+      "reload": true,
+      "opening": {
+        "cash": 829387648.0,
+        "raw": 0.004995203111320734,
+        "loss": 0.0,
+        "policy": 1.0,
+        "capacity": 1.0714120864868164,
+        "national": 113063824.0
+      },
+      "closing": {
+        "cash": 719093504.0,
+        "raw": 0.004995281808078289,
+        "loss": 0.0,
+        "policy": 1.0,
+        "capacity": 1.1276636123657227,
+        "national": 141807104.0
+      },
+      "saved_rate": 0.006695203483104706,
+      "base": 4180000000.0,
+      "delta": 77457139.0,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 5,
+      "nation": "britain",
+      "reload": true,
+      "opening": {
+        "cash": 124665664.0,
+        "raw": 0.005024805665016174,
+        "loss": 0.0,
+        "policy": -1.0,
+        "capacity": 0.9997815489768982,
+        "national": 169763168.0
+      },
+      "closing": {
+        "cash": 222807424.0,
+        "raw": 0.005025550257414579,
+        "loss": 0.10000000149011612,
+        "policy": 1.0,
+        "capacity": 1.056484580039978,
+        "national": 212934416.0
+      },
+      "saved_rate": 0.00672399764880538,
+      "base": 6250000000.0,
+      "delta": 240838727.984375,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": [
+        [
+          61.89492416381836,
+          8295910.0
+        ],
+        [
+          88.30184936523438,
+          10495655.0
+        ]
+      ]
+    },
+    {
+      "turn": 5,
+      "nation": "china",
+      "reload": true,
+      "opening": {
+        "cash": 61256380.0,
+        "raw": 0.0043646893464028835,
+        "loss": 0.0,
+        "policy": 0.5498354434967041,
+        "capacity": 1.0661793947219849,
+        "national": 111622944.0
+      },
+      "closing": {
+        "cash": -22099636.0,
+        "raw": 0.0043648057617247105,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.077509880065918,
+        "national": 139955424.0
+      },
+      "saved_rate": 0.006064689718186855,
+      "base": 4560000000.0,
+      "delta": 60195452.25,
+      "minor_regions": 2227500000.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 2227500000.0,
+      "advance": null
+    },
+    {
+      "turn": 5,
+      "nation": "france",
+      "reload": true,
+      "opening": {
+        "cash": 96531128.0,
+        "raw": 0.0061953067779541016,
+        "loss": 0.0,
+        "policy": -0.0986166000366211,
+        "capacity": 1.0371533632278442,
+        "national": 175749248.0
+      },
+      "closing": {
+        "cash": 36980232.0,
+        "raw": 0.00619598338380456,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.048354148864746,
+        "national": 220564864.0
+      },
+      "saved_rate": 0.007895306684076786,
+      "base": 5500000000.0,
+      "delta": 179440070.34375,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 5,
+      "nation": "germany",
+      "reload": true,
+      "opening": {
+        "cash": 109759112.0,
+        "raw": 0.0047961873933672905,
+        "loss": 0.10000000149011612,
+        "policy": 1.0,
+        "capacity": 1.0366339683532715,
+        "national": 164777664.0
+      },
+      "closing": {
+        "cash": 14058872.0,
+        "raw": 0.004796552937477827,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.0478979349136353,
+        "national": 206776432.0
+      },
+      "saved_rate": 0.006496187299489975,
+      "base": 6300000000.0,
+      "delta": 116868771.75,
+      "minor_regions": 900000000.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 900000000.0,
+      "advance": null
+    },
+    {
+      "turn": 5,
+      "nation": "italy",
+      "reload": true,
+      "opening": {
+        "cash": 127606112.0,
+        "raw": 0.006446365732699633,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 118735400.0
+      },
+      "closing": {
+        "cash": 147149072.0,
+        "raw": 0.0064462171867489815,
+        "loss": 0.0,
+        "policy": 0.0,
+        "capacity": 1.0,
+        "national": 149029024.0
+      },
+      "saved_rate": 0.008146366104483604,
+      "base": 3600000000.0,
+      "delta": 106868388.0,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 5,
+      "nation": "japan",
+      "reload": true,
+      "opening": {
+        "cash": 32124524.0,
+        "raw": 0.0051208371296525,
+        "loss": 0.0,
+        "policy": 0.5160839557647705,
+        "capacity": 1.0602092742919922,
+        "national": 110245600.0
+      },
+      "closing": {
+        "cash": 3167985.0,
+        "raw": 0.005121221765875816,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.0722171068191528,
+        "national": 138282496.0
+      },
+      "saved_rate": 0.006820837035775185,
+      "base": 4000000000.0,
+      "delta": 24230714.0,
+      "minor_regions": 1575000000.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 1575000000.0,
+      "advance": null
+    },
+    {
+      "turn": 5,
+      "nation": "russia",
+      "reload": true,
+      "opening": {
+        "cash": 82132344.0,
+        "raw": 0.003698343876749277,
+        "loss": 0.0,
+        "policy": 0.8336507081985474,
+        "capacity": 1.1072243452072144,
+        "national": 108837912.0
+      },
+      "closing": {
+        "cash": -9510192.0,
+        "raw": 0.0036985301412642,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.1182457208633423,
+        "national": 136418128.0
+      },
+      "saved_rate": 0.005398344248533249,
+      "base": 5000000000.0,
+      "delta": 53985805.375,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 5,
+      "nation": "spain",
+      "reload": true,
+      "opening": {
+        "cash": 49513936.0,
+        "raw": 0.0056440094485878944,
+        "loss": 0.0,
+        "policy": 0.5799593925476074,
+        "capacity": 1.0380568504333496,
+        "national": 112724544.0
+      },
+      "closing": {
+        "cash": -9064764.0,
+        "raw": 0.005644560791552067,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.049807071685791,
+        "national": 141461792.0
+      },
+      "saved_rate": 0.007344009354710579,
+      "base": 3800000000.0,
+      "delta": 55810769.46875,
+      "minor_regions": 0.0,
+      "minor_oil": 0.0,
+      "arrival_minor": 0.0,
+      "advance": null
+    },
+    {
+      "turn": 5,
+      "nation": "usa",
+      "reload": true,
+      "opening": {
+        "cash": 25043230.0,
+        "raw": 0.009006849490106106,
+        "loss": 0.0,
+        "policy": 0.20000000298023224,
+        "capacity": 1.0615733861923218,
+        "national": 198584560.0
+      },
+      "closing": {
+        "cash": 56588376.0,
+        "raw": 0.009006917476654053,
+        "loss": 0.0,
+        "policy": 0.4334986209869385,
+        "capacity": 1.0861883163452148,
+        "national": 249962608.0
+      },
+      "saved_rate": 0.01070684939622879,
+      "base": 4600000000.0,
+      "delta": 107264486.25,
+      "minor_regions": 1462500000.0,
+      "minor_oil": 7150000.0,
+      "arrival_minor": 1469650000.0,
+      "advance": null
+    }
+  ]
+}

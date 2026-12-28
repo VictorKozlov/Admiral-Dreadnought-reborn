@@ -1,0 +1,253 @@
+{
+  "arms": {
+    "hard": [
+      {
+        "italian_orders": 0,
+        "italian_submarines": 16,
+        "italian_surface": 100,
+        "marker": true,
+        "month": "1920-01",
+        "pending": 0,
+        "pending_italy": 0,
+        "retained": 32,
+        "tagged_italy": 3,
+        "turn": 0,
+        "world_foreign_orders": 0,
+        "world_mothballed_surface": 0
+      },
+      {
+        "history": {
+          "complete_payment_history": false,
+          "identical_distinct_rows": 0,
+          "inferred_no_transfer": false,
+          "positive_overlap_lengths": [],
+          "repeated_within_window": false,
+          "truncation_at_arrival": true
+        },
+        "italian_orders": 0,
+        "italian_submarines": 16,
+        "italian_surface": 100,
+        "italy": {
+          "added": 0,
+          "buyer_changes": 0,
+          "ownership_changes": 0,
+          "removed": 0,
+          "same_identity_payments": null,
+          "status_changes": {
+            "surface_Building_to_Commissioning": 1
+          }
+        },
+        "marker": true,
+        "month": "1920-02",
+        "pending": 0,
+        "pending_italy": 0,
+        "retained": 32,
+        "tagged_italy": 0,
+        "turn": 1,
+        "world": {
+          "added_for_sale": 0,
+          "buyer_changes": 0,
+          "intermediate_ownership_unknown": true,
+          "missing": 0,
+          "new": 25,
+          "ownership_changes": 0,
+          "removed_for_sale": 0,
+          "retained": 1195
+        },
+        "world_foreign_orders": 0,
+        "world_mothballed_surface": 0
+      },
+      {
+        "history": {
+          "complete_payment_history": false,
+          "identical_distinct_rows": 0,
+          "inferred_no_transfer": false,
+          "positive_overlap_lengths": [],
+          "repeated_within_window": false,
+          "truncation_at_arrival": true
+        },
+        "italian_orders": 0,
+        "italian_submarines": 16,
+        "italian_surface": 100,
+        "italy": {
+          "added": 0,
+          "buyer_changes": 0,
+          "ownership_changes": 0,
+          "removed": 0,
+          "same_identity_payments": null,
+          "status_changes": {}
+        },
+        "marker": true,
+        "month": "1920-03",
+        "pending": 3,
+        "pending_italy": 2,
+        "retained": 32,
+        "tagged_italy": 0,
+        "turn": 2,
+        "world": {
+          "added_for_sale": 0,
+          "buyer_changes": 0,
+          "intermediate_ownership_unknown": true,
+          "missing": 0,
+          "new": 34,
+          "ownership_changes": 0,
+          "removed_for_sale": 0,
+          "retained": 1220
+        },
+        "world_foreign_orders": 0,
+        "world_mothballed_surface": 0
+      },
+      {
+        "history": {
+          "complete_payment_history": false,
+          "identical_distinct_rows": 0,
+          "inferred_no_transfer": false,
+          "positive_overlap_lengths": [],
+          "repeated_within_window": false,
+          "truncation_at_arrival": true
+        },
+        "italian_orders": 0,
+        "italian_submarines": 16,
+        "italian_surface": 100,
+        "italy": {
+          "added": 0,
+          "buyer_changes": 0,
+          "ownership_changes": 0,
+          "removed": 0,
+          "same_identity_payments": null,
+          "status_changes": {
+            "surface_Building_to_Commissioning": 2
+          }
+        },
+        "marker": true,
+        "month": "1920-04",
+        "pending": 0,
+        "pending_italy": 0,
+        "retained": 32,
+        "tagged_italy": 0,
+        "turn": 3,
+        "world": {
+          "added_for_sale": 0,
+          "buyer_changes": 0,
+          "intermediate_ownership_unknown": true,
+          "missing": 0,
+          "new": 30,
+          "ownership_changes": 0,
+          "removed_for_sale": 0,
+          "retained": 1254
+        },
+        "world_foreign_orders": 0,
+        "world_mothballed_surface": 0
+      },
+      {
+        "history": {
+          "complete_payment_history": false,
+          "identical_distinct_rows": 0,
+          "inferred_no_transfer": false,
+          "positive_overlap_lengths": [],
+          "repeated_within_window": false,
+          "truncation_at_arrival": true
+        },
+        "italian_orders": 0,
+        "italian_submarines": 16,
+        "italian_surface": 100,
+        "italy": {
+          "added": 0,
+          "buyer_changes": 0,
+          "ownership_changes": 0,
+          "removed": 0,
+          "same_identity_payments": null,
+          "status_changes": {
+            "surface_Building_to_Commissioning": 1,
+            "surface_Commissioning_to_Normal": 2
+          }
+        },
+        "marker": true,
+        "month": "1920-05",
+        "pending": 0,
+        "pending_italy": 0,
+        "retained": 32,
+        "tagged_italy": 3,
+        "turn": 4,
+        "world": {
+          "added_for_sale": 1,
+          "buyer_changes": 0,
+          "intermediate_ownership_unknown": true,
+          "missing": 0,
+          "new": 21,
+          "ownership_changes": 0,
+          "removed_for_sale": 0,
+          "retained": 1284
+        },
+        "world_foreign_orders": 1,
+        "world_mothballed_surface": 0
+      }
+    ],
+    "normal": [
+      {
+        "italian_orders": 0,
+        "italian_submarines": 16,
+        "italian_surface": 105,
+        "marker": true,
+        "month": "1920-01",
+        "pending": 0,
+        "pending_italy": 0,
+        "retained": 32,
+        "tagged_italy": 1,
+        "turn": 0,
+        "world_foreign_orders": 0,
+        "world_mothballed_surface": 0
+      },
+      {
+        "history": {
+          "complete_payment_history": false,
+          "identical_distinct_rows": 0,
+          "inferred_no_transfer": false,
+          "positive_overlap_lengths": [],
+          "repeated_within_window": false,
+          "truncation_at_arrival": true
+        },
+        "italian_orders": 0,
+        "italian_submarines": 16,
+        "italian_surface": 105,
+        "italy": {
+          "added": 0,
+          "buyer_changes": 0,
+          "ownership_changes": 0,
+          "removed": 0,
+          "same_identity_payments": null,
+          "status_changes": {
+            "surface_Building_to_Commissioning": 3
+          }
+        },
+        "marker": true,
+        "month": "1920-02",
+        "pending": 0,
+        "pending_italy": 0,
+        "retained": 32,
+        "tagged_italy": 1,
+        "turn": 1,
+        "world": {
+          "added_for_sale": 0,
+          "buyer_changes": 0,
+          "intermediate_ownership_unknown": true,
+          "missing": 0,
+          "new": 20,
+          "ownership_changes": 0,
+          "removed_for_sale": 0,
+          "retained": 1135
+        },
+        "world_foreign_orders": 0,
+        "world_mothballed_surface": 0
+      }
+    ]
+  },
+  "build": 20510515,
+  "complete_transaction_register": null,
+  "earlier_events_inferred": false,
+  "holdout_eligible": false,
+  "proven_transfers": null,
+  "schema": 1,
+  "split": "stock-italy-1920-retrospective",
+  "unmodified_ledger_accepted": false
+}

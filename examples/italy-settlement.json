@@ -1,0 +1,66 @@
+{
+  "version": 1, "build": 20510515, "split": "calibration", "provenance": "clean-confirmed",
+  "nation": "italy", "year": 1890, "difficulty": "normal", "mode": "Mixed",
+  "national_base": 3600000000, "wealth": 0.012671587988734245,
+  "controls": {"tech": 0.5, "training": 0.25, "transport": 0, "capacity": 1,
+               "budget_mod": 2, "gov": 1.41, "army_fraction": 1, "peace_rate": 0.015},
+  "turns": [
+    {
+      "month": 1, "session": "new",
+      "cash": 56529352, "stock": 0, "raw_growth": 0.006443810183554888,
+      "home": 36250000, "other": 620000, "assigned": 8083, "pool": 7250,
+      "quote": {"gdp": null, "army": null, "allocation": 81916830, "expenses": 63985850,
+                "training": 12862480, "shipping": 9100343, "research": 40528060,
+                "upkeep": 1017046, "construction": 477911, "commissioning": 0, "balance": 17930980},
+      "provincial_delta": 102324134.25, "transfer": null,
+      "arrival": {"cash": 74843352, "stock": 29319688, "population": 36879145.72872162,
+                  "army": null, "upkeep": 847539, "balance": 18371920}
+    },
+    {
+      "month": 2, "session": "feb_refresh",
+      "cash": 74843352, "stock": 29319688, "raw_growth": 0.006444357801228762,
+      "home": 36258899.18146515, "other": 620246.5472564697, "assigned": 8083, "pool": 7286,
+      "quote": {"gdp": 16053590000, "army": 947193400, "allocation": 80287870, "expenses": 62843140,
+                "training": 12863480, "shipping": 8924584, "research": 39730280,
+                "upkeep": 846894, "construction": 477911, "commissioning": 0, "balance": 17444730},
+      "provincial_delta": 99551658.25, "transfer": null,
+      "arrival": {"cash": 92495680, "stock": 58881220, "population": 36891271.7333374,
+                  "army": 949905100, "upkeep": 846894, "balance": 17711020}
+    },
+    {
+      "month": 3, "session": "mar_restart",
+      "cash": 92495680, "stock": 58881220, "raw_growth": 0.006445199716836214,
+      "home": 36270826.76712036, "other": 620444.966217041, "assigned": 8083, "pool": 7322,
+      "quote": {"gdp": 15946080000, "army": 944514000, "allocation": 79733490, "expenses": 62515560,
+                "training": 12867290, "shipping": 8864770, "research": 39458700,
+                "upkeep": 846894, "construction": 477911, "commissioning": 0, "balance": 17217930},
+      "provincial_delta": 98456456.5, "transfer": null,
+      "arrival": {"cash": 109918896, "stock": 88686016, "population": 36903700.939331055,
+                  "army": 947196800, "upkeep": 846894, "balance": 17482500}
+    },
+    {
+      "month": 4, "session": "apr_first",
+      "cash": 109918896, "stock": 88686016, "raw_growth": 0.0064458781853318214,
+      "home": 36283032.147125244, "other": 620668.7922058105, "assigned": 8083, "pool": 7358,
+      "quote": {"gdp": 16075970000, "army": 947196800, "allocation": 80407690, "expenses": 62925180,
+                "training": 12874350, "shipping": 8937035, "research": 39789000,
+                "upkeep": 846894, "construction": 477911, "commissioning": 0, "balance": 17482500},
+      "provincial_delta": 99266667.0, "transfer": null,
+      "arrival": {"cash": 127606112, "stock": 118735400, "population": 36912356.92053223,
+                  "army": 950855200, "upkeep": 846894, "balance": 17607330}
+    },
+    {
+      "month": 5, "session": "may_reopened",
+      "cash": 127606112, "stock": 118735400, "raw_growth": 0.006446365732699633,
+      "home": 36291483.557006836, "other": 620873.3635253906, "assigned": 8304, "pool": 7173,
+      "quote": {"gdp": 17050630000, "army": 974238300, "allocation": null, "expenses": null,
+                "training": null, "shipping": null, "research": null,
+                "upkeep": 846894, "construction": 0, "commissioning": 359168, "balance": 19319740},
+      "provincial_delta": 106868388.0, "transfer": null,
+      "arrival": {"cash": 147149072, "stock": 149029024, "population": 36920686.85525513,
+                  "army": 977139200, "upkeep": 862133, "balance": 19945310}
+    }
+  ],
+  "decision": {"month": 6, "answer": "15_b", "before": 147149072, "after": 125611904,
+               "modifier_after": 0.5, "balance_after": 19304870, "allocation_before": null}
+}

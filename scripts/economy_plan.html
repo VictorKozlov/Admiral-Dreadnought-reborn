@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Which economy rules can we tell apart? · Admiral Dreadnoughts</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112e3b;--dark:#0b2838;--teal:#08756a;--pale:#e5f2ec;--paper:#f5f4ed;--linen:#fffefa;--mid:#4a616b;--line:#cfd7d2;--rule:#9dacac;--amber:#ca9d51;--rust:#90471f}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.46 'Segoe UI',Arial,sans-serif}
+button,select,input{font:inherit;color:inherit}
+button,select,input[type=checkbox]{cursor:pointer}
+button{background:none;border:0;padding:0;text-align:left}
+a{color:inherit}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #cc7c16;outline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.11;letter-spacing:-.029em}
+h1{max-width:720px;font-size:clamp(34px,4.15vw,61px);text-wrap:balance}
+h2{font-size:clamp(25px,2.25vw,33px)}
+h3{font-size:16px}
+.wrap{width:min(1344px,93%);margin:auto}
+header{background:var(--dark);color:var(--linen);border-top:4px solid var(--amber)}
+.rail{padding:15px 0;display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid #49616d}
+.label,.brand,.number,.micro{font:600 11px/1.4 'Consolas',monospace;text-transform:uppercase;letter-spacing:.095em}
+.brand{display:flex;gap:12px;align-items:center;letter-spacing:.135em;font-size:12px}
+.brand svg{height:28px;width:28px}
+.rail .micro{color:#b9cfce}
+.banner{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:22px;padding:30px 0 33px}
+.banner p{color:#d0e0e1;margin-top:13px;max-width:630px;font-size:16px}
+.drawing{width:100%;opacity:.86;max-height:170px}
+.rack{display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center;border-bottom:1px solid var(--rule);padding:22px 0}
+.numbers{display:flex;gap:clamp(16px,3vw,51px);align-items:center;font-variant-numeric:tabular-nums}
+.stat{border-right:1px solid var(--line);padding-right:clamp(15px,3vw,50px)}
+.stat:last-child{border:0;padding-right:0}
+.stat b{display:block;font:normal clamp(31px,3vw,44px)/1.08 Georgia,serif;color:var(--teal)}
+.stat small{font-size:.55em;color:var(--mid)}
+.stat span{display:block;color:var(--mid);font-size:13px;margin-top:3px}
+label .label,.scope{display:block;color:var(--mid);margin:0 0 6px}
+select{max-width:100%;min-height:43px;border:1px solid var(--rule);border-radius:5px;padding:8px 27px 8px 11px;background:var(--linen)}
+.controls{display:flex;align-items:flex-end;flex-wrap:wrap;gap:10px}
+.smallbtn{display:inline-flex;align-items:center;justify-content:center;min-height:43px;border:1px solid var(--rule);padding:8px 14px;border-radius:5px;font-weight:600}
+.smallbtn:hover{background:#e6eae7}
+#brief{margin-top:15px;color:var(--mid);max-width:1050px}
+#brief strong{color:var(--ink)}
+.domains{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}
+.area{border:1px solid var(--line);background:var(--linen);padding:15px 18px;border-radius:6px;display:flex;flex-direction:column;gap:11px}
+.area[aria-pressed=true]{background:var(--dark);color:white;border-color:var(--dark)}
+.area[aria-pressed=true] .bar{background:#355363}
+.area:hover{border-color:var(--teal)}
+.area>span:first-child{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:16px;font-weight:600}
+.area b{font-weight:500;font-size:14px;font-variant-numeric:tabular-nums}
+.bar{height:5px;background:#e3e8e4;border-radius:1px;display:block}
+.bar i{display:block;background:var(--teal);height:100%;border-radius:1px}
+[aria-pressed=true] .bar i{background:#87debf}
+.area .sub{font-size:12px;color:var(--mid)}
+.area[aria-pressed=true] .sub{color:#c8dcdc}
+.body{display:grid;grid-template-columns:minmax(310px,.9fr) minmax(0,1.5fr);gap:clamp(10px,2vw,30px);align-items:start}
+.sheet{min-width:0;border-radius:7px;background:var(--linen);border:1px solid var(--line)}
+.sheetTitle{padding:19px 20px 14px;border-bottom:1px solid var(--line)}
+.sheetTitle p{color:var(--mid);font-size:13px;margin-top:7px}
+.head,.case{display:grid;grid-template-columns:36px minmax(0,1fr) 40px;align-items:center;padding:0 13px;gap:6px}
+.head{color:var(--mid);font-size:10px;background:#eceee8;padding-top:10px;padding-bottom:10px}
+.head span:last-child,.reads{text-align:center}
+.case{border-top:1px solid #e2e5e3;min-height:53px}
+.case.inspected{background:var(--pale);box-shadow:inset 4px 0 var(--teal)}
+.case.inspected button{font-weight:650}
+.case button{min-height:48px;font-size:14px;padding:6px 0}
+.case button:hover{text-decoration:underline}
+.case label{display:grid;place-items:center;min-height:44px}
+.case input{accent-color:var(--teal);width:17px;height:17px}
+.reads{font:14px 'Consolas',monospace}
+#examine{padding:22px 26px}
+#examine h2{margin:7px 0 10px;max-width:660px;text-wrap:balance}
+#condition{color:var(--mid);max-width:65ch}
+#origin{color:var(--teal)}
+.eyebrow{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.toggle{color:var(--teal);font-size:13px;text-decoration:underline;min-height:28px;text-underline-offset:3px;font-weight:650}
+#consequence{margin-top:16px;padding:12px 14px;border-left:3px solid var(--teal);background:var(--pale);font-size:14px}
+#consequence.warn{background:#faf1db;color:#7d421c;border-color:#bf752d}
+#figure{margin:20px 0 15px}
+.figuretitle{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.figuretitle span{color:var(--mid);font-weight:500;font-size:13px}
+.band{display:grid;grid-template-columns:minmax(140px,1fr) minmax(82px,1.2fr) minmax(114px,.95fr);gap:13px;align-items:center;border-top:1px solid #e6e7df;min-height:41px;padding:7px 1px;font-size:14px}
+.band>span:last-child{font-size:13px;text-align:right;font-variant-numeric:tabular-nums}
+.track{position:relative;height:12px;background:linear-gradient(transparent 5px,#e2e6e3 5px 7px,transparent 7px);margin:0 4px}
+.track i{height:10px;min-width:3px;background:#16887b;position:absolute;top:1px;border-radius:2px}
+.track i.point{width:8px;min-width:0;border-radius:50%;height:8px;top:2px;transform:translateX(-50%);background:#26766e}
+.track em{position:absolute;top:-4px;bottom:-4px;width:1px;background:var(--rule)}
+.note{color:var(--mid);font-size:12.5px;line-height:1.5}
+details{padding:12px 0;border-top:1px solid var(--line)}
+summary{font-weight:600;cursor:pointer}
+details p,details li{font-size:14px;color:var(--mid);margin-top:6px}
+ul{margin:9px 0 0;padding-left:20px}
+details table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;table-layout:fixed}
+th,td{font-weight:400;border-bottom:1px solid var(--line);padding:7px 0;text-align:right;font-size:13px;overflow-wrap:anywhere}
+th{color:var(--mid)}
+td:first-child,th:first-child{text-align:left}
+.bottom{margin:22px 0;padding:23px 26px;display:grid;grid-template-columns:1.2fr 2fr;gap:25px}
+.bottom h2{margin:5px 0 12px}
+.bottom p{max-width:58ch}
+#missing{margin-top:0;columns:2;column-gap:36px}
+#missing li{break-inside:avoid;padding-bottom:8px}
+footer{padding:16px 0 38px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{white-space:nowrap}
+[hidden]{display:none!important}
+@media(max-width:990px){.rack{grid-template-columns:1fr;gap:17px}.drawing{align-self:center}.area{padding:12px}.area>span:first-child{display:grid;gap:1px}.body{grid-template-columns: .88fr 1.12fr}#examine{padding:18px}.band{grid-template-columns:auto auto;gap:4px}.track{grid-column:1/-1;grid-row:2}.numbers{justify-content:space-between}.stat{width:33%}.stat:last-child{width:30%}.bottom{grid-template-columns:1fr}}
+@media(max-width:730px){.banner{display:block;padding:24px 0}.drawing{display:none}.body{grid-template-columns:1fr}.domains{grid-template-columns:1fr 1fr;gap:8px}.rail .micro{display:none}.area>span:first-child{display:flex;font-size:14px;flex-wrap:wrap}.area{gap:6px}.area b{font-size:13px}.numbers{gap:8px;align-items:start}.stat{padding-right:6px}.stat span{font-size:12px}.stat b{font-size:29px}.controls label,.controls select{width:100%}.controls{gap:7px}.smallbtn{flex-grow:1}.bottom{padding:16px}#missing{columns:1}.case button{font-size:15px}select{font-size:16px}.case{grid-template-columns:36px minmax(0,1fr) 32px}.eyebrow{flex-wrap:wrap}#brief{font-size:14px}}
+@media print{body{background:white;font-size:12px}.controls,.toggle,.drawing{display:none}.sheet{break-inside:avoid}.banner{display:block}.rail .micro{color:inherit}header{color:var(--ink);background:none}.banner p{color:var(--mid)}.body{grid-template-columns:1fr 1.5fr}.wrap{width:97%}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="rail">
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="#e2b66d" stroke-width="1.9"><circle cx="18" cy="6" r="3.2"/><path d="M18 9v23M9 14h18M4 20q1 8 14 12 13-4 14-12M2 25l2-5 5 3M27 23l5-3 2 5"/></svg>Admiral Dreadnoughts</div>
+<span class="micro">Campaign research &nbsp; / &nbsp; Economy &nbsp; 14</span>
+</div>
+<div class="banner">
+<div><h1>Which economy rules can we tell apart?</h1>
+<p>Choose a test to compare its predictions. Include or remove tests to see which questions the remaining evidence could answer.</p></div>
+<svg class="drawing" viewBox="0 0 495 163" role="img" aria-label="Technical profile of a dreadnought at the waterline">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" stroke="#7296a1" stroke-opacity=".26" fill="none"/></pattern></defs>
+<path fill="url(#grid)" d="M0 0h495v163H0z"/>
+<g stroke="#a0c8ca" stroke-width="1.15" fill="none" stroke-linejoin="round">
+<path d="M12 95l16 29 403 1 27-10 22-22H371l-6 6H81l-7-5z" fill="#153f50"/>
+<path d="M35 117h402m-389 4h375M20 105h438M57 95v-5l7-6h20l7 6v5m-26-5-38-3m38 6-38-3m63 8v-9l11-7h17l9 9v7m-24-10-38-6m38 9-38-6M383 94V83h27l9 8v3m-11-7 39-6m-39 9 39-6m-103 14v-9l10-10h18l6 7v12m-6-13 42-10m-42 13 42-10"/>
+<path d="M123 98v-7h10l2-22h16l5-9h21l4 7h44l7 5h40l9-4h31l4 12h20l3 18z" fill="#103344"/>
+<path d="M139 69V54h33v13m-30 1V50h28v4m-27-4v-7h27v7m-34 9h43m-41 5h36m-23-20 7-33 7 33m-7-33v76M140 29h34M152 18h12M72 94l86-80 57 57m-43-35 131 13m5 22-7-49-8 46m8-46v59m-18-46h38m-17-10 84 58m-150-9 63-47M199 67l-2-23h16l2 23m-20-23v-4h19v4m31 28-3-26h16l2 26m-20-26v-4h20v4m-74 26h42v7h-42zm79 5h24v7h-24zm-136 9h202M139 91h185"/>
+<path d="M45 110H456M36 101H463m-323-27h34m-35 4h36m-35 5h37" stroke-dasharray="3 5" stroke-width="2.1"/>
+<path d="M4 127h484m-465 7h397m-347 6h336" opacity=".55"/>
+</g>
+<g fill="none" stroke="#e1ba70"><path d="M10 145h471m-466-5-5 5 5 5m461-10 5 5-5 5M10 105v48m471-49v49" opacity=".7"/></g></svg>
+</div></div></header>
+<main class="wrap">
+<noscript>Open this report with JavaScript enabled to compare the prediction ranges.</noscript>
+<div class="rack">
+<div class="numbers" aria-live="polite" aria-atomic="true">
+<div class="stat"><b id="coverage"></b><span>Distinguishable rule pairs</span></div>
+<div class="stat"><b id="bundles"></b><span>Tests included</span></div>
+<div class="stat"><b id="load"></b><span>Readings needed</span></div>
+</div>
+<div class="controls">
+<label><span class="label">Test plan</span><select id="plans" aria-label="Test plan"></select></label>
+<button class="smallbtn" id="restore">Use lowest cost</button>
+<button class="smallbtn" id="download">Save selection</button>
+</div>
+</div>
+<p id="brief"></p>
+<nav aria-label="Economy topics" class="domains" id="topics"></nav>
+<div class="body">
+<section class="sheet" aria-labelledby="group">
+<div class="sheetTitle"><h2 id="group"></h2><p>Tick to include. Select a name for its predicted range.</p></div>
+<div class="head label"><span>Use</span><span>Experiment</span><span>Reads</span></div>
+<div id="choices"></div>
+</section>
+<section class="sheet" id="examine" aria-labelledby="question">
+<div class="eyebrow"><span class="label" id="origin"></span><button class="toggle" id="toggle"></button></div>
+<h2 id="question"></h2>
+<p id="condition"></p>
+<p role="status" id="consequence"></p>
+<figure id="figure"><figcaption class="figuretitle"><h3>Predicted ranges</h3><span id="unit"></span></figcaption>
+<div id="bands"></div><p class="note" id="legend"></p></figure>
+<details id="precision"><summary>Exact lower and upper bounds</summary>
+<table><thead><tr><th>Rule</th><th>Lower</th><th>Upper</th></tr></thead><tbody id="exact"></tbody></table></details>
+<details><summary id="fieldLabel">What to record</summary><ul id="fields"></ul></details>
+</section>
+</div>
+<section class="sheet bottom">
+<div><span class="label scope">Across all four topics</span><h2 id="remaining"></h2>
+<p class="note">Two ranges must be strictly apart in at least one selected test. A shared endpoint, overlapping ranges or a missing prediction leaves that comparison open.</p></div>
+<div><ul id="missing"></ul></div>
+</section>
+<details id="method">
+<summary>How the plan was selected</summary>
+<p>For each topic, the solver compares every pair of rules. It uses only the ranges for the same measurement and the same controls. An independent calculation checks all 2,816 subsets across the four topics. The six smallest plans each preserve every distinction possible in the declared set of 37 tests.</p>
+<p>One reading is one dated snapshot or one synchronized set of measurements. A matched test counts both conditions. Each test is priced independently, including readings that may already exist. Real collection time and the feasibility of recovering internal fields are unknown.</p>
+<p>Calibration means that the controls come from one clean Italian opening. A missing bill can still require new evidence. Synthetic controls are deliberately constructed. The ranges describe competing software rules. They provide neither gameplay observations nor confidence levels. Player enjoyment remains unmeasured.</p>
+</details>
+<footer><span class="note">ECO-14 &nbsp; · &nbsp; Steam build 20510515 &nbsp; · &nbsp; Offline experiments only</span><a href="#plans">Back to test plans ↑</a></footer>
+</main>
+<script type="application/json" id="source">@@STUDY@@</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), data=JSON.parse($("source").textContent);
+const domains={yard:"Shipyards",ledger:"Treasury",income:"Income",shipping:"Shipping"};
+const names={
+    flat:"No penalty",gradual:"Gradual penalty",jump:"Above 100%",inclusive_jump:"At or above 100%",
+    prior_gradual:"Prior load, gradual",prior_jump:"Prior load, jump",
+    opening_stocks:"Opening stocks",regional_first:"Provinces first",both_updated:"Both updated",
+    expiry:"Upkeep expires",unknown_transfer:"Unseen transfer",
+    inherited:"Carried losses",waive_bill:"No loss bill",cap_for_price:"Cap for pricing",smooth_stock:"Smooth loss",
+    update_before_price:"Price after loss",post_order_stock:"Loss after order",
+    prior_capacity:"Previous capacity",late_lift:"Delayed lift",
+    strict:"Strict rule",single_scale:"One multiplier",no_difficulty:"Ignore difficulty",
+    all_seats:"All seats",no_government:"Ignore government",fallback_one:"Missing factor = 1"
+};
+const title={
+    yard_italy_quote:"Italy’s build quote",yard_italy_invoice:"Italy’s paid invoice",yard_under:"99% load",
+    yard_at:"Exactly 100% load",yard_display:"Rounded 100% display",yard_over:"101% load",
+    yard_sustained:"Second month at 101%",yard_progress:"First month of progress",yard_pause:"Pause and resume a repair",
+    ledger_itemized:"January operating credit",ledger_maintenance:"Maintenance charge",ledger_other_cash:"Other cash movements",
+    income_italy_1890_human_normal:"Italy 1890 · Normal",income_china_1890_ai_normal:"China 1890 · AI · Normal",
+    income_britain_1940_human_normal:"Britain 1940 · Normal", income_britain_1940_ai_hard:"Britain 1940 · AI · Hard",
+    income_britain_1940_human_hard:"Britain 1940 · Hard", income_britain_1940_ai_hard_paired:"Britain 1940 · AI difficulty change",
+    income_britain_1940_human_hard_paired:"Britain 1940 · Player difficulty change",
+    income_italy_1930_ai_legendary:"Italy 1930 · AI · Legendary", income_russia_1930_human_normal:"Russia 1930 · Missing factor",
+    income_russia_1940_human_normal:"Russia 1940 · Missing factor",
+    shipping_britain_entry:"Britain’s capacity dip",shipping_britain_recovery:"Britain’s recovery",
+    shipping_below:"First step below 100%",shipping_two:"Second month at 99%",shipping_sustained:"Third month below target",
+    shipping_damage:"38-point capacity loss",shipping_recovery:"Partial recovery to 99%",
+    shipping_restored:"Full recovery to 100%",shipping_lift:"Blockade lifted",shipping_clear:"Stored loss after recovery"
+};
+["January","February","March","April","May"].forEach((m,i)=>title["ledger_payment_"+(i+1)]=m+" cash change");
+const topics=Object.keys(domains), rows=topics.flatMap(d=>data.domains[d].cases);
+const lookup=new Map(rows.map(r=>[r.id,r]));
+let active="yard",focus="yard_pause",selected=new Set(data.plans[0].ids);
+const phrase=(n,noun)=>n+" "+noun+(n===1?"":"s");
+const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
+const duo=p=>names[p[0]]+" vs "+names[p[1]];
+const code=p=>p.join("|");
+function covered(d,set){
+    return new Set(data.domains[d].cases.filter(r=>set.has(r.id)).flatMap(r=>r.distinguishes.map(code)));
+}
+const getMissing=(d,evidence)=>{
+    const m=data.domains[d].alternatives,ret=[];
+    m.forEach((a,i)=>m.slice(i+1).forEach(b=>{if(!evidence.has(code([a,b])))ret.push([a,b])}));
+    return ret;
+};
+function preset(id){
+    if(id==="all")return rows.map(c=>c.id);
+    if(id==="none")return [];
+    if(id.startsWith("skip."))return rows.map(c=>c.id).filter(k=>!data.gaps[id.slice(5)].removed.includes(k));
+    return data.plans[Number(id)].ids;
+}
+function addOption(text,value){
+    const opt=new Option(text,value);$("plans").append(opt);return opt;
+}
+data.plans.forEach((plan,i)=>addOption("Plan "+String.fromCharCode(i+65)+"  ·  "+plan.boundaries+" readings",String(i)));
+addOption("All 37 tests","all");
+addOption("No tests","none");
+addOption("All except exact 100% load","skip.no_equal_load");
+addOption("All except itemized credit","skip.no_separate_credit");
+addOption("All except blockade lift","skip.no_lift");
+addOption("All except paired income","skip.no_shared_draws");
+addOption("Omit all four conditions","skip.combined");
+addOption("Custom selection","custom").disabled=true;
+function choose(id){
+    if(id==="custom")return;
+    selected=new Set(preset(id));refresh();
+}
+$("plans").addEventListener("change",ev=>choose(ev.target.value));
+$("restore").addEventListener("click",()=>choose("0"));
+function toggle(id){if(selected.has(id))selected.delete(id);else selected.add(id);refresh()}
+$("toggle").addEventListener("click",()=>toggle(focus));
+$("download").addEventListener("click",()=>{
+    const payload={purpose:data.purpose,clean_evidence:false,selected:rows.filter(r=>selected.has(r.id)),
+        unresolved:Object.fromEntries(topics.map(d=>[d,getMissing(d,covered(d,selected))]))};
+    const link=node("a");link.download="Admiral-selected-tests.json";
+    link.href=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:"application/json"}));
+    document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),500);
+});
+function showCase(id){
+    focus=id;
+    for(const el of $("choices").children){
+        const here=el.dataset.id===id;
+        el.classList.toggle("inspected",here);
+        el.querySelector("button").setAttribute("aria-pressed",String(here));
+    }
+    detail();
+}
+const tabs={}, previous={yard:"yard_pause",income:"income_britain_1940_human_hard_paired",
+                         ledger:"ledger_itemized",shipping:"shipping_lift"};
+for(const d of topics){
+    const btn=node("button",undefined,"area");
+    btn.type="button";btn.dataset.domain=d;
+    const label=node("span",domains[d]),value=node("b"),bar=node("span",undefined,"bar"),fill=node("i"),extra=node("span","","sub");
+    label.append(value);bar.append(fill);btn.append(label,bar,extra);tabs[d]={btn,value,fill,extra};
+    $("topics").append(btn);btn.addEventListener("click",()=>{previous[active]=focus;active=d;focus=previous[d];list();refresh()});
+}
+function list(){
+    $("choices").replaceChildren();$("group").textContent=domains[active];
+    for(const c of data.domains[active].cases){
+        const line=node("div",undefined,"case");line.dataset.id=c.id;
+        const label=node("label"),box=node("input"),btn=node("button",title[c.id]);
+        box.type="checkbox";box.setAttribute("aria-label","Include "+title[c.id]);
+        box.addEventListener("change",()=>toggle(c.id));
+        btn.type="button";btn.setAttribute("aria-controls","examine");
+        btn.addEventListener("click",()=>{showCase(c.id);if(matchMedia("(max-width:730px)").matches)$("examine").scrollIntoView({block:"start"})});
+        label.append(box);line.append(label,btn,node("span",c.boundaries,"reads"));$("choices").append(line);
+    }
+}
+function pretty(value,unit){
+    if(unit==="fraction")return (value*100).toLocaleString("en-US",{maximumFractionDigits:4})+"%";
+    if(unit==="percentage points")return value.toFixed(4)+" pp";
+    const a=Math.abs(value),scale=a>=1e12?1e12:a>=1e9?1e9:a>=1e6?1e6:1;
+    return (value<0?"−":"")+"$"+(a/scale).toLocaleString("en-US",{maximumFractionDigits:scale===1?0:4})+
+        (scale===1?"":scale===1e6?"m":scale===1e9?"bn":"tn");
+}
+function detail(){
+    const c=lookup.get(focus),used=selected.has(focus);
+    const delta=new Set(selected);
+    if(used)delta.delete(focus);else delta.add(focus);
+    const change=Math.abs(covered(active,selected).size-covered(active,delta).size);
+    const word=used?"Removing":"Adding";
+    $("origin").textContent=(c.source==="calibration"?"Calibration controls":"Synthetic controls")+"  /  "+phrase(c.boundaries,"reading");
+    $("toggle").textContent=used?"Remove from plan":"Add to plan";
+    $("question").textContent=c.question;
+    $("condition").textContent=c.description;
+    $("consequence").classList.toggle("warn",change>0&&used);
+    $("consequence").textContent=change===0?
+        word+" this test leaves coverage unchanged. "+(c.informative?"Other tests cover the same distinctions.":"It cannot separate any pair with the stated precision."):
+        word+" this test "+(used?"loses ":"adds ")+phrase(change,"distinction")+" in "+domains[active].toLowerCase()+".";
+    const bands=$("bands"),exact=$("exact");
+    bands.replaceChildren();exact.replaceChildren();
+    const points=Object.values(c.predictions).filter(Boolean).flat(),low=Math.min(...points),high=Math.max(...points),span=high-low;
+    const pos=x=>span?(x-low)*100/span:50;
+    $("unit").textContent=c.unit==="USD"?"Game dollars":c.unit==="fraction"?"Loss share":"Percentage points";
+    for(const k of data.domains[active].alternatives){
+        const range=c.predictions[k],row=node("div",undefined,"band"),rail=node("span",undefined,"track"),tr=node("tr");
+        tr.append(node("td",names[k]));rail.setAttribute("aria-hidden","true");
+        let answer="Unknown";
+        if(range){
+            const [lo,hi]=range,mark=node("i");
+            if(low<0&&high>0){const mid=node("em");mid.style.left=pos(0)+"%";rail.append(mid)}
+            mark.style.left=pos(lo)+"%";
+            const width=pos(hi)-pos(lo);
+            if(width<1)mark.className="point";else mark.style.width=width+"%";
+            rail.append(mark);
+            const s=pretty(lo,c.unit),e=pretty(hi,c.unit);
+            answer=lo===hi?s:s===e?"≈ "+s:s+" to "+e;
+            tr.append(node("td",String(lo)),node("td",String(hi)));
+        }else tr.append(node("td","—"),node("td","—"));
+        row.append(node("span",names[k]),rail,node("span",answer));bands.append(row);exact.append(tr)
+    }
+    $("legend").textContent=points.length?(span?"Ranges use the same scale from "+pretty(low,c.unit)+" to "+pretty(high,c.unit)+". Dots mark a point or a narrow interval.":"All available predictions give the same value."):"All predictions need an independent baseline.";
+    $("fieldLabel").textContent="What to record · "+c.fields.length+" fields";
+    $("fields").replaceChildren(...c.fields.map(f=>node("li",f)));
+}
+function metric(id,n,total){
+    $(id).textContent=String(n);
+    if(total)$(id).append(node("small"," / "+total));
+}
+function refresh(){
+    let count=0;const unknown=[];
+    for(const d of topics){
+        const v=covered(d,selected),t=tabs[d],max=data.domains[d].pairs;
+        t.value.textContent=v.size+" / "+max;
+        t.fill.style.width=(100*v.size/max)+"%";
+        const included=data.domains[d].cases.filter(x=>selected.has(x.id));
+        t.extra.textContent=phrase(included.length,"test")+" · "+phrase(included.reduce((s,r)=>s+r.boundaries,0),"reading");
+        t.btn.setAttribute("aria-pressed",String(d===active));
+        count+=v.size;
+        for(const pair of getMissing(d,v)){
+            const possible=data.domains[d].cases.filter(c=>c.distinguishes.some(p=>code(p)===code(pair)));
+            unknown.push({d,pair,possible});
+        }
+    }
+    for(const line of $("choices").children)line.querySelector("input").checked=selected.has(line.dataset.id);
+    const readings=Array.from(selected).reduce((sum,id)=>sum+lookup.get(id).boundaries,0);
+    metric("coverage",count,data.pairs);metric("bundles",selected.size,rows.length);metric("load",readings);
+    $("plans").value=Array.from($("plans").options).map(x=>x.value).find(id=>{
+        if(id==="custom")return false;
+        const keys=preset(id);return selected.size===keys.length&&keys.every(k=>selected.has(k))
+    })||"custom";
+    const brief=$("brief");
+    const main=count===data.separable?(readings===data.minimum_boundaries?"Fewest readings for all 66 comparisons.":"All 66 available comparisons."):
+        phrase(data.separable-count,"additional comparison")+" possible.";
+    brief.replaceChildren(node("strong",main),document.createTextNode(" "+(count===data.separable?
+       "Two questions remain open across all 37 tests. These are model predictions. Independent observations are still required.":
+       "The four topics show how many rule pairs your plan could distinguish. The complete set can resolve "+data.separable+" of "+data.pairs+" pairs in the model.")));
+    $("remaining").textContent=phrase(unknown.length,"unresolved pair");
+    $("missing").replaceChildren();
+    for(const {d,pair,possible} of unknown){
+        const li=node("li");li.append(node("strong",domains[d]+" · "),document.createTextNode(duo(pair)));
+        const tip=possible.length?"Try "+title[possible[0].id]+".":d==="ledger"?
+           "A net balance cannot rule out an unrestricted transfer. Record the separate posting.":
+           "Russia’s 1930 and 1940 inputs are missing or malformed. The strict rule has no prediction.";
+        li.append(node("p",tip,"note"));$("missing").append(li);
+    }
+    showCase(focus)
+}
+list();refresh();
+</script>
+</body></html>

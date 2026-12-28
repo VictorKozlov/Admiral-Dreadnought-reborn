@@ -1,0 +1,137 @@
+{
+  "all_intervals": {
+    "cpu_ms": 19156.25,
+    "dotnet_bytes": 2200,
+    "ms": {
+      "maximum": 497.2445,
+      "median": 0.25825,
+      "minimum": 0.0027
+    },
+    "n": 6832,
+    "wall_ms": 19061.0632
+  },
+  "attachment_ms": null,
+  "conditional_model": {
+    "distance_test_bounds": [
+      2342774,
+      360576614
+    ],
+    "expected_prop_inits": 6792,
+    "first_ratio_power_ulps": 8,
+    "invariant_refreshes": 40,
+    "perturbed_caps": [
+      2011896,
+      2011896
+    ],
+    "proposal_bounds": [
+      2011896,
+      2011896
+    ],
+    "proposals_per_refresh": {
+      "maximum": 60168,
+      "median": 45748.0,
+      "minimum": 44108
+    },
+    "rejection_bounds": [
+      2008500,
+      2008500
+    ],
+    "successful_distance_tests": 334274,
+    "target_reached": 0
+  },
+  "distance_ms": null,
+  "eligible_for_timing": false,
+  "intervals": {
+    "between_pairs": {
+      "cpu_ms": 11468.75,
+      "dotnet_bytes": 0,
+      "ms": {
+        "maximum": 392.4927,
+        "median": 0.3466,
+        "minimum": 0.2531
+      },
+      "n": 3356,
+      "wall_ms": 11439.4788
+    },
+    "final": {
+      "cpu_ms": 7625.0,
+      "dotnet_bytes": 0,
+      "ms": {
+        "maximum": 497.2445,
+        "median": 180.01845,
+        "minimum": 26.3894
+      },
+      "n": 40,
+      "wall_ms": 7598.8371
+    },
+    "first": {
+      "cpu_ms": 15.625,
+      "dotnet_bytes": 2200,
+      "ms": {
+        "maximum": 0.529,
+        "median": 0.2773,
+        "minimum": 0.2377
+      },
+      "n": 40,
+      "wall_ms": 11.7316
+    },
+    "no_pair": {
+      "cpu_ms": 0,
+      "dotnet_bytes": 0,
+      "ms": null,
+      "n": 0,
+      "wall_ms": 0
+    },
+    "within_pair": {
+      "cpu_ms": 46.875,
+      "dotnet_bytes": 0,
+      "ms": {
+        "maximum": 0.0666,
+        "median": 0.0031,
+        "minimum": 0.0027
+      },
+      "n": 3396,
+      "wall_ms": 11.0157
+    }
+  },
+  "observed": {
+    "accepted_pairs": 3396,
+    "accepted_pairs_per_refresh": {
+      "maximum": 141,
+      "median": 64.5,
+      "minimum": 45
+    },
+    "attempts": null,
+    "distance_calls": null,
+    "hull_part_y": {
+      "maximum": 29.91,
+      "median": 23.7,
+      "minimum": 19.62
+    },
+    "hull_part_z": {
+      "maximum": 267.21,
+      "median": 175.4,
+      "minimum": 148.62
+    },
+    "rejections": null
+  },
+  "refreshes": 40,
+  "schema": 1,
+  "split": "section-diagnostic-only",
+  "static": {
+    "appended_per_success": 2,
+    "branches": 3,
+    "build": 20510515,
+    "calls": 33,
+    "delegates": 1,
+    "fields": 3,
+    "generics": 11,
+    "inspected_instructions": 131,
+    "observed_attempts": null,
+    "previous_instructions": 35,
+    "queried_points_per_proposal": 1,
+    "threshold_inclusive": 3.625,
+    "verified_range": true
+  },
+  "tested_speedup": null
+}

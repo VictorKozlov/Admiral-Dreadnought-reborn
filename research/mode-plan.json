@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "task": "PERF-03",
+  "build": 20510515,
+  "split": "instrumented-timing-only",
+  "controls": {
+    "nation": "germany",
+    "year": 1890,
+    "difficulty": 0,
+    "historical": true,
+    "own_fleet": false,
+    "shared": 1,
+    "slot_index": 1,
+    "profile": "private",
+    "process": "cold per fresh start",
+    "platform": "same local host and binary",
+    "settings": "identical initial file",
+    "budgets": "unmodified",
+    "monthly_dispatch": "NextTurn(false) on freely interactive map"
+  },
+  "official": [
+    [
+      "V001",
+      "mixed"
+    ],
+    [
+      "V002",
+      "fast"
+    ],
+    [
+      "V003",
+      "fast"
+    ],
+    [
+      "V004",
+      "mixed"
+    ],
+    [
+      "V005",
+      "mixed"
+    ],
+    [
+      "V006",
+      "fast"
+    ]
+  ],
+  "pairs": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "through_month": 30,
+  "pilots": "K001 to K099 for isolated setup, input, guard, telemetry and recovery checks. Always excluded from pairs.",
+  "choices": "Apply only predeclared deterministic rules to identifiable messages and events. Stop at any unknown decision, campaign loss or missing authority. Keep partially observed and failed starts.",
+  "windows": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      15
+    ],
+    [
+      16,
+      30
+    ]
+  ],
+  "endpoints": [
+    "elapsed and prompt-adjusted wait",
+    "internal timers",
+    "observed failure, retry and refit counts",
+    "available ships",
+    "classes",
+    "ready tonnage",
+    "cash",
+    "support for each outcome"
+  ],
+  "exclusions": "Separate controls, missing coverage, contaminated state and repeated inputs stay visible. No replacements based on results. No stock speedup or enjoyment inference."
+}

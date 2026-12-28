@@ -10,7 +10,7 @@
   "roles": {
     "DEV": "Engineering",
     "ECO": "Economy",
-    "QA": "Playtest",
+    "QA": "Verification",
     "PERF": "Performance",
     "DATA": "Analysis"
   },
@@ -31,8 +31,8 @@
   },
   "picks": [
     "ECO-02",
-    "ECO-03",
-    "PERF-02"
+    "PERF-02",
+    "DES-03"
   ],
   "gates": [
     [
@@ -60,30 +60,30 @@
     {
       "id": "SIM",
       "name": "Fast simulator",
-      "goal": "Replay financial decisions in seconds and measure error against campaign saves.",
-      "gate": "Predictions agree on held-out turns within agreed bounds.",
+      "goal": "Finish a whole strategic campaign unattended and compare configuration and code changes against a frozen, supported build.",
+      "gate": "SIM-06 accepts independent accuracy, strategic coverage, player choice and equivalent-work speed. Keep gameplay changes separate.",
       "color": "#306198",
       "pages": []
     },
     {
       "id": "BAL",
       "name": "Balance trials",
-      "goal": "Keep naval choices meaningful through peace, conflict and recovery.",
-      "gate": "Test solvency alongside readiness, growth and research progress.",
+      "goal": "Keep at least two naval strategies viable through peace, blockade, loss and rebuilding.",
+      "gate": "A clean trial shows the benefits and costs of each strategy in technology, usable ships, recovery and cash. Reject solutions that erase one path.",
       "color": "#885187",
       "pages": []
     },
     {
       "id": "PERF",
       "name": "Turn speed",
-      "goal": "Find and remove the largest sources of waiting at end of turn.",
-      "gate": "Demonstrate faster late turns without changing campaign decisions.",
+      "goal": "Reduce the measured wait between End Turn and the next decision while keeping the same strategic outcomes.",
+      "gate": "Report ordinary and slow turn distributions, unchanged decisions and successful reload. Decline workers that lose time or change behavior.",
       "color": "#ab512d",
       "pages": []
     },
     {
       "id": "REL",
-      "name": "Playtest & release",
+      "name": "Regression and release",
       "goal": "Package independent, removable changes and track campaign safety.",
       "gate": "Save compatibility, rollback and long campaign checks pass.",
       "color": "#706038",
@@ -136,6 +136,22 @@
       "goal": "Demonstrate campaign accuracy and end-to-end speed on independent evidence.",
       "gate": "Clean comparisons, benchmark results and reproducible release checks pass.",
       "pages": []
+    },
+    {
+      "name": "Campaign design",
+      "goal": "Give a new admiral a fleet worth caring about, a real choice on the first order and a reason to rebuild after a loss.",
+      "gate": "Paired simulations show two viable strategies, distinct consequences and recovery after a setback. Record dead ends, interruptions and trade-offs. Enjoyment and retention remain unmeasured.",
+      "color": "#186e77",
+      "pages": [],
+      "id": "DES"
+    },
+    {
+      "name": "Delivery and independent QA",
+      "goal": "Finish the Admiral board with reproducible campaign simulation, playable economic choices, faster turns and verified rollback.",
+      "gate": "Verify the implementation, integration, regression results and rollback. Keep unsupported claims and unresolved technical failures open.",
+      "color": "#73539b",
+      "pages": [],
+      "id": "QA"
     }
   ],
   "tasks": [
@@ -185,12 +201,12 @@
       "size": "M",
       "scope": "Economy",
       "owner": "QA",
-      "assignee": "",
+      "assignee": "Evidence operator",
       "status": "Ready",
       "criteria": [
-        "Start a new campaign and record the build, nation, year, difficulty and design mode",
-        "Confirm the setup has no cheats or balance changes and preserve the original opening save",
-        "Record cash, allocation, research, fleet readiness and affordable orders before the first turn"
+        "Record a stock start, nation, year, difficulty, design mode and all spending controls",
+        "Verify cheat-free provenance, keep private originals unchanged and register separate opening identities by purpose",
+        "Record commitments, yard and port tons, crew, research and affordable choices before advancing"
       ],
       "checks": [
         false,
@@ -199,9 +215,10 @@
       ],
       "gate": "",
       "passed": false,
-      "note": "Prior campaign excluded by player confirmation. No wealth correction is justified by that save.",
+      "note": "Prior campaign excluded by player confirmation. No wealth correction is justified by that save.\nNext capture for build 20510515. Mark each new campaign family as calibration, sealed evaluation or disposable performance/playtest before taking derivatives. Exclude all five old saves, AI seats and descendants. Store only sanitized summaries in the project.",
       "requires": [
-        "ECO-01"
+        "ECO-01",
+        "PROOF-01"
       ],
       "related": [],
       "files": [
@@ -215,19 +232,19 @@
       "id": "ECO-03",
       "epic": "ECO",
       "title": "Reconcile the first unmodified monthly ledgers",
-      "description": "Use copies of the fresh start. Hold orders and sliders fixed for the first comparison. Record payments outside the finance screen, then trace the first month that forces a spending cut.",
+      "description": "Use a registered fresh opening. Freeze orders and controls, reconcile all payments and compare peace with a war or loss month. Record the first enforced cut if one occurs within the declared observation window.",
       "deliverable": "Private before/after snapshots and a sanitized reconciliation table.",
       "kind": "Engineering",
       "priority": "P0",
       "size": "M",
       "scope": "Economy",
-      "owner": "QA",
+      "owner": "ECO",
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Log build, turn, mode, difficulty and all sliders",
-        "Record annual base, state, army, allocation, expenses, opening and closing cash",
-        "Split event transfers from recurring income"
+        "Record pre-decision, post-order and next interactive state with build, mode, difficulty and all controls",
+        "Reconcile state, army, allocation, expense groups and the actual cash change including transfers",
+        "Compare peace with a war or loss month. Identify the first enforced reduction or report the last observed month without one, separately from warnings, grants and voluntary choices. Do not tune on holdouts"
       ],
       "checks": [
         false,
@@ -240,7 +257,30 @@
       "requires": [
         "ECO-02"
       ],
-      "related": [],
+      "related": [
+        "REL-11",
+        "ECO-10",
+        "REL-12",
+        "SIM-10",
+        "EXP-14",
+        "BAL-07",
+        "ECO-11",
+        "ECO-12",
+        "ECO-13",
+        "ECO-14",
+        "ECO-15",
+        "RULE-08",
+        "PROOF-10",
+        "ECO-16",
+        "EXP-15",
+        "ECO-17",
+        "ECO-18",
+        "RULE-10",
+        "ECO-19",
+        "ECO-20",
+        "SIM-12",
+        "ECO-21"
+      ],
       "files": [
         "Audit",
         "Economy"
@@ -251,8 +291,8 @@
       "id": "ECO-04",
       "epic": "ECO",
       "title": "Reconstruct annual income by nation",
-      "description": "Resolve province ownership, oil, development, government, allied contributions, year factors and AI difficulty. A common income value currently isolates policy effects.",
-      "deliverable": "An annual income adapter and residual report across majors.",
+      "description": "Reconcile the installed opening calculation with clean observations. Resolve oil, province ownership, government, development, national modifiers and the Russia 1930/1940 missing inputs without fitting a hidden correction.",
+      "deliverable": "An attribution table by start, power and difficulty. Unresolved terms stay unsupported in strict runs.",
       "kind": "Engineering",
       "priority": "P0",
       "size": "L",
@@ -261,9 +301,9 @@
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Match two nations and two starting years",
-        "Verify alliance and difficulty effects enter once",
-        "Flag unexplained differences over 1%"
+        "Match two nations, two eras and two difficulties, isolating alliances and AI bonuses",
+        "Trace any difference over 1% to inputs, rounding or unsupported behavior",
+        "Test the Russian fallback dates explicitly and tag any unverified configuration"
       ],
       "checks": [
         false,
@@ -274,9 +314,15 @@
       "passed": false,
       "note": "",
       "requires": [
-        "ECO-03"
+        "ECO-02",
+        "RULE-02"
       ],
-      "related": [],
+      "related": [
+        "ECO-10",
+        "ECO-13",
+        "ECO-14",
+        "ECO-15"
+      ],
       "files": [
         "Economy",
         "Model",
@@ -291,7 +337,7 @@
       "description": "Test stored losses, next-month growth and the direct bill around the capacity threshold. Track recovery after battle and after lifting a blockade.",
       "deliverable": "Shipping ledger for 99%, 100% and 101% capacity.",
       "kind": "Engineering",
-      "priority": "P1",
+      "priority": "P0",
       "size": "M",
       "scope": "Economy",
       "owner": "ECO",
@@ -311,9 +357,25 @@
       "passed": false,
       "note": "",
       "requires": [
-        "ECO-03"
+        "ECO-02",
+        "RULE-02"
       ],
-      "related": [],
+      "related": [
+        "ECO-13",
+        "ECO-14",
+        "RULE-07",
+        "PERF-13",
+        "RULE-08",
+        "EXP-15",
+        "ECO-17",
+        "BAL-08",
+        "DES-09",
+        "RULE-11",
+        "BAL-09",
+        "BAL-10",
+        "ECO-21",
+        "ECO-22"
+      ],
       "files": [
         "Economy",
         "Model"
@@ -327,7 +389,7 @@
       "description": "Derive month costs for active ships, refits, new orders, repairs, fuel, ammunition, crew and yard development from controlled examples.",
       "deliverable": "Per-category reconciliation with an unexplained residual.",
       "kind": "Engineering",
-      "priority": "P1",
+      "priority": "P0",
       "size": "L",
       "scope": "Economy",
       "owner": "DATA",
@@ -347,7 +409,8 @@
       "passed": false,
       "note": "The generated status matrix and vessel reports let us compare upkeep, repair, fuel and ammunition independently. In the installed scenario 19,100 tons against 19,000 capacity doubles the predicted construction bill. Check both sides of the limit and the first paused repair invoice against clean play.",
       "requires": [
-        "ECO-03"
+        "ECO-02",
+        "NAVY-01"
       ],
       "related": [],
       "files": [
@@ -397,36 +460,43 @@
     {
       "id": "SIM-02",
       "epic": "SIM",
-      "title": "Validate the simulator against real turns",
+      "title": "Pass the independent monthly finance comparison",
       "description": "Use only withheld cheat-free campaigns. Advance an unchanged snapshot by one month and compare the ledger and state variables before attempting a long forecast.",
       "deliverable": "Holdout report with per-field, signed prediction errors.",
       "kind": "Engineering",
       "priority": "P0",
       "size": "L",
       "scope": "Simulator",
-      "owner": "QA",
+      "owner": "DATA",
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Match at least 12 withheld months across two nations",
-        "Compare both peace and war, including one loss event",
-        "Meet the proposed error bounds or document failure and block rollout"
+        "Score at least 12 distinct withheld monthly boundaries across at least two nations, including peace, war and a loss",
+        "Match discrete transitions exactly and report signed errors for allocation and recurring charges separately",
+        "Explain cash residuals as observed transfers. Keep a failing comparison open and requalify on untouched data after tuning"
       ],
       "checks": [
         false,
         false,
         false
       ],
-      "gate": "Allocation and recurring expenses each within 1%, with the residual cash movement explained.",
+      "gate": "Each allocation and recurring expense total is within the greater of one displayed currency unit and 1% of the absolute observed amount. No unexplained residual or leaked outcome.",
       "passed": false,
       "note": "",
       "requires": [
-        "ECO-04",
-        "ECO-05",
-        "ECO-06",
-        "SIM-01"
+        "SIM-01",
+        "RULE-03",
+        "RULE-04",
+        "RULE-05",
+        "PROOF-02",
+        "SIM-12"
       ],
-      "related": [],
+      "related": [
+        "PROOF-09",
+        "PROOF-10",
+        "SIM-11",
+        "SIM-12"
+      ],
       "files": [
         "Audit",
         "Economy",
@@ -437,9 +507,9 @@
     {
       "id": "SIM-03",
       "epic": "SIM",
-      "title": "Model AI orders and fleet commitments",
-      "description": "Add a queue for recurring orders, completion, repairs and cancellation. Decisions use opening cash and expected losses. Preserve a fixed-policy control.",
-      "deliverable": "Optional order queue and replay fixture.",
+      "title": "Replay observed AI orders against a fixed control",
+      "description": "Feed known proposals through the existing NAVY-01 queue. Reproduce financial eligibility and the subsequent commitment without claiming the AI chose the order autonomously.",
+      "deliverable": "A replay of observed proposals, a fixed-order control and the first discrepancy by decision.",
       "kind": "Engineering",
       "priority": "P1",
       "size": "L",
@@ -448,9 +518,9 @@
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "No order billed twice",
-        "Release capacity on cancellation and completion",
-        "Match observed order counts and compare ending tonnage"
+        "Trace an acceptance, refusal, repair and cancellation against observed cash, crew and tonnage",
+        "Compare predicted bills, release dates, counts and ending tonnage with the control",
+        "Keep supplied choices out of prediction scores and leave autonomous selection to NAVY-02"
       ],
       "checks": [
         false,
@@ -461,7 +531,9 @@
       "passed": false,
       "note": "",
       "requires": [
-        "SIM-02"
+        "NAVY-01",
+        "SIM-02",
+        "ECO-08"
       ],
       "related": [],
       "files": [
@@ -515,16 +587,16 @@
       "description": "Track compounding, oil supply, political changes, capacity recovery and feedback from the fleet queue. Keep fitting and holdout campaigns separate.",
       "deliverable": "Ten-year trajectories with error bands and drift diagnosis.",
       "kind": "Engineering",
-      "priority": "P2",
+      "priority": "P1",
       "size": "L",
       "scope": "Simulator",
       "owner": "DATA",
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Reconcile annual income and reserves at yearly boundaries",
-        "Show drift for both smaller and larger nations",
-        "Document the safe forecast horizon"
+        "Follow a smaller and larger power for ten years or a documented earlier ending",
+        "Measure annual income, crew, reserves, technology, repair and replacement drift after a conflict",
+        "Publish forecast limits and first divergence by horizon, distinguishing calibration from untouched evaluation"
       ],
       "checks": [
         false,
@@ -535,7 +607,11 @@
       "passed": false,
       "note": "",
       "requires": [
-        "SIM-03"
+        "CORE-05",
+        "WORLD-04",
+        "SIM-03",
+        "WORLD-03",
+        "NAVY-04"
       ],
       "related": [],
       "files": [
@@ -549,7 +625,7 @@
       "epic": "BAL",
       "title": "Check whether cash protection stalls progress",
       "description": "Compare the three- and five-month reserves, fixed settings and a research ceiling. Track zero research months, actual technology timing and fleet readiness alongside cash.",
-      "deliverable": "Decision on which research policy to take into validation.",
+      "deliverable": "A screening decision and proposed floors for first usable technology, operational ships and interruption length, agreed before blind testing. BAL-02 measures real outcomes.",
       "kind": "Decision",
       "priority": "P0",
       "size": "M",
@@ -563,17 +639,19 @@
         "Keep a no-change baseline"
       ],
       "checks": [
+        true,
         false,
-        false,
-        false
+        true
       ],
       "gate": "",
       "passed": false,
-      "note": "Synthetic blockade sample of 81. A three-month reserve gives 8 cases with negative cash, 35 solvent cases with interrupted research funding and 38 with both continuous funding and nonnegative cash. No live rule selected.",
+      "note": "Synthetic blockade sample of 81. A three-month reserve gives 8 cases with negative cash, 35 solvent cases with interrupted research funding and 38 with both continuous funding and nonnegative cash. No live rule selected.\nKeep the unmodified control. In research/stress.csv and holdout.csv a larger reserve prevents more shortfalls but reduces solvent and continuously funded blockade cases from 38 to 31 of 81 and 65 to 48 of 120. In the full gradual arm, 54,839 of 58,320 buffer cases stopped research at least once. Only 5.97% met all three proxies versus 33.16% with fixed funding. Reject a blanket automatic cut as default. Agree actual milestone and readiness floors before BAL-02. Do not count payments as technology.",
       "requires": [
         "SIM-01"
       ],
-      "related": [],
+      "related": [
+        "EXP-11"
+      ],
       "files": [
         "Grid",
         "Economy",
@@ -586,7 +664,7 @@
       "id": "BAL-02",
       "epic": "BAL",
       "title": "Test a reserve policy across all majors",
-      "description": "Vary reserve duration and the order of spending cuts. Preserve player slider control. Test both AI and advisory-only use.",
+      "description": "Compare fixed control, advisory deferral, three and five months of reserves and limited cuts. Isolate which spending channel moved and keep human control. Split the optional AI policy from the player recommendation.",
       "deliverable": "Matched candidate table and reasons for rejection or selection.",
       "kind": "Engineering",
       "priority": "P1",
@@ -596,9 +674,9 @@
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Include starting years, difficulty and both war states",
-        "Report negative months, research, fleet readiness and recovery time",
-        "Check exchange of cash for research and order volume"
+        "Compare all ten majors, starts, difficulty, peace and war with matched external inputs",
+        "Report first usable technology and first ready ship, longest funding gap, order volume, yard expansions and recovery as well as cash",
+        "Apply the predeclared BAL-01 floors. Reject gains from stopping progress, locking sliders or starving one AI nation"
       ],
       "checks": [
         false,
@@ -611,9 +689,15 @@
       "requires": [
         "BAL-01",
         "SIM-02",
-        "SIM-04"
+        "SIM-04",
+        "WORLD-04",
+        "ECO-08",
+        "NAVY-02"
       ],
-      "related": [],
+      "related": [
+        "BAL-07",
+        "ECO-11"
+      ],
       "files": [
         "Lab",
         "Grid",
@@ -626,7 +710,7 @@
       "id": "BAL-03",
       "epic": "BAL",
       "title": "Test viable openings without cheats",
-      "description": "Compare research-first, shipbuilding-first and balanced openings on matched clean starts. Check which decisions remain viable and where progression stalls. Avoid treating idle cash as the goal.",
+      "description": "Establish clean reference outcomes before changing balance. Compare research-first, shipbuilding-first and balanced choices on comparable private copies. Keep player choices distinct from autonomous AI and from the fictional DES-01 opening.",
       "deliverable": "Opening comparison with time to first commissioned ship, technology unlock, fleet readiness and recovery after a setback.",
       "kind": "Decision",
       "priority": "P1",
@@ -636,9 +720,9 @@
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Compare three openings on matched starts across at least two nations",
-        "Log actual milestones, commitments, cash, forced cuts and research downtime",
-        "Check that multiple openings allow progress and identify the trade-off in each"
+        "Record three repeatable opening scripts for at least two contrasting powers with the same start conditions within power",
+        "Track actual service date, equipment use, crew, mission eligibility, forced cuts and recovery after a setback",
+        "Report noncompletion, costs and counterexamples for each strategy. Retain failures in the reference even if only one strategy currently works"
       ],
       "checks": [
         false,
@@ -650,9 +734,12 @@
       "note": "",
       "requires": [
         "ECO-02",
-        "SIM-02"
+        "SIM-02",
+        "WORLD-04"
       ],
-      "related": [],
+      "related": [
+        "SIM-10"
+      ],
       "files": [
         "Economy",
         "Grid",
@@ -665,19 +752,19 @@
       "id": "BAL-04",
       "epic": "BAL",
       "title": "Trial the selected balance changes in game",
-      "description": "Run the candidate in isolation with rollback enabled. Replay the same campaign boundary without the change.",
-      "deliverable": "Paired playtest with a recommendation for adoption.",
+      "description": "Choose only supported changes. Trial each in isolation with the same boundary, decisions and a rollback rehearsal. Include stock, warning-only and any justified rule candidate. Leave speculative branches disabled.",
+      "deliverable": "A paired engine regression with scripted orders and a recommendation for adoption.",
       "kind": "Engineering",
       "priority": "P1",
       "size": "L",
       "scope": "Economy",
-      "owner": "QA",
+      "owner": "ECO",
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Measure actual technology progress and orders",
-        "Compare recovery after war without eliminating pressure",
-        "Do not introduce a dominant economy or infinite funding"
+        "Evaluate actual unlocks, orders, trained and ready ships and missed objectives for the three opening strategies",
+        "Compare recovery and peacetime pressure across nations, including AI and prolonged overload. Check repeatable abuse cases",
+        "Preserve at least two worthwhile strategies and explicit controls, or reject adoption. Document negative findings and the original save check"
       ],
       "checks": [
         false,
@@ -690,7 +777,10 @@
       "requires": [
         "BAL-02",
         "BAL-03",
-        "REL-01"
+        "BAL-05",
+        "BAL-06",
+        "REL-01",
+        "SIM-06"
       ],
       "related": [],
       "files": [
@@ -737,9 +827,9 @@
     {
       "id": "PERF-02",
       "epic": "PERF",
-      "title": "Capture a 10–15 minute campaign turn",
-      "description": "Use a fresh campaign with cheats and mods disabled. Record build, hardware, designs, fleet counts, active conflicts and phase timings. Measure warm repeats from the same disposable save.",
-      "deliverable": "A reproducible baseline or explicit non-reproduction at the tested scale.",
+      "title": "Measure ordinary and worst available game turns",
+      "description": "Use stock disposable saves, a fresh opening and the busiest clean fleet available. Time End Turn until the next interactive decision. Record the reported 600–900 second wait if seen. Document shorter waits and what remains unreproduced.",
+      "deliverable": "Clean baseline by fleet size, mode, conflict, build, hardware and stage, including an explicit result for the reported delay.",
       "kind": "Engineering",
       "priority": "P0",
       "size": "M",
@@ -748,9 +838,9 @@
       "assignee": "",
       "status": "Ready",
       "criteria": [
-        "Separate loading and player prompts from settlement",
-        "Retain wall-clock and phase totals for five or more repeats",
-        "Report median, range and failures"
+        "Record cold timing separately, then at least five warm repeats per ordinary and heavy case from the same copies",
+        "Split time in prompts, load/save, active phases, waits and unattributed intervals without double counting",
+        "Publish raw sample counts, median, range, worst, failures and any unavailable late-game workload. Never extrapolate from the historical 29-turn trace."
       ],
       "checks": [
         false,
@@ -759,11 +849,14 @@
       ],
       "gate": "",
       "passed": false,
-      "note": "",
+      "note": "Historical lead only. ManageFleet was 158.745 s of 214.595 across 29 turns, with one 54.760 s peak total. Manual timings may start alongside PERF-08. Preserve slow and failed attempts.",
       "requires": [
         "PERF-01"
       ],
-      "related": [],
+      "related": [
+        "PERF-08",
+        "PERF-09"
+      ],
       "files": [
         "Timers",
         "Timings",
@@ -781,13 +874,13 @@
       "priority": "P0",
       "size": "S",
       "scope": "Performance",
-      "owner": "QA",
+      "owner": "PERF",
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Match years, nations and fleet scale",
-        "Record retries and failed builds",
-        "Compare design diversity and ship availability"
+        "Match at least three starts per mode, holding shared designs, difficulty, era and fleet scale fixed. Label unmatched inputs observational",
+        "Separate setup, months 1–15 and 16–30 and count generation failures, refits and retries where visible",
+        "Compare waits, available ships, class diversity, ready tonnage and cash. Report quality and performance costs together"
       ],
       "checks": [
         false,
@@ -798,9 +891,14 @@
       "passed": false,
       "note": "",
       "requires": [
-        "PERF-02"
+        "PERF-02",
+        "PERF-08"
       ],
-      "related": [],
+      "related": [
+        "PERF-09",
+        "PERF-10",
+        "PERF-20"
+      ],
       "files": [
         "Campaign",
         "Timers"
@@ -810,8 +908,8 @@
     {
       "id": "PERF-04",
       "epic": "PERF",
-      "title": "Time AI work by nation and operation",
-      "description": "Distinguish design retries, refit candidates, repeated fleet scans, naval finance totals, allocations and main-thread waiting.",
+      "title": "Locate the actual wait by phase, nation and operation",
+      "description": "Profile the dominant measured interval first. Separate CPU, waits and I/O. In fleet work distinguish generated, predefined, refit, failed retries, scans, finance recomputation and allocations. Log reason counts without touching holdouts.",
       "deliverable": "A profile of the slowest turn with instrumentation overhead.",
       "kind": "Engineering",
       "priority": "P0",
@@ -821,22 +919,44 @@
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Measure time and count per nation and subsystem",
-        "Quantify overhead with tracing off",
-        "Explain at least 90% of the captured slow phase or list gaps"
+        "Measure exclusive time and counts without double counting nested work. Include waits outside game timers",
+        "Compare matched tracing-off/on runs, quantify overhead and identify information unavailable without a probe",
+        "Attribute at least 90% of the slow interval before optimizing it. Otherwise record the gap and leave profiling open"
       ],
       "checks": [
         false,
         false,
         false
       ],
-      "gate": "",
+      "gate": "An attributed, reproducible bottleneck and a measured overhead bound justify the next experiment.",
       "passed": false,
       "note": "",
       "requires": [
-        "PERF-02"
+        "PERF-02",
+        "PERF-08",
+        "REL-01"
       ],
-      "related": [],
+      "related": [
+        "REL-11",
+        "PERF-09",
+        "PERF-10",
+        "PERF-11",
+        "SIM-08",
+        "SIM-09",
+        "ECO-15",
+        "PERF-12",
+        "PERF-13",
+        "PERF-14",
+        "EXP-15",
+        "PERF-15",
+        "PERF-16",
+        "PERF-17",
+        "PERF-19",
+        "PERF-20",
+        "PERF-21",
+        "PERF-22",
+        "ECO-22"
+      ],
       "files": [
         "Campaign",
         "Timers"
@@ -846,9 +966,9 @@
     {
       "id": "PERF-05",
       "epic": "PERF",
-      "title": "Eliminate repeated fleet evaluations",
-      "description": "Use the profile to select redundant work. Reuse immutable totals within a phase and invalidate on each order or ship state change.",
-      "deliverable": "A removable single-thread candidate and equivalence checks.",
+      "title": "Test a serial fix for the dominant repeated work",
+      "description": "Start with the measured dominant path. If repeated fleet evaluation is material, compare phase-local immutable reuse with recomputation. When another cost dominates, test that cause first or record why it is unsafe.",
+      "deliverable": "A reversible serial change, or a measured rejection and preserved stock baseline.",
       "kind": "Engineering",
       "priority": "P1",
       "size": "M",
@@ -857,9 +977,9 @@
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Demonstrate fewer calls on the same input",
-        "Preserve decisions and random draw order",
-        "Compare median and tail costs"
+        "Demonstrate the redundant calls and time saved or document a no-go with an attributable cost",
+        "Test invalidation after orders, funds, ship status, technology and refit changes with identical choices, RNG and cash",
+        "Compare short and slow turns, tracing off, with reload and rollback. Keep the fastest equivalent serial control"
       ],
       "checks": [
         false,
@@ -870,9 +990,28 @@
       "passed": false,
       "note": "",
       "requires": [
-        "PERF-04"
+        "PERF-04",
+        "PERF-15",
+        "PERF-16",
+        "PERF-17",
+        "PERF-18",
+        "PERF-19",
+        "PERF-20",
+        "PERF-21",
+        "PERF-22"
       ],
-      "related": [],
+      "related": [
+        "PERF-13",
+        "PERF-14",
+        "PERF-15",
+        "PERF-16",
+        "PERF-17",
+        "PERF-18",
+        "PERF-19",
+        "PERF-20",
+        "PERF-21",
+        "PERF-22"
+      ],
       "files": [
         "Campaign"
       ],
@@ -881,9 +1020,9 @@
     {
       "id": "PERF-06",
       "epic": "PERF",
-      "title": "Benchmark parallel AI calculations safely",
-      "description": "Estimate the fraction suitable for workers. Use immutable snapshots and pure scoring. Keep Unity calls, shared mutations and deterministic application on the main thread.",
-      "deliverable": "Serial vs 2 and 4 workers including snapshot and merge costs.",
+      "title": "Decide whether worker threads beat the serial control",
+      "description": "Bound the independent share and the maximum end-to-end gain after scheduling, copying and merging. Keep Unity calls, mutable state, shared random draws and final application on the main thread. Use only pure scoring from immutable snapshots.",
+      "deliverable": "A measured go or no-go decision for parallel work, plus the serial fallback.",
       "kind": "Engineering",
       "priority": "P1",
       "size": "L",
@@ -892,9 +1031,9 @@
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Prove stable order, RNG and output hashes over repeated trials",
-        "Measure overhead, memory and speed on short and long turns",
-        "Retain serial fallback and reject slower variants"
+        "Screen measured independent work and overhead. Reject infeasible workers with a quantitative explanation",
+        "If viable compare 1, 2 and 4 workers including snapshot, sort, merge, memory and small-job costs",
+        "Reject stale results and preserve deterministic order, decisions, RNG and output hashes across repeats. Reject any unsafe or slower candidate"
       ],
       "checks": [
         false,
@@ -905,9 +1044,16 @@
       "passed": false,
       "note": "",
       "requires": [
-        "PERF-04"
+        "PERF-04",
+        "PERF-05"
       ],
-      "related": [],
+      "related": [
+        "PERF-15",
+        "PERF-17",
+        "PERF-18",
+        "PERF-19",
+        "PERF-21"
+      ],
       "files": [
         "Campaign"
       ],
@@ -923,20 +1069,20 @@
       "priority": "P1",
       "size": "M",
       "scope": "Performance",
-      "owner": "QA",
+      "owner": "PERF",
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Use at least 30 comparable samples for p95",
-        "Check designs, order totals, finances and save reload",
-        "Publish median, p95, worst case and variance"
+        "Use at least 30 paired boundaries per reported p95 cohort on the same saves and hardware, separating ordinary and slow turns",
+        "Compare median, p95, worst, variance and failures. Predeclare a short-turn noise allowance and rule out a regression",
+        "Require matching designs, decisions, orders, readiness, ledger and reload. Report rejected variants and a serial winner if appropriate"
       ],
       "checks": [
         false,
         false,
         false
       ],
-      "gate": "Proposed target of 2× median improvement on slow turns with no unexplained outcome drift.",
+      "gate": "Proposed target of at least 2× faster median on slow game turns with no new ordinary-turn regression, hidden skips or strategic drift. A no-go for threads is acceptable. A performance claim requires measured gains.",
       "passed": false,
       "note": "",
       "requires": [
@@ -945,7 +1091,9 @@
         "PERF-06",
         "REL-01"
       ],
-      "related": [],
+      "related": [
+        "PERF-12"
+      ],
       "files": [
         "Timings",
         "Campaign"
@@ -956,19 +1104,19 @@
       "id": "REL-01",
       "epic": "REL",
       "title": "Build a reversible playtest environment",
-      "description": "Separate the game install, original saves and opt-in test copies. Detect unsupported builds and keep both experiment flags off by default.",
+      "description": "Prepare rollback independently of balance tuning and profiling. Keep stock runs pristine. Separate private test profiles, disposable saves and independently disabled tracing, timing, economy and interface changes.",
       "deliverable": "Private test procedure and rollback rehearsal.",
       "kind": "Engineering",
-      "priority": "P1",
+      "priority": "P0",
       "size": "M",
       "scope": "Playtest",
       "owner": "DEV",
       "assignee": "",
-      "status": "Backlog",
+      "status": "Ready",
       "criteria": [
-        "Verify copies before launch",
-        "Test disable and reload on a disposable campaign",
-        "Exclude proprietary files, saves and logs from Git"
+        "Verify supported build and private copies before any instrumentation",
+        "Disable every change and reload a disposable save, checking originals and settings remain unchanged",
+        "Reject unsupported versions and exclude game files, saves and logs from Git"
       ],
       "checks": [
         false,
@@ -979,10 +1127,11 @@
       "passed": false,
       "note": "",
       "requires": [
-        "ECO-03",
-        "PERF-02"
+        "RULE-01"
       ],
-      "related": [],
+      "related": [
+        "ECO-17"
+      ],
       "files": [
         "Guide",
         "Campaign"
@@ -993,19 +1142,19 @@
       "id": "REL-02",
       "epic": "REL",
       "title": "Run a combined campaign regression",
-      "description": "Compare stock, economy only, performance only and combined changes. Verify interaction between faster fleet decisions and available cash.",
+      "description": "Use the same private campaign boundaries for stock, economy only, speed only and both. Overlay any separately approved interface change on a matched pair. Deferred features remain off.",
       "deliverable": "Release checklist with known limits and rollback instructions.",
       "kind": "Engineering",
       "priority": "P2",
       "size": "L",
-      "scope": "Playtest",
-      "owner": "QA",
+      "scope": "Regression",
+      "owner": "DEV",
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Complete a multi-year campaign segment with conflict and reload",
-        "Compare p95, solvency, research and ship count for all four arms",
-        "Document incompatible builds and verify clean removal"
+        "Include multiple years, a loss, a design decision, recovery and a verified reload on each arm",
+        "Report ordinary and slow p95, fleet workload, milestone dates, strategic choices, AI, cash and interactions of the arms",
+        "Verify originals and clean removal. Limit approval to supported builds and approved components, documenting all drift and remaining risks"
       ],
       "checks": [
         false,
@@ -1016,9 +1165,10 @@
       "passed": false,
       "note": "",
       "requires": [
+        "SIM-06",
         "BAL-04",
         "PERF-07",
-        "SIM-05"
+        "DES-07"
       ],
       "related": [],
       "files": [
@@ -1233,8 +1383,9 @@
       "passed": false,
       "note": "",
       "requires": [
-        "WORLD-03",
-        "NAVY-04"
+        "CORE-04",
+        "EXP-02",
+        "PROOF-09"
       ],
       "related": [],
       "files": [
@@ -1348,9 +1499,23 @@
         "RULE-02",
         "ECO-04",
         "WORLD-01",
-        "RULE-06"
+        "RULE-06",
+        "ECO-03",
+        "RULE-08",
+        "ECO-16",
+        "RULE-09",
+        "ECO-18",
+        "RULE-10"
       ],
-      "related": [],
+      "related": [
+        "SIM-10",
+        "ECO-12",
+        "RULE-08",
+        "ECO-16",
+        "RULE-09",
+        "ECO-18",
+        "RULE-10"
+      ],
       "files": [
         "Economy",
         "Audit"
@@ -1385,9 +1550,19 @@
       "note": "",
       "requires": [
         "RULE-02",
-        "ECO-05"
+        "ECO-05",
+        "ECO-03",
+        "RULE-07",
+        "RULE-08",
+        "RULE-11"
       ],
-      "related": [],
+      "related": [
+        "ECO-13",
+        "RULE-08",
+        "RULE-09",
+        "RULE-11",
+        "SIM-11"
+      ],
       "files": [
         "Economy",
         "Model"
@@ -1408,9 +1583,9 @@
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Trace a ship across at least three states",
-        "Sum category charges to the reported national total",
-        "Exclude sunk and scrapped hulls and prevent a transition month from being billed twice"
+        "Match observed charges through at least three ship states including a pause and return to service",
+        "Sum vessel and national bills against clean invoices above and below capacity",
+        "Reconcile work progress, crew and yard commitments on transition without double billing sunk or removed ships"
       ],
       "checks": [
         false,
@@ -1419,13 +1594,23 @@
       ],
       "gate": "",
       "passed": false,
-      "note": "campaign.industry adds the inferred shipyard installment and crew training ceiling. Tests cover 15 charges, completion, partial cancellation and crew weighting. Ship-specific maintenance, fuel, construction, refit and loss reconciliation are still open.\nFleet costs.cmd now itemizes eight vessel charges. In the 60-month test each vessel bill reconciles to fleet plus orders. The tests cover commissioning boundaries, pauses, simultaneous work, sunk and scrapped hulls. See research/fleet.md. Installed formula inference and supplied design quotes await clean validation.",
+      "note": "campaign.industry adds the inferred shipyard installment and crew training ceiling. Tests cover 15 charges, completion, partial cancellation and crew weighting. Ship-specific maintenance, fuel, construction, refit and loss reconciliation are still open.\nFleet costs.cmd now itemizes eight vessel charges. In the 60-month test each vessel bill reconciles to fleet plus orders. The tests cover commissioning boundaries, pauses, simultaneous work, sunk and scrapped hulls. See research/fleet.md. Installed formula inference and supplied design quotes await clean validation.\nUse ECO-07 as a falsification test. A counterexample changes the reference before any balance candidate is compared. Keep submarines and surface hulls distinct.",
       "requires": [
         "RULE-02",
         "ECO-06",
-        "NAVY-01"
+        "NAVY-01",
+        "ECO-07",
+        "ECO-03",
+        "ECO-17",
+        "ECO-19",
+        "RULE-12",
+        "SIM-11"
       ],
-      "related": [],
+      "related": [
+        "ECO-17",
+        "ECO-19",
+        "RULE-12"
+      ],
       "files": [
         "Campaign",
         "Economy"
@@ -1499,9 +1684,13 @@
       "requires": [
         "WORLD-01",
         "CORE-03",
-        "RULE-04"
+        "CORE-04",
+        "RULE-06",
+        "PROOF-09"
       ],
-      "related": [],
+      "related": [
+        "ECO-13"
+      ],
       "files": [
         "Guide"
       ],
@@ -1535,9 +1724,13 @@
       "note": "",
       "requires": [
         "WORLD-02",
-        "RULE-03"
+        "RULE-03",
+        "RULE-04"
       ],
-      "related": [],
+      "related": [
+        "ECO-12",
+        "RULE-10"
+      ],
       "files": [
         "Guide"
       ],
@@ -1550,16 +1743,16 @@
       "description": "Determine how research spending, crew training and yard projects change unlocks, trained personnel and available capacity. Include prerequisites and completion lags.\n\nRequirements R02, R06, R07.",
       "deliverable": "Progression and readiness history with named milestones.",
       "kind": "Engineering",
-      "priority": "P1",
+      "priority": "P0",
       "size": "L",
       "scope": "Campaign simulator",
       "owner": "DEV",
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Match an observed technology unlock and one yard expansion",
-        "Test zero funding, resumed funding and caps",
-        "A completed project affects eligibility only from its supported date"
+        "Match a dated named unlock, new eligibility, crew availability and yard expansion to clean examples",
+        "Test interruptions, restart, caps and a shortage with a fully funded control",
+        "Report operational dates, trained crew, unavailable hulls and the first usable month of each upgrade"
       ],
       "checks": [
         false,
@@ -1609,7 +1802,9 @@
       "requires": [
         "CORE-02"
       ],
-      "related": [],
+      "related": [
+        "PERF-12"
+      ],
       "files": [
         "Campaign",
         "Economy"
@@ -1648,7 +1843,9 @@
         "WORLD-04",
         "EXP-02"
       ],
-      "related": [],
+      "related": [
+        "SIM-08"
+      ],
       "files": [
         "Campaign",
         "Model"
@@ -1954,19 +2151,19 @@
       "id": "PROOF-02",
       "epic": "PROOF",
       "title": "Compare replayed months to independent game observations",
-      "description": "Use only opening state and known decisions as inputs. Score the expected next month separately. Record absolute and relative errors at the first differing phase.\n\nRequirements R02, R03, R11.",
+      "description": "Freeze the starting snapshot, build, scope, ordered player actions and known external inputs before loading observations. Score only predicted outputs. Keep a separate untouched campaign family for confirmation after any retuning.\n\nRequirements R02, R03, R11.",
       "deliverable": "Replay scorer, missing-field report and a deliberate error fixture.",
       "kind": "Engineering",
       "priority": "P0",
       "size": "M",
       "scope": "Campaign simulator",
-      "owner": "QA",
+      "owner": "DATA",
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "No expected result becomes an input to the calculation being scored",
-        "Detect a misplaced fee, a skipped event and a duplicated order",
-        "Fail a report with no observations, unsupported build or an unexplained material residual"
+        "Reject mismatched action values or order, changed inputs, stale builds, reused holdouts and empty evidence",
+        "Detect a shifted fee, skipped event and duplicate order, and report signed, absolute and relative errors by field at the first divergence",
+        "Show an independent clean example and distinguish supplied decisions from predicted outcomes with no credit for the former"
       ],
       "checks": [
         false,
@@ -1980,9 +2177,17 @@
         "PROOF-01",
         "ECO-03",
         "CORE-03",
-        "RULE-02"
+        "RULE-02",
+        "PROOF-09",
+        "PROOF-10",
+        "ECO-20"
       ],
-      "related": [],
+      "related": [
+        "ECO-14",
+        "PROOF-10",
+        "ECO-20",
+        "SIM-12"
+      ],
       "files": [
         "Audit",
         "Economy"
@@ -1999,13 +2204,13 @@
       "priority": "P0",
       "size": "L",
       "scope": "Campaign simulator",
-      "owner": "QA",
+      "owner": "DATA",
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Cover at least 12 withheld months spanning two nations and a wartime loss",
-        "Check discrete replay events exactly and monetary terms against the declared tolerances",
-        "Compare year 1, 5 and 10 trajectories and label unsupported horizons"
+        "Carry the independent finance comparison into a separate integrated test spanning peace, loss, blockade and recovery",
+        "Match dated discrete replay events and service, technology and crew milestones. Isolate any supplied encounters",
+        "Report years 1, 5 and 10 with signed errors, unsupported horizons and the first divergence by build and power"
       ],
       "checks": [
         false,
@@ -2019,9 +2224,6 @@
         "SIM-02",
         "SIM-05",
         "PROOF-02",
-        "RULE-03",
-        "RULE-04",
-        "RULE-05",
         "CORE-05",
         "WORLD-04"
       ],
@@ -2082,9 +2284,9 @@
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Include 30 or more comparable turn boundaries with identical scope",
-        "Verify serial and any worker outputs agree for every seed",
-        "Report total elapsed time, median, p95, peak memory and cold startup"
+        "Compare at least 30 paired automatic boundaries on the same build, machine, starts, decisions and modeled work",
+        "Match every seed against serial output, including setup and output costs and any missing strategic phases",
+        "Report total wall time, median, p95, cold startup, memory and the ratio of matched game time to simulator time"
       ],
       "checks": [
         false,
@@ -2093,7 +2295,7 @@
       ],
       "gate": "Proposed target of at least 10× less total automated time on matched work, with no lost validation coverage.",
       "passed": false,
-      "note": "research/ai-benchmark.json records three fresh and three warm runs for each horizon. The ten-power 1,200-month AI spending benchmark took a median 3.730 s fresh. All state and ledger hashes matched. No equivalent gameplay speedup, memory gate or release sign-off.\nresearch/fleet-benchmark.json records three fresh and three warm repeats per horizon. Ten powers, nine AI budgets, four British hulls and 1,200 months took 4.10 s median fresh, 2.91 ms p95 step and at most 105.3 MiB resident. All output hashes agreed. No equivalent live speedup claim.",
+      "note": "research/ai-benchmark.json records three fresh and three warm runs for each horizon. The ten-power 1,200-month AI spending benchmark took a median 3.730 s fresh. All state and ledger hashes matched. No equivalent gameplay speedup, memory gate or release sign-off.\nresearch/fleet-benchmark.json records three fresh and three warm repeats per horizon. Ten powers, nine AI budgets, four British hulls and 1,200 months took 4.10 s median fresh, 2.91 ms p95 step and at most 105.3 MiB resident. All output hashes agreed. No equivalent live speedup claim.\nThis is a simulator gate. The 14-process sweep parallelized separate worlds. Only PERF-07 can support a claim about shortening the wait inside the game.",
       "requires": [
         "PROOF-03",
         "CORE-04",
@@ -2117,13 +2319,13 @@
       "priority": "P1",
       "size": "L",
       "scope": "Campaign simulator",
-      "owner": "QA",
+      "owner": "DATA",
       "assignee": "",
       "status": "Backlog",
       "criteria": [
-        "Predeclare metrics, thresholds and seed sets before the holdout run",
-        "Report at least two nations, contrasting fleet sizes and three development strategies",
-        "Flag savings achieved by stopping progress, abandoning orders or removing decisions"
+        "Freeze metrics, decision thresholds, nation sets, seeds and unseen campaign families before scoring",
+        "Compare three strategies and two fleet sizes. Report uncertainty by independent campaign and separate ship, unlock, availability, losses and time to recover",
+        "Report missing milestones and censored runs. Separate replay accuracy from autonomous distributions and identify losses of viable choices"
       ],
       "checks": [
         false,
@@ -2137,9 +2339,12 @@
         "PROOF-03",
         "EXP-05",
         "BAL-03",
-        "EXP-11"
+        "EXP-11",
+        "EXP-13"
       ],
-      "related": [],
+      "related": [
+        "DES-08"
+      ],
       "files": [
         "Economy",
         "Holdout"
@@ -2175,6 +2380,7 @@
       "requires": [
         "PROOF-05",
         "PROOF-06",
+        "PROOF-08",
         "EXP-04",
         "EXP-12"
       ],
@@ -2194,7 +2400,7 @@
       "priority": "P0",
       "size": "M",
       "scope": "Campaign simulator",
-      "owner": "QA",
+      "owner": "DEV",
       "assignee": "",
       "status": "Backlog",
       "criteria": [
@@ -2478,7 +2684,9 @@
       "requires": [
         "EXP-10"
       ],
-      "related": [],
+      "related": [
+        "BAL-01"
+      ],
       "files": [],
       "pages": [],
       "id": "EXP-11"
@@ -2513,6 +2721,3170 @@
       "files": [],
       "pages": [],
       "id": "EXP-12"
+    },
+    {
+      "epic": "REL",
+      "title": "Sign and verify the staged Admiral simulator commit",
+      "description": "Commit the prepared simulator, economy study and board locally on main.",
+      "deliverable": "A signed Conventional Commit in the connected checkout.",
+      "kind": "Engineering",
+      "priority": "P1",
+      "size": "S",
+      "scope": "Project",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Done",
+      "criteria": [
+        "Confirm staged content and committer identity",
+        "Verify the GPG signature and the committed tree"
+      ],
+      "checks": [
+        true,
+        true
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "Signed local commit 3d5c9f9 on main covers 98 files. git verify-commit returned a good signature from the configured GPG key and committer. The committed tree matches the reviewed index and the working tree is clean. No push.",
+      "requires": [
+        "EXP-11",
+        "EXP-12"
+      ],
+      "related": [],
+      "files": [],
+      "pages": [],
+      "id": "REL-03"
+    },
+    {
+      "epic": "REL",
+      "title": "Review campaign requirements and the work queue",
+      "description": "Check the existing goals, blockers and acceptance tests against the completed study.",
+      "deliverable": "Requirements review with specific changes and retained gates.",
+      "kind": "Review",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Project",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Done",
+      "criteria": [
+        "Check all open tasks and dependencies",
+        "Resolve duplicate or ambiguous acceptance and protect independent evidence"
+      ],
+      "checks": [
+        true,
+        true
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "Read 66 cards and 125 prerequisites against requirements R01–R12 in docs/board/README.md and campaign/{score,fixtures,__main__}.py. Preserve all 29 completed records. SIM-02 needs RULE-03/04/05 and PROOF-02. Bind ordered actions in the forecast and reject leaked inputs. Separate independent financial, strategic and autonomous checks. Use SIM-03 for decision replay because NAVY-01 already owns the queue. Require real progress and a supported strict mode before SIM-06. Release and balance approval stay separate.",
+      "requires": [
+        "EXP-11",
+        "EXP-12"
+      ],
+      "related": [],
+      "files": [],
+      "pages": [],
+      "id": "REL-04"
+    },
+    {
+      "epic": "REL",
+      "title": "Review actual turn costs and parallel execution risks",
+      "description": "Separate historical game timing, fresh capture needs and independent simulator worlds.",
+      "deliverable": "An engineering sequence for measurement, safe changes and equivalence.",
+      "kind": "Review",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Project",
+      "owner": "PERF",
+      "assignee": "",
+      "status": "Done",
+      "criteria": [
+        "Identify what the timing evidence can support",
+        "Define the first measured optimization and validation gates"
+      ],
+      "checks": [
+        true,
+        true
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "Checked research/turns.csv, campaign.md, fleet-benchmark.json and tools/turn_budget.py. Historical fleet work was 158.745 of 214.595 s across 29 turns. Peak 54.760 s. Time from click to control on clean copies, including unattributed waits, even if 600–900 s is absent. Compare Fast/Mixed before and after month 15. Require reversible probes, attribution, serial reuse, then a measured worker decision with deterministic order and a fallback. Distinguish parallel worlds from in-game work. Require 30 matched boundaries per tail estimate and unchanged fleet decisions.",
+      "requires": [
+        "PERF-01",
+        "PROOF-04"
+      ],
+      "related": [],
+      "files": [],
+      "pages": [],
+      "id": "REL-05"
+    },
+    {
+      "epic": "REL",
+      "title": "Design the campaign around fleet decisions",
+      "description": "Review ship design, commissioning, combat consequences and recovery from a new commander through a long campaign.",
+      "deliverable": "A playable design proposal and tests for a compelling campaign.",
+      "kind": "Review",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Project",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Done",
+      "criteria": [
+        "Define the decisions, feedback and first playable scenario",
+        "Specify how to test interest, fairness and replay value"
+      ],
+      "checks": [
+        true,
+        true
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "Proposed the February repair from scenarios/coast.json. The player can meet a convoy escort deadline or deliver a flagship earlier. Show competing dates and yard bills before commitment, then trace the ship through service, loss, refit and retirement. Test unprompted choices, comprehension, recovery and reasons to replay with first-time players. No playtest or audience research is claimed. DES will carry the scenario, interface and playtest work. REL-08 records the design decisions.",
+      "requires": [
+        "EXP-11"
+      ],
+      "related": [],
+      "files": [],
+      "pages": [],
+      "id": "REL-06"
+    },
+    {
+      "epic": "REL",
+      "title": "Audit economic evidence for the design decisions",
+      "description": "Check the matched experiment cells and distinguish a good cash balance from a successful campaign.",
+      "deliverable": "Quantified recommendations and counterexamples tied to future experiments.",
+      "kind": "Review",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Project",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Done",
+      "criteria": [
+        "Verify the comparisons and their denominators",
+        "Separate simulator findings from hypotheses requiring clean play"
+      ],
+      "checks": [
+        true,
+        true
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "Recalculated matched trial counts from study/campaigns.sqlite, cross-checked analysis/arms.csv and audit.json. At 101% load and fixed research 17,294 vs 10,739 of 19,440 had a negative month. Gradual avoided 6,555 with zero reversals, identical research payments and a 7.9 month earlier first ship. At 95% no difference. At 150% still 17,240 negative. Under gradual, the buffer interrupted research in 54,839/58,320. At 60% fleet pressure with blockade all 4,860 fixed/gradual runs went negative. AI spending combines four channels. Keep baseline, verify yard discontinuity and test recovery before tuning. Generated experiments only.",
+      "requires": [
+        "EXP-10"
+      ],
+      "related": [],
+      "files": [],
+      "pages": [],
+      "id": "REL-07"
+    },
+    {
+      "epic": "REL",
+      "title": "Publish the reviewed roadmap in Ridgeline",
+      "description": "Integrate requirements, game development, campaign design and economic findings into the existing work queue.",
+      "deliverable": "An updated board, design brief and traceable next steps in the project.",
+      "kind": "Review",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Project",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Done",
+      "criteria": [
+        "Revise the existing tasks and add missing work with dependencies",
+        "Verify stored tasks, statuses and reproducible project files",
+        "Export validated backups and document the next decisions"
+      ],
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "Integrated REL-04 through REL-07 in the existing board. Reviewed all 66 prior tasks. The resulting plan has 86 cards, 12 epics and 190 prerequisites. No tasks deleted. See research/first-orders.md and research/campaign-simulator.md. The native snapshot and Ridgeline export are separate. Fresh calibration, turn capture, rollback preparation and the first design preview remain open. No gameplay change or live speedup claimed.",
+      "requires": [
+        "REL-04",
+        "REL-05",
+        "REL-06",
+        "REL-07"
+      ],
+      "related": [],
+      "files": [],
+      "pages": [],
+      "id": "REL-08"
+    },
+    {
+      "epic": "DES",
+      "title": "Replay the February repair as a first fleet decision",
+      "description": "Compare protecting the flagship with releasing an escort first. Show the costs, crew and service dates on the same opening.",
+      "deliverable": "A repeatable six-run comparison and a local interactive design brief.",
+      "kind": "Game design",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Campaign design",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Done",
+      "criteria": [
+        "Compare three schedules under both yard rules and reproduce each result",
+        "Check the other nation, milestones, spending and crew from the monthly records",
+        "Make the two objectives and trade-offs visible and label the synthetic limits"
+      ],
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "scripts/first_orders.py and research/first-orders.md reproduce three fictional schedules under two yard rules. All six cases repeated with identical monthly, vessel and state traces, including the same 60-month Islands control ledger. Two solvent plans have two usable ships at month 18. One screens the convoy at month 13, the other delivers Gull for month 19. Both reach three ships and 70 reserve crew by month 30. Under continuous work the two February vessel bills are $24.32m and $12.46m. All three tests in tests/test_first_orders.py passed. Open the standalone February repair brief or regenerate it with --html. The objectives are proposed checks. No real player session or live game result.",
+      "requires": [
+        "REL-06",
+        "REL-07",
+        "NAVY-01"
+      ],
+      "related": [],
+      "files": [],
+      "pages": [],
+      "id": "DES-01"
+    },
+    {
+      "epic": "REL",
+      "title": "Verify the revised board and fresh checkout",
+      "description": "Keep the local SQL board, project template and simulator guide consistent while preserving work already done.",
+      "deliverable": "Regression checks for the roadmap, migration, historical work and live readback.",
+      "kind": "Engineering",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Project",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Done",
+      "criteria": [
+        "Verify the dependency graph, role labels and release gates",
+        "Check existing assignments, statuses, evidence, conflict handling and upgrade idempotence",
+        "Run the tests and compare the template to the stored tasks"
+      ],
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "Verified the revised docs/board/seed.json with disposable SQL boards, Ridgeline validation, historical upgrades, conflict checks and the regression suite. The simulator graph has 56 cards including the goal. Historical work and original assignments were preserved. See tests/test_board.py and scripts/plan_api.py.",
+      "requires": [
+        "REL-04",
+        "REL-05",
+        "REL-06",
+        "REL-07"
+      ],
+      "related": [],
+      "files": [],
+      "pages": [],
+      "id": "REL-09"
+    },
+    {
+      "epic": "ECO",
+      "title": "Measure the shipyard bill just above capacity",
+      "description": "Hold an existing build constant. Add, pause and resume a repair or refit. Is the inferred discontinuity in both work time and monthly cost real? Keep transport capacity separate from yard workload.",
+      "deliverable": "Clean invoice and progress table with an accept, reject or inconclusive verdict on the inferred yard rule.",
+      "kind": "Investigation",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Match 99%, 100% and 101% or the closest feasible loads and record exact active tons, effective limit, port adjustment and quote",
+        "Compare both sides with a no-repair control and trace the first paused invoice, maintenance and remaining work",
+        "Separate cost and duration residuals, rounding and spillover on the unchanged hull. Document unreachable boundaries"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "The data distinguish a real discontinuity from a changing fleet mix, or the rule remains unverified.",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-02",
+        "NAVY-01"
+      ],
+      "related": [
+        "ECO-14",
+        "EXP-15",
+        "ECO-17",
+        "ECO-19",
+        "RULE-12",
+        "ECO-20",
+        "ECO-21"
+      ],
+      "files": [
+        "Economy",
+        "Guide"
+      ],
+      "pages": [],
+      "id": "ECO-07"
+    },
+    {
+      "epic": "ECO",
+      "title": "Separate the four AI budget decisions",
+      "description": "The strategy study changed research, training, transport and yard spending together. Reconstruct the actual order of decisions at positive, zero and negative funds. Compare identical starting commitments.",
+      "deliverable": "Per-channel response curves and clean examples, with the limits of inaccessible AI state marked.",
+      "kind": "Investigation",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Vary one decision at a time against fixed controls and the combined case, checking 0.3% versus 30%",
+        "Separate seat, nation and difficulty. Check Easy and Normal and count repeated seats within each world",
+        "Follow expansion start, installments, cancellation and completion. Report readiness and stalled expansions alongside cash"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-02",
+        "EXP-11"
+      ],
+      "related": [
+        "ECO-11"
+      ],
+      "files": [
+        "Guide"
+      ],
+      "pages": [],
+      "id": "ECO-08"
+    },
+    {
+      "epic": "PROOF",
+      "title": "Enforce verified scope in strict runs",
+      "description": "The CLI currently refuses every --strict run. Define coverage by build, mode, mandatory term, date range and horizon. Bind results to independent evidence, version and scenario identity. Requirements R02, R07, R11.",
+      "deliverable": "A strict-mode coverage report with positive and rejection tests and no silent fallback.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Campaign simulator",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Pass a real independently qualified replay for its exact supported scope and reproduce its manifest",
+        "Reject unverified terms, stale or altered evidence and unsupported starts including unresolved Russia 1930/1940",
+        "Reject estimates or supplied outcomes for mandatory predictive fields, and report missing coverage without changing ordinary experimental mode"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "No blanket success flag. Replay evidence alone cannot qualify autonomous runs.",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PROOF-03",
+        "PROOF-06"
+      ],
+      "related": [
+        "PROOF-09"
+      ],
+      "files": [
+        "Guide"
+      ],
+      "pages": [],
+      "id": "PROOF-08"
+    },
+    {
+      "epic": "PERF",
+      "title": "Prepare repeatable end-turn timing capture",
+      "description": "Prepare an unmodified capture sheet and parser for the wait a player actually sees. Keep the wall clock independent of game phase timers. Record hardware, build and workload with sanitized identities.",
+      "deliverable": "A repeatable timing protocol, importable rows and synthetic parser tests.",
+      "kind": "Measurement",
+      "priority": "P0",
+      "size": "S",
+      "scope": "Performance",
+      "owner": "PERF",
+      "assignee": "",
+      "status": "Ready",
+      "criteria": [
+        "Record End Turn, prompts, load/save, return of control, idle gaps, phase counts, retries and failure reasons",
+        "Test complete, overlapping, repeated, missing and truncated timer blocks. Keep incomplete and censored waits visible",
+        "Replay the 29 historical turns as a parser check only and report unassigned wall time separately"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-01"
+      ],
+      "related": [
+        "PERF-02"
+      ],
+      "files": [
+        "Timings",
+        "Timers",
+        "Campaign"
+      ],
+      "pages": [],
+      "id": "PERF-08"
+    },
+    {
+      "epic": "EXP",
+      "title": "Separate slow construction from a failed strategy",
+      "description": "At fixed research with gradual yard costs both ships arrived within five years in 60.17% of 1890 runs and 34.94% of 1940 runs. Separate the deadline, quote, start year, work duration and rejected proposals. Requirements R07, R10, R11.",
+      "deliverable": "Matched 60 and 120 month comparison with time to first and second delivery, work outstanding and rejection reasons.",
+      "kind": "Analysis",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Campaign simulator",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Ready",
+      "criteria": [
+        "Run the same seeds, quote assumptions and shocks at both horizons. Check identical first 60 months for each pair",
+        "Count ships still building separately from never ordered, rejected, lost or cancelled. Report missing milestones as censored",
+        "Compare eras at equal work duration as a sensitivity test and show results by nation, load and fleet pressure without treating seats as independent"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "EXP-11"
+      ],
+      "related": [],
+      "files": [
+        "Guide"
+      ],
+      "pages": [],
+      "id": "EXP-13"
+    },
+    {
+      "epic": "BAL",
+      "title": "Test yard costs without removing capacity pressure",
+      "description": "Only after the reference is checked, compare unchanged yards, advance warnings or rescheduling and an isolated gradual rule. If stock has no jump, reject this change and keep the lower-risk timing explanation.",
+      "deliverable": "A paired cost, progress and completion comparison with a documented go or no-go.",
+      "kind": "Experiment",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Use both sides of the observed limit plus 95%, 101% and 150%. Keep other charges, actions and draws fixed",
+        "Check a small yard, a large fleet, refits, paused repairs and pause cycling. Require a below-limit no-change control",
+        "Retain a cost to sustained overload. Reject free capacity, duplicate bills and improvements bought by suppressed readiness or research"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-07",
+        "RULE-05",
+        "SIM-02",
+        "EXP-11"
+      ],
+      "related": [
+        "SIM-11"
+      ],
+      "files": [
+        "Guide"
+      ],
+      "pages": [],
+      "id": "BAL-05"
+    },
+    {
+      "epic": "BAL",
+      "title": "Make blockades costly and recovery possible",
+      "description": "In the simplified study war boosts budget while combat losses are omitted. Under 60% fleet pressure all 4,860 fixed/gradual blockade cases went negative. Test damaged ships, trade disruption and demobilization before rewarding war or increasing income.",
+      "deliverable": "Paired peace, war, blockade, loss and postwar ledgers with viable recovery actions and a failure boundary.",
+      "kind": "Experiment",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Separate the war allocation from lost transport income, direct bills, repairs, crew losses and return to peace",
+        "Compare deferral, mothballing, repair and replacement at three fleet burdens in two powers. Track unrecovered cases at the horizon",
+        "Measure time to restored coverage, next usable upgrade, first positive recurring balance and debt depth. Check neither endless war nor scrapping everything dominates"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "BAL-03",
+        "NAVY-04",
+        "WORLD-03",
+        "RULE-04",
+        "BAL-08",
+        "BAL-09",
+        "BAL-10",
+        "BAL-11"
+      ],
+      "related": [
+        "BAL-08",
+        "DES-09",
+        "DES-10",
+        "BAL-09",
+        "BAL-10"
+      ],
+      "files": [
+        "Guide"
+      ],
+      "pages": [],
+      "id": "BAL-06"
+    },
+    {
+      "epic": "DES",
+      "title": "Show what a new order displaces before committing",
+      "description": "Prototype the first decision in a skippable planning panel. Keep the player’s design and spending controls. Preview the escort and flagship objectives side by side before choosing a course. Use research/first-orders.md as the brief.",
+      "deliverable": "A low-fidelity order preview, confirmation, rejection and next-month report for the fictional repair.",
+      "kind": "Game design",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Campaign design",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Ready",
+      "criteria": [
+        "Show active versus available tons, monthly vessel bill, closing cash, crew, ready dates and assumptions before confirming",
+        "Allow compare, cancel and back without changing orders. Explain the first binding limit and one affordable alternative",
+        "Trace a changed date to its cause on the next turn. Check keyboard, visible focus, readable contrast, small and wide screens and hints off"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "DES-01"
+      ],
+      "related": [],
+      "files": [
+        "Guide"
+      ],
+      "pages": [],
+      "id": "DES-02"
+    },
+    {
+      "epic": "DES",
+      "title": "Simulate the first command with limited information",
+      "description": "Replay paired ledger and preview decisions under the same goals, orders and losses. Restrict choices to information visible before commitment. Compare bounded policies, adequate information and simple controls. Test both objectives and recovery without recruiting players.",
+      "deliverable": "Reproducible decision experiment with first orders, forecast errors, realized cash and mission trade-offs, failures and retests. No participant data.",
+      "kind": "Game design",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Campaign design",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Compare like starts, goals, schedules and random draws across both views. Verify hidden outcomes cannot leak into decisions",
+        "Measure forecast mistakes, avoidable failures, passive months and changed orders after an objective switch. Keep repeats separate from unique situations",
+        "Stress assumptions and repair a measurable failure if present. Report residual uncertainty without drawing conclusions about human enjoyment or retention"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "DES-02"
+      ],
+      "related": [
+        "BAL-07",
+        "QA-04",
+        "DES-08"
+      ],
+      "files": [
+        "Guide"
+      ],
+      "pages": [],
+      "id": "DES-03"
+    },
+    {
+      "epic": "DES",
+      "title": "Follow a player-designed class through its first loss",
+      "description": "Make hull design matter after launch. Connect a named class to range, crew, escort or deterrence duty, a recorded setback and a useful new technology. Use the same named ships when a later decision arrives.",
+      "deliverable": "A playable scenario specification and tested event trace from design to return, replacement or retirement.",
+      "kind": "Scenario design",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Campaign design",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Compare two designs with different range, crew and roles. Show which mission each can actually cover",
+        "Apply recorded loss or damage exactly once. Offer repair, refit or replacement with visible time away and an interim defense",
+        "Carry dates, missed objective and service history forward. Recheck supply and availability on reload with no unearned cash or automatic victory"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "DES-02",
+        "WORLD-04",
+        "NAVY-03",
+        "NAVY-04"
+      ],
+      "related": [],
+      "files": [
+        "Guide"
+      ],
+      "pages": [],
+      "id": "DES-04"
+    },
+    {
+      "epic": "DES",
+      "title": "Keep peace, rivalry and the late fleet interesting",
+      "description": "Use visible rival deployments, route access and changing technology to create decisions between wars. Replace routine confirmations with an optional summary. Surface a response before a crisis becomes irreversible.",
+      "deliverable": "Two contrasting doctrines across opening, midgame recovery and late modernization, with a second-campaign variation.",
+      "kind": "Game design",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Campaign design",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Give both a small and a large power a peacetime decision between refitting a veteran and building a counter to a visible threat",
+        "Change rival posture or port access with the same budget. Show at least two viable responses and the cost of declining",
+        "Track decisions, compulsory interruptions, passive months and operational roles. Preserve choice to pause and inspect the ledger and fleet history"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "DES-04",
+        "WORLD-03",
+        "NAVY-02",
+        "BAL-06"
+      ],
+      "related": [],
+      "files": [
+        "Guide"
+      ],
+      "pages": [],
+      "id": "DES-05"
+    },
+    {
+      "epic": "DES",
+      "title": "Test the next decision after a setback",
+      "description": "Compare the same setbacks with a fleet history and with a plain report. Pair each policy and starting state. Check that the visible record identifies the ship, duty, setback, alternatives and consequences.",
+      "deliverable": "Matched recovery and modernization paths by doctrine, including failed decisions, blocked actions, interruptions and affordable alternatives.",
+      "kind": "Game design",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Campaign design",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Measure the first affordable recovery, subsequent refit and passive months for both doctrines. Count unique starts and repeated decisions separately",
+        "Use only visible information to select a response, compare with attainable alternatives and test whether changing objectives changes orders",
+        "Retest any dominant plan, misleading forecast or forced dead end. Separate outcomes controlled by the rules from those controlled by the policy"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "Two viable strategies have distinct uses. Record affordable responses after a setback, residual failures and sensitivity to policy assumptions. Keep human experience unmeasured.",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "DES-03",
+        "DES-05",
+        "DES-08",
+        "DES-09",
+        "DES-10"
+      ],
+      "related": [
+        "DES-08",
+        "DES-09",
+        "DES-10"
+      ],
+      "files": [
+        "Guide"
+      ],
+      "pages": [],
+      "id": "DES-06"
+    },
+    {
+      "epic": "DES",
+      "title": "Decide whether the campaign preview is ready for integration",
+      "description": "Evaluate the smallest reversible preview with simulated decisions. Keep the original interface available. Check fixed-order parity separately from choices made with new information.",
+      "deliverable": "An automated stock-versus-preview comparison at constant rules or a documented decision to defer integration.",
+      "kind": "Engineering",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Campaign design",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "If feasible compare an isolated preview on and off, keeping outcomes fixed for identical orders and excluding hidden subsidies",
+        "Compare forecast errors, changed orders, passive months and recovery under paired policies. Check back, skip, reload and full removal",
+        "Give an adopt, revise or defer decision with evidence and unresolved risks. A deferred feature stays off"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "DES-06",
+        "BAL-04",
+        "REL-01"
+      ],
+      "related": [],
+      "files": [
+        "Guide"
+      ],
+      "pages": [],
+      "id": "DES-07"
+    },
+    {
+      "epic": "QA",
+      "title": "Check team boundaries before integration",
+      "description": "Review ready work, dependencies, file ownership, definitions and test data before work converges. The QA role reviews and reports. Implementers own changes and fixes.",
+      "deliverable": "An initial check of shared interfaces, test data and implementation responsibilities.",
+      "kind": "Review",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Project",
+      "owner": "QA",
+      "assignee": "Independent QA",
+      "status": "Ready",
+      "criteria": [
+        "Identify shared boundaries, possible conflicts and the evidence required per card",
+        "Record explicit owners for any corrections without editing their implementation"
+      ],
+      "checks": [
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "REL-08",
+        "REL-09"
+      ],
+      "related": [],
+      "files": [],
+      "pages": [],
+      "id": "QA-01"
+    },
+    {
+      "epic": "QA",
+      "title": "Independently review the first implementation batch",
+      "description": "Recheck the time capture, planning preview, experiment and live evidence process together. Reconcile any conflicting assumptions about strategic state, elapsed time and synthetic inputs. Return corrections to the responsible owner.",
+      "deliverable": "Findings, disposition, verification and outstanding live evidence in the card notes.",
+      "kind": "Review",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Project",
+      "owner": "QA",
+      "assignee": "Independent QA",
+      "status": "Ready",
+      "criteria": [
+        "Review the work in isolation and together, including reproducibility and negative cases",
+        "Verify fixes or retain named blockers for unresolved issues",
+        "Confirm that the accepted implementation matches its tests and recorded evidence"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "REL-08",
+        "REL-09"
+      ],
+      "related": [
+        "QA-04"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "QA-02"
+    },
+    {
+      "epic": "QA",
+      "title": "Complete the Admiral Dreadnoughts board",
+      "description": "Verify the campaign simulator, game balance, player decisions and turn speed against their release criteria. Record technical failures, missing clean evidence and rollback results.",
+      "deliverable": "All delivery work complete, with independent release evidence, a verified rollback and a current board.",
+      "kind": "Goal",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Project",
+      "owner": "QA",
+      "assignee": "Independent QA",
+      "status": "Backlog",
+      "criteria": [
+        "Verify the integrated build and resolve outstanding technical defects before sign-off",
+        "Check the separate clean simulation, campaign balance, player design and game speed gates",
+        "Reconcile independent QA findings and record final evidence and rollback status"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "No unfinished delivery cards, unsupported passes or unresolved cross-team conflicts.",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "QA-01",
+        "QA-02",
+        "REL-02",
+        "REL-10",
+        "REL-03",
+        "ECO-09",
+        "REL-11",
+        "ECO-10",
+        "PERF-09",
+        "REL-12",
+        "PERF-10",
+        "PERF-11",
+        "SIM-08",
+        "SIM-09",
+        "SIM-10",
+        "REL-13",
+        "EXP-14",
+        "REL-14",
+        "BAL-07",
+        "ECO-11",
+        "ECO-12",
+        "QA-04",
+        "DES-08",
+        "ECO-13",
+        "ECO-14",
+        "ECO-15",
+        "PERF-12",
+        "PERF-13",
+        "PERF-14",
+        "EXP-15",
+        "ECO-21",
+        "ECO-22"
+      ],
+      "related": [],
+      "files": [],
+      "pages": [],
+      "id": "QA-03"
+    },
+    {
+      "epic": "REL",
+      "title": "Keep the project goal and independent QA on fresh boards",
+      "description": "Keep technical QA, integration tests and release criteria in the portable template. Preserve local assignments, progress and evidence on upgrades. Keep clean-play observations private.",
+      "deliverable": "Upgrade path, dependency audit, round-trip and regression checks, portable progress export.",
+      "kind": "Engineering",
+      "priority": "P1",
+      "size": "S",
+      "scope": "Project",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Fresh and upgraded templates contain the QA epic, all delivery cards and the project goal",
+        "The live plan upgrades with no loss of work and no unexpected API writes",
+        "Verify the combined tests and an export without private inputs"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "REL-09",
+        "QA-01"
+      ],
+      "related": [],
+      "files": [],
+      "pages": [],
+      "id": "REL-10"
+    },
+    {
+      "epic": "ECO",
+      "title": "Isolate same-month budget changes after a stock reload",
+      "description": "Compare budget forecasts and settled cash before and after reloading the same stock checkpoint. Keep controls and orders fixed. Check whether viewing fleet details changes the estimate.",
+      "deliverable": "Repeatable comparison with private checkpoint and sanitized figures. Record whether this affects actual funds or remains unresolved.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Project",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Reconcile the two finance screens at fixed controls and compare the fleet cost sum",
+        "Observe a further clean turn and repeat a same-month check without changing orders",
+        "Show which differences persist and distinguish estimates from actual settlement, with uncertainties"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-02"
+      ],
+      "related": [
+        "ECO-15"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-09"
+    },
+    {
+      "epic": "REL",
+      "title": "Preserve stock turn evidence and assess missing log data",
+      "description": "Check stock calibration logs for phase times, national income, transfers and cash postings. Preserve verified private copies separately from the project and identify gaps that justify additional observation.",
+      "deliverable": "Verified private archive, coverage check and decision about additional logging.",
+      "kind": "Engineering",
+      "priority": "P1",
+      "size": "S",
+      "scope": "Project",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Match stock turns by session and game date and check for economic and timing evidence",
+        "Write new private copies to the designated backup volume and verify their contents against the source",
+        "Document gaps and a minimal reversible logging plan, with timing overhead and isolation controls"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-08"
+      ],
+      "related": [
+        "ECO-03",
+        "PERF-04",
+        "ECO-10"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "REL-11"
+    },
+    {
+      "epic": "ECO",
+      "title": "Log changes in income and cash from detached monthly checkpoints",
+      "description": "Compare consecutive detached calibration checkpoints against recorded income, cash and GDP. Evaluate growth assumptions and changes in the provincial base without modifying game files. Keep holdout observations separate.",
+      "deliverable": "Read-only diagnostic with a verified structured log on the backup volume, limits and regression tests.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Project",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Match consecutive months, controls and nation ownership, reject unsupported and mixed inputs",
+        "Compare old and new growth rates separately against recorded GDP and identify where the implied provincial base changes",
+        "Archive numeric diagnostics separately from raw saves and mark all inferred terms and missing evidence"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-02"
+      ],
+      "related": [
+        "ECO-03",
+        "ECO-04",
+        "REL-11"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-10"
+    },
+    {
+      "epic": "PERF",
+      "title": "Skip sea passage notices in a reversible debug run",
+      "description": "Check for a built-in option, then test a narrowly scoped debug change on a disposable timing copy if needed. Record which notices are omitted. Preserve simulation, route rules and all player decisions.",
+      "deliverable": "Verified debug switch, comparison to stock prompts and a tested return to stock. Preserve the baseline and keep modified samples separate.",
+      "kind": "Engineering",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Performance",
+      "owner": "PERF",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Identify the exact non-interactive notices and reject unknown builds and decision prompts",
+        "Check a disposable run with the feature off and on. Report counts, time spent on notices, control returned and any discrepancies",
+        "Keep private copies and logs on the designated backup volume. Verify original files and protected positions after rollback, then reload stock"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "REL-01",
+        "REL-11",
+        "PERF-08"
+      ],
+      "related": [
+        "PERF-02",
+        "PERF-03",
+        "PERF-04",
+        "REL-12"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-09"
+    },
+    {
+      "epic": "REL",
+      "title": "Keep a short map of the verified game architecture",
+      "description": "Link the key code, game observations and test boundaries from AGENTS.md. Review the map at build and evidence checkpoints.",
+      "deliverable": "A short AGENTS.md pointer and an architecture guide with sources, known gaps and a review trigger.",
+      "kind": "Engineering",
+      "priority": "P2",
+      "size": "S",
+      "scope": "Campaign",
+      "owner": "QA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Locate and reuse the existing architecture notes and distinguish direct observations from hypotheses",
+        "Keep the instruction short and link to tested references",
+        "Verify links and the installed build at a checkpoint without adding private material"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "REL-11"
+      ],
+      "related": [
+        "PERF-09",
+        "ECO-03"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "REL-12"
+    },
+    {
+      "epic": "PERF",
+      "title": "Run bounded campaign measurements in an isolated game copy",
+      "description": "Use the actual turn scheduler on an approved private test copy. Add a bounded, reversible in-game diagnostic mode for collecting successive complete phase and fleet records. Stop at ambiguous decisions and preserve unmodified evidence.",
+      "deliverable": "Guarded benchmark driver, receipts, observed smoke test, recovery and checks for incomplete or altered runs.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Performance",
+      "owner": "PERF",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Reject live profiles, unknown builds, unapproved inputs, path aliases and indefinite runs",
+        "Record real monthly boundaries, retain failures, preserve player decisions and distinguish modified samples from stock",
+        "Verify detached captures, interruption and rollback with no change to protected positions"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "REL-01",
+        "PERF-08",
+        "PERF-09"
+      ],
+      "related": [
+        "PERF-03",
+        "PERF-04",
+        "PERF-11",
+        "REL-13",
+        "REL-14"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-10"
+    },
+    {
+      "epic": "PERF",
+      "title": "Stress simultaneous AI refits and compare with ordinary turns",
+      "description": "Use only the isolated diagnostic copy. Drive the normal refit path for multiple nations in a controlled workload, record which attempts generate designs, start work or fail, and keep artificial pressure separate from clean play.",
+      "deliverable": "Reversible, bounded stress switch, matched controls and a table of realized work by nation, phase time and campaign consequences.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Performance",
+      "owner": "PERF",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Constrain the stress switch to verified private inputs with rollback and failure receipts",
+        "Observe several nations attempting refits in one turn, count starts and failures independently, compare with the same unforced opening",
+        "Report observed stress costs, tracing overhead and validity limits separately from routine timings and verify protected profiles"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "REL-01",
+        "PERF-02",
+        "PERF-08",
+        "PERF-10"
+      ],
+      "related": [
+        "PERF-04",
+        "PERF-10",
+        "SIM-08",
+        "SIM-09",
+        "EXP-14",
+        "REL-14",
+        "PERF-12",
+        "PERF-16"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-11"
+    },
+    {
+      "epic": "SIM",
+      "title": "Run AI refit decisions offline",
+      "description": "Model the campaign AI schedule, filters and budget checks for the supported build. Run pressure cases in memory. Document which draws and design outcomes remain unknown.",
+      "deliverable": "Tested reusable refit evaluator with deterministic inputs, classified exits and counts.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Simulator",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Verify the chance, financial and rotation gates against local code or tables",
+        "Preserve candidate selection, eligibility and the order of hull costs. Test ties, absent candidates and distinct starts",
+        "Reproduce matched baseline and simultaneous scenarios without launching Unity or writing profiles"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "NAVY-01",
+        "RULE-02"
+      ],
+      "related": [
+        "PERF-11",
+        "PERF-04",
+        "NAVY-02",
+        "SIM-09",
+        "REL-13",
+        "EXP-14",
+        "REL-14"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "SIM-08"
+    },
+    {
+      "epic": "SIM",
+      "title": "Replay archived fleet work and stress timings without Unity",
+      "description": "Extract approved aggregate conditions from detached timing saves and compare ordinary with induced offline workloads. Reuse observed trace costs, leave missing costs unknown, and separate measurements from estimates.",
+      "deliverable": "Offline adapter, workload sweep, measured timing envelopes and reproducible evidence report.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Simulator",
+      "owner": "PERF",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Only admit known private timing or synthetic fixtures and test the exclusion boundary",
+        "Compare work counts against archived starts, failures and statuses, with unknowns explicit",
+        "Run matched offline stress grids and report distribution, tails and validity limits without extrapolating PC speedups"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-02",
+        "PERF-08",
+        "NAVY-01",
+        "SIM-08"
+      ],
+      "related": [
+        "SIM-08",
+        "PERF-11",
+        "PERF-04",
+        "REL-13",
+        "EXP-14",
+        "REL-14"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "SIM-09"
+    },
+    {
+      "epic": "SIM",
+      "title": "Simulate a funding crisis and recovery from clean inputs",
+      "description": "Use clean calibration evidence and observed game rules to locate the first negative forecast, transfer or cut and estimate recovery offline. Distinguish hypothetical choices from recorded ones.",
+      "deliverable": "Offline paired cash pressure and recovery trials with deterministic tests.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Simulator",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Reproduce a known clean quote and observed one-off debit without substituting forecast for cash",
+        "Keep warnings, negative posting, voluntary event choices, emergency credit and observed forced changes separate",
+        "Compare fixed controls with high spending and loss shocks and report right-censored outcomes, model limits and sensitivity"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-02",
+        "RULE-02"
+      ],
+      "related": [
+        "ECO-03",
+        "BAL-03",
+        "RULE-03",
+        "REL-13",
+        "EXP-14",
+        "REL-14"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "SIM-10"
+    },
+    {
+      "epic": "REL",
+      "title": "Make parallel offline simulation the default test method",
+      "description": "Document when to run independent simulations in parallel and when a game measurement is necessary. Verify both project entry points.",
+      "deliverable": "One concise AGENTS.md rule covering independent parallel simulation, evidence separation and minimal live launches.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "S",
+      "scope": "Campaign",
+      "owner": "QA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Read the simulator-first instruction in the checkout and project root",
+        "Keep live and synthetic evidence distinct and require a reason for live tests"
+      ],
+      "checks": [
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "REL-12"
+      ],
+      "related": [
+        "PERF-10",
+        "SIM-08",
+        "SIM-09",
+        "SIM-10"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "REL-13"
+    },
+    {
+      "epic": "EXP",
+      "title": "Explore refit pressure and cash shocks in an offline report",
+      "description": "Join the checked refit workload and funding studies in a portable review. Compare observed turn times, modeled class demand, crisis choices, credits and recoveries without launching the game.",
+      "deliverable": "Reproducible interactive report, source tables and offline commands for the simulator experiments.",
+      "kind": "Engineering",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Simulator",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Compare stock readings and offline draws with explicit denominators and missing fields",
+        "Exercise the era and budget controls, verify resulting numbers against the simulation and check narrow screens",
+        "Rebuild a portable report without game files, private inputs or external runtime dependencies"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "EXP-11",
+        "REL-13",
+        "SIM-09",
+        "SIM-10"
+      ],
+      "related": [
+        "SIM-08",
+        "SIM-09",
+        "SIM-10",
+        "PERF-11",
+        "ECO-03",
+        "REL-14",
+        "BAL-07"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "EXP-14"
+    },
+    {
+      "epic": "REL",
+      "title": "Sync the simulator-first tasks to fresh project boards",
+      "description": "Refresh the repository board template and upgrade checks. Preserve custom dependencies, API state and existing progress without copying private results.",
+      "deliverable": "A tested board seed, merge path and current documentation.",
+      "kind": "Engineering",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Campaign",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Every new task is reachable from the project goal on an empty and upgraded board",
+        "Retain notes and local progress, check collisions and ensure an unchanged upgrade is a no-op",
+        "Confirm all board tests and safely dry-run the live API"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "REL-10",
+        "REL-13"
+      ],
+      "related": [
+        "EXP-14",
+        "SIM-08",
+        "SIM-09",
+        "SIM-10",
+        "PERF-10",
+        "PERF-11",
+        "QA-04"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "REL-14"
+    },
+    {
+      "epic": "BAL",
+      "title": "Preview a budget shock without forcing a cut",
+      "description": "Test whether an optional downside estimate helps a player protect research, training or cash when a loss arrives after the quote. Use the calibrated Italy slice and keep the actual future hidden from the decision.",
+      "deliverable": "Playable offline budget choice, reproducible policy comparison and record of tradeoffs.",
+      "kind": "Game design",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Forecast from currently available information only. Compare an unchanged plan with plausible losses. No policy can inspect the future or force a spending change",
+        "Measure missed warnings, unnecessary warnings, cash, research and training against identical shocks and controls. Include an adversarial case",
+        "Let the player inspect, change, cancel and replay a choice. Preserve the baseline and separate spending from upgrades, readiness and observed player behavior"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "SIM-10",
+        "BAL-01",
+        "DES-02"
+      ],
+      "related": [
+        "EXP-14",
+        "ECO-03",
+        "DES-03",
+        "BAL-02",
+        "ECO-11"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "BAL-07"
+    },
+    {
+      "epic": "ECO",
+      "title": "Measure emergency funding for AI and player treasuries",
+      "description": "Reconcile the three AI payments between the clean June calibration checkpoints. Check actual event definitions and distinguish the human crisis choice. Vary only the size of emergency support offline and quantify the effect on available cash.",
+      "deliverable": "Checked aggregate evidence, repeatable cash scenarios and a comparison of deficit relief, spending exposure and evidence gaps.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Check the stock table, pending offers and exactly paired clean balances without touching holdouts. Separate support from ordinary posting and voluntary choices",
+        "Reconcile control, wealth and prestige changes. Distinguish implied allocation from independently observed budget and do not infer unrelated transfers",
+        "Test reduced and unchanged emergency conditions on identical pre-answer cases with rounding, sensitivity and negative controls. Keep real behavior and player impact unverified"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-02",
+        "RULE-02",
+        "SIM-10",
+        "ECO-12"
+      ],
+      "related": [
+        "ECO-03",
+        "ECO-08",
+        "BAL-02",
+        "BAL-07",
+        "ECO-12"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-11"
+    },
+    {
+      "epic": "ECO",
+      "title": "Reconstruct conscription from diplomatic tension",
+      "description": "Check the compiled tension branch independently of observed answers. Carry its peacetime rate into a bounded one-month army calculation and quantify branch effects using the verified Italy family.",
+      "deliverable": "Reusable tension and army evaluator, published provenance and adversarial tests for thresholds, disabled players and war.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "S",
+      "scope": "Economy",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Check the exact attitude threshold and disabled and war exclusions against pinned code, preserving order-independent detection",
+        "Use anonymous calibration outputs, verify the two relevant high-tension pairs and quantify both candidate rates distinctly from inferred transfer sizes",
+        "Exercise one-month pricing, conscription changes and branch boundaries without replacing the established reference or claiming multi-year parity"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "RULE-02",
+        "WORLD-01"
+      ],
+      "related": [
+        "ECO-03",
+        "ECO-11",
+        "RULE-03",
+        "WORLD-03"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-12"
+    },
+    {
+      "epic": "QA",
+      "title": "Review priorities and reconcile board discrepancies",
+      "description": "Resolve specific conflicts in priorities, dependencies, ownership or evidence when they arise. Keep unresolved issues visible on the affected tasks.",
+      "deliverable": "Documented resolutions and outstanding evidence gaps for reported issues.",
+      "kind": "Review",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Project",
+      "owner": "QA",
+      "assignee": "Independent QA",
+      "status": "Backlog",
+      "criteria": [
+        "Inspect all open gates and separate simulated decisions from measured engine behavior and independent evidence",
+        "Reconcile discrepancies through the existing API, preserve history and test the fresh plan and older upgrades",
+        "Record the next actionable order, subsequent integration reviews and any outstanding blockers at handoff"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "QA-01"
+      ],
+      "related": [
+        "QA-02",
+        "DES-03",
+        "REL-14"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "QA-04"
+    },
+    {
+      "epic": "DES",
+      "title": "Check the simulated decisions against independent mathematical controls",
+      "description": "Calculate exact outcome and regret bounds over the available schedules, shocks and stated policy mixtures. Verify what changes under missing information or a different objective. Document where any apparent improvement reverses.",
+      "deliverable": "Independent mathematical reference, reproducible sensitivity checks and failure cases checked against DES-03.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Campaign design",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Use an independent reference calculation for attainable utility and losses without feeding future data into the tested policies",
+        "Vary uncertain assumptions and check at least a simple baseline, a full-information bound, objective changes and a failure case",
+        "Verify agreement with the integrated experiment and explicitly distinguish structural comparisons from evidence about people"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "DES-02"
+      ],
+      "related": [
+        "DES-03",
+        "DES-06",
+        "PROOF-06"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "DES-08"
+    },
+    {
+      "epic": "ECO",
+      "title": "Trace transport losses and land damage across the first five months",
+      "description": "Use the registered calibration to compare the timing of inherited losses, AI investment, development damage and minor alliances. Bound the annual income consistent with each rounded capacity movement and test competing explanations.",
+      "deliverable": "Reproducible 50-row calibration with branch checks, competing forecasts, independent audit of matching income ranges and explicit limits.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Validate the detached calibration and all opening, arrival and reload pairs including the known policy, losses, allied payments and active advances",
+        "Compare later and earlier mechanisms on identical observations. Invert observed investment within a declared precision envelope and report unresolved cases",
+        "Check boundaries, rounding gaps and counterexamples. Keep inferred amounts separate from forecasts, held-out evidence and observed cash"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-10",
+        "ECO-11",
+        "ECO-12"
+      ],
+      "related": [
+        "ECO-03",
+        "ECO-04",
+        "ECO-05",
+        "RULE-04",
+        "WORLD-02"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-13"
+    },
+    {
+      "epic": "PROOF",
+      "title": "Bind replay predictions to a frozen campaign and ordered actions",
+      "description": "Before looking at an outcome, freeze a build, a campaign family, the opening, the ordered actions, known external inputs and the fields to predict. Separate reproducible offline checks from the independent gameplay validation in PROOF-02. Preserve all existing clean-play and holdout gates.",
+      "deliverable": "Offline comparison tool, adversarial fixtures, signed error and coverage report, and a reproducible example with no private data.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Campaign simulator",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Reject changed builds, openings, scopes, external inputs, reordered, edited or repeated actions, empty observations and reused campaign families",
+        "Identify shifted charges, skipped predicted events, missing values and first divergence with signed, absolute and relative errors and explicit zero handling",
+        "Exclude supplied decisions and events from prediction credit, count distinct campaign boundaries separately from power-months and keep synthetic fixtures ineligible for clean acceptance"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PROOF-01",
+        "CORE-03",
+        "RULE-02"
+      ],
+      "related": [
+        "SIM-02",
+        "PROOF-08",
+        "RULE-08"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PROOF-09"
+    },
+    {
+      "epic": "ECO",
+      "title": "Choose the smallest set of economy checks that distinguish competing rules",
+      "description": "Use only the registered calibration aggregates and offline simulators. Identify the conditions that separate payment timing, loss and recovery, income and difficulty, and shipyard overload. Rank the missing questions by the evidence one observation could resolve.",
+      "deliverable": "Reproducible table of competing predictions, a minimal distinguishing set for the declared cases, unresolved observations and an independent audit.",
+      "kind": "Investigation",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Run ledger, shipping, income and yard alternatives on matched controls, with explicit uncertainties, units, ordering and no tuning on withheld evidence",
+        "Select the smallest distinguishing set for the declared candidate cases, prove coverage independently and list ties, unidentifiable rules and required fields",
+        "Separate calibration, synthetic counterexamples and missing evidence. Leave ECO-03, ECO-04, ECO-05, ECO-07 and all downstream fidelity checks dependent on real observations"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-10",
+        "ECO-11",
+        "ECO-12",
+        "ECO-13",
+        "RULE-02"
+      ],
+      "related": [
+        "ECO-03",
+        "ECO-04",
+        "ECO-05",
+        "ECO-07",
+        "PROOF-02",
+        "ECO-15",
+        "ECO-17"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-14"
+    },
+    {
+      "epic": "RULE",
+      "title": "Exercise the transport schedule across inventory and invoice boundaries",
+      "description": "Build an opt-in offline shipping reducer using the recovered monthly loss step. Keep confirmed order, explicit assumptions and alternative hypotheses distinct. Reconcile the three effects and preserve the reference path. RULE-04 still needs independent damage, recovery and blockade observations.\n\nRequirements R02, R03, R04, R05.",
+      "deliverable": "A versioned transport option, a per-month shipping receipt, independent trajectory checks and a reproducible example.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Campaign simulator",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Reconcile transport spending, the direct invoice and the separate income and growth effects with independently worked amounts on both sides of full capacity",
+        "Test consecutive shortages, isolated dips, recovery and a lifted blockade, exposing when investment affects capacity and when each charge reaches cash",
+        "Verify continuous and resumed trajectories, reject unsupported rules and keep these experiments outside strict and clean validation"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "RULE-02",
+        "CORE-04",
+        "ECO-13",
+        "PROOF-09"
+      ],
+      "related": [
+        "ECO-05"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "RULE-07"
+    },
+    {
+      "epic": "ECO",
+      "title": "Locate the operating credit and later cash changes in a private turn",
+      "description": "ECO-03 needs to separate monthly operating income from subsequent decisions, transfers and upkeep. Build a minimal passive observer for a separate copy of the registered C02 opening, verify the actual Income return and observe cash at the next valid same-player boundary. Keep all instrumentation outside clean calibration and performance results.",
+      "deliverable": "Engine-free sequence tests, an isolated observer and verifier, and an anonymized table of treasury movements with explicit coverage limits.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Check method signatures and posting order on the installed build. Reject ambiguous brackets, missing callbacks, altered flags, wrong players and interrupted data in offline tests",
+        "Observe one private opening, signed operating income, immediate post-credit balance and next arrival with an isolated manual one-turn request. Verify recovery of the private profile and all protected copies",
+        "Separate recorded balances from inferred stores. Quantify rounding and unexplained movement, avoid duplicate charges, exclude the trial from stock and timing evidence, and state what clean evidence remains missing"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-01",
+        "ECO-10",
+        "PERF-10",
+        "REL-11"
+      ],
+      "related": [
+        "ECO-03",
+        "ECO-04",
+        "ECO-09",
+        "ECO-14",
+        "PERF-04",
+        "PERF-13",
+        "ECO-17"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-15"
+    },
+    {
+      "epic": "PERF",
+      "title": "Separate saved refit starts from the status of the assigned design",
+      "description": "The first nine-country trace linked seven active hull bookings to a design marked Erased. Recheck the separate hull and design states on archived evidence before interpreting the workload. Keep the original rejection and distinguish unresolved design quality from booking failure.",
+      "deliverable": "An offline, independently checked status audit with separated counts, strict exclusions, negative fixtures and a documented decision on future study arms.",
+      "kind": "Investigation",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Performance",
+      "owner": "PERF",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Check the status and identity fields against this build and compare the original stock openings with each exit without mixing timing populations",
+        "Prove every hull transition independently and partition assignments by target status. Reject missing, reused or inconsistent special targets and unrelated hulls in negative tests",
+        "Retain the original rejection and receipt. Keep suspected design issues out of quality, callbacks and success claims. Review any separate diagnostic standard before applying it to the remaining arms"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-02",
+        "PERF-10",
+        "SIM-09"
+      ],
+      "related": [
+        "PERF-11",
+        "PERF-04",
+        "PERF-07",
+        "NAVY-01"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-12"
+    },
+    {
+      "epic": "PERF",
+      "title": "Trace construction work across frames on the April diagnostic copy",
+      "description": "Measure what happens inside fleet management when the game searches for new designs. Use a detached April 1920 Italy Hard position in the private test product only. Treat a reload as a new realization. Preserve the separate recovery order and the original stock timer.",
+      "deliverable": "An opt-in one-turn observer, isolated replay and verifier, and an exclusive breakdown or a retained rejection explaining why the comparison failed.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Performance",
+      "owner": "PERF",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Check the isolated profile, input identity, policy, unanswered choices and rollback before collecting. Keep the existing German guards unchanged and reject an unregistered state",
+        "Separate construction, selection, generation, retries, nested work, gaps, CPU and memory evidence using measured exclusive boundaries. Exercise missing and mismatched records in tests",
+        "Report realized work, outcomes and limits on attribution, including any rejected run and why. Restore and verify the lab and protected stock files. Do not give the stock turn credit for costs measured on a reload"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-02",
+        "PERF-10",
+        "PERF-12",
+        "REL-01"
+      ],
+      "related": [
+        "PERF-04",
+        "PERF-05",
+        "ECO-05",
+        "ECO-15",
+        "PERF-14"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-13"
+    },
+    {
+      "epic": "RULE",
+      "title": "Simulate income, a signed player order and the two growth updates",
+      "description": "Separate the human order from AI and legacy schedules. Apply the selected fee to inherited capacity, post after provincial growth, update the loss, and invest using the subsequent income basis. Use explicit opening components. Keep sensitivities and unsupported cases visible.",
+      "deliverable": "A versioned, opt-in headless player settlement with attribution, resume checks and a calibrated example.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Campaign simulator",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Take only the starting components, controls, signed policy and predeclared external inputs. Reject arriving funds, capacity, growth stocks or outcomes as predictors",
+        "Compare current versus inherited fees, separate growth clocks, loss order and rounding. Include a neutral control, deficit and threshold recovery cases",
+        "Verify uninterrupted and resumed output agreement, preserve previous rules, disclose unsupported cases and give no validation credit to supplied or calibrated values"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "RULE-06",
+        "ECO-04",
+        "RULE-07",
+        "CORE-04"
+      ],
+      "related": [
+        "ECO-03",
+        "ECO-05",
+        "RULE-03",
+        "RULE-04",
+        "PROOF-09",
+        "PROOF-10"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "RULE-08"
+    },
+    {
+      "epic": "PROOF",
+      "title": "Freeze observed player commands separately from monthly outcomes",
+      "description": "Give the replay scorer an explicit historical input adapter. Preserve the order of signed shipping policies, responses and external shocks. Keep estimates, observed outcomes, irreversible commitments and provenance in separate records.",
+      "deliverable": "A tested adapter for settlement evidence, an immutable action manifest and a deterministic first-divergence report.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Campaign simulator",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Freeze the start, build, scope, actions, policy values and external schedule before scoring. Reject substitutions from an arrival or a different family",
+        "Exercise reordered decisions, shifted charges, duplicated actions, withheld fields and stale manifests on public or generated cases",
+        "Separate predicted, observed and given fields. Report signed errors and gaps. Preserve independent evidence and holdout gates"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PROOF-09",
+        "WORLD-01",
+        "ECO-10",
+        "RULE-08"
+      ],
+      "related": [
+        "RULE-08",
+        "ECO-03",
+        "PROOF-02",
+        "SIM-02"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PROOF-10"
+    },
+    {
+      "epic": "ECO",
+      "title": "Explain the shortfall in the next national growth stock",
+      "description": "Isolate the actual growth calculation from the player cash settlement and transport investment. Compare the 1890 and 1920 paths, including government, cycle, losses and timing. Separate an input inferred from a future observation from a prediction.",
+      "deliverable": "An executable branch audit, calibrated comparison and a forward rule or a bounded residual.",
+      "kind": "Investigation",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Campaign simulator",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Pin the loaded growth branch and explicit inputs or identify which dependencies cannot be observed",
+        "Compare candidates on released positions and synthetic controls. Preserve the earlier settlement model, rounding and sign cases",
+        "Measure residuals without fitting a hidden multiplier or using arriving states as inputs. Retain independent acceptance gates"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "RULE-08",
+        "ECO-04",
+        "PROOF-10"
+      ],
+      "related": [
+        "RULE-03",
+        "ECO-03",
+        "EXP-15"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-16"
+    },
+    {
+      "epic": "PERF",
+      "title": "Explain when the AI actually starts ship generation",
+      "description": "Separate a quick design check from an expensive generation attempt. Identify an opportunity from the stock fleet transition and the private reload. Build a portable pressure case for testing the trigger and cost assumptions before another engine run.",
+      "deliverable": "An offline trigger model, discriminating tests and a pressure plan tied to the measured construction path.",
+      "kind": "Investigation",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Performance",
+      "owner": "PERF",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Trace the design opportunity and decision guards with their data sources, timing and any unknown random inputs",
+        "Exercise quiet and costly branches, recurring opportunities, selection failures and cap limits on a bounded synthetic workload",
+        "Compare with observed outcomes. Do not infer stock generation counts or timing from a reload. Recommend a specific minimally invasive discriminating test"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-02",
+        "PERF-10",
+        "PERF-12",
+        "PERF-13"
+      ],
+      "related": [
+        "PERF-13",
+        "PERF-04",
+        "PERF-05",
+        "PERF-15"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-14"
+    },
+    {
+      "epic": "EXP",
+      "title": "Make the 1920 evidence and decision trade-offs explorable",
+      "description": "Give the player an offline view of the settlement, growth, yard and turn-time evidence. Make predictions, unobserved postings, modified diagnostics and stock measurements clearly distinguishable.",
+      "deliverable": "An interactive local report, structured table and reproduction checks using only released aggregate data.",
+      "kind": "Engineering",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Simulator",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Reproduce all comparisons from sanitized values with units, scope and coverage visible",
+        "Show the policy trade-off and why a quiet reload cannot demonstrate a speedup, including retained gaps",
+        "Verify offline rendering, controls, tables and mobile layout. Keep saves, private paths and identifiers out of exports"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "RULE-08",
+        "PROOF-10",
+        "ECO-04",
+        "PERF-13"
+      ],
+      "related": [
+        "ECO-03",
+        "ECO-05",
+        "ECO-07",
+        "PERF-04",
+        "ECO-16",
+        "RULE-09",
+        "BAL-08"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "EXP-15"
+    },
+    {
+      "epic": "RULE",
+      "title": "Carry the verified growth schedule through a player campaign",
+      "description": "Join the recovered national and provincial schedules to signed orders, settlement and the next opening. Keep the earlier model selectable and explain the consequence of the game's year choice separately from any proposed change.",
+      "deliverable": "A versioned, resumable player simulation and matched conditional comparisons with attribution.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Campaign simulator",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Use a declared opening and policies with explicit external assumptions. Do not supply later raw rates, stocks, balances or measured outcomes",
+        "Compare inherited, installed and calendar-year alternatives across dates and policy paths with identical starting values",
+        "Check checkpoints, rounding, shortages, negative balances and the first divergence. Keep independent campaign validation separate"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "RULE-08",
+        "ECO-16",
+        "PROOF-10"
+      ],
+      "related": [
+        "RULE-03",
+        "RULE-04",
+        "EXP-15",
+        "ECO-18"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "RULE-09"
+    },
+    {
+      "epic": "ECO",
+      "title": "Separate actual fleet invoices from charges inferred from balances",
+      "description": "Follow individual vessel, yard and maintenance returns into expense groups and the operating credit. Locate exact scalar deductions and any other cash writers. Use an offline verifier first. Keep an isolated observation separate from clean stock evidence.",
+      "deliverable": "An auditable invoice roll-up with signed residuals and an explicit measurement of missing fields.",
+      "kind": "Investigation",
+      "priority": "P0",
+      "size": "L",
+      "scope": "Economy",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Verify the installed return paths, duplicate or nested calls, timing of active and paused work and distinction between a quote and a posting",
+        "Reject a missing line, double count, shifted transfer, false zero and ambiguous quote. Exercise overload, pause and multiple ships in the same posting",
+        "Reconcile the most detailed admitted evidence with payment and next funds, preserving unknowns. If direct witnesses require the game, use only the guarded diagnostic copy and verify restoration"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-06",
+        "ECO-10",
+        "ECO-13"
+      ],
+      "related": [
+        "ECO-03",
+        "ECO-07",
+        "RULE-05",
+        "ECO-05",
+        "REL-01",
+        "ECO-14",
+        "ECO-15"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-17"
+    },
+    {
+      "epic": "PERF",
+      "title": "Find repeated hull work that is safe to avoid",
+      "description": "Prioritize accounted generator costs. Inspect model loading, section changes and reduction work for repeated identical operations. Test candidate reuse on frozen inputs while preserving invalidation, ordered writes, random draws and callbacks.",
+      "deliverable": "A reproducible redundancy study, offline candidate or reasoned rejection and minimal in-engine test design.",
+      "kind": "Investigation",
+      "priority": "P0",
+      "size": "L",
+      "scope": "Performance",
+      "owner": "PERF",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Tie candidate operations to measured costs. Separate unseen children, yields and CPU from attributed time",
+        "Preserve results on synthetic and released pressure cases, exercise mutation and RNG order, and reject stateful shortcuts with a counterexample",
+        "Measure end-to-end offline cost including guards or bound the maximum plausible saving. Require a matched engine comparison before claiming a game improvement"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-11",
+        "PERF-12",
+        "PERF-13"
+      ],
+      "related": [
+        "PERF-04",
+        "PERF-05",
+        "PERF-06",
+        "PERF-14"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-15"
+    },
+    {
+      "epic": "BAL",
+      "title": "Reduce near-full shipping penalties without making deep shortages free",
+      "description": "Compare the installed shortage response with a continuous limit on the active share of stored income loss. Keep the actual order price, inherited timing, stored losses and real damage visible. Test repeated budget cycling, not just one attractive example.",
+      "deliverable": "A selectable offline balance candidate, paired stress results, counterexamples, limits and an explicit decision on further testing.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Keep the baseline unchanged, reproduce healthy and deep-shortage controls and compare at adjacent representable capacities around full",
+        "Use the same early cuts and recovery schedules in two eras, include deliberate cycling, preserve failure cases and compare cash, recurring charges, research and training",
+        "Reject any rule that makes sustained shortages free or hides lost research. State effects on both sides of the threshold and what still requires stock, war and readiness evidence"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "RULE-09",
+        "ECO-13",
+        "BAL-07"
+      ],
+      "related": [
+        "ECO-05",
+        "BAL-06",
+        "EXP-15"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "BAL-08"
+    },
+    {
+      "epic": "ECO",
+      "title": "Reconcile regional growth one province at a time",
+      "description": "Test the error from aggregating all regional production before applying growth. Identify the installed per-province update order and precision, the eligible ownership set and whether starting development is observed or only bounded. Preserve the aggregate model for comparison.",
+      "deliverable": "An offline province ledger and a reproducible regional-vs-aggregate residual table with approved calibration evidence, explicit exclusions and negative controls.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "L",
+      "scope": "Economy",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Validate each eligible province once, reject duplicate or missing owners and separate regional, national, port and alliance effects",
+        "Compare the installed order and precision with the aggregate model on registered calibration states, including two eras and two difficulties where comparable. Carry unresolved inputs and residuals",
+        "Distinguish opening inputs from inferred outcomes and test errors under exclusion, ownership change, zero growth and precision boundaries. No held-out tuning"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-04",
+        "RULE-06",
+        "ECO-16",
+        "WORLD-01"
+      ],
+      "related": [
+        "RULE-03",
+        "ECO-03",
+        "RULE-09"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-18"
+    },
+    {
+      "epic": "PERF",
+      "title": "Measure nested hull refresh and model work separately",
+      "description": "Split the load, 4 to 5 and entry-to-18 windows in the refit workload. Distinguish a refresh inside Part.LoadModel from the final refresh and measure prefab processing within its own parent. Reuse the isolated pressure harness and leave existing evidence formats reproducible.",
+      "deliverable": "A separate opt-in observation mode, engine-free tests and an evidence reducer preserving failed or unmatched trials.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "L",
+      "scope": "Performance",
+      "owner": "PERF",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "A separate offline-tested target verifies signatures, records only within the intended parent and preserves decisions, callback order, state and existing probes",
+        "Account for nested wall time without duplication, preserve gaps and unknowns and reject dropped or incomplete intervals. Compare repeated workloads or report exactly why they are unmatched",
+        "Keep the legacy pressure setup, isolated rollback and strict target checks. Verify records and restoration if deployed. No game-time claim without an equivalent baseline and overhead bound"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-15",
+        "PERF-10",
+        "REL-01"
+      ],
+      "related": [
+        "PERF-04",
+        "PERF-05",
+        "PERF-11"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-16"
+    },
+    {
+      "epic": "PERF",
+      "title": "Separate the work inside each hull refresh",
+      "description": "R006 spent 7.633 seconds in twenty updates. Identify which stage dominates and which intervening effects forbid reusing an earlier result. Keep unchanged controls and separate the time between operations.",
+      "deliverable": "An opt-in child timer with isolated tests, a public reduction and a documented serial safety decision.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "L",
+      "scope": "Performance",
+      "owner": "PERF",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Choose high-value child calls from the installed path and preserve side effects, random draws, callback order and original build targets",
+        "Test nesting, stable states, aborted updates, unexpected work, clock conservation and exact projection onto the parent trace",
+        "Report each disjoint bucket and what remains unknown. Preserve failed evidence, rollback and observer limits. No improvement claim without matched trials"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-16"
+      ],
+      "related": [
+        "PERF-04",
+        "PERF-05",
+        "PERF-06",
+        "PERF-18"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-17"
+    },
+    {
+      "epic": "RULE",
+      "title": "Carry individual development through simulated months and reloads",
+      "description": "Replace stale regional totals in conditional scenarios with ordered province updates and explicit continuity. Expose how much a reload can change a later budget under the same decisions.",
+      "deliverable": "An optional player-simulator path with a resumable state, a controlled reload comparison and reproducible tests.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "L",
+      "scope": "Campaign simulator",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Drive consecutive months from the opening state and decisions alone. Post each eligible province once and separate alliances, trade, losses and annual scaling",
+        "Require exact restart equivalence, explicit supplied reset inputs, front and controller guards, and adverse cases with changed realized development. Preserve the default path",
+        "Show at least two eras and a difficulty comparison with separate treatment of uncertainty, cash, shipping and stock. Keep validation on untouched campaigns separate"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "RULE-09",
+        "ECO-18"
+      ],
+      "related": [
+        "RULE-03",
+        "ECO-03",
+        "WORLD-03"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "RULE-10"
+    },
+    {
+      "epic": "ECO",
+      "title": "Trace itemized invoices from the original monthly payment",
+      "description": "Observe actual charge returns during settlement and link them to the five vessel groups and operating payment. Preserve all available evidence on paused jobs and workload. A later price query cannot replace a missing payment.",
+      "deliverable": "A tested diagnostic and accounting reducer supporting per-group and per-job comparisons, with explicit unresolved terms.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "L",
+      "scope": "Economy",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Check the build-specific settlement entry, each selected vessel charge, group order, exact arithmetic and the distinction between UI quotes and settlement",
+        "Exercise positive, zero, paused, resumed, missing, duplicated and rounded charges and a transfer outside the operating credit. Reject damaged, partial or ambiguous observations",
+        "Validate the diagnostic against existing records where possible. Report observed components, independent evidence still missing and rollback if used. Preserve separate stock and holdout gates"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-15",
+        "ECO-17",
+        "REL-01"
+      ],
+      "related": [
+        "ECO-03",
+        "ECO-07",
+        "RULE-05",
+        "RULE-12",
+        "ECO-21"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-19"
+    },
+    {
+      "epic": "DES",
+      "title": "Preview the smallest shipping order that restores full service",
+      "description": "On the actual province simulator, give a player an understandable choice between cash today, an order that covers the shortage under the current estimate and an order that covers the specified stress cases. Keep funding and ship commitments visible.",
+      "deliverable": "A deterministic, testable decision advisor and reference examples for two eras and two difficulties. The proposed order remains optional.",
+      "kind": "Engineering",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Campaign design",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Use only information declared at decision time. Check every permitted signed setting and preserve unrounded capacity, current cost, following bills, funding and closing cash",
+        "Separate named stress cases from probabilities. Show infeasible recovery, already-covered, exact-threshold, underfunded and worst listed cases with zero hidden spending",
+        "Demonstrate a genuine tradeoff under the same controls with a reproducible comparison and decision undo. No forced order, free funds, campaign changes or player testimony"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "RULE-10",
+        "DES-02",
+        "BAL-08"
+      ],
+      "related": [
+        "BAL-06",
+        "ECO-05",
+        "DES-06",
+        "RULE-11",
+        "BAL-09",
+        "BAL-11"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "DES-09"
+    },
+    {
+      "epic": "DES",
+      "title": "Let the player compare March shipping orders offline",
+      "description": "Give the player a reversible shipping decision in the same offline file as its costs and consequences. Show the current estimate, specified stress cases, cash reserve, direct shortage charges and pending research without predicting likelihood or applying an order.",
+      "deliverable": "An accessible offline interactive comparison driven by the validated service advisor, reproducible data and phone and desktop checks.",
+      "kind": "Engineering",
+      "priority": "P1",
+      "size": "M",
+      "scope": "Campaign design",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Use all 201 signed settings with the same frozen commitments across both eras, both 1920 difficulties and named stress paths. Cover exact, one-step-short and infeasible cases",
+        "Show the first affected bill and cash through the final settlement. Distinguish a feasible order from one funded above the selected reserve. Preserve exact threshold decisions and allow undo",
+        "Check exports against the simulator, responsive layout and keyboard navigation. Keep local files, saved games and network access out of the tool"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "DES-09"
+      ],
+      "related": [
+        "DES-06",
+        "BAL-06"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "DES-10"
+    },
+    {
+      "epic": "PERF",
+      "title": "Test exact deck placement queries on generated workloads",
+      "description": "Use the static hull path and observed refit workloads to compare sequential placement against a spatial candidate lookup entirely offline. Separate the cost of rejecting occupied positions from asset instantiation and other work in the same interval.",
+      "deliverable": "A replayable differential benchmark with a scalar reference, deterministic position and random stream checks, invalidation controls, and specific conditions for declining reuse. No installed changes or stock gain implied.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Turn timing",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Pin the installed distance condition and ordering. Exercise threshold neighbours, coincident, scaled, negative, vertically separated and newly appended positions including both members of each accepted pair",
+        "Compare full decisions, acceptance order and random stream with a sequential reference. Handle movement, stale membership, invalid numbers and resets safely. Visible fallbacks preserve correctness",
+        "Report work counts and repeated offline timings including construction, small workloads and saturation. Keep actual observation, unknown purity, observer overhead and identical campaign outcomes separate"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-16"
+      ],
+      "related": [
+        "PERF-17",
+        "PERF-05",
+        "PERF-06"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-18"
+    },
+    {
+      "epic": "RULE",
+      "title": "Carry shipping shocks into the province simulation",
+      "description": "Resolve transport damage, blockade timing and recovery alongside orders, income, fees and the direct loss bill in a continuous simulated campaign. Apply only supplied triggers and identify which timings are conditional on missing observations.",
+      "deliverable": "A deterministic provincial campaign path with an explicit event schedule, first divergence report and restart tests.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Campaign simulator",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "No-event runs reproduce the current province simulator exactly, including resets and signed orders. No assumed war outcomes or player answers",
+        "Exercise before and after settlement damage, blockade entry, recovery and expiry, multiple hits, local province shocks and threshold crossings. Identify the first affected cash, bill and service month",
+        "Check all restart points, invalid and duplicated events, and exact accounting without double posting. Preserve competing schedules and the real chronology gate"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "RULE-10",
+        "RULE-07",
+        "ECO-13"
+      ],
+      "related": [
+        "ECO-05",
+        "RULE-04",
+        "DES-09",
+        "BAL-10"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "RULE-11"
+    },
+    {
+      "epic": "RULE",
+      "title": "Link repeated yard charges to a continuing simulated hull",
+      "description": "Join the synthetic yard and itemized expense calculations using stable ship identity. Test what can be reconstructed across a pause, a lost turn, a changed port limit and a return to work.",
+      "deliverable": "A persistent ship ledger with per-group selections, signed balance movements, progress and restartable synthetic load crossings.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Campaign simulator",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Preserve identity across months, order, statuses and yard entries. Reject duplicate ship IDs, ambiguous restarts and missing charged items. Never treat invoice-local positions as persistent identities",
+        "Replay below, at and above the limit with no repair, continuous work and pause followed by resume. Expose the first affected month and exact active tons, quotes, group returns, posted charges and remaining work",
+        "Match independent totals, payment rounding and restart states for a fixed and a changing port. Distinguish supplied, simulated and missing live payments and keep the original yard gate"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-17",
+        "ECO-06",
+        "NAVY-01"
+      ],
+      "related": [
+        "ECO-07",
+        "RULE-05",
+        "ECO-19"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "RULE-12"
+    },
+    {
+      "epic": "BAL",
+      "title": "Prevent an income windfall from losing ground",
+      "description": "Test whether the proposed shortage curves remove the provincial damage windfall. Isolate the cost of deliberate underfunding, overshoot and high demand with the same development, build commitments, orders and event positions. Keep each outcome and any new reversals visible.",
+      "deliverable": "Reproducible policy comparison across named shocks and exact threshold neighbours with a rejection rule and a plain recommendation.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Reproduce the unmodified simulated +0.24, +0.25 and +0.26 damage comparisons with equal controls and distinguish a local output loss from capacity recovery",
+        "Evaluate baseline and at least two alternative curves across two eras, both 1920 openings, nearby damage and raid schedules, full service and sustained shortages. Track cash, service, research and training",
+        "Reject a candidate that rewards deliberate damage in the target bracket or removes deep-shortage cost. Retain new counterexamples and verify ledger, restart and deterministic comparison. No deployment or live chronology inference"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "RULE-11",
+        "BAL-08"
+      ],
+      "related": [
+        "ECO-05",
+        "DES-09",
+        "BAL-06"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "BAL-09"
+    },
+    {
+      "epic": "ECO",
+      "title": "Test whether stock reports preserve enough payment history",
+      "description": "Use the registered clean Italian campaigns to identify any existing evidence of cash changes outside ordinary payments. Check save history truncation, removed event answers and counterparty transfers. Limit each conclusion to available witnesses and provable arithmetic.",
+      "deliverable": "A detached report coverage check and conditional transfer analysis that distinguish incomplete history from a verified absence.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Verify the schema and tested report retention and ordering sites. Check dated boundaries, event counts and every possible overlap without exporting localized text, save identities or raw records",
+        "Distinguish displayed choices and pending answers from applied cash movements. Test truncation, duplicated messages, uncertain overlaps and opposing writes",
+        "Report which amounts, signs and transfers can be ruled out under explicit assumptions. Preserve the independent gross-write, clean posting and campaign validation requirements"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-17",
+        "ECO-19"
+      ],
+      "related": [
+        "ECO-03",
+        "ECO-07",
+        "PROOF-02",
+        "ECO-21"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-20"
+    },
+    {
+      "epic": "BAL",
+      "title": "Remove the stored-loss jump around half service",
+      "description": "A one-point provincial loss can push recovery past the half-service boundary, lower the following stored loss and make damage pay. Compare continuous storage updates alongside the joint near-full policy. Keep severe shortages expensive and healthy service unchanged.",
+      "deliverable": "Reproducible control and candidate schedules with a proposed curve, rejected alternatives and exploitation tests.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Reproduce the 50% opening, February −0.25 and March +0.25 reversal in both 1920 cases. Identify each affected transition and separate the lagged bill from growth and price effects",
+        "Check adjacent representable controls, ordinary signed-grid settings, repeated damage, intentional cycling, alternate recovery timings and severe prolonged shortages across both eras. Preserve full-service equivalence and a real deep-shortage cost",
+        "Compare all changes to the original and joint price and growth controls. Require bounded storage, monotone recovery incentives, no target damage profit, restart equivalence, and an explicit hold if any counterexample survives"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "BAL-09"
+      ],
+      "related": [
+        "RULE-11",
+        "ECO-05",
+        "BAL-06"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "BAL-10"
+    },
+    {
+      "epic": "PERF",
+      "title": "Preserve both random streams and reject unsafe deck shortcuts",
+      "description": "Verify the gameplay path for weighted deck selection and initialization, transform lifetime and the risk of disturbing more than one stream. Test interleaving on the known four implementations and identify a feasible observation strategy or an explicit integration stop.",
+      "deliverable": "Installed-site verification, two-stream offline replay and an integration decision covering hidden writes, overhead, random state and scope.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Turn timing",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Trace the effective random arguments, local and global draw ownership, list order, original transforms and initialization effects. Clearly mark any unresolved runtime precondition",
+        "Use synthetic local and shared streams with interleaved outside draws. Check every proposal, first blocker, ordered append, both next draws and control mutations. Detect dropped proposals and stale positions",
+        "Evaluate a single-call-site or lower-overhead measurement path. Preserve callback, abort and restart behavior. Require a no-go if no safe targeted fast path can be demonstrated. No extrapolation to campaign timings"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-17",
+        "PERF-18"
+      ],
+      "related": [
+        "PERF-04",
+        "PERF-05",
+        "PERF-06"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-19"
+    },
+    {
+      "epic": "SIM",
+      "title": "Settle shipping and ongoing yard work in one campaign ledger",
+      "description": "Use one treasury to post the province economy, transport orders and the changing ship roster. Pricing, income, orders and purchase eligibility see the same opening. Preserve timing and expose the first change in work, service, spending and closing cash.",
+      "deliverable": "A restartable offline monthly simulator and paired runs through service loss and port overload, with individual payments and one consolidated ledger.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Simulator",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Replace the separate fixed ship bills with the eligible fleet groups exactly once. Keep national expenses, crew, operations, controls and the shared posting order explicit. Check the zero-change case against both existing calculators",
+        "Run no repair, repair and pause then resume with a shipping decision, loss and a changing port. Carry the actual closing cash and work into the next opening and distinguish an inability to fund an order from a refusal to work",
+        "Recompute receipts, identities and cash independently. Reject ambiguous inputs and changed checkpoints. Verify serial, partitioned and resumed outcomes. Keep stock credit and real-world claims out of these experiments"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "RULE-11",
+        "RULE-12"
+      ],
+      "related": [
+        "SIM-02",
+        "RULE-04",
+        "BAL-05",
+        "BAL-11"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "SIM-11"
+    },
+    {
+      "epic": "BAL",
+      "title": "Stress recovery incentives over repeated campaign decisions",
+      "description": "Compare the joint bounded carryover with the existing policy over long sequences. Use deterministic simulated players, multiple planning horizons, explicit loss and blockade timing and an adversarial search for profitable cycling. Check whether banking cash sacrifices durable capability.",
+      "deliverable": "A reproducible offline policy panel with a held-back stress set, matched long-run outcomes and an accept or hold decision for the simulator only.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Economy",
+      "owner": "ECO",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Freeze the initial scenarios, action space, decision policies, search budget, held-back cases and metrics before scoring them. No access to future shocks for ordinary agents",
+        "Compare the unadjusted and bounded policies for at least 36 months. Include quiet, repeated scarcity, recovery, near-threshold and deep-service cases. Track service, retained loss, cash, research and training separately and account for deferred losses",
+        "Challenge leading strategies on independent generated paths, include a feasible comparison and rollback test, and report reversals and counterexamples. No inference about player enjoyment or observed stock play"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "BAL-10"
+      ],
+      "related": [
+        "DES-09",
+        "SIM-11"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "BAL-11"
+    },
+    {
+      "epic": "SIM",
+      "title": "Trace each payment through both national treasuries",
+      "description": "Reconcile gross cross-country transfers in a multi-nation monthly simulation. Use one opening for shipping, work and orders and post each outgoing and incoming entry explicitly. Preserve the distinction between real cash arithmetic and game rounding.",
+      "deliverable": "A restartable offline monthly comparison with linked receipts, opposite postings, precision residuals and generated cases that cannot be distinguished from the closing balance alone.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Simulator",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Match each transfer to one named source and recipient. Reject duplicate or missing legs and conflicting amounts. Calculate orders and non-transfer costs from the same opening, preserving the detailed no-transfer case",
+        "Report opening, grouped payments, ordered gross transfers, closing cash and rounding by treasury. Recompute independently. Test offsetting and sub-precision transfers and schedules sharing the same net",
+        "Match serial, reordered country traversal, partitioned and resumed runs with simultaneous decisions and later consequences. Preserve adversarial results and the independent stock evidence gates"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "SIM-11",
+        "WORLD-02",
+        "RULE-10"
+      ],
+      "related": [
+        "ECO-03",
+        "PROOF-02",
+        "SIM-02"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "SIM-12"
+    },
+    {
+      "epic": "PERF",
+      "title": "Time ship generation on a detached German campaign turn",
+      "description": "Use a copy of the opening before the largest Mixed design burst. Reuse the existing observer and offline timing checks. Keep new diagnostics separate from the six sealed campaigns. Preserve saves, control choices and observed fleet decisions for comparison.",
+      "deliverable": "A reversible timing probe and an exclusive profile of the German replay with a comparison of its workload against the original.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "M",
+      "scope": "Turn timing",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Exercise the isolated launch, timing and restore controls offline. Pin the source, build, observation mode and allowed campaign boundary.",
+        "Capture a slow generator through its terminal step with per-nation costs, first attempts, retries, gaps and verified recovery. Keep failed attempts.",
+        "Reconcile wall and phase clocks, compare orders and design deltas and report whether a same-work comparison is justified. Give no optimization credit to a changed workload."
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-13",
+        "PERF-19",
+        "REL-01"
+      ],
+      "related": [
+        "PERF-03",
+        "PERF-04",
+        "PERF-05"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-20"
+    },
+    {
+      "epic": "PERF",
+      "title": "Control random draws and verify matched ship design workloads",
+      "description": "The four PERF-20 runs changed orders and design work after loading the same German save. Establish whether a controlled diagnostic can reproduce the same work with detailed timing on and off. Preserve the original series and all protected profiles.",
+      "deliverable": "A reproducible private replay control with workload checks, separate clock comparisons, and evidence of any remaining divergence.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "L",
+      "scope": "Turn timing",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Identify and control the relevant gameplay random streams on the detached replay. Check isolated boundaries, independent outcomes and recovery before using the measurements.",
+        "Detect mismatched generation steps, retry paths, model and parts work, fleet orders and financial outcomes. Preserve every failed run and reject non-equivalent pairs.",
+        "Measure matched operation and game intervals with the detailed observer on and off. Quantify sample uncertainty and keep unmatched or unobserved effects out of speed claims."
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-20"
+      ],
+      "related": [
+        "PERF-04",
+        "PERF-05",
+        "PERF-06",
+        "PERF-22"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-21"
+    },
+    {
+      "epic": "PERF",
+      "title": "Test whether ship placement checks can safely reuse results",
+      "description": "Part.CanPlaceSoftLight took 8.100 seconds in the C016 diagnostic. Establish what each call depends on before reusing or skipping any result. Preserve stock saves, game behavior and the original replay gates.",
+      "deliverable": "A checked input and invalidation model with evidence of repeated checks or a measured reason to reject reuse.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "L",
+      "scope": "Turn timing",
+      "owner": "DEV",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Identify which geometry, state, side effects and randomness a placement decision can depend on in the pinned build. Keep indirect calls and unknowns explicit.",
+        "Measure repeated inputs and outcomes on the controlled workload. Check candidate changes, intervening mutations, controller equivalence and recovery.",
+        "Simulate invalidation and changed answers. Quantify the cost potentially covered by reuse and reject unsafe keys without claiming unmeasured savings."
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "PERF-21"
+      ],
+      "related": [
+        "PERF-04",
+        "PERF-05",
+        "PERF-21"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "PERF-22"
+    },
+    {
+      "epic": "ECO",
+      "title": "Reconcile five inlined expense lines during a payment",
+      "description": "Capture only the natural operands of the direct shortage charge, research, crew training, yard expansion and transport fee in Player.Expenses. Reconstruct the actual single-precision addition and compare it with the already observed invoice and operating payment.",
+      "deliverable": "A tested, reversible payment observer and verified reconciliation for an isolated diagnostic, with any unresolved charges visible.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "L",
+      "scope": "Economy",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Verify the pinned formula, typed field reads, natural return sites and branch order. Accept only operands linked to the same invoice.",
+        "Replay distinct repeated reads, partial capture, missing branches and rounding-sensitive inputs. Detect inconsistent expense and operating income returns.",
+        "Check one isolated payment on an admitted opening, including restoration. Keep clean campaign and gross transfer requirements separate."
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-19",
+        "ECO-20"
+      ],
+      "related": [
+        "ECO-03",
+        "ECO-05",
+        "ECO-07",
+        "ECO-19",
+        "ECO-20"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-21"
+    },
+    {
+      "epic": "ECO",
+      "title": "Automate the controlled transport payment run",
+      "description": "Reuse the existing isolated in-game pilot to load the registered shortage campaign and advance exactly one month without desktop input.",
+      "deliverable": "A tested programmatic driver for the sealed one-month expense observer.",
+      "kind": "Engineering",
+      "priority": "P0",
+      "size": "L",
+      "scope": "Economy",
+      "owner": "DATA",
+      "assignee": "",
+      "status": "Backlog",
+      "criteria": [
+        "Allow only the approved private profile, exact opening and one month",
+        "Use the normal menu and turn callbacks. Stop before an unresolved campaign decision",
+        "Verify the driver offline and keep live reconciliation on ECO-05"
+      ],
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "gate": "",
+      "passed": false,
+      "note": "",
+      "requires": [
+        "ECO-21"
+      ],
+      "related": [
+        "ECO-05",
+        "PERF-04"
+      ],
+      "files": [],
+      "pages": [],
+      "id": "ECO-22"
     }
   ]
 }

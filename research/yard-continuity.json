@@ -1,0 +1,619 @@
+{
+  "build": 20510515,
+  "cases": {
+    "100": {
+      "active_minus_control": {
+        "cash": {
+          "difference": -1888336.0,
+          "month": 2
+        },
+        "expenses": {
+          "difference": 1888332.0,
+          "month": 2
+        },
+        "installment": null,
+        "quote": null,
+        "remaining": null,
+        "repair_group": {
+          "difference": 2083333.375,
+          "month": 2
+        },
+        "repair_remaining": {
+          "difference": 60.0,
+          "month": 2
+        },
+        "work": {
+          "difference": 6000.0,
+          "month": 2
+        }
+      },
+      "closing_cash": {
+        "continuous": 120115008.0,
+        "control": 127668352.0,
+        "interrupt": 118226672.0
+      },
+      "pause_minus_active": {
+        "cash": {
+          "difference": -1888336.0,
+          "month": 6
+        },
+        "expenses": {
+          "difference": 1888332.0,
+          "month": 6
+        },
+        "installment": null,
+        "quote": null,
+        "remaining": null,
+        "repair_group": {
+          "difference": 2083333.375,
+          "month": 6
+        },
+        "repair_remaining": {
+          "difference": 20.0,
+          "month": 5
+        },
+        "work": {
+          "difference": -6000.0,
+          "month": 5
+        }
+      },
+      "paused_path_first_alternative": {
+        "after_progress": 6,
+        "before_orders": null,
+        "prior_both": null,
+        "prior_load": null,
+        "prior_port": null,
+        "zero_paused_repair": 5
+      }
+    },
+    "101": {
+      "active_minus_control": {
+        "cash": {
+          "difference": -12327024.0,
+          "month": 2
+        },
+        "expenses": {
+          "difference": 12327020.0,
+          "month": 2
+        },
+        "installment": {
+          "difference": 8080000.0,
+          "month": 2
+        },
+        "quote": {
+          "difference": 8079999.999999998,
+          "month": 2
+        },
+        "remaining": {
+          "difference": 3.3333330154418945,
+          "month": 2
+        },
+        "repair_group": {
+          "difference": 4187500.0,
+          "month": 2
+        },
+        "repair_remaining": {
+          "difference": 70.90909194946289,
+          "month": 2
+        },
+        "work": {
+          "difference": 6000.0,
+          "month": 2
+        }
+      },
+      "closing_cash": {
+        "continuous": 53706208.0,
+        "control": 127668352.0,
+        "interrupt": 64144896.0
+      },
+      "pause_minus_active": {
+        "cash": {
+          "difference": 10438688.0,
+          "month": 5
+        },
+        "expenses": {
+          "difference": -10438688.0,
+          "month": 5
+        },
+        "installment": {
+          "difference": -8080000.0,
+          "month": 5
+        },
+        "quote": {
+          "difference": -8079999.999999998,
+          "month": 5
+        },
+        "remaining": {
+          "difference": -3.333332061767578,
+          "month": 5
+        },
+        "repair_group": {
+          "difference": -2104166.625,
+          "month": 5
+        },
+        "repair_remaining": {
+          "difference": 9.09090805053711,
+          "month": 5
+        },
+        "work": {
+          "difference": -6000.0,
+          "month": 5
+        }
+      },
+      "paused_path_first_alternative": {
+        "after_progress": null,
+        "before_orders": 2,
+        "prior_both": 2,
+        "prior_load": 2,
+        "prior_port": null,
+        "zero_paused_repair": 5
+      }
+    },
+    "99": {
+      "active_minus_control": {
+        "cash": {
+          "difference": -1888336.0,
+          "month": 2
+        },
+        "expenses": {
+          "difference": 1888332.0,
+          "month": 2
+        },
+        "installment": null,
+        "quote": null,
+        "remaining": null,
+        "repair_group": {
+          "difference": 2083333.375,
+          "month": 2
+        },
+        "repair_remaining": {
+          "difference": 60.0,
+          "month": 2
+        },
+        "work": {
+          "difference": 6000.0,
+          "month": 2
+        }
+      },
+      "closing_cash": {
+        "continuous": 120115008.0,
+        "control": 127668352.0,
+        "interrupt": 118226672.0
+      },
+      "pause_minus_active": {
+        "cash": {
+          "difference": -1888336.0,
+          "month": 6
+        },
+        "expenses": {
+          "difference": 1888332.0,
+          "month": 6
+        },
+        "installment": null,
+        "quote": null,
+        "remaining": null,
+        "repair_group": {
+          "difference": 2083333.375,
+          "month": 6
+        },
+        "repair_remaining": {
+          "difference": 20.0,
+          "month": 5
+        },
+        "work": {
+          "difference": -6000.0,
+          "month": 5
+        }
+      },
+      "paused_path_first_alternative": {
+        "after_progress": 6,
+        "before_orders": null,
+        "prior_both": null,
+        "prior_load": null,
+        "prior_port": null,
+        "zero_paused_repair": 5
+      }
+    },
+    "changing": {
+      "active_minus_control": {
+        "cash": {
+          "difference": -1888336.0,
+          "month": 2
+        },
+        "expenses": {
+          "difference": 1888332.0,
+          "month": 2
+        },
+        "installment": {
+          "difference": 8080000.0,
+          "month": 4
+        },
+        "quote": {
+          "difference": 8079999.999999998,
+          "month": 4
+        },
+        "remaining": {
+          "difference": 3.333332061767578,
+          "month": 4
+        },
+        "repair_group": {
+          "difference": 2083333.375,
+          "month": 2
+        },
+        "repair_remaining": {
+          "difference": 60.0,
+          "month": 2
+        },
+        "work": {
+          "difference": 6000.0,
+          "month": 2
+        }
+      },
+      "closing_cash": {
+        "continuous": 74686392.0,
+        "control": 127668352.0,
+        "interrupt": 85125080.0
+      },
+      "pause_minus_active": {
+        "cash": {
+          "difference": 10438688.0,
+          "month": 5
+        },
+        "expenses": {
+          "difference": -10438688.0,
+          "month": 5
+        },
+        "installment": {
+          "difference": -8080000.0,
+          "month": 5
+        },
+        "quote": {
+          "difference": -8079999.999999998,
+          "month": 5
+        },
+        "remaining": {
+          "difference": -3.333332061767578,
+          "month": 5
+        },
+        "repair_group": {
+          "difference": -2104166.625,
+          "month": 5
+        },
+        "repair_remaining": {
+          "difference": 9.090911865234375,
+          "month": 5
+        },
+        "work": {
+          "difference": -6000.0,
+          "month": 5
+        }
+      },
+      "paused_path_first_alternative": {
+        "after_progress": null,
+        "before_orders": 5,
+        "prior_both": 4,
+        "prior_load": 5,
+        "prior_port": 4,
+        "zero_paused_repair": 5
+      }
+    },
+    "work101": {
+      "active_minus_control": {
+        "cash": {
+          "difference": -12327024.0,
+          "month": 2
+        },
+        "expenses": {
+          "difference": 12327020.0,
+          "month": 2
+        },
+        "installment": {
+          "difference": 8080000.0,
+          "month": 2
+        },
+        "quote": {
+          "difference": 8079999.999999998,
+          "month": 2
+        },
+        "remaining": {
+          "difference": 3.3333330154418945,
+          "month": 2
+        },
+        "repair_group": {
+          "difference": 4187500.0,
+          "month": 2
+        },
+        "repair_remaining": {
+          "difference": 70.90909194946289,
+          "month": 2
+        },
+        "work": {
+          "difference": 6190.0,
+          "month": 2
+        }
+      },
+      "closing_cash": {
+        "continuous": 53706208.0,
+        "control": 127668352.0,
+        "interrupt": 64144896.0
+      },
+      "pause_minus_active": {
+        "cash": {
+          "difference": 10438688.0,
+          "month": 5
+        },
+        "expenses": {
+          "difference": -10438688.0,
+          "month": 5
+        },
+        "installment": {
+          "difference": -8080000.0,
+          "month": 5
+        },
+        "quote": {
+          "difference": -8079999.999999998,
+          "month": 5
+        },
+        "remaining": {
+          "difference": -3.333332061767578,
+          "month": 5
+        },
+        "repair_group": {
+          "difference": -2104166.625,
+          "month": 5
+        },
+        "repair_remaining": {
+          "difference": 9.09090805053711,
+          "month": 5
+        },
+        "work": {
+          "difference": -6190.0,
+          "month": 5
+        }
+      },
+      "paused_path_first_alternative": {
+        "after_progress": null,
+        "before_orders": 2,
+        "prior_both": 2,
+        "prior_load": 2,
+        "prior_port": null,
+        "zero_paused_repair": 5
+      }
+    },
+    "work99": {
+      "active_minus_control": {
+        "cash": {
+          "difference": -1888336.0,
+          "month": 2
+        },
+        "expenses": {
+          "difference": 1888332.0,
+          "month": 2
+        },
+        "installment": null,
+        "quote": null,
+        "remaining": null,
+        "repair_group": {
+          "difference": 2083333.375,
+          "month": 2
+        },
+        "repair_remaining": {
+          "difference": 60.0,
+          "month": 2
+        },
+        "work": {
+          "difference": 5810.0,
+          "month": 2
+        }
+      },
+      "closing_cash": {
+        "continuous": 120115008.0,
+        "control": 127668352.0,
+        "interrupt": 118226672.0
+      },
+      "pause_minus_active": {
+        "cash": {
+          "difference": -1888336.0,
+          "month": 6
+        },
+        "expenses": {
+          "difference": 1888332.0,
+          "month": 6
+        },
+        "installment": null,
+        "quote": null,
+        "remaining": null,
+        "repair_group": {
+          "difference": 2083333.375,
+          "month": 6
+        },
+        "repair_remaining": {
+          "difference": 20.0,
+          "month": 5
+        },
+        "work": {
+          "difference": -5810.0,
+          "month": 5
+        }
+      },
+      "paused_path_first_alternative": {
+        "after_progress": 6,
+        "before_orders": null,
+        "prior_both": null,
+        "prior_load": null,
+        "prior_port": null,
+        "zero_paused_repair": 5
+      }
+    }
+  },
+  "changing_interrupt": [
+    {
+      "ash_paused": false,
+      "ash_payment": null,
+      "ash_remaining_pp": 0.0,
+      "cash_change": 3952600.0,
+      "closing": 103952704.0,
+      "expenses": 38047396.0,
+      "groups": {
+        "commissioning": 0.0,
+        "construction": 8000000.0,
+        "refit": 0.0,
+        "repairs": 0.0,
+        "upkeep": 507000.0
+      },
+      "income": 3952604.0,
+      "limit": 19000.0,
+      "month": 1,
+      "oak_payment": 8000000.0,
+      "oak_quote": 8000000.0,
+      "oak_remaining_pp": 93.33333349227905,
+      "posting_rounding": -4.0,
+      "tons": 13000.0
+    },
+    {
+      "ash_paused": false,
+      "ash_payment": 2083333.375,
+      "ash_remaining_pp": 60.0,
+      "cash_change": 2064272.0,
+      "closing": 106016976.0,
+      "expenses": 39935728.0,
+      "groups": {
+        "commissioning": 0.0,
+        "construction": 8000000.0,
+        "refit": 0.0,
+        "repairs": 2083333.375,
+        "upkeep": 312000.0
+      },
+      "income": 2064272.0,
+      "limit": 19191.91919191919,
+      "month": 2,
+      "oak_payment": 8000000.0,
+      "oak_quote": 8000000.0,
+      "oak_remaining_pp": 86.6666669845581,
+      "posting_rounding": 0.0,
+      "tons": 19000.0
+    },
+    {
+      "ash_paused": false,
+      "ash_payment": 2083333.375,
+      "ash_remaining_pp": 40.0,
+      "cash_change": 2064272.0,
+      "closing": 108081248.0,
+      "expenses": 39935728.0,
+      "groups": {
+        "commissioning": 0.0,
+        "construction": 8000000.0,
+        "refit": 0.0,
+        "repairs": 2083333.375,
+        "upkeep": 312000.0
+      },
+      "income": 2064272.0,
+      "limit": 19000.0,
+      "month": 3,
+      "oak_payment": 8000000.0,
+      "oak_quote": 8000000.0,
+      "oak_remaining_pp": 80.0,
+      "posting_rounding": 0.0,
+      "tons": 19000.0
+    },
+    {
+      "ash_paused": false,
+      "ash_payment": 4187500.0,
+      "ash_remaining_pp": 30.909088134765625,
+      "cash_change": -8374416.0,
+      "closing": 99706832.0,
+      "expenses": 50374416.0,
+      "groups": {
+        "commissioning": 0.0,
+        "construction": 16080000.0,
+        "refit": 0.0,
+        "repairs": 4187500.0,
+        "upkeep": 566520.0
+      },
+      "income": -8374416.0,
+      "limit": 18811.881188118812,
+      "month": 4,
+      "oak_payment": 16080000.0,
+      "oak_quote": 16079999.999999998,
+      "oak_remaining_pp": 76.66666603088379,
+      "posting_rounding": 0.0,
+      "tons": 19000.0
+    },
+    {
+      "ash_paused": true,
+      "ash_payment": 2083333.375,
+      "ash_remaining_pp": 30.909088134765625,
+      "cash_change": 2064272.0,
+      "closing": 101771104.0,
+      "expenses": 39935728.0,
+      "groups": {
+        "commissioning": 0.0,
+        "construction": 8000000.0,
+        "refit": 0.0,
+        "repairs": 2083333.375,
+        "upkeep": 312000.0
+      },
+      "income": 2064272.0,
+      "limit": 18811.881188118812,
+      "month": 5,
+      "oak_payment": 8000000.0,
+      "oak_quote": 8000000.0,
+      "oak_remaining_pp": 70.0,
+      "posting_rounding": 0.0,
+      "tons": 13000.0
+    },
+    {
+      "ash_paused": false,
+      "ash_payment": 4187500.0,
+      "ash_remaining_pp": 21.81817626953125,
+      "cash_change": -8374416.0,
+      "closing": 93396688.0,
+      "expenses": 50374416.0,
+      "groups": {
+        "commissioning": 0.0,
+        "construction": 16080000.0,
+        "refit": 0.0,
+        "repairs": 4187500.0,
+        "upkeep": 566520.0
+      },
+      "income": -8374416.0,
+      "limit": 18811.881188118812,
+      "month": 6,
+      "oak_payment": 16080000.0,
+      "oak_quote": 16079999.999999998,
+      "oak_remaining_pp": 66.66666793823242,
+      "posting_rounding": 0.0,
+      "tons": 19000.0
+    },
+    {
+      "ash_paused": false,
+      "ash_payment": 4166776.5,
+      "ash_remaining_pp": 12.727264404296875,
+      "cash_change": -8271608.0,
+      "closing": 85125080.0,
+      "expenses": 50271608.0,
+      "groups": {
+        "commissioning": 0.0,
+        "construction": 16000422.0,
+        "refit": 0.0,
+        "repairs": 4166776.5,
+        "upkeep": 564013.25
+      },
+      "income": -8271608.0,
+      "limit": 18999.0,
+      "month": 7,
+      "oak_payment": 16000422.0,
+      "oak_quote": 16000421.074793408,
+      "oak_remaining_pp": 63.21839141845703,
+      "posting_rounding": 0.0,
+      "tons": 19000.0
+    }
+  ],
+  "clean_acceptance_eligible": false,
+  "holdout_eligible": false,
+  "live_payments": 0,
+  "schema": 1,
+  "scope": "synthetic",
+  "simulated_postings": 126,
+  "stock_gate": "inconclusive"
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The February repair · Admiral Dreadnoughts</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f3f1e9;color:#173442;font:16px/1.5 system-ui,sans-serif}
+main,header>div{width:min(970px,91%);margin:auto}header{background:#102e3e;color:#fffaf0;border-bottom:5px solid #c59b56}
+header>div{padding:30px 0}header p{max-width:76ch;color:#e1ebed;margin-bottom:0}
+h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.13;margin:0 0 10px}
+h1{font-size:clamp(37px,6vw,64px)}h2{font-size:31px;margin-top:30px}h3{font-size:28px}
+h4,.eyebrow{font:bold 12px/1.4 system-ui;text-transform:uppercase;letter-spacing:1.6px;margin:0 0 10px;color:#41616d}
+.eyebrow{color:#f2cf8d}b,strong,dd{font-variant-numeric:tabular-nums}
+p{margin:8px 0 14px}a{color:#145c66;font-weight:650;text-underline-offset:3px}
+.flex,.split,.missions{display:flex;gap:16px;flex-wrap:wrap}.flex{gap:7px;margin:8px 0 12px;align-items:center}
+.flex span{min-width:100px;font-weight:600}
+label{cursor:pointer;display:inline-block;padding:8px 14px;background:white;border:1px solid #a7b5b9;border-radius:5px}
+input{position:absolute;width:1px;height:1px;opacity:0}
+#c:checked~.flex [for=c],#f:checked~.flex [for=f],#e:checked~.flex [for=e],#r:checked~.flex [for=r],#g:checked~.flex [for=g]{background:#155c60;color:white;border-color:#155c60}
+#c:focus-visible~.flex [for=c],#f:focus-visible~.flex [for=f],#e:focus-visible~.flex [for=e],#r:focus-visible~.flex [for=r],#g:focus-visible~.flex [for=g]{outline:3px solid #a5480a;outline-offset:2px}
+article{background:#fff;margin-top:20px;border:1px solid #c3cdcb;border-top:4px solid #176765;border-radius:6px;padding:clamp(14px,3vw,27px)}
+#c:checked~section article:not(.continue),#f:checked~section article:not(.flagship),#e:checked~section article:not(.escort),#r:checked~section article:not(.reference),#g:checked~section article:not(.gradual){display:none}
+.split{padding:17px 0;border-top:1px solid #ccd7d4;gap:4%}.split>div,.result{flex:1 1 285px}
+dl{display:grid;grid-template-columns:1fr auto;gap:9px;margin:0 0 10px}dd{margin:0;font-weight:bold;text-align:right}
+.ship{display:grid;grid-template-columns:48px 1fr 40px;align-items:center;gap:9px;margin:0 0 9px}
+.track{height:10px;background:#e4edeb;border-radius:3px}.track i{display:block;height:100%;background:#176765;border-radius:3px}
+.ship strong{text-align:right}.result{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;padding:13px;margin-bottom:6px}
+.yes{background:#e6f3eb;color:#18553c}.no{background:#fcf0db;color:#804109}
+aside{border-top:1px solid #aebfbe;margin-top:20px;padding:20px 0 42px;font-size:14px;color:#415962}
+li{margin-bottom:9px}ul{padding-left:22px}
+@media print{article{display:block!important;break-inside:avoid}.flex{display:none}article:before{content:attr(class);text-transform:uppercase}}
+</style></head>
+<body><header><div><div class="eyebrow">Admiral Dreadnoughts &nbsp; / &nbsp; Design study 01</div>
+<h1>The February repair</h1><p>Your flagship <b>Gull</b> occupies 8,500 tons of yard space. <b>Tern</b> needs 700 tons for repairs. You have room for 9,050. A convoy needs two ships by month 13. The Admiralty wants Gull for a review in month 19.</p></div></header>
+<main>
+<h2>Which promise will you keep?</h2>
+<p>Choose a schedule, then change the yard rule to see which consequences come from the economy. These are six recorded simulations of a fictional opening.</p>
+<input type="radio" id="c" name="plan" checked><input type="radio" id="f" name="plan"><input type="radio" id="e" name="plan">
+<input type="radio" id="r" name="rule" checked><input type="radio" id="g" name="rule">
+<div class="flex"><span>Orders</span><label for="c">Keep building</label><label for="f">Flagship first</label><label for="e">Escort first</label></div>
+<div class="flex"><span>Yard rule</span><label for="r">Inferred reference</label><label for="g">Gradual penalty</label></div>
+<section aria-label="Recorded forecast" aria-live="polite"><!--PANELS--></section>
+<h2>What the decision reveals</h2>
+<p>Both rescheduled fleets have two usable ships at month 18 and stay solvent throughout. Prioritizing <b>Kite</b> gives you a second ship six months sooner. Prioritizing <b>Gull</b> delivers the flagship seven months sooner. Both fleets recover to three ships by month 30. A missed mission stays missed.</p>
+<p>The gradual yard rule cuts February’s vessel bill from <b>$24.32m to $12.46m</b> if both jobs continue. It changes neither rescheduled plan. The choice between escort and flagship still matters.</p>
+<h2>What to test on the board</h2>
+<ul>
+<li><a href="http://127.0.0.1:8774/#ECO-07">ECO-07</a> Check the real invoice and work rate on both sides of the yard limit before changing the rule.</li>
+<li><a href="http://127.0.0.1:8774/#DES-02">DES-02</a> Forecast the bill and next service dates while an order can still be changed.</li>
+<li><a href="http://127.0.0.1:8774/#DES-03">DES-03</a> Compare simulated orders, missed deadlines and the cost of changing objectives.</li>
+<li><a href="http://127.0.0.1:8774/#DES-04">DES-04</a> Bring a named ship back after a loss. Let its design and service history affect the choice to refit or replace it.</li>
+<li><a href="http://127.0.0.1:8774/#PERF-02">PERF-02</a> Measure how long the player waits for the next decision on a clean game.</li>
+</ul>
+<aside><b>Reading the experiment</b><p>Month 1 is January 1910. Service dates are month ends on a common 42-month scale. The two mission checks use the previous month’s closing availability. They are proposed objectives, with no combat, rewards or penalties added. Vessel charges exclude research, training and transport. The yard rule is inferred from the installed build. Neither player enjoyment nor in-game accuracy has been measured.</p>
+<p>Coast scenario · Seed 17 · 60 months · Two nations · Three schedules × two rules · Each case ran twice, with identical control ledgers. Links open the local Admiral board.</p></aside>
+</main></body></html>

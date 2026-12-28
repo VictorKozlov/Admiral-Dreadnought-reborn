@@ -98,7 +98,12 @@ def historical(raw, tables):
 
 def resolve(raw, parameters, overlay=None, tables=None):
     using_tables = isinstance(raw,dict) and "opening" in raw
-    keys(raw, "version start months seed events "+("opening" if using_tables else "nations"),"fleets")
+    keys(raw, "version start months seed events "+("opening" if using_tables else "nations"),
+         "fleets lifecycle routes transport_rule movement")
+    check(not using_tables or not {"lifecycle","routes","transport_rule","movement"}.intersection(raw),
+          "Scripted routes, movement, endings and transport timing require synthetic nations")
+    check("movement" not in raw or ("routes" in raw and "fleets" in raw),
+          "Movement requires routes and detailed fleets")
     number(raw["version"],"version",1,1,True)
     check(isinstance(raw["start"], str) and re.fullmatch(r"(18|19|20)\d\d-(0[1-9]|1[0-2])",raw["start"]),
           "Invalid start, use YYYY-MM")
@@ -123,8 +128,10 @@ def resolve(raw, parameters, overlay=None, tables=None):
         code["ai_budgets"]=raw["opening"].get("ai_budgets",False)
     changes = []
     if overlay is not None:
-        keys(overlay, "version", "parameters nations shipping ai_budgets full_yard_cover overload", "overlay")
+        keys(overlay, "version", "parameters nations shipping ai_budgets full_yard_cover overload transport_orders", "overlay")
         number(overlay["version"], "overlay.version", 1, 1, True)
+        check("transport_orders" not in overlay or "transport_rule" in raw,
+              "Transport orders require a transport_rule scenario")
         def apply(record, k, value, path):
             if record[k] != value:
                 changes.append(dict(path=path, before=record[k], after=value))
@@ -171,7 +178,7 @@ def resolve(raw, parameters, overlay=None, tables=None):
             limits=(-.03,.03) if using_tables and k=="raw_growth" else bounds
             if using_tables and tables.captured and k=="wealth":
                 limits=(-.9,2)
-            if k=="transport" and using_tables:
+            if k=="transport" and (using_tables or "transport_rule" in raw):
                 limits=(-1,1)
             number(item["inputs"][k],key+"."+k,*limits)
 
@@ -216,9 +223,30 @@ def resolve(raw, parameters, overlay=None, tables=None):
             check(target and target["nation"]==e["nation"] and target["month"]<e["month"],
                   "Invalid cancel.order")
     detail={}
+    if "transport_rule" in raw:
+        from . import transport_rule
+        detail["transport_rule"]=transport_rule.resolve(raw["transport_rule"],by_id,raw["months"],
+                                                        params,code["shipping"],overlay,changes)
     if "fleets" in raw:
         from . import fleet_input
         detail["fleet_model"]=fleet_input.resolve(raw,by_id,origin,code.get("overload","reference"),events)
+    if "routes" in raw:
+        from . import world_routes
+        detail["routes"]=world_routes.resolve(raw["routes"],by_id,raw["months"],events)
+        event_ids.update(item["id"] for item in detail["routes"]["changes"])
+    if "movement" in raw:
+        from . import movement
+        forces=movement.resolve(raw["movement"],by_id,detail["routes"],raw["months"])
+        order_ids={order["id"] for batch in forces["orders"].values() for order in batch.values()}
+        check(not event_ids.intersection(order_ids),"Movement ID collides with a scheduled event")
+        event_ids.update(order_ids)
+        detail["movement"]=forces
+    if "lifecycle" in raw:
+        from . import lifecycle
+        rules=lifecycle.resolve(raw["lifecycle"],by_id,raw["months"])
+        check(all(d["id"] not in event_ids for day in rules["decisions"].values() for d in day),
+              "A decision ID collides with a scheduled event")
+        detail["lifecycle"]=rules
     return dict(start=raw["start"], months=raw["months"], seed=raw["seed"],**detail,
                 **({"opening":origin} if using_tables else {}),
                 nations=dict(sorted(by_id.items())), parameters=params, changes=changes, shipping=code["shipping"],

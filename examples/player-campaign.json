@@ -1,0 +1,50 @@
+{
+  "1920": {
+    "schema": 2, "build": 20510515, "start": "1920-01",
+    "model": "installed", "months": 5, "orders": [0, -0.1, 0, 0.25, 0],
+    "opening": {
+      "cash": 2577915648, "capacity": 1.0, "loss_income": 0.0, "transport": 0.0,
+      "wealth": 0.01957680657505989, "raw_growth": 0.0037260851822793484,
+      "regional_base": 95487829097.1993, "regional_stock": 0.0,
+      "national_base": 3825000000, "national_stock": 0.0,
+      "home_population": 47901785.71428571, "population": 50690852.32142857, "crew_pool": 9580
+    },
+    "controls": {
+      "gov": 1.41, "budget_mod": -2, "tech": 0.5, "training": 0.25, "army_fraction": 1.0
+    },
+    "external": {
+      "peace_rate": 0.015, "high_tension": false, "crew_required": 45677, "recruits": 47,
+      "upkeep": 62452710, "expiry": true, "construction": 427108700, "commissioning": 0,
+      "population_draw": 0.065, "national_growth_factor": 1.0
+    },
+    "growth": {
+      "base": 4500000000.0, "income_mod": [0.8, 0.9, 0.9, 0.85, 0.95, 1.0],
+      "growth_mod": [0.0005, 0.0002, 0.0001, -0.0022, 0.002, 0.001],
+      "growth_gov": 0.95, "difficulty_scale": 1.0, "growth_multiplier": 1.2396156787872314
+    }
+  },
+  "1890": {
+    "schema": 2, "build": 20510515, "start": "1890-01",
+    "model": "installed", "months": 5, "orders": [0, -0.1, 0, 0.25, 0],
+    "opening": {
+      "cash": 56529352, "capacity": 1, "loss_income": 0.0, "transport": 0,
+      "wealth": 0.012671587988734245, "raw_growth": 0.006443810183554888,
+      "regional_base": 12564650245.326832, "regional_stock": 0.0,
+      "national_base": 3600000000, "national_stock": 0,
+      "home_population": 36250000, "population": 36870000, "crew_pool": 7250
+    },
+    "controls": {
+      "gov": 1.41, "budget_mod": 2, "tech": 0.5, "training": 0.25, "army_fraction": 1
+    },
+    "external": {
+      "peace_rate": 0.015, "high_tension": false, "crew_required": 8083, "recruits": 0,
+      "upkeep": 1017046, "expiry": true, "construction": 477911, "commissioning": 0,
+      "population_draw": 0.065, "national_growth_factor": 1.0
+    },
+    "growth": {
+      "base": 4500000000.0, "income_mod": [0.8, 0.9, 0.9, 0.85, 0.95, 1.0],
+      "growth_mod": [0.0005, 0.0002, 0.0001, -0.0022, 0.002, 0.001],
+      "growth_gov": 0.95, "difficulty_scale": 1.0, "growth_multiplier": 1.13981032371521
+    }
+  }
+}

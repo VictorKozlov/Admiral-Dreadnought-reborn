@@ -64,7 +64,7 @@ At these inputs the break-even research setting is about **43.8%**. Moving the s
 
 | Source | Finding | What it establishes |
 | --- | --- | --- |
-| Installed Steam build 20510515 | Unity IL2CPP. The read-only dependency check confirms 82 selected links and two constant-zero returns. | Which code paths exist in these files. Runtime frequency and precise balances still need measurement. |
+| Installed Steam build 20510515 | Unity IL2CPP. The read-only dependency check confirms 93 selected links, nine settlement sites, six new-turn sites, minesweeping instructions and two constant-zero returns. | Which code paths exist in these files. Runtime frequency and precise balances still need measurement. |
 | Historical schema 53 save | The campaign was cheat-affected. Its format can still be inspected. | Exclude all numeric outcomes from normal-play conclusions, including AI wealth, growth, capacity, queues and cash. |
 | Older schema 46 saves | Separate campaigns with unverified settings. | Excluded. A clean run on the current build is still needed. |
 | Historical timing log | Its session cannot be linked conclusively to the save. | Useful for choosing what to profile. Run a new matched test with cheats off before estimating ordinary performance. |
